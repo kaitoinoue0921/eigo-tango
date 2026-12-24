@@ -20,7 +20,7 @@ DATA = os.environ.get("DATA_DIR") or os.path.join(ROOT, "tools", "data")   # cmu
 OUT = ROOT
 BASE_URL = os.environ.get("BASE_URL", "https://kaitoinoue0921.github.io/eigo-tango").rstrip("/")
 SITE = "サクッと英和"
-VER = "?v=20261224c"     # style.css・search.js を変えたら上げる（word.html も）
+VER = "?v=20261224d"     # style.css・search.js を変えたら上げる（word.html も）
 THEME = """<script>try{var t=localStorage.getItem('eigo-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 """
 MAX_EX = 3
@@ -204,9 +204,19 @@ TOK = re.compile(r"[a-z]+(?:'[a-z]+)?")
 def main():
     KATA_WORDS.update(load_kata())
     site = json.load(open(os.path.join(CONTENT, "site_words.json"), encoding="utf-8"))
-    order = site["order"]
+    order = list(site["order"]); n_rank = len(order)
+    load_med()
+    for w in MED:
+        site["exam"]["igaku"].setdefault(w, "、".join(MED[w]["terms"]))
+        if w not in order: order.append(w)     # 頻度順には入れない（new）
     cmu = load_cmu()
     S, ipa2, big = senses_mod.load_senses(order, site["exam"]["igaku"])
+    for w, m in MED.items():       # 元の辞書に医学の訳が無い語に足す
+        have = "".join(q["text"] for q in S[w]); miss = [t for t in m["terms"] if t not in have.replace("『", "").replace("』", "")]
+        if m["terms"][0] in miss or not S[w]:
+            q = dict(pos=m["pos"], tags=[], text="『" + m["terms"][0] + "』" + "".join("," + t for t in m["terms"][1:]))
+            S[w].insert(len(S[w]) if w in GENERAL else 0, q)
+    ipa_x = dict(l.split() for l in open(os.path.join(CONTENT, "ipa_extra.txt"), encoding="utf-8"))
     cand = examples.load([os.path.join(DATA, f) for f in ("tagged.jsonl", "wn_tagged.jsonl")], set(order))
     attested = set()
     for line in open(os.path.join(DATA, "tagged.jsonl"), encoding="utf-8"):
@@ -227,9 +237,9 @@ def main():
             if len(j) > 1 and j[1]: kj[j[1]].append(j[0])
         sx, rest = examples.assign(w, S[w], cand.get(w, []), lambda t: sense_keys(t, kj), MAX_EX)
         exam = [(sp["key"], sp["label"], site["exam"][sp["key"]][w]) for sp in EXAM_LISTS if w in site["exam"][sp["key"]]]
-        ipa = cmu.get(w)
+        ipa = cmu.get(w) or ipa_x.get(w)
         if not ipa and w in ipa2: ipa = ipa2[w].replace("(:)", "").replace(":", "ː")
-        words[w] = dict(w=w, rank=n, senses=S[w], sx=sx, rest=rest, ipa=ipa, summary=summarize(w, S[w], S),
+        words[w] = dict(w=w, rank=n, new=n > n_rank, senses=S[w], sx=sx, rest=rest, ipa=ipa, summary=summarize(w, S[w], S),
                         terms=key_terms(S[w]), exam=exam)
     if os.environ.get("DEBUG_GAPS"):    # 核の訳語（『』）なのに例文が無い語義の一覧
         own = load_examples_extra()
@@ -317,7 +327,7 @@ def indexable(x):
     """検索に出す単語ページ: 医学英語と、日本語の語源解説がある語。どちらも例文が2文以上あるもの。"""
     w = x["w"]
     n = sum(map(len, x["sx"].values())) + len(x["rest"]) + len(load_examples_extra().get(w, [])) + len(load_examples_sense().get(w, []))
-    return n >= 2 and (any(k == "igaku" for k, _, _ in x["exam"]) or w in load_etym_ja())
+    return any(k == "igaku" for k, _, _ in x["exam"]) and n >= 1 or n >= 2 and w in load_etym_ja()
 
 # ---------- 解説記事（tools/content/guide/*.txt） ----------
 GUIDE_ORDER = ["case-report-phrases", "lesion-mass-nodule", "imaging-findings", "present-complain-history",
@@ -389,6 +399,52 @@ def build_guides(words):
     write("guide/index.html", h)
     INDEXED.update(["guide/index.html"] + [f"guide/{s}.html" for s in G])
 
+# ---------- 医学英語（tools/content/igaku_terms.txt: 語|品詞|訳|読み|部品|英文|和訳） ----------
+MED, YOMI = {}, {}
+MED_CATS = []       # [(分野, [語])]
+# 医学より一般の意味で引かれることが多い語。見出しでは一般の意味を先に出す
+GENERAL = set("culture delivery labor shock burn outcome reflex inspection percussion onset stool joint indication reservoir adhesion weighted infusion incubation "
+              "drainage relapse dissection obstruction sentinel axial resonance shunt perforation temporal indolent cavernous inhibitor recurrence adjuvant "
+              "imaging enhancement infiltration permeability proliferation irradiation degeneration systemic receptor ventilation trauma depression anxiety "
+              "wound bone muscle infection complication screening sensitivity specificity toxicity rehabilitation immunity premature coma obesity stroke cough "
+              "fever bleeding pregnancy surgery vaccine fatigue numbness chronic acute symptom steroid malformation occipital outcome".split())
+def load_med():
+    if MED: return MED
+    MED_CATS.append(("脳腫瘍・放射線・病理", []))
+    cat = None
+    for l in open(os.path.join(CONTENT, "igaku_terms.txt"), encoding="utf-8"):
+        l = l.rstrip("\n")
+        if l.startswith("# "): MED_CATS.append((l[2:], [])); cat = MED_CATS[-1][1]; continue
+        w, pos, terms, yomi, parts, en, ja = l.split("|")
+        cat.append(w); YOMI[w] = yomi
+        MED[w] = dict(pos={"名": "名詞", "形": "形容詞", "動": "動詞"}[pos], terms=terms.split(","), en=en, ja=ja,
+                      parts=[dict(zip("pm", x.split("="))) for x in parts.split("+") if x])
+    for l in open(os.path.join(CONTENT, "igaku_yomi.txt"), encoding="utf-8"):
+        w, y = l.split(); YOMI[w] = y; MED_CATS[0][1].append(w)
+    return MED
+
+def med_gloss(x):
+    """医学英語としての短い訳。"""
+    n = next((n for k, _, n in x["exam"] if k == "igaku"), "")
+    return "、".join(re.split("[・、]", n.split("。")[0])[:2])
+
+def main_gloss(x):
+    m = med_gloss(x); g = "、".join(x["summary"].split("、")[:2])
+    if not m: return g
+    if x["w"] in GENERAL and re.sub("する$|の$", "", m.split("、")[0]) not in g: return f"{g}、（医学）{m}"
+    return m
+
+def note_line(exam):
+    """試験ごとの短い説明を、医学英語を先頭に、同じ訳を繰り返さずにまとめる。"""
+    seen, heads, tails = set(), [], []
+    for _, _, n in sorted(exam, key=lambda e: e[0] != "igaku"):
+        h, _, t = n.partition("。")
+        for q in re.split(r"[・、](?![^（(]*[）)])", h):
+            k = re.sub(r"[（(].*?[）)]|する$|の$|な$", "", q.strip())
+            if q.strip() and k not in seen: seen.add(k); heads.append(q.strip())
+        if t.strip(" 。") and t not in tails: tails.append(t.strip(" 。"))
+    return "、".join(heads) + ("。" + "。".join(tails) if tails else "")
+
 def head(title, desc, path, extra=""):
     canon = f"{BASE_URL}/{path}".rstrip("/") if path else BASE_URL + "/"
     up = "../" * path.count("/")
@@ -424,7 +480,7 @@ def head(title, desc, path, extra=""):
 def foot(up):
     return f"""</main>
 <footer class="site-foot"><div class="wrap">
-  <p><a href="{up}index.html">トップ</a> ・ <a href="{up}guide/index.html">医学英語の解説</a> ・ <a href="{up}list/rank-1.html">頻度順リスト</a> ・ <a href="{up}about.html">このサイトについて・出典</a> ・ <a href="{up}privacy.html">プライバシーポリシー</a></p>
+  <p><a href="{up}index.html">トップ</a> ・ <a href="{up}tango.html">単語帳</a> ・ <a href="{up}guide/index.html">医学英語の解説</a> ・ <a href="{up}list/rank-1.html">頻度順リスト</a> ・ <a href="{up}about.html">このサイトについて・出典</a> ・ <a href="{up}privacy.html">プライバシーポリシー</a></p>
   <p class="small">語義: EJDict-hand（パブリックドメイン）／例文: Tatoeba（CC BY 2.0 FR）、日本語WordNet（NICT）／語源: Wiktionary（CC BY-SA）／発音: CMUdict</p>
 </div></footer>
 <script src="{up}assets/search.js{VER}" defer></script>
@@ -458,6 +514,8 @@ def load_etym_ja():
         import glob
         for f in sorted(glob.glob(os.path.join(ROOT, "tools", "content", "etym_ja*.json"))):
             d.update(json.load(open(f, encoding="utf-8")))
+        for w, m in load_med().items():
+            if m["parts"] and w not in d: d[w] = {"parts": m["parts"], "story": "・".join(q["m"] for q in m["parts"]) + "→「" + "、".join(m["terms"][:2]) + "」"}
         _ETJA["d"] = d
     return _ETJA["d"]
 
@@ -471,6 +529,7 @@ def load_examples_extra():
             for line in open(f, encoding="utf-8"):
                 p = line.rstrip("\n").split("\t")
                 if len(p) == 3: d.setdefault(p[0], []).append((p[1], p[2]))
+        for w, m in load_med().items(): d.setdefault(w, []).insert(0, (m["en"], m["ja"]))
         _EXX["d"] = d
     return _EXX["d"]
 
@@ -536,26 +595,25 @@ def word_page(x, words, back):
     exam = x.get("exam") or []
     exam_labels = [lbl for _, lbl, _ in exam]
     exam_title = f"【{'・'.join(exam_labels)}】" if exam_labels else ""
-    title = f"{exam_title}{w}{kmain}の意味は「{'、'.join((exam[0][2].split(chr(12290))[0] if exam and exam[0][0] == 'igaku' else summ).split('、')[:2])}」発音・例文・語源 | {SITE}"
-    desc = f"英単語 {w}" + (f"（カタカナ語「{'・'.join(kt)}」）" if kt else "") + f" の意味は「{summ}」。" + (f"{'・'.join(exam_labels)}レベルの単語です。" if exam_labels else "") + (f"発音記号 /{x['ipa']}/。" if x["ipa"] else "") + "日本語訳つきの例文で使い方を確認できます。"
+    mg = main_gloss(x); yomi = YOMI.get(w)
+    title = f"{exam_title}{w}{kmain}の意味は「{mg}」{'読み方' if yomi else '発音'}・例文・語源 | {SITE}"
+    desc = f"英単語 {w}" + (f"（カタカナ語「{'・'.join(kt)}」）" if kt else "") + f" の意味は「{mg if exam else summ}」。" + (f"読み方は「{yomi}」。" if yomi else "") + (f"{'・'.join(exam_labels)}レベルの単語です。" if exam_labels else "") + (f"発音記号 /{x['ipa']}/。" if x["ipa"] else "") + "日本語訳つきの例文で使い方を確認できます。"
     ld = json.dumps({"@context": "https://schema.org", "@type": "DefinedTerm", "name": w,
                      "description": summ, "inLanguage": "en",
                      "inDefinedTermSet": f"{BASE_URL}/"}, ensure_ascii=False)
     h = head(title, desc, f"w/{w}.html", f'<script type="application/ld+json">{ld}</script>')
-    h += f'<article class="entry"><p class="crumb"><a href="{up}index.html">トップ</a> › <a href="{up}list/{w[0]}.html">{w[0].upper()}</a> › {w}</p>\n'
+    h += f'<article class="entry" data-g="{esc(mg)}" data-y="{yomi or ''}"><p class="crumb"><a href="{up}index.html">トップ</a> › <a href="{up}list/{w[0]}.html">{w[0].upper()}</a> › {w}</p>\n'
     h += f'<h1>{w}{("<small>（" + esc("・".join(kt)) + "）</small>") if kt else ""}</h1>\n<p class="meta">'
     if x["ipa"]:
         h += f'<span class="ipa">/{esc(x["ipa"])}/</span> '
-    h += f'<span class="tag">{level(x["rank"])}</span> <span class="rank">頻度 {x["rank"]}位</span>'
+    if yomi and not kt: h += f'<span class="yomi">{yomi}</span> '
+    if not x["new"]: h += f'<span class="tag">{level(x["rank"])}</span> <span class="rank">頻度 {x["rank"]}位</span>'
     for _, lbl, _ in exam:
         h += f' <span class="tag exam">{esc(lbl)}</span>'
     h += "</p>\n"
     terms_line = x["summary"] if any("base" in q for q in x["senses"]) else "、".join(x["terms"][:6])
     if exam:
-        seen_notes = []
-        for _, _, n in exam:
-            if n and n not in seen_notes: seen_notes.append(n)
-        notes = "、".join(esc(n) for n in seen_notes)
+        notes = esc(note_line(exam))
         h += f'<p class="core exam"><span>{esc("・".join(exam_labels))}</span>{notes or "受験でよく出る単語です。"}</p>\n'
     if terms_line and not (exam and terms_line == x["summary"] and "の過去" not in terms_line):
         h += f'<p class="core"><span>要点</span>{esc(terms_line)}</p>\n'
@@ -633,7 +691,7 @@ def build_site(words, form_of, n_big):
         write(f"w/{w}.html", word_page(words[w], words, back))
 
     # 検索インデックス: [見出し, 見出し, 要約]、活用形とカタカナは [表記, 見出し]
-    idx = [[w, w, words[w]["summary"]] for w in order]
+    idx = [[w, w, main_gloss(words[w]) + ("" if med_gloss(words[w]) in words[w]["summary"] or not med_gloss(words[w]) or w in GENERAL else "、" + words[w]["summary"])] for w in order]
     for f, b in form_of.items():
         if b in words:
             idx.append([f, b])
@@ -643,6 +701,25 @@ def build_site(words, form_of, n_big):
                 idx.append([k, w])
     idx.sort(key=lambda r: (words.get(r[1], {}).get("rank", 10**9), r[0]))
     write("assets/index.json", json.dumps(idx, ensure_ascii=False, separators=(",", ":")))
+
+    # 単語帳のデータ（assets/deck/*.json: [語, 訳, 読み, 部品, 英文, 和訳, 分野]）
+    def card(w, note, cat=""):
+        x = words[w]; own = load_examples_extra().get(w) or [(en, ja) for _, _, en, ja in load_examples_sense().get(w, [])]
+        c = next((c for v in list(x["sx"].values()) + [x["rest"]] for c in v), None)
+        en, ja = own[0] if own else (c[1], c[2]) if c else ("", "")
+        pt = "＋".join(f'{q["p"]}（{q["m"]}）' for q in (load_etym_ja().get(w) or {}).get("parts") or [])
+        return [w, note or x["summary"], YOMI.get(w, ""), pt, en, ja, cat]
+    decks = []
+    for sp in EXAM_LISTS:
+        ws = [(w, c) for c, l in MED_CATS[1:] + MED_CATS[:1] for w in l] if sp["key"] == "igaku" else [(w, "") for w in order if any(k == sp["key"] for k, _, _ in words[w]["exam"])]
+        d = [card(w, next(n for k, _, n in words[w]["exam"] if k == sp["key"]), c) for w, c in ws]
+        write(f'assets/deck/{sp["key"]}.json', json.dumps(d, ensure_ascii=False, separators=(",", ":")))
+        decks.append([sp["key"], sp["title"], len(d), [[c, len(l)] for c, l in MED_CATS[1:] + MED_CATS[:1]] if sp["key"] == "igaku" else []])
+    decks.sort(key=lambda d: d[0] != "igaku")
+    h = head(f"単語帳 | {SITE}", "英単語の答えを隠して確認できる単語帳。医学英語は診療科ごと、英検・TOEFL・大学受験の単語にも対応。覚えていない語だけを、間隔をあけて復習できます。", "tango.html")
+    h += '<h1>単語帳</h1>\n<div id="tango"><p>読み込んでいます。</p></div>\n<noscript><p>単語帳の表示には JavaScript が必要です。</p></noscript>\n'
+    h += f'<script type="application/json" id="decks">{json.dumps(decks, ensure_ascii=False)}</script>\n' + foot("").replace("</body>", '<script src="assets/tango.js%s" defer></script>\n</body>' % VER)
+    write("tango.html", h)
 
     # 頭文字別
     by = defaultdict(list)
@@ -657,7 +734,8 @@ def build_site(words, form_of, n_big):
         write(f"list/{L}.html", h)
     # 頻度順
     step = 500
-    bands = [order[i:i + step] for i in range(0, len(order), step)]
+    ranked = [w for w in order if not words[w]["new"]]
+    bands = [ranked[i:i + step] for i in range(0, len(ranked), step)]
     for n, band in enumerate(bands, 1):
         a, b = (n - 1) * step + 1, (n - 1) * step + len(band)
         h = head(f"頻度 {a}〜{b} 位の英単語 | {SITE}", f"日常の英語でよく使われる順に並べた {a}〜{b} 位の英単語リスト。", f"list/rank-{n}.html")
@@ -687,7 +765,13 @@ def build_site(words, form_of, n_big):
         exam_pages.append((spec, ew))
         h = head(f'{spec["title"]}一覧（{len(ew)}語）| {SITE}', spec["desc"], f'list/{spec["key"]}.html')
         h += f'<h1>{esc(spec["title"])}</h1>\n<p class="small">{esc(spec["desc"])}（{len(ew)}語）</p>\n<ul class="wl">\n'
-        for w in ew:
+        if spec["key"] == "igaku":
+            h = h[:-len('<ul class="wl">\n')]
+            h += '<p class="chips">' + "".join(f'<a href="#c{i}">{c}（{len(l)}）</a>' for i, (c, l) in enumerate(MED_CATS[1:] + MED_CATS[:1])) + '</p>\n<p><a class="btn" href="../tango.html#igaku">単語帳で覚える</a></p>\n'
+            for i, (c, l) in enumerate(MED_CATS[1:] + MED_CATS[:1]):
+                h += f'<h2 id="c{i}">{c}</h2>\n<ul class="wl">\n' + "".join(f'<li><a href="../w/{w}.html"><b>{w}<small>{YOMI.get(w, "")}</small></b><span>{esc(next(n for k, _, n in words[w]["exam"] if k == "igaku"))}</span></a></li>\n' for w in l) + "</ul>\n"
+            h += '<ul class="wl">\n'
+        for w in (ew if spec["key"] != "igaku" else []):
             note = next((n for k, _, n in words[w]["exam"] if k == spec["key"]), "")
             h += f'<li><a href="../w/{w}.html"><b>{w}</b><span>{esc(note or words[w]["summary"])}</span></a></li>\n'
         h += "</ul>\n"
@@ -696,18 +780,21 @@ def build_site(words, form_of, n_big):
         write(f'list/{spec["key"]}.html', h)
 
     # トップ
-    rank_links = [f'<a href="list/rank-{k}.html">{(k-1)*step+1}〜{min(k*step, len(order))}位</a>' for k in range(1, len(bands)+1)]
+    rank_links = [f'<a href="list/rank-{k}.html">{(k-1)*step+1}〜{min(k*step, len(ranked))}位</a>' for k in range(1, len(bands)+1)]
     h = head(f"{SITE} — 広告の少ない、読みやすい英和辞書", f"英単語の意味・発音・例文をすばやく調べられる無料の英和辞書。表現・専門用語を含む約{n_big // 10000}万項目。", "")
     h += f"""<section class="hero">
 <h1>{SITE}</h1>
 <p>英単語や表現を入力するだけ。意味・発音・日本語訳つきの例文まで、1ページで確認できます。</p>
 <p class="small">「心不全」のような日本語や、「シャープ」のようなカタカナからも引けます。活用形（running など）は、もとの単語に案内します。</p>
 </section>
-<p class="small news"><b>NEW</b>　2026/12/24　<a href="guide/index.html">医学英語の解説</a>を8本公開しました。症例報告の定番表現、画像所見、語尾と語根などをパターンで覚えられます。ほかに、品詞の表示、例文の追加、日本語からの検索、音声、昼モードにも対応しました。</p>
+<p class="small news"><b>NEW</b>　2026/12/24　医学英語を診療科ごとに約440語へ増やし、読み方と語の部品を付けました。答えを隠して覚える<a href="tango.html">単語帳</a>も使えます。<a href="guide/index.html">医学英語の解説</a>は8本です。</p>
+<h2>単語帳</h2>
+<p>単語ページの「単語帳に入れる」で集めた語と、医学英語・英検・TOEFL・大学受験の語を、答えを隠して確認できます。</p>
+<p><a class="btn" href="tango.html">単語帳を開く</a></p>
 <h2>医学英語の解説</h2>
 <ul class="gl">{"".join(f'<li><a href="guide/{s}.html">{esc(g["title"])}</a></li>' for s, g in list(load_guides().items())[:5])}<li><a href="guide/index.html">すべての解説（{len(load_guides())}本）</a></li></ul>
 <section id="recent" hidden><h2>最近調べた単語</h2><p class="chips"></p></section>
-{"".join(f'<h2>{esc(spec["title"])}</h2><p class="chips"><a class="all" href="list/{spec["key"]}.html">一覧（{len(ew)}語）</a> ' + " ".join(f'<a href="w/{w}.html">{w}</a>' for w in ew[:16]) + "</p>" for spec, ew in sorted(exam_pages, key=lambda t: t[0]["key"] != "igaku"))}
+{"".join(f'<h2>{esc(spec["title"])}</h2><p class="chips"><a class="all" href="list/{spec["key"]}.html">一覧（{len(ew)}語）</a> ' + (" ".join(f'<a href="list/igaku.html#c{i}">{c}</a>' for i, (c, _) in enumerate(MED_CATS[1:] + MED_CATS[:1])) if spec["key"] == "igaku" else " ".join(f'<a href="w/{w}.html">{w}</a>' for w in ew[:16])) + "</p>" for spec, ew in sorted(exam_pages, key=lambda t: t[0]["key"] != "igaku"))}
 <h2>カタカナ語から探す</h2>
 <p class="chips"><a class="all" href="list/katakana.html">一覧（{len(kw)}語）</a> {" ".join(f'<a href="w/{w}.html">{KATA_WORDS[w][0]}</a>' for w in kw[:16])}</p>
 <h2>頻度順で探す</h2>
@@ -763,7 +850,7 @@ def build_site(words, form_of, n_big):
     pv += foot("")
     write("privacy.html", pv)
 
-    urls = [""] + ["about.html", "privacy.html", "guide/index.html"] + [f"guide/{s}.html" for s in load_guides()] + [f"list/{L}.html" for L in letters] + ["list/katakana.html"] + \
+    urls = [""] + ["about.html", "privacy.html", "tango.html", "guide/index.html"] + [f"guide/{s}.html" for s in load_guides()] + [f"list/{L}.html" for L in letters] + ["list/katakana.html"] + \
            [f'list/{spec["key"]}.html' for spec, _ in exam_pages] + \
            [f"list/rank-{n}.html" for n in range(1, len(bands) + 1)] + [f"w/{w}.html" for w in order]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

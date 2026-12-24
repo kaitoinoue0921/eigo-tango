@@ -1,0 +1,314 @@
+# 症候
+fever|名|発熱|フィーヴァ||The fever resolved within 48 hours of treatment.|発熱は治療開始から48時間以内に治まった。
+nausea|名|吐き気,悪心|ノーズィア|naus=船+ea=状態|She complained of nausea after chemotherapy.|彼女は化学療法の後に吐き気を訴えた。
+vomiting|名|嘔吐|ヴォミティング||Persistent vomiting led to dehydration.|嘔吐が続き、脱水になった。
+fatigue|名|倦怠感,疲労|ファティーグ||Fatigue was her only complaint.|倦怠感が彼女の唯一の訴えだった。
+malaise|名|全身のだるさ,倦怠感|マレイズ|mal=悪い+aise=心地|He had malaise and loss of appetite for a week.|彼には1週間、全身のだるさと食欲不振があった。
+dyspnea|名|呼吸困難|ディスプニーア|dys=困難+pnea=呼吸|Dyspnea on exertion worsened over two months.|労作時の呼吸困難が2か月かけて悪化した。
+cough|名|咳|コフ||A dry cough persisted for three weeks.|乾いた咳が3週間続いた。
+sputum|名|痰,喀痰|スピュータム||The sputum culture was negative.|喀痰培養は陰性だった。
+hemoptysis|名|喀血|ヒモプティスィス|hemo=血+ptysis=吐くこと|Hemoptysis can be the first sign of lung cancer.|喀血は肺癌の最初の徴候となりうる。
+hematemesis|名|吐血|ヒーマテメスィス|hemat=血+emesis=嘔吐|He was admitted with hematemesis and shock.|彼は吐血とショックで入院した。
+melena|名|黒色便,下血|メリーナ|melan=黒い|Melena suggests bleeding from the upper digestive tract.|黒色便は上部消化管からの出血を示唆する。
+diarrhea|名|下痢|ダイアリーア|dia=通って+rrhea=流れ|Watery diarrhea began the day after the meal.|水様性の下痢が食事の翌日に始まった。
+constipation|名|便秘|カンスティペイション||Opioids often cause constipation.|オピオイドはしばしば便秘を起こす。
+jaundice|名|黄疸|ジョーンディス|jaune=黄色|Jaundice was noted in the sclerae.|強膜に黄疸が認められた。
+ascites|名|腹水|アサイティーズ|asc=袋|Ascites was drained for relief of symptoms.|症状を和らげるために腹水が排液された。
+pruritus|名|かゆみ,瘙痒|プルライタス|prur=かゆい|Pruritus is common in patients on dialysis.|透析患者ではかゆみがよくみられる。
+rash|名|発疹|ラッシュ||The rash spread from the face to the trunk.|発疹は顔から体幹へ広がった。
+syncope|名|失神|スィンカピ|syn=ともに+cope=切る|The patient had two episodes of syncope.|患者は2回失神した。
+vertigo|名|回転性めまい|ヴァーティゴウ|vert=回る|Vertigo occurred when she turned her head.|頭を動かすと回転性めまいが起こった。
+dizziness|名|めまい,ふらつき|ディズィネス||Dizziness may be a side effect of this drug.|めまいはこの薬の副作用かもしれない。
+palpitation|名|動悸|パルピテイション|palp=軽くたたく|She noticed palpitations at rest.|彼女は安静時に動悸を自覚した。
+cyanosis|名|チアノーゼ|サイアノウスィス|cyan=青い+osis=状態|Cyanosis of the lips was observed.|口唇のチアノーゼが認められた。
+pallor|名|蒼白|パラー|pall=青白い|Pallor of the conjunctiva suggested anemia.|結膜の蒼白は貧血を示唆した。
+tenderness|名|圧痛|テンダネス||There was tenderness in the right lower abdomen.|右下腹部に圧痛があった。
+tremor|名|振戦,ふるえ|トレマ|trem=ふるえる|A resting tremor was present in the right hand.|右手に安静時振戦がみられた。
+numbness|名|しびれ,感覚の鈍さ|ナムネス||Numbness extended to the fingertips.|しびれは指先まで及んでいた。
+dehydration|名|脱水|ディーハイドレイション|de=取り去る+hydr=水+ation=こと|Signs of dehydration were present on admission.|入院時に脱水の徴候がみられた。
+shock|名|ショック,循環不全|ショック||Septic shock requires immediate treatment.|敗血症性ショックには直ちに治療が必要である。
+# 循環器
+hypertension|名|高血圧|ハイパーテンション|hyper=高い+tension=圧力|Hypertension was controlled with two drugs.|高血圧は2剤でコントロールされていた。
+hypotension|名|低血圧|ハイポウテンション|hypo=低い+tension=圧力|Hypotension developed during anesthesia.|麻酔中に低血圧が生じた。
+tachycardia|名|頻脈|タキカーディア|tachy=速い+card=心臓+ia=状態|Tachycardia at 140 beats per minute was noted.|毎分140回の頻脈が認められた。
+bradycardia|名|徐脈|ブラディカーディア|brady=遅い+card=心臓+ia=状態|Bradycardia improved after the drug was stopped.|徐脈は薬の中止後に改善した。
+arrhythmia|名|不整脈|アリズミア|a=ない+rrhythm=リズム+ia=状態|The arrhythmia was treated with catheter ablation.|不整脈はカテーテルアブレーションで治療された。
+fibrillation|名|細動|フィブリレイション|fibrill=細い線維+ation=こと|Atrial fibrillation increases the risk of stroke.|心房細動は脳卒中のリスクを高める。
+infarction|名|梗塞|インファークション|in=中に+farct=詰める+ion=こと|He had a myocardial infarction at the age of 60.|彼は60歳で心筋梗塞を起こした。
+ischemia|名|虚血|イスキーミア|isch=止める+emia=血液|The ECG showed signs of ischemia.|心電図で虚血の所見がみられた。
+angina|名|狭心症|アンジャイナ|ang=締めつける|The angina was relieved by nitroglycerin.|狭心症はニトログリセリンで軽快した。
+stenosis|名|狭窄|スティノウスィス|sten=狭い+osis=状態|Severe aortic stenosis was found on echocardiography.|心エコーで重度の大動脈弁狭窄が認められた。
+regurgitation|名|逆流,閉鎖不全|リガージテイション|re=逆に+gurgit=あふれる+ation=こと|Mitral regurgitation caused the systolic murmur.|僧帽弁の逆流が収縮期雑音の原因だった。
+murmur|名|心雑音|マーマ||A systolic murmur was heard at the apex.|心尖部で収縮期雑音が聴取された。
+aneurysm|名|動脈瘤,瘤|アニュリズム|aneurysm=広がったもの|The aneurysm was 6 cm in diameter.|動脈瘤は直径6センチだった。
+dissection|名|解離,解剖|ディセクション|dis=離す+sect=切る+ion=こと|Aortic dissection causes sudden, severe chest pain.|大動脈の解離は突然の激しい胸痛を起こす。
+thrombosis|名|血栓症|スロンボウスィス|thromb=血のかたまり+osis=状態|Deep vein thrombosis was detected in the left leg.|左脚に深部静脈の血栓症が見つかった。
+thrombus|名|血栓|スロンバス|thromb=血のかたまり|A thrombus was seen in the left atrium.|左心房に血栓が認められた。
+embolism|名|塞栓症|エンボリズム|embol=投げ込まれた栓+ism=状態|Pulmonary embolism was suspected.|肺の塞栓症が疑われた。
+atherosclerosis|名|アテローム性動脈硬化|アサロウスクレロウスィス|athero=粥状の+scler=硬い+osis=状態|Atherosclerosis progresses silently for years.|アテローム性動脈硬化は何年も無症状のまま進む。
+cardiomyopathy|名|心筋症|カーディオウマイオパスィ|cardio=心臓+myo=筋肉+pathy=病気|Genetic testing was performed for cardiomyopathy.|心筋症について遺伝子検査が行われた。
+pericarditis|名|心膜炎|ペリカーダイティス|peri=周り+card=心臓+itis=炎症|The pain of pericarditis is relieved by leaning forward.|心膜炎の痛みは前かがみになると和らぐ。
+endocarditis|名|心内膜炎|エンドウカーダイティス|endo=内側+card=心臓+itis=炎症|Blood cultures are essential for diagnosing endocarditis.|心内膜炎の診断には血液培養が欠かせない。
+ventricle|名|心室,脳室|ヴェントリクル|ventr=腹+cle=小さい|The left ventricle was dilated.|左の心室が拡大していた。
+atrium|名|心房|エイトリアム|atrium=入口の広間|The left atrium was enlarged.|左の心房が拡大していた。
+artery|名|動脈|アーテリ||The coronary artery was completely blocked.|冠動脈は完全に閉塞していた。
+vein|名|静脈|ヴェイン||A catheter was placed in the subclavian vein.|鎖骨下の静脈にカテーテルが留置された。
+aorta|名|大動脈|エイオータ|aort=つり下げられたもの|The aorta was calcified.|大動脈は石灰化していた。
+systolic|形|収縮期の|スィストリック|systol=縮むこと+ic=の|Her systolic blood pressure was 180 mmHg.|彼女の収縮期の血圧は180mmHgだった。
+diastolic|形|拡張期の|ダイアストリック|diastol=広がること+ic=の|His diastolic blood pressure was 95 mmHg.|彼の拡張期の血圧は95mmHgだった。
+# 呼吸器
+pneumonia|名|肺炎|ニューモウニア|pneumon=肺+ia=状態|Pneumonia was diagnosed on chest radiography.|胸部X線で肺炎と診断された。
+asthma|名|喘息|アズマ||Her asthma was well controlled with inhaled steroids.|彼女の喘息は吸入ステロイドで良好にコントロールされていた。
+bronchitis|名|気管支炎|ブロンカイティス|bronch=気管支+itis=炎症|Chronic bronchitis is often related to smoking.|慢性の気管支炎は喫煙と関係することが多い。
+emphysema|名|肺気腫,気腫|エンフィスィーマ|em=中に+physema=ふくらみ|CT revealed emphysema in both upper lobes.|CTで両側上葉に肺気腫が認められた。
+pneumothorax|名|気胸|ニューモウソーラクス|pneumo=空気+thorax=胸|Tall, thin young men are prone to pneumothorax.|背が高くやせた若い男性は気胸を起こしやすい。
+effusion|名|滲出液,貯留液|イフュージョン|ef=外へ+fus=注ぐ+ion=こと|A pleural effusion was present on the right.|右側に胸水（胸腔の貯留液）がみられた。
+atelectasis|名|無気肺|アテレクタスィス|atel=不完全な+ectasis=広がり|Postoperative atelectasis caused a mild fever.|術後の無気肺が軽い発熱の原因だった。
+fibrosis|名|線維症,線維化|ファイブロウスィス|fibr=線維+osis=状態|Pulmonary fibrosis progressed despite treatment.|治療にもかかわらず肺の線維化が進行した。
+hypoxia|名|低酸素症|ハイポクスィア|hyp=低い+ox=酸素+ia=状態|Prolonged hypoxia damages the brain.|長引く低酸素症は脳を障害する。
+wheeze|名|喘鳴|ウィーズ||A wheeze was heard on expiration.|呼気時に喘鳴が聴取された。
+crackle|名|湿性ラ音,ぷつぷついう音|クラックル||Fine crackles were heard at both lung bases.|両側の肺底部で細かい湿性ラ音が聴取された。
+tuberculosis|名|結核|チュバーキュロウスィス|tubercul=小さな結節+osis=状態|The patient was isolated because of suspected tuberculosis.|患者は結核の疑いで隔離された。
+pleura|名|胸膜|プルーラ||The tumor had invaded the pleura.|腫瘍は胸膜に浸潤していた。
+alveolus|名|肺胞|アルヴィーオラス|alveol=小さなくぼみ|Gas exchange takes place in the alveoli.|ガス交換は肺胞で行われる。
+bronchus|名|気管支|ブロンカス||The tumor blocked the left main bronchus.|腫瘍が左の主気管支をふさいでいた。
+trachea|名|気管|トレイキア||The trachea was shifted to the left.|気管は左に偏位していた。
+diaphragm|名|横隔膜|ダイアフラム|dia=通して+phragm=仕切り|The right side of the diaphragm was elevated.|右の横隔膜が挙上していた。
+spirometry|名|スパイロメトリー,肺機能検査|スパイロメトリ|spiro=呼吸+metry=測ること|Spirometry showed an obstructive pattern.|スパイロメトリーで閉塞性のパターンがみられた。
+# 消化器
+hepatitis|名|肝炎|ヘパタイティス|hepat=肝臓+itis=炎症|He was vaccinated against hepatitis B.|彼はB型肝炎のワクチンを受けていた。
+cirrhosis|名|肝硬変|スィロウスィス|cirrh=黄褐色の+osis=状態|Cirrhosis was caused by long-term alcohol use.|肝硬変は長年の飲酒が原因だった。
+pancreatitis|名|膵炎|パンクリアタイティス|pancreat=膵臓+itis=炎症|Gallstones are a common cause of acute pancreatitis.|胆石は急性膵炎のよくある原因である。
+cholecystitis|名|胆嚢炎|コウリスィスタイティス|chole=胆汁+cyst=袋+itis=炎症|Ultrasound findings were consistent with cholecystitis.|超音波所見は胆嚢炎に合致していた。
+cholangitis|名|胆管炎|コウランジャイティス|chol=胆汁+ang=管+itis=炎症|Acute cholangitis requires urgent drainage.|急性の胆管炎には緊急のドレナージが必要である。
+appendicitis|名|虫垂炎|アペンディサイティス|appendic=虫垂+itis=炎症|Appendicitis often begins with pain around the navel.|虫垂炎はしばしば臍の周りの痛みで始まる。
+gastritis|名|胃炎|ガストライティス|gastr=胃+itis=炎症|Endoscopy showed atrophic gastritis.|内視鏡で萎縮性の胃炎が認められた。
+ulcer|名|潰瘍|アルサ||A bleeding ulcer was found in the stomach.|胃に出血性の潰瘍が見つかった。
+perforation|名|穿孔|パーフォレイション|per=通して+for=穴をあける+ation=こと|Free air on CT indicated bowel perforation.|CTの遊離ガスは腸管の穿孔を示していた。
+peritonitis|名|腹膜炎|ペリトナイティス|periton=腹膜+itis=炎症|Muscle guarding suggested peritonitis.|筋性防御は腹膜炎を示唆した。
+ileus|名|イレウス,麻痺性腸閉塞|イリアス|ile=腸のねじれ|Postoperative ileus resolved on day 4.|術後のイレウスは4日目に改善した。
+obstruction|名|閉塞|オブストラクション|ob=さえぎって+struct=積む+ion=こと|The patient had surgery for intestinal obstruction.|患者は腸の閉塞で手術を受けた。
+hernia|名|ヘルニア|ハーニア||The inguinal hernia was repaired with mesh.|鼠径ヘルニアはメッシュで修復された。
+polyp|名|ポリープ|ポリプ|poly=多い+p=足|A 5-mm polyp was removed during colonoscopy.|大腸内視鏡検査中に5ミリのポリープが切除された。
+endoscopy|名|内視鏡検査|エンドスコピ|endo=内側+scopy=見ること|Upper endoscopy was performed within 24 hours.|24時間以内に上部の内視鏡検査が行われた。
+varices|名|静脈瘤|ヴァリスィーズ|varic=ふくれた静脈|Esophageal varices were treated by ligation.|食道の静脈瘤は結紮術で治療された。
+gallstone|名|胆石|ゴールストウン|gall=胆汁+stone=石|Many people with gallstones have no symptoms.|胆石があっても症状のない人は多い。
+stool|名|便|ストゥール||The stool was tested for occult blood.|便の潜血検査が行われた。
+dysphagia|名|嚥下障害|ディスフェイジア|dys=困難+phag=食べる+ia=状態|Dysphagia for solid food was the first symptom.|固形物の嚥下障害が最初の症状だった。
+liver|名|肝臓|リヴァ||The liver was enlarged.|肝臓は腫大していた。
+spleen|名|脾臓|スプリーン||The spleen was palpable below the costal margin.|脾臓は肋骨弓の下に触知できた。
+pancreas|名|膵臓|パンクリアス|pan=すべて+creas=肉|A mass was found in the head of the pancreas.|膵臓の頭部に腫瘤が見つかった。
+duodenum|名|十二指腸|デューオディーナム|duoden=12ずつ|The ulcer was located in the duodenum.|潰瘍は十二指腸にあった。
+colon|名|結腸,大腸|コウロン||Cancer of the colon was diagnosed at an early stage.|結腸の癌が早期に診断された。
+rectum|名|直腸|レクタム|rect=まっすぐな|The tumor was 8 cm above the rectum.|腫瘍は直腸の8センチ上にあった。
+# 腎・泌尿器
+dialysis|名|透析|ダイアリスィス|dia=通して+lysis=分ける|She has been on dialysis for five years.|彼女は5年間透析を受けている。
+nephritis|名|腎炎|ニフライティス|nephr=腎臓+itis=炎症|Lupus nephritis was confirmed by kidney biopsy.|ループス腎炎は腎生検で確定した。
+nephropathy|名|腎症|ニフロパスィ|nephro=腎臓+pathy=病気|Diabetic nephropathy is a leading cause of dialysis.|糖尿病性の腎症は透析の主な原因である。
+glomerulus|名|糸球体|グロウメリュラス|glomer=糸の玉|Each glomerulus filters blood.|一つ一つの糸球体が血液をろ過する。
+hematuria|名|血尿|ヒーマテューリア|hemat=血+uria=尿|Painless hematuria may indicate bladder cancer.|痛みのない血尿は膀胱癌を示すことがある。
+proteinuria|名|タンパク尿|プロウティーニューリア|protein=タンパク+uria=尿|Proteinuria was detected at a school checkup.|学校の健診でタンパク尿が見つかった。
+oliguria|名|乏尿|オリギューリア|olig=少ない+uria=尿|Oliguria persisted despite fluid therapy.|輸液をしても乏尿が続いた。
+polyuria|名|多尿|ポリユーリア|poly=多い+uria=尿|Polyuria and thirst suggested diabetes.|多尿と口渇は糖尿病を示唆した。
+dysuria|名|排尿痛,排尿困難|ディシューリア|dys=困難+uria=尿|She had dysuria and frequent urination.|彼女には排尿痛と頻尿があった。
+creatinine|名|クレアチニン|クリアティニーン||Serum creatinine rose to 3.2 mg/dL.|血清クレアチニンは3.2mg/dLに上昇した。
+urine|名|尿|ユリン||A urine sample was collected.|尿の検体が採取された。
+kidney|名|腎臓|キドニ||He donated a kidney to his brother.|彼は弟に腎臓を提供した。
+bladder|名|膀胱|ブラダ||The bladder was distended.|膀胱は膨満していた。
+ureter|名|尿管|ユリータ||A stone was lodged in the left ureter.|左の尿管に結石が詰まっていた。
+urethra|名|尿道|ユリースラ||The catheter was passed through the urethra.|カテーテルは尿道を通して挿入された。
+prostate|名|前立腺|プロステイト|pro=前に+state=立つ|The prostate was enlarged on examination.|診察で前立腺が腫大していた。
+incontinence|名|失禁|インコンティネンス|in=ない+contin=保つ+ence=こと|Urinary incontinence affects quality of life.|尿失禁は生活の質に影響する。
+# 神経
+stroke|名|脳卒中|ストロウク||He was treated within three hours of stroke onset.|彼は脳卒中の発症から3時間以内に治療を受けた。
+meningitis|名|髄膜炎|メニンジャイティス|mening=髄膜+itis=炎症|Neck stiffness is a sign of meningitis.|項部硬直は髄膜炎の徴候である。
+encephalitis|名|脳炎|エンセファライティス|encephal=脳+itis=炎症|Encephalitis was treated with acyclovir.|脳炎はアシクロビルで治療された。
+encephalopathy|名|脳症|エンセファロパスィ|encephalo=脳+pathy=病気|Hepatic encephalopathy caused confusion.|肝性脳症で意識が混乱した。
+epilepsy|名|てんかん|エピレプスィ|epi=上から+leps=つかむ|Epilepsy was diagnosed after a second seizure.|2回目の発作の後、てんかんと診断された。
+dementia|名|認知症|ディメンシャ|de=離れて+ment=心+ia=状態|Dementia gradually affected her daily life.|認知症は徐々に彼女の日常生活に影響した。
+delirium|名|せん妄|ディリリアム|de=外れて+lir=畝|Delirium developed on the second day after surgery.|手術の2日後にせん妄が生じた。
+aphasia|名|失語症|アフェイジャ|a=ない+phas=話す+ia=状態|Aphasia followed the left-sided stroke.|左側の脳卒中の後に失語症が生じた。
+ataxia|名|運動失調|アタクスィア|a=ない+tax=順序+ia=状態|Ataxia made it difficult for him to walk.|運動失調のため彼は歩くのが難しかった。
+paralysis|名|麻痺|パラリスィス|para=片側に+lysis=ゆるむ|Paralysis of the left arm was noted.|左腕の麻痺が認められた。
+paresthesia|名|異常感覚,錯感覚|パレスシージャ|par=異常な+esthes=感覚+ia=状態|She reported paresthesia in both feet.|彼女は両足の異常感覚を訴えた。
+neuropathy|名|神経障害,ニューロパチー|ニュロパスィ|neuro=神経+pathy=病気|Peripheral neuropathy is a complication of diabetes.|末梢の神経障害は糖尿病の合併症である。
+neuralgia|名|神経痛|ニュラルジャ|neur=神経+algia=痛み|Trigeminal neuralgia causes brief, severe facial pain.|三叉神経痛は短く激しい顔の痛みを起こす。
+coma|名|昏睡|コウマ||The patient remained in a coma for three days.|患者は3日間昏睡のままだった。
+reflex|名|反射|リーフレクス|re=戻る+flex=曲がる|The knee reflex was absent.|膝の反射は消失していた。
+hydrocephalus|名|水頭症|ハイドロウセファラス|hydro=水+cephal=頭|Hydrocephalus was treated with a shunt.|水頭症はシャントで治療された。
+hematoma|名|血腫|ヒーマトウマ|hemat=血+oma=かたまり|The subdural hematoma was removed.|硬膜下の血腫は除去された。
+cerebral|形|大脳の,脳の|セリーブラル|cerebr=大脳+al=の|Cerebral blood flow was reduced.|脳の血流は低下していた。
+cerebellum|名|小脳|セレベラム|cerebellum=小さな脳|The lesion was in the cerebellum.|病変は小脳にあった。
+spinal|形|脊髄の,脊椎の|スパイナル|spin=背骨+al=の|Spinal cord compression is an emergency.|脊髄の圧迫は緊急事態である。
+# 内分泌・代謝
+diabetes|名|糖尿病|ダイアビーティーズ|dia=通って+betes=行く|Diabetes was diagnosed at the age of 45.|45歳で糖尿病と診断された。
+insulin|名|インスリン|インスリン|insul=島+in=物質|Insulin was started because of poor glucose control.|血糖コントロール不良のためインスリンが開始された。
+hyperglycemia|名|高血糖|ハイパーグライスィーミア|hyper=高い+glyc=糖+emia=血液|Steroids can cause hyperglycemia.|ステロイドは高血糖を起こすことがある。
+hypoglycemia|名|低血糖|ハイポウグライスィーミア|hypo=低い+glyc=糖+emia=血液|Hypoglycemia caused sweating and confusion.|低血糖で発汗と意識の混乱が起こった。
+ketoacidosis|名|ケトアシドーシス|キートウアスィドウスィス|keto=ケトン+acid=酸+osis=状態|Diabetic ketoacidosis requires fluids and insulin.|糖尿病性ケトアシドーシスには輸液とインスリンが必要である。
+acidosis|名|アシドーシス|アスィドウスィス|acid=酸+osis=状態|Metabolic acidosis was corrected gradually.|代謝性アシドーシスは徐々に補正された。
+alkalosis|名|アルカローシス|アルカロウスィス|alkal=アルカリ+osis=状態|Vomiting may lead to metabolic alkalosis.|嘔吐は代謝性アルカローシスにつながることがある。
+hyponatremia|名|低ナトリウム血症|ハイポウナトリーミア|hypo=低い+natr=ナトリウム+emia=血液|Hyponatremia should be corrected slowly.|低ナトリウム血症はゆっくり補正すべきである。
+hypokalemia|名|低カリウム血症|ハイポウカリーミア|hypo=低い+kal=カリウム+emia=血液|Diuretics can cause hypokalemia.|利尿薬は低カリウム血症を起こすことがある。
+hyperkalemia|名|高カリウム血症|ハイパーカリーミア|hyper=高い+kal=カリウム+emia=血液|Severe hyperkalemia can cause cardiac arrest.|重度の高カリウム血症は心停止を起こすことがある。
+hypercalcemia|名|高カルシウム血症|ハイパーカルスィーミア|hyper=高い+calc=カルシウム+emia=血液|Hypercalcemia is common in advanced cancer.|高カルシウム血症は進行癌でよくみられる。
+thyroid|名|甲状腺|サイロイド|thyr=盾+oid=似た形|The thyroid was diffusely enlarged.|甲状腺はびまん性に腫大していた。
+hyperthyroidism|名|甲状腺機能亢進症|ハイパーサイロイディズム|hyper=高い+thyroid=甲状腺+ism=状態|Weight loss was due to hyperthyroidism.|体重減少は甲状腺機能亢進症によるものだった。
+hypothyroidism|名|甲状腺機能低下症|ハイポウサイロイディズム|hypo=低い+thyroid=甲状腺+ism=状態|Hypothyroidism was treated with levothyroxine.|甲状腺機能低下症はレボチロキシンで治療された。
+goiter|名|甲状腺腫|ゴイタ|goit=のど|A large goiter compressed the trachea.|大きな甲状腺腫が気管を圧迫していた。
+adrenal|形|副腎の|アドリーナル|ad=そばの+ren=腎臓+al=の|An adrenal tumor was found by chance.|副腎の腫瘍が偶然見つかった。
+obesity|名|肥満|オウビースィティ||Obesity is a risk factor for sleep apnea.|肥満は睡眠時無呼吸の危険因子である。
+gout|名|痛風|ガウト||An attack of gout affected his big toe.|痛風の発作が彼の足の親指に起こった。
+dyslipidemia|名|脂質異常症|ディスリピディーミア|dys=異常+lipid=脂質+emia=血液|Dyslipidemia was treated with a statin.|脂質異常症はスタチンで治療された。
+metabolism|名|代謝|メタボリズム|meta=変化+bol=投げる+ism=状態|Bilirubin metabolism takes place in the liver.|ビリルビンの代謝は肝臓で行われる。
+# 血液・腫瘍
+anemia|名|貧血|アニーミア|an=ない+emia=血液|Iron deficiency is the most common cause of anemia.|鉄欠乏は貧血の最も多い原因である。
+leukemia|名|白血病|ルーキーミア|leuk=白い+emia=血液|Acute leukemia was diagnosed by bone marrow examination.|骨髄検査で急性の白血病と診断された。
+lymphoma|名|リンパ腫|リンフォウマ|lymph=リンパ+oma=腫瘍|The lymphoma responded well to chemotherapy.|リンパ腫は化学療法によく反応した。
+myeloma|名|骨髄腫|マイアロウマ|myel=骨髄+oma=腫瘍|Bone pain is a common symptom of myeloma.|骨の痛みは骨髄腫のよくある症状である。
+sarcoma|名|肉腫|サーコウマ|sarc=肉+oma=腫瘍|The sarcoma had spread to the lungs.|肉腫は肺に広がっていた。
+thrombocytopenia|名|血小板減少症|スロンボウサイトウピーニア|thrombo=血のかたまり+cyto=細胞+penia=減少|Thrombocytopenia increased the risk of bleeding.|血小板減少症のため出血のリスクが高まった。
+neutropenia|名|好中球減少症|ニュートロウピーニア|neutro=中性の+penia=減少|Fever with neutropenia requires prompt antibiotics.|発熱を伴う好中球減少症には速やかな抗菌薬投与が必要である。
+leukocytosis|名|白血球増多|ルーコウサイトウスィス|leuko=白い+cyt=細胞+osis=状態|Leukocytosis suggested a bacterial infection.|白血球増多は細菌感染を示唆した。
+hemolysis|名|溶血|ヒモリスィス|hemo=血+lysis=溶ける|Hemolysis was confirmed by laboratory tests.|溶血は血液検査で確認された。
+coagulation|名|凝固|コウアギュレイション|coagul=固まる+ation=こと|Coagulation tests were within normal limits.|凝固検査は正常範囲内だった。
+platelet|名|血小板|プレイトレト|plate=板+let=小さい|The platelet count was 20,000 per microliter.|血小板数は1マイクロリットルあたり2万だった。
+hemoglobin|名|ヘモグロビン|ヒーモグロウビン|hemo=血+globin=タンパク|Hemoglobin fell to 7 g/dL.|ヘモグロビンは7g/dLまで低下した。
+transfusion|名|輸血|トランスフュージョン|trans=移す+fus=注ぐ+ion=こと|He required a blood transfusion.|彼には輸血が必要だった。
+purpura|名|紫斑|パーピュラ|purpur=紫|Purpura was seen on both lower legs.|両下腿に紫斑がみられた。
+malignant|形|悪性の|マリグナント|mal=悪い+gn=生まれる+ant=の|The tumor was found to be malignant.|腫瘍は悪性だと判明した。
+benign|形|良性の|ビナイン|ben=よい+gn=生まれる|The polyp was benign.|ポリープは良性だった。
+remission|名|寛解|リミッション|re=後ろへ+miss=送る+ion=こと|The patient has been in complete remission for two years.|患者は2年間、完全な寛解の状態にある。
+relapse|名|再発,再燃|リラプス|re=再び+lapse=滑る|A relapse occurred six months after treatment.|治療の6か月後に再発した。
+bone|名|骨|ボウン||The cancer had spread to the bone.|癌は骨に広がっていた。
+# 感染症・免疫
+sepsis|名|敗血症|セプスィス|seps=腐敗|Early antibiotics improve survival in sepsis.|早期の抗菌薬投与は敗血症の生存率を改善する。
+bacteremia|名|菌血症|バクテリーミア|bacter=細菌+emia=血液|Bacteremia was confirmed by two sets of blood cultures.|菌血症は2セットの血液培養で確認された。
+abscess|名|膿瘍|アブセス|abs=離れて+cess=行く|The abscess was drained under ultrasound guidance.|膿瘍は超音波ガイド下に排膿された。
+infection|名|感染,感染症|インフェクション|in=中に+fect=入れる+ion=こと|There were no signs of infection around the wound.|創の周囲に感染の徴候はなかった。
+inflammation|名|炎症|インフラメイション|in=中に+flamm=炎+ation=こと|The biopsy showed chronic inflammation.|生検で慢性の炎症が認められた。
+antibiotic|名|抗菌薬,抗生物質|アンティバイオティック|anti=対抗+bio=生物+tic=の|The antibiotic was changed according to the culture results.|培養結果に応じて抗菌薬が変更された。
+antibody|名|抗体|アンティバディ|anti=対抗+body=物体|The antibody test was positive.|抗体検査は陽性だった。
+antigen|名|抗原|アンティジェン|anti=対抗+gen=生む|The rapid antigen test was negative.|迅速抗原検査は陰性だった。
+vaccine|名|ワクチン|ヴァクスィーン|vacc=牛+ine=の|The vaccine is given in two doses.|そのワクチンは2回接種する。
+immunity|名|免疫|イミューニティ|im=免れる+mun=務め+ity=こと|Immunity gradually declines over time.|免疫は時間とともに徐々に低下する。
+allergy|名|アレルギー|アラジ|all=別の+erg=働き|He has an allergy to penicillin.|彼にはペニシリンのアレルギーがある。
+anaphylaxis|名|アナフィラキシー|アナフィラクスィス|ana=反対+phylaxis=防御|Anaphylaxis should be treated with adrenaline immediately.|アナフィラキシーには直ちにアドレナリンを投与すべきである。
+measles|名|麻疹,はしか|ミーズルズ||Measles is highly contagious.|麻疹は感染力が非常に強い。
+influenza|名|インフルエンザ|インフルエンザ||Influenza was confirmed by a rapid test.|インフルエンザは迅速検査で確認された。
+malaria|名|マラリア|マレリア|mal=悪い+aria=空気|Malaria should be considered in travelers with fever.|発熱のある渡航者ではマラリアを考慮すべきである。
+arthritis|名|関節炎|アースライティス|arthr=関節+itis=炎症|Rheumatoid arthritis affects small joints symmetrically.|関節リウマチ（リウマチ性関節炎）は小関節を左右対称に侵す。
+vasculitis|名|血管炎|ヴァスキュライティス|vascul=血管+itis=炎症|Vasculitis was suspected because of the skin lesions.|皮膚病変から血管炎が疑われた。
+lupus|名|ループス,全身性エリテマトーデス|ルーパス|lup=オオカミ|Lupus mainly affects young women.|ループスは主に若い女性に起こる。
+culture|名|培養|カルチャ||Blood cultures were taken before antibiotics were given.|抗菌薬の投与前に血液培養が採取された。
+pathogen|名|病原体|パソジェン|patho=病気+gen=生む|The pathogen was identified as Staphylococcus aureus.|病原体は黄色ブドウ球菌と同定された。
+incubation|名|潜伏,潜伏期間|インキュベイション|in=上に+cub=横たわる+ation=こと|The incubation period is about ten days.|潜伏期間は約10日である。
+# 産婦人科・小児
+pregnancy|名|妊娠|プレグナンスィ|pre=前+gn=生まれる+ancy=状態|Pregnancy was confirmed at six weeks.|妊娠6週で妊娠が確認された。
+delivery|名|分娩|デリヴァリ||The delivery was uncomplicated.|分娩に異常はなかった。
+labor|名|陣痛,分娩|レイバ||Labor started at 39 weeks.|39週で陣痛が始まった。
+miscarriage|名|流産|ミスキャリジ|mis=失敗+carriage=運ぶこと|Vaginal bleeding may be a sign of miscarriage.|性器出血は流産の徴候かもしれない。
+preeclampsia|名|妊娠高血圧腎症|プリーイクランプスィア|pre=前+eclampsia=子癇|Preeclampsia developed at 34 weeks.|34週で妊娠高血圧腎症を発症した。
+placenta|名|胎盤|プラセンタ|placent=平たい菓子|The placenta was delivered spontaneously.|胎盤は自然に娩出された。
+uterus|名|子宮|ユータラス||The uterus was enlarged with fibroids.|子宮は筋腫で腫大していた。
+ovary|名|卵巣|オウヴァリ|ov=卵+ary=場所|A cyst was found in the right ovary.|右の卵巣に嚢胞が見つかった。
+cervix|名|子宮頸部|サーヴィクス|cervix=首|The cervix was closed.|子宮頸部は閉じていた。
+endometriosis|名|子宮内膜症|エンドウミートリオウスィス|endo=内側+metri=子宮+osis=状態|Endometriosis is a common cause of infertility.|子宮内膜症は不妊のよくある原因である。
+menopause|名|閉経|メノポーズ|meno=月+pause=止まる|Bone loss accelerates after menopause.|閉経後は骨量の減少が速まる。
+infertility|名|不妊|インファーティリティ|in=ない+fertil=実を結ぶ+ity=こと|The couple was evaluated for infertility.|その夫婦は不妊の検査を受けた。
+fetus|名|胎児|フィータス||The fetus was in breech position.|胎児は骨盤位だった。
+neonate|名|新生児|ニーオネイト|neo=新しい+nate=生まれた|The neonate was admitted to intensive care.|その新生児は集中治療室に入院した。
+infant|名|乳児|インファント|in=ない+fant=話す|The infant was breastfed.|その乳児は母乳で育てられていた。
+pediatric|形|小児の,小児科の|ピーディアトリック|ped=子ども+iatr=治療+ic=の|The dose was adjusted for pediatric use.|用量は小児用に調整された。
+congenital|形|先天性の|カンジェニトル|con=ともに+genit=生まれる+al=の|He had surgery for congenital heart disease.|彼は先天性心疾患の手術を受けた。
+premature|形|早産の,早期の|プリーマチュア|pre=前+mature=熟した|Premature infants are at risk of respiratory distress.|早産の児には呼吸窮迫の危険がある。
+asphyxia|名|仮死,窒息|アスフィクスィア|a=ない+sphyx=脈+ia=状態|Birth asphyxia can cause brain damage.|新生児仮死は脳の障害を起こすことがある。
+intussusception|名|腸重積|インタサセプション|intus=内側へ+suscept=受け入れる+ion=こと|Bloody stool in an infant suggests intussusception.|乳児の血便は腸重積を示唆する。
+# 整形・皮膚・感覚器
+fracture|名|骨折|フラクチャ|fract=折る+ure=こと|The hip fracture was treated surgically.|大腿骨近位部の骨折は手術で治療された。
+dislocation|名|脱臼|ディスロウケイション|dis=離れて+loc=場所+ation=こと|The shoulder dislocation was reduced immediately.|肩の脱臼は直ちに整復された。
+sprain|名|捻挫|スプレイン||An ankle sprain usually heals within weeks.|足首の捻挫は通常数週間で治る。
+osteoporosis|名|骨粗鬆症|オスティオウポロウスィス|osteo=骨+por=穴+osis=状態|Osteoporosis increases the risk of fracture.|骨粗鬆症は骨折のリスクを高める。
+osteoarthritis|名|変形性関節症|オスティオウアースライティス|osteo=骨+arthr=関節+itis=炎症|Osteoarthritis of the knee limited her walking.|膝の変形性関節症のため、彼女は歩行が制限されていた。
+osteomyelitis|名|骨髄炎|オスティオウマイアライティス|osteo=骨+myel=髄+itis=炎症|Osteomyelitis required six weeks of antibiotics.|骨髄炎には6週間の抗菌薬投与が必要だった。
+joint|名|関節|ジョイント||The joint was swollen and warm.|関節は腫れて熱をもっていた。
+tendon|名|腱|テンドン|tend=伸びる|The Achilles tendon was ruptured.|アキレス腱が断裂していた。
+ligament|名|靭帯|リガメント|lig=結ぶ+ment=もの|The knee ligament was torn during a game.|試合中に膝の靭帯が断裂した。
+cartilage|名|軟骨|カーティリジ||The cartilage was worn away.|軟骨はすり減っていた。
+muscle|名|筋肉|マスル|mus=ネズミ+cle=小さい|Muscle weakness progressed over several months.|筋力の低下が数か月かけて進行した。
+dermatitis|名|皮膚炎|ダーマタイティス|dermat=皮膚+itis=炎症|Atopic dermatitis often begins in childhood.|アトピー性皮膚炎は小児期に始まることが多い。
+urticaria|名|じんま疹|アーティケリア|urtic=イラクサ|Urticaria appeared shortly after the injection.|注射の直後にじんま疹が現れた。
+erythema|名|紅斑|エリスィーマ|eryth=赤い+ema=状態|Erythema was seen around the wound.|創の周囲に紅斑がみられた。
+papule|名|丘疹|パピュール||Red papules appeared on the trunk.|体幹に赤い丘疹が現れた。
+blister|名|水疱,水ぶくれ|ブリスタ||A blister formed at the site of the burn.|やけどの部位に水疱ができた。
+psoriasis|名|乾癬|ソライアスィス|psor=かゆい+iasis=状態|Psoriasis was treated with topical steroids.|乾癬は外用ステロイドで治療された。
+cataract|名|白内障|キャタラクト|cataract=落ちる幕|Cataract surgery improved her vision.|白内障の手術で彼女の視力は改善した。
+glaucoma|名|緑内障|グローコウマ|glauc=青緑の+oma=状態|Glaucoma can cause blindness if untreated.|緑内障は治療しないと失明の原因になりうる。
+conjunctivitis|名|結膜炎|カンジャンクティヴァイティス|conjunctiv=結膜+itis=炎症|Allergic conjunctivitis causes itchy eyes.|アレルギー性結膜炎では目がかゆくなる。
+retina|名|網膜|レティナ|ret=網|The retina was detached.|網膜が剥離していた。
+tinnitus|名|耳鳴り|ティナイタス|tinn=鳴る|He complained of tinnitus in the left ear.|彼は左耳の耳鳴りを訴えた。
+epistaxis|名|鼻出血|エピスタクスィス|epi=上から+staxis=したたり|Epistaxis stopped after ten minutes of pressure.|鼻出血は10分間の圧迫で止まった。
+# 手術・救急・処置
+surgery|名|手術,外科|サージャリ|surg=手の仕事+ery=こと|Surgery was performed under general anesthesia.|手術は全身麻酔下に行われた。
+anesthesia|名|麻酔|アネススィージャ|an=ない+esthes=感覚+ia=状態|Anesthesia was induced with propofol.|麻酔はプロポフォールで導入された。
+incision|名|切開|インスィジョン|in=中に+cis=切る+ion=こと|A small incision was made in the abdomen.|腹部に小さな切開が加えられた。
+suture|名|縫合,縫合糸|スーチャ|sut=縫う+ure=こと|The sutures were removed after one week.|1週間後に抜糸した（縫合糸が除去された）。
+intubation|名|挿管|インテュベイション|in=中に+tub=管+ation=こと|Emergency intubation was required.|緊急の挿管が必要だった。
+ventilation|名|換気|ヴェンティレイション|vent=風+ilation=こと|Mechanical ventilation was continued for five days.|機械による換気が5日間続けられた。
+resuscitation|名|蘇生|リサスィテイション|re=再び+suscit=起こす+ation=こと|Cardiopulmonary resuscitation was started immediately.|心肺蘇生が直ちに開始された。
+laparotomy|名|開腹術|ラパロトミ|laparo=腹壁+tomy=切ること|An emergency laparotomy was performed.|緊急の開腹術が行われた。
+laparoscopy|名|腹腔鏡検査,腹腔鏡手術|ラパロスコピ|laparo=腹壁+scopy=見ること|Laparoscopy revealed adhesions.|腹腔鏡検査で癒着が認められた。
+transplantation|名|移植|トランスプランテイション|trans=移す+plant=植える+ation=こと|Kidney transplantation was successful.|腎臓の移植は成功した。
+amputation|名|切断|アンピュテイション|amput=切り落とす+ation=こと|Amputation was avoided by early treatment.|早期の治療によって切断は避けられた。
+drainage|名|ドレナージ,排液|ドレイニジ|drain=水を抜く+age=こと|Drainage of the abscess relieved the pain.|膿瘍のドレナージで痛みが和らいだ。
+wound|名|創傷,創|ウーンド||The wound healed without infection.|創は感染なく治癒した。
+trauma|名|外傷|トラウマ||Chest trauma was caused by a traffic accident.|胸部の外傷は交通事故によるものだった。
+burn|名|熱傷,やけど|バーン||The burn covered 20 percent of the body surface.|熱傷は体表面積の20％に及んだ。
+bleeding|名|出血|ブリーディング||Bleeding was controlled by compression.|出血は圧迫で止まった。
+hemostasis|名|止血|ヒーモウステイスィス|hemo=血+stasis=止まること|Hemostasis was achieved endoscopically.|内視鏡的に止血が得られた。
+complication|名|合併症|コンプリケイション|com=ともに+plic=折る+ation=こと|No complications occurred after surgery.|術後に合併症は起こらなかった。
+sedation|名|鎮静|セデイション|sed=落ち着かせる+ation=こと|The examination was performed under sedation.|検査は鎮静下に行われた。
+infusion|名|点滴,注入|インフュージョン|in=中に+fus=注ぐ+ion=こと|The infusion was stopped because of a rash.|発疹のため点滴は中止された。
+# 診察・検査
+auscultation|名|聴診|オースカルテイション|auscult=耳を傾ける+ation=こと|Auscultation of the lungs was normal.|肺の聴診は正常だった。
+palpation|名|触診|パルペイション|palp=触る+ation=こと|The mass was firm on palpation.|触診で腫瘤は硬かった。
+percussion|名|打診|パーカッション|per=強く+cuss=打つ+ion=こと|Percussion of the chest was dull on the right.|胸部の打診で右側が濁音だった。
+inspection|名|視診|インスペクション|in=中を+spect=見る+ion=こと|Inspection of the skin revealed a scar.|皮膚の視診で瘢痕が認められた。
+ultrasound|名|超音波検査|アルトラサウンド|ultra=超えた+sound=音|Abdominal ultrasound showed gallstones.|腹部の超音波検査で胆石が認められた。
+electrocardiogram|名|心電図|イレクトロウカーディオグラム|electro=電気+cardio=心臓+gram=記録|The electrocardiogram showed ST elevation.|心電図でST上昇がみられた。
+echocardiography|名|心エコー検査|エコウカーディオグラフィ|echo=反響+cardio=心臓+graphy=記録すること|Echocardiography revealed reduced wall motion.|心エコー検査で壁運動の低下が認められた。
+angiography|名|血管造影|アンジオグラフィ|angio=血管+graphy=記録すること|Angiography confirmed the site of bleeding.|血管造影で出血部位が確認された。
+mammography|名|乳房X線検査,マンモグラフィ|マモグラフィ|mammo=乳房+graphy=記録すること|Mammography showed microcalcifications.|マンモグラフィで微小石灰化が認められた。
+specificity|名|特異度|スペスィフィスィティ|specific=特定の+ity=こと|The test has a specificity of 95 percent.|その検査の特異度は95％である。
+sensitivity|名|感度|センスィティヴィティ|sensitiv=感じやすい+ity=こと|High sensitivity is useful for ruling out disease.|高い感度は疾患の除外に役立つ。
+screening|名|スクリーニング,検診|スクリーニング||Screening reduced deaths from colon cancer.|検診により大腸癌の死亡が減少した。
+prevalence|名|有病率|プレヴァレンス|pre=前に+val=強い+ence=こと|The prevalence of diabetes increases with age.|糖尿病の有病率は年齢とともに上がる。
+incidence|名|発生率,罹患率|インスィデンス|in=上に+cid=落ちる+ence=こと|The incidence of stroke has decreased.|脳卒中の発生率は低下した。
+mortality|名|死亡率|モータリティ|mort=死+al=の+ity=こと|Hospital mortality was 5 percent.|院内死亡率は5％だった。
+morbidity|名|罹病,合併症の発生|モービディティ|morbid=病気の+ity=こと|Postoperative morbidity was low in both groups.|術後合併症の発生は両群とも少なかった。
+etiology|名|病因,原因|イーティオロジ|etio=原因+logy=学問|The etiology of the disease remains unknown.|その疾患の病因は不明のままである。
+diagnosis|名|診断|ダイアグノウスィス|dia=分けて+gnosis=知ること|The diagnosis was made by exclusion.|診断は除外によってなされた。
+outcome|名|転帰,治療成績|アウトカム|out=外へ+come=出てくる|The outcome was favorable in most patients.|大半の患者で転帰は良好だった。
+onset|名|発症|オンセット|on=上に+set=置く|The onset was sudden.|発症は突然だった。
+chronic|形|慢性の|クロニック|chron=時間+ic=の|Chronic pain affects sleep.|慢性の痛みは睡眠に影響する。
+acute|形|急性の|アキュート|acu=針・鋭い|Acute kidney injury developed after surgery.|術後に急性の腎障害が生じた。
+bilateral|形|両側の|バイラテラル|bi=2つ+later=側+al=の|Bilateral pleural effusions were noted.|両側の胸水が認められた。
+unilateral|形|片側の|ユーニラテラル|uni=1つ+later=側+al=の|Unilateral leg swelling suggests thrombosis.|片側の脚の腫脹は血栓症を示唆する。
+# 薬・治療・精神
+analgesic|名|鎮痛薬|アナルジーズィック|an=ない+alges=痛み+ic=の|An analgesic was given every six hours.|鎮痛薬が6時間ごとに投与された。
+diuretic|名|利尿薬|ダイユレティック|di=通して+uret=尿を出す+ic=の|The diuretic reduced the edema.|利尿薬で浮腫が軽減した。
+anticoagulant|名|抗凝固薬|アンティコウアギュラント|anti=対抗+coagul=固まる+ant=もの|The anticoagulant was stopped before surgery.|抗凝固薬は手術前に中止された。
+antihypertensive|名|降圧薬|アンティハイパーテンスィヴ|anti=対抗+hyper=高い+tens=圧力+ive=の|An antihypertensive was added to his treatment.|彼の治療に降圧薬が追加された。
+antiemetic|名|制吐薬|アンティイメティック|anti=対抗+emet=吐く+ic=の|An antiemetic was given before chemotherapy.|化学療法の前に制吐薬が投与された。
+placebo|名|プラセボ,偽薬|プラスィーボウ|placebo=私は喜ばせよう|The drug was no better than placebo.|その薬はプラセボと差がなかった。
+contraindication|名|禁忌|コントラインディケイション|contra=反対+indication=適応|Pregnancy is a contraindication to this drug.|妊娠はこの薬の禁忌である。
+indication|名|適応|インディケイション|in=中へ+dic=示す+ation=こと|The indication for surgery was persistent bleeding.|手術の適応は持続する出血だった。
+prophylaxis|名|予防,予防投与|プロウフィラクスィス|pro=前もって+phylaxis=守ること|Antibiotic prophylaxis was given before surgery.|手術前に抗菌薬の予防投与が行われた。
+toxicity|名|毒性|トクスィスィティ|toxic=毒の+ity=こと|Liver toxicity was monitored regularly.|肝毒性は定期的に監視された。
+overdose|名|過量服用,過量投与|オウヴァドウス|over=超えた+dose=用量|Naloxone reverses opioid overdose.|ナロキソンはオピオイドの過量投与に拮抗する。
+rehabilitation|名|リハビリテーション|リーハビリテイション|re=再び+habilit=できるようにする+ation=こと|Rehabilitation was started on the second day.|リハビリテーションは2日目に開始された。
+depression|名|うつ病,抑うつ|ディプレッション|de=下に+press=押す+ion=こと|Depression is common after stroke.|脳卒中の後にはうつ病がよくみられる。
+anxiety|名|不安|アングザイエティ|anx=締めつける+iety=こと|Anxiety improved with counseling.|不安はカウンセリングで改善した。
+insomnia|名|不眠症|インソムニア|in=ない+somn=眠り+ia=状態|Insomnia was treated without medication.|不眠症は薬を使わずに治療された。
+schizophrenia|名|統合失調症|スキツォフリーニア|schizo=分かれた+phren=心+ia=状態|Schizophrenia often begins in early adulthood.|統合失調症は成人期の早い時期に発症することが多い。
+hallucination|名|幻覚|ハルースィネイション|hallucin=心がさまよう+ation=こと|Visual hallucinations are common in this disease.|この疾患では幻視（視覚の幻覚）がよくみられる。
