@@ -1,6 +1,6 @@
 # NEXT_SESSION（eigo-tango / サクッと英和）
 
-最終更新: 2026-12-24
+最終更新: 2026-12-25
 
 ## 2026-12-24 全面改善
 - 語義の元データを `big/e/`（品詞つきEJDict）に変えた。古い `tools/data/ejdict.txt` は誤字と欠け（I に「私は」が無い等）が多く、もう使わない。語義は品詞ごとに分けて表示する。
@@ -14,6 +14,8 @@
 - 医学英語: `igaku_terms.txt`（診療科ごと300語。語|品詞|訳|読み|部品|英文|和訳）を足して440語にした。読みは `igaku_yomi.txt`、CMUdictに無い発音記号は `ipa_extra.txt`。一般の意味を先に出す語は `build.py` の `GENERAL`。
 - 単語帳: `tango.html`＋`assets/tango.js`、データは `assets/deck/`（build.py が生成）。記録は localStorage（eigo-tango, eigo-tango-state）だけで、端末間の同期は無い。
 - 読み上げの声は `search.js` の `GOOD`。Macの冗談用の声を選ばないように、一覧が届くのを待って選ぶ。テストは `tools/test-voice.cjs`、`tools/test-tango.cjs`。
+- 12/25 単語の追加（約1,050語）: 医学348語を `igaku_terms.txt` に、英検準1級200・英検2級150・TOEFL200・大学受験150語を `tools/content/exam_terms.txt`（語|品詞|訳|英文|和訳。`# リストのkey` で区切る）に足した。語の選定・訳・例文・発音記号は Gemini が作り、別の Gemini が点検した。試験の級は公式の表ではなく目安。
+- ビルド用データ: `DATA_DIR` には cmudict.txt・tagged.jsonl・wn_tagged.jsonl が要る。macOS では `tag_tatoeba.py` の `n_process=2` が動かないので、分割して1プロセスずつ回す。作り直すと既存ページの例文が約1,000ページ変わるので、変更前コードと変更後コードを `PYTHONHASHSEED=0` で両方ビルドし、差の出たファイルだけ反映する。
 - 以下は以前の記録。`tools/data/` の辞書・試験リスト・語源を使う説明は古い。
 
 ## 進捗

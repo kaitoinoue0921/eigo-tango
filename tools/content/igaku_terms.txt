@@ -27,6 +27,31 @@ tremor|名|振戦,ふるえ|トレマ|trem=ふるえる|A resting tremor was pre
 numbness|名|しびれ,感覚の鈍さ|ナムネス||Numbness extended to the fingertips.|しびれは指先まで及んでいた。
 dehydration|名|脱水|ディーハイドレイション|de=取り去る+hydr=水+ation=こと|Signs of dehydration were present on admission.|入院時に脱水の徴候がみられた。
 shock|名|ショック,循環不全|ショック||Septic shock requires immediate treatment.|敗血症性ショックには直ちに治療が必要である。
+anorexia|名|食欲不振,拒食|アノレクシア|an=無+orexia=食欲|The patient reported persistent anorexia and unintentional weight loss.|患者は持続する食欲不振と意図しない体重減少を訴えた。
+arthralgia|名|関節痛|アースラルジャ|arthr=関節+algia=痛み|Diffuse arthralgia developed several days after the viral infection.|ウイルス感染の数日後に広範な関節痛が出現した。
+asthenia|名|無力症,全身脱力|アスシーニア|a=無+sthen=力+ia=状態|Severe asthenia prevented him from walking to the bathroom.|高度の無力症のため、彼はトイレまで歩くことができなかった。
+cachexia|名|悪液質|カケクシア|cach=悪い+ex=状態+ia=状態|Advanced cancer often leads to severe cachexia and muscle wasting.|進行がんはしばしば高度の悪液質と筋萎縮を招く。
+chills|名|悪寒|チルズ||High fever accompanied by chills strongly suggests a bacterial infection.|悪寒を伴う高熱は細菌感染を強く示唆する。
+claudication|名|跛行|クローディケーション||Intermittent claudication of the calf indicates peripheral artery disease.|ふくらはぎの間欠性跛行は末梢動脈疾患を示唆する。
+diaphoresis|名|発汗,多汗|ダイアフォリーシス|dia=通過して+phor=運ぶ+esis=過程|Sudden chest pain with profuse diaphoresis requires urgent evaluation.|大量の発汗を伴う突然の胸痛は緊急の評価を要する。
+diplopia|名|複視|ディプロウピア||Horizontal diplopia worsened when the patient looked to the right.|患者が右を向いたとき、水平性の複視が悪化した。
+dyspepsia|名|消化不良|ディスペプシア|dys=困難+peps=消化+ia=状態|Chronic dyspepsia improved after starting a proton pump inhibitor.|慢性の消化不良はプロトンポンプ阻害薬の開始後に改善した。
+dysphonia|名|発声障害,嗄声|ディスフォウニア|dys=困難+phon=声+ia=状態|Persistent dysphonia warrants laryngoscopy to rule out vocal cord lesions.|持続する発声障害では声帯病変を除外するため喉頭鏡検査を要する。
+ecchymosis|名|斑状出血,皮下出血|エキモーシス||Extensive ecchymosis appeared around the ankle after the severe sprain.|重度の捻挫の後、足関節周囲に広範な斑状出血が現れた。
+epiphora|名|流涙|イピフォラ||Bilateral epiphora was caused by obstruction of the nasolacrimal duct.|両側性の流涙は鼻涙管の閉塞によって生じた。
+flushing|名|潮紅,赤面|フラッシング||Facial flushing occurred shortly after the rapid intravenous infusion.|急速な静脈内投与の直後に顔面の潮紅が生じた。
+halitosis|名|口臭|ハリトウシス||Chronic halitosis often stems from poor dental hygiene or sinusitis.|慢性の口臭はしばしば口腔衛生不良や副鼻腔炎に由来する。
+hiccup|名|しゃっくり,吃逆|ヒカップ||Intractable hiccups can occasionally indicate irritation of the diaphragm.|難治性のしゃっくりはときに横隔膜への刺激を示唆する。
+hoarseness|名|嗄声,声のかすれ|ホースネス||Unexplained hoarseness lasting over three weeks requires specialist evaluation.|3週間以上続く原因不明の嗄声は専門医の評価を要する。
+hyperhidrosis|名|多汗症|ハイパーハイドロウシス|hyper=過剰+hidr=汗+osis=状態|Primary hyperhidrosis commonly affects the palms and the armpits.|原発性多汗症は手掌と腋窩によくみられる。
+lethargy|名|嗜眠,無気力|レサジー||Worsening lethargy in an infant requires immediate clinical assessment.|乳児における嗜眠の悪化は直ちに臨床評価を要する。
+myalgia|名|筋肉痛|マイアルジャ|my=筋+algia=痛み|Generalized myalgia is a common symptom of acute influenza.|全身の筋肉痛は急性インフルエンザの一般的な症状である。
+nocturia|名|夜間頻尿|ノクチュリア|noct=夜+uria=尿|Frequent nocturia disrupted his sleep throughout the entire night.|頻回の夜間頻尿が一晩中彼の睡眠を妨げた。
+orthopnea|名|起座呼吸|オーサプニア|ortho=直立+pnea=呼吸|Orthopnea is a classic symptom of left-sided heart failure.|起座呼吸は左心不全の典型的な症状である。
+photophobia|名|羞明|フォトフォウビア|photo=光+phob=恐れ+ia=状態|Headache with neck stiffness and photophobia strongly suggests meningitis.|項部硬直と羞明を伴う頭痛は髄膜炎を強く示唆する。
+polydipsia|名|多飲,口渇|ポリディプシア|poly=多い+dips=渇き+ia=状態|Marked polydipsia and polyuria led to the diagnosis of diabetes.|著明な多飲と多尿から糖尿病の診断に至った。
+rhinorrhea|名|鼻漏,鼻水|ライノリーア|rhino=鼻+rrhea=流れ|Clear rhinorrhea and sneezing are typical of allergic rhinitis.|水様性の鼻漏とくしゃみはアレルギー性鼻炎に典型的である。
+xerostomia|名|口腔乾燥,口渇|ズィアロウストウミア|xero=乾いた+stom=口+ia=状態|Chronic xerostomia often results from medications or radiation therapy.|慢性の口腔乾燥はしばしば薬剤や放射線治療によって生じる。
 # 循環器
 hypertension|名|高血圧|ハイパーテンション|hyper=高い+tension=圧力|Hypertension was controlled with two drugs.|高血圧は2剤でコントロールされていた。
 hypotension|名|低血圧|ハイポウテンション|hypo=低い+tension=圧力|Hypotension developed during anesthesia.|麻酔中に低血圧が生じた。
@@ -56,6 +81,30 @@ vein|名|静脈|ヴェイン||A catheter was placed in the subclavian vein.|鎖�
 aorta|名|大動脈|エイオータ|aort=つり下げられたもの|The aorta was calcified.|大動脈は石灰化していた。
 systolic|形|収縮期の|スィストリック|systol=縮むこと+ic=の|Her systolic blood pressure was 180 mmHg.|彼女の収縮期の血圧は180mmHgだった。
 diastolic|形|拡張期の|ダイアストリック|diastol=広がること+ic=の|His diastolic blood pressure was 95 mmHg.|彼の拡張期の血圧は95mmHgだった。
+arteriole|名|細動脈|アーティーリオール||Systemic vascular resistance is regulated primarily by each small arteriole.|全身血管抵抗は主に個々の細い細動脈によって調節される。
+atheroma|名|アテローム,粥腫|アゼロウマ|ather=粥+oma=腫瘤|Rupture of an unstable atheroma can trigger acute coronary thrombosis.|不安定な粥腫の破綻は急性冠動脈血栓症を引き起こしうる。
+capillary|名|毛細血管|キャピラリー||Oxygen exchange takes place across the thin capillary wall.|酸素交換は薄い毛細血管の壁を介して行われる。
+cardiac|形|心臓の|カーディアック|cardi=心臓+ac=の|Immediate cardiac monitoring is essential for patients with chest pain.|胸痛患者には直ちに心臓の監視を行うことが不可欠である。
+cardiomegaly|名|心拡大|カーディオメガリー|cardio=心臓+megal=大きい+y=状態|The chest radiograph demonstrated marked cardiomegaly with pulmonary congestion.|胸部X線写真で肺うっ血を伴う著明な心拡大が認められた。
+coronary|形|冠動脈の,冠状の|コロナリー||Severe coronary stenosis restricts blood flow to the heart muscle.|高度な冠動脈の狭窄は心筋への血流を制限する。
+cyanotic|形|チアノーゼの|サイアノティック|cyan=青+otic=状態の|The cyanotic infant required supplemental oxygen right after birth.|チアノーゼの乳児は出生直後に酸素投与を必要とした。
+depolarization|名|脱分極|ディポーラリゼーション||Ventricular depolarization produces the QRS complex on the electrocardiogram.|心室の脱分極は心電図上でQRS波を形成する。
+ectopic|形|異所性の|エクトピック|ec=外+top=場所+ic=の|Frequent ectopic beats were recorded during twenty-four-hour ambulatory monitoring.|24時間の携帯心電図記録中に頻回の異所性拍動が認められた。
+endothelium|名|血管内皮,内皮|エンドシーリアム|endo=内+thel=層+ium=組織|Healthy endothelium releases nitric oxide to relax vascular smooth muscle.|正常な血管内皮は一酸化窒素を放出して血管平滑筋を弛緩させる。
+extrasystole|名|期外収縮|エクストラシストリ|extra=外+systole=収縮|A benign extrasystole rarely requires specific antiarrhythmic drug therapy.|良性の期外収縮が特定の抗不整脈薬治療を要することはまれである。
+flutter|名|粗動|フラッター||Atrial flutter typically presents with a sawtooth baseline on tracings.|心房粗動は心電図上で典型的な鋸歯状波を呈する。
+hyperemia|名|充血|ハイパリーミア|hyper=過剰+em=血+ia=状態|Reactive hyperemia appears quickly after temporary arterial occlusion is released.|一時的な動脈閉塞を解除すると反応性充血が速やかに出現する。
+hypertrophy|名|肥大|ハイパートロフィー|hyper=過剰+troph=栄養+y=状態|Longstanding hypertension causes concentric hypertrophy of the left ventricle.|長期にわたる高血圧は左心室の求心性肥大を引き起こす。
+myocardium|名|心筋|マイオカーディアム|myo=筋+cardi=心臓+um=組織|Prolonged ischemia causes irreversible injury to the affected myocardium.|遷延する虚血は障害された心筋に不可逆的な損傷をもたらす。
+occlusive|形|閉塞性の|オクルーシブ||Occlusive arterial disease reduces perfusion to the lower extremities.|閉塞性の動脈疾患は下肢への灌流を低下させる。
+pericardium|名|心膜|ペリカーディアム|peri=周囲+cardi=心臓+um=組織|Fluid accumulation within the pericardium can compress the heart chambers.|心膜内の液体貯留は心腔を圧迫しうる。
+phlebitis|名|静脈炎|フレバイティス|phleb=静脈+itis=炎症|Superficial phlebitis developed along the site of the venous catheter.|静脈カテーテルの部位に沿って表在性の静脈炎が生じた。
+repolarization|名|再分極|リポーラリゼーション||Delayed repolarization prolongs the QT interval and increases arrhythmia risk.|再分極の遅延はQT間隔を延長させ不整脈リスクを高める。
+stenotic|形|狭窄した,狭窄性の|ステノティック|sten=狭い+otic=状態の|Blood flows turbulently through the severely stenotic aortic valve.|高度に狭窄した大動脈弁を血流が乱流となって通過する。
+tamponade|名|タンポナーデ|タンポネイド||Cardiac tamponade is a life-threatening emergency requiring urgent pericardiocentesis.|心タンポナーデは緊急の心嚢穿刺を要する致死的な救急疾患である。
+vasospasm|名|血管攣縮|ヴェイゾスパズム|vaso=血管+spasm=攣縮|Coronary vasospasm can cause severe chest pain even at rest.|冠動脈の血管攣縮は安静時にも強い胸痛を引き起こしうる。
+valvular|形|弁膜の,弁の|ヴァルヴュラー|valvul=弁+ar=の|Echocardiography is the primary test for evaluating valvular heart disease.|心エコー検査は弁膜性心疾患の評価における第一選択の検査である。
+vasodilation|名|血管拡張|ヴェイゾダイレーション|vaso=血管+dilat=広げる+ion=過程|Arterial vasodilation lowers systemic blood pressure and afterload.|動脈の血管拡張は体血圧と後負荷を低下させる。
 # 呼吸器
 pneumonia|名|肺炎|ニューモウニア|pneumon=肺+ia=状態|Pneumonia was diagnosed on chest radiography.|胸部X線で肺炎と診断された。
 asthma|名|喘息|アズマ||Her asthma was well controlled with inhaled steroids.|彼女の喘息は吸入ステロイドで良好にコントロールされていた。
@@ -75,6 +124,31 @@ bronchus|名|気管支|ブロンカス||The tumor blocked the left main bronchus
 trachea|名|気管|トレイキア||The trachea was shifted to the left.|気管は左に偏位していた。
 diaphragm|名|横隔膜|ダイアフラム|dia=通して+phragm=仕切り|The right side of the diaphragm was elevated.|右の横隔膜が挙上していた。
 spirometry|名|スパイロメトリー,肺機能検査|スパイロメトリ|spiro=呼吸+metry=測ること|Spirometry showed an obstructive pattern.|スパイロメトリーで閉塞性のパターンがみられた。
+apnea|名|無呼吸|アプニア|a=無+pnea=呼吸|Obstructive sleep apnea causes repeated nighttime drops in oxygen saturation.|閉塞性睡眠時無呼吸は夜間の酸素飽和度の反復低下を引き起こす。
+aspiration|名|誤嚥,吸引|アスピレーション||Aspiration of gastric contents can result in severe chemical pneumonitis.|胃内容物の誤嚥は重篤な化学性肺炎を招きうる。
+bronchiectasis|名|気管支拡張症|ブロンキエクタシス|bronchi=気管支+ectas=拡張+is=状態|Chronic productive cough is a hallmark of advanced bronchiectasis.|慢性の湿性咳嗽は進行した気管支拡張症の特徴である。
+bronchiole|名|細気管支|ブロンキオール||Airway inflammation narrows each terminal bronchiole during asthma flares.|喘息発作時には気道炎症により各終末細気管支が狭くなる。
+bronchoscopy|名|気管支鏡検査|ブロンコスコピー|broncho=気管支+scopy=観察|Diagnostic bronchoscopy allows direct visualization and biopsy of airway lesions.|診断的気管支鏡検査は気道病変の直接観察と生検を可能にする。
+bronchospasm|名|気管支攣縮|ブロンコスパズム|broncho=気管支+spasm=攣縮|Acute bronchospasm rapidly responded to inhaled short-acting beta agonists.|急性の気管支攣縮は短時間作用性β刺激薬の吸入に速やかに反応した。
+consolidation|名|浸潤影,コンソリデーション|コンソリデーション||Right lower lobe consolidation on radiography confirmed bacterial pneumonia.|X線写真での右下葉の浸潤影により細菌性肺炎が確定した。
+empyema|名|膿胸|エンパイイーマ||Purulent pleural fluid confirmed the diagnosis of thoracic empyema.|膿性の胸水により膿胸の診断が確定した。
+expectoration|名|喀痰,喀出|エクスペクトレーション||Increased expectoration of yellow sputum suggested a secondary bacterial infection.|黄色痰の喀出増加は二次的な細菌感染を示唆した。
+fremitus|名|声音振盪|フレミタス||Tactile fremitus is increased over areas of dense lung consolidation.|触覚声音振盪は高度の肺浸潤影の領域で増強する。
+hemothorax|名|血胸|ヒーモソーラックス|hemo=血+thorax=胸|Blunt chest trauma caused a massive right-sided hemothorax.|鈍的胸部外傷が右側の大量血胸を引き起こした。
+hypercapnia|名|高二酸化炭素血症|ハイパーカプニア|hyper=過剰+capn=煙+ia=状態|Severe hypercapnia led to respiratory acidosis and decreased consciousness.|高度の高二酸化炭素血症は呼吸性アシドーシスと意識低下を招いた。
+hypoxemia|名|低酸素血症|ハイポクシーミア|hyp=低+ox=酸素+em=血+ia=状態|Arterial blood gas analysis confirmed persistent hypoxemia despite supplemental oxygen.|動脈血ガス分析で酸素投与下にもかかわらず低酸素血症の持続が確認された。
+interstitial|形|間質の|インタースティシャル||Interstitial lung disease causes progressive scarring of the alveolar walls.|間質性肺疾患は肺胞壁の進行性瘢痕化を引き起こす。
+laryngitis|名|喉頭炎|ラリンジャイティス|laryng=喉頭+itis=炎症|Acute viral laryngitis usually resolves with voice rest and hydration.|急性ウイルス性喉頭炎は通常、安静発声と水分補給で軽快する。
+lobectomy|名|肺葉切除術|ロベクトミー|lob=葉+ectomy=切除|A right upper lobectomy was performed for early-stage lung cancer.|早期肺癌に対して右上葉切除術が施行された。
+pleurisy|名|胸膜炎|プルリシー||Sharp chest pain worsened by deep inspiration characterizes acute pleurisy.|深吸気で増悪する鋭い胸痛は急性胸膜炎に特徴的である。
+pneumonitis|名|肺臓炎|ニューモナイティス|pneumon=肺+itis=炎症|Radiation pneumonitis may develop weeks after completing thoracic radiotherapy.|放射線肺臓炎は胸部放射線治療終了の数週間後に発症しうる。
+pulmonary|形|肺の|パルモナリー|pulmon=肺+ary=の|Pulmonary hypertension places substantial strain on the right ventricle.|肺高血圧症は右心室に著しい負荷をかける。
+respirator|名|人工呼吸器,防塵マスク|レスピレーター||Clinicians adjusted the respirator settings to prevent lung overdistension.|臨床医は肺の過膨張を防ぐため人工呼吸器の設定を調整した。
+rhonchi|名|類鼾音,いびき音|ロンカイ||Coarse rhonchi often clear after the patient coughs up secretions.|粗い類鼾音は患者が分泌物を喀出した後にしばしば消失する。
+sarcoidosis|名|サルコイドーシス|サーコイドウシス||Bilateral hilar lymphadenopathy is a classic finding in pulmonary sarcoidosis.|両側肺門リンパ節腫脹は肺サルコイドーシスの典型的所見である。
+stridor|名|吸気性喘鳴,上気道狭窄音|ストライダー||Inspiratory stridor in a child indicates dangerous upper airway obstruction.|小児の吸気性喘鳴は危険な上気道閉塞を示唆する。
+tachypnea|名|頻呼吸|タキプニーア|tachy=速い+pnea=呼吸|Tachypnea is often the earliest clinical sign of respiratory distress.|頻呼吸はしばしば呼吸窮迫の最も早期の臨床徴候である。
+thoracentesis|名|胸腔穿刺|ソーラセンティーシス||Ultrasound-guided thoracentesis safely drained one liter of pleural effusion.|エコーガイド下胸腔穿刺により1リットルの胸水を安全に排液した。
 # 消化器
 hepatitis|名|肝炎|ヘパタイティス|hepat=肝臓+itis=炎症|He was vaccinated against hepatitis B.|彼はB型肝炎のワクチンを受けていた。
 cirrhosis|名|肝硬変|スィロウスィス|cirrh=黄褐色の+osis=状態|Cirrhosis was caused by long-term alcohol use.|肝硬変は長年の飲酒が原因だった。
@@ -101,6 +175,31 @@ pancreas|名|膵臓|パンクリアス|pan=すべて+creas=肉|A mass was found 
 duodenum|名|十二指腸|デューオディーナム|duoden=12ずつ|The ulcer was located in the duodenum.|潰瘍は十二指腸にあった。
 colon|名|結腸,大腸|コウロン||Cancer of the colon was diagnosed at an early stage.|結腸の癌が早期に診断された。
 rectum|名|直腸|レクタム|rect=まっすぐな|The tumor was 8 cm above the rectum.|腫瘍は直腸の8センチ上にあった。
+achalasia|名|アカラシア|エイカレイジャ|a=無+chalas=弛緩+ia=状態|Esophageal achalasia causes progressive dysphagia to both solids and liquids.|食道アカラシアは固形物と液体の両方に対する進行性の嚥下困難を引き起こす。
+anastomosis|名|吻合,吻合部|アナストモウシス||Surgeons carefully checked the intestinal anastomosis for any potential leakage.|外科医は漏出がないか腸管の吻合部を慎重に確認した。
+biliary|形|胆道の,胆汁の|ビリアリー||Biliary colic typically occurs after consuming a heavy fatty meal.|胆道仙痛は典型的には脂っこい食事を摂取した後に起こる。
+bilirubin|名|ビリルビン|ビリルービン||Elevated direct bilirubin levels strongly suggest impaired biliary excretion.|直接ビリルビン値の上昇は胆汁排泄障害を強く示唆する。
+borborygmus|名|腹鳴,腸雑音|ボーボリグマス||Audible borborygmus increased markedly during the episode of viral gastroenteritis.|ウイルス性胃腸炎の発作中に聴取可能な腹鳴が著明に増強した。
+cholelithiasis|名|胆石症|コウリリサイアシス|chole=胆汁+lith=石+iasis=病態|Asymptomatic cholelithiasis is frequently discovered incidentally on abdominal ultrasound.|無症候性の胆石症は腹部超音波検査でしばしば偶発的に発見される。
+colectomy|名|結腸切除術|コレクトミー|col=結腸+ectomy=切除|A partial colectomy was scheduled to remove the localized tumor.|限局性の腫瘍を摘出するため部分結腸切除術が予定された。
+colonoscopy|名|大腸内視鏡検査|コロノスコピー|colono=結腸+scopy=観察|Routine screening colonoscopy detects precancerous polyps before malignancy develops.|定期的な大腸内視鏡検査は悪性化する前に前癌性ポリープを検出する。
+diverticulitis|名|憩室炎|ダイヴァーティキュライティス|diverticul=憩室+itis=炎症|Left lower quadrant pain with fever frequently indicates acute diverticulitis.|発熱を伴う左下腹部痛はしばしば急性憩室炎を示唆する。
+enteritis|名|腸炎|エンテライティス|enter=腸+itis=炎症|Acute infectious enteritis causes watery diarrhea and abdominal cramping.|急性感染性腸炎は水様性下痢と腹部仙痛を引き起こす。
+esophagitis|名|食道炎|イソファジャイティス|esophag=食道+itis=炎症|Reflux esophagitis was confirmed by linear mucosal breaks on endoscopy.|内視鏡上の線状粘膜障害により逆流性食道炎が確認された。
+fistula|名|瘻孔|フィスチュラ||A perianal fistula frequently complicates longstanding active Crohn disease.|痔瘻は長期にわたる活動性のクローン病にしばしば合併する。
+gastrectomy|名|胃切除術|ガストレクトミー|gastr=胃+ectomy=切除|Patients require lifelong vitamin supplementation after undergoing total gastrectomy.|胃全摘術を受けた患者は生涯にわたりビタミン補充を必要とする。
+hepatic|形|肝臓の,肝の|ヘパティック|hepat=肝臓+ic=の|Severe hepatic failure impairs both detoxification and protein synthesis.|重度の肝不全は解毒機能と蛋白合成機能の両方を障害する。
+hepatomegaly|名|肝腫大|ヘパトメガリー|hepato=肝臓+megal=大きい+y=状態|Physical examination revealed smooth, tender hepatomegaly below the costal margin.|身体診察で肋骨弓下に平滑で圧痛を伴う肝腫大を認めた。
+ileostomy|名|回腸人工肛門造設術|イリオストミー|ileo=回腸+stomy=造口|A temporary ileostomy protected the healing lower rectal anastomosis.|一時的な回腸人工肛門が治癒過程にある下部直腸吻合部を保護した。
+ischemic|形|虚血性の|イスキーミック|ischem=虚血+ic=の|Ischemic colitis typically presents with sudden cramping and bloody stools.|虚血性大腸炎は典型的には突然の腹痛と血便で発症する。
+jejunal|形|空腸の|ジジューナル||A jejunal feeding tube bypasses the stomach for nutritional support.|空腸栄養チューブは栄養管理のために胃をバイパスする。
+mesentery|名|腸間膜|メセンテリー||The mesentery carries blood vessels and nerves to the intestine.|腸間膜は血管や神経を腸管へと運ぶ。
+pancreatic|形|膵臓の,膵の|パンクレアティック||Elevated serum amylase and lipase indicate acute pancreatic inflammation.|血清アミラーゼとリパーゼの上昇は急性の膵臓の炎症を示唆する。
+peptic|形|消化性の|ペプティック||Helicobacter infection is a leading cause of peptic ulcer disease.|ヘリコバクター感染は消化性潰瘍疾患の主要な原因である。
+peristalsis|名|蠕動,蠕動運動|ペリスタルシス||Normal intestinal peristalsis moves food smoothly through the digestive tract.|正常な腸の蠕動運動は食物を消化管内で滑らかに運ぶ。
+pylorus|名|幽門|パイローラス||Edema near the pylorus delayed gastric emptying after the meal.|幽門付近の浮腫が食後の胃内容排出を遅延させた。
+splenomegaly|名|脾腫|スプリノメガリー|spleno=脾臓+megal=大きい+y=状態|Marked splenomegaly increases the risk of traumatic splenic rupture.|著明な脾腫は外傷性脾破裂のリスクを高める。
+steatosis|名|脂肪化,脂肪肝|スティアトウシス|steat=脂肪+osis=状態|Hepatic steatosis is strongly associated with obesity and insulin resistance.|肝脂肪化は肥満およびインスリン抵抗性と強く関連している。
 # 腎・泌尿器
 dialysis|名|透析|ダイアリスィス|dia=通して+lysis=分ける|She has been on dialysis for five years.|彼女は5年間透析を受けている。
 nephritis|名|腎炎|ニフライティス|nephr=腎臓+itis=炎症|Lupus nephritis was confirmed by kidney biopsy.|ループス腎炎は腎生検で確定した。
@@ -119,6 +218,30 @@ ureter|名|尿管|ユリータ||A stone was lodged in the left ureter.|左の尿
 urethra|名|尿道|ユリースラ||The catheter was passed through the urethra.|カテーテルは尿道を通して挿入された。
 prostate|名|前立腺|プロステイト|pro=前に+state=立つ|The prostate was enlarged on examination.|診察で前立腺が腫大していた。
 incontinence|名|失禁|インコンティネンス|in=ない+contin=保つ+ence=こと|Urinary incontinence affects quality of life.|尿失禁は生活の質に影響する。
+anuria|名|無尿|アニューリア|an=無+uria=尿|Complete anuria requires urgent imaging to exclude urinary tract obstruction.|完全な無尿は尿路閉塞を除外するため緊急の画像検査を要する。
+azotemia|名|窒素血症|エイゾウティーミア||Prerenal azotemia improved rapidly after intravenous fluid resuscitation.|腎前性窒素血症は静脈内輸液による蘇生後に速やかに改善した。
+cystitis|名|膀胱炎|シスタイティス|cyst=膀胱+itis=炎症|Uncomplicated bacterial cystitis presents with dysuria and urinary frequency.|単純性細菌性膀胱炎は排尿時痛と頻尿を呈する。
+cystoscopy|名|膀胱鏡検査|シストスコピー|cysto=膀胱+scopy=観察|Office cystoscopy is essential for evaluating painless gross hematuria.|外来での膀胱鏡検査は無痛性肉眼的血尿の評価に不可欠である。
+diuresis|名|利尿|ダイヤリーシス||Loop diuretics induce rapid diuresis in volume-overloaded heart failure patients.|ループ利尿薬は体液過剰の心不全患者において急速な利尿を促す。
+micturition|名|排尿|ミクチュリション||Frequent micturition is a common symptom of lower urinary tract infection.|頻回の排尿は下部尿路感染の一般的な症状である。
+enuresis|名|遺尿症,夜尿症|エニュリーシス||Primary nocturnal enuresis usually resolves spontaneously as the child matures.|原発性夜尿症は通常、小児の成長とともに自然に軽快する。
+glycosuria|名|糖尿|グライコシューリア|glycos=糖+uria=尿|Persistent glycosuria warrants fasting glucose testing to evaluate diabetes.|持続する糖尿は糖尿病評価のため空腹時血糖検査を要する。
+hydronephrosis|名|水腎症|ハイドロネフロウシス|hydro=水+nephr=腎+osis=状態|Severe hydronephrosis resulted from an obstructing stone in the ureter.|高度の水腎症は尿管内の閉塞性結石によって生じた。
+nephrectomy|名|腎摘除術|ネフレクトミー|nephr=腎+ectomy=切除|A radical nephrectomy was performed for the large renal mass.|大きな腎腫瘤に対して根治的腎摘除術が施行された。
+nephrolithiasis|名|腎結石症|ネフロリサイアシス|nephro=腎+lith=石+iasis=病態|Recurrent nephrolithiasis can be reduced by increasing daily water intake.|反復する腎結石症は日々の水分摂取量を増やすことで軽減できる。
+nephron|名|ネフロン,腎単位|ネフロン||Each functional nephron filters plasma and regulates fluid and electrolytes.|各機能的ネフロンは血漿を濾過し体液と電解質を調節する。
+nephrotic|形|ネフローゼの|ネフロティック||Nephrotic syndrome features heavy proteinuria, hypoalbuminemia, and generalized edema.|ネフローゼ症候群は高度蛋白尿、低アルブミン血症、全身浮腫を特徴とする。
+nocturnal|形|夜間の|ノクターナル||Nocturnal dialysis allows longer treatment times while the patient sleeps.|夜間透析により患者の睡眠中に長時間の治療が可能となる。
+prostatitis|名|前立腺炎|プロスタタイティス|prostat=前立腺+itis=炎症|Acute bacterial prostatitis causes fever, chills, and severe perineal pain.|急性細菌性前立腺炎は発熱、悪寒、強い会陰部痛を引き起こす。
+pyelonephritis|名|腎盂腎炎|パイエロネフライティス|pyelo=腎盂+nephr=腎+itis=炎症|High fever with flank tenderness strongly suggests acute pyelonephritis.|側腹部圧痛を伴う高熱は急性腎盂腎炎を強く示唆する。
+pyuria|名|膿尿|パイユーリア|py=膿+uria=尿|Sterile pyuria may indicate renal tuberculosis or interstitial nephritis.|無菌性膿尿は腎結核または間質性腎炎を示唆しうる。
+renal|形|腎臓の,腎の|リーナル||Renal function must be monitored closely during aminoglycoside antibiotic therapy.|アミノグリコシド系抗菌薬治療中は腎機能を綿密に監視する必要がある。
+renin|名|レニン|リーニン||Renin secretion increases whenever renal perfusion pressure drops significantly.|腎灌流圧が著しく低下するたびにレニン分泌が増加する。
+tubule|名|尿細管|チュービュール||Sodium and water are extensively reabsorbed along the proximal tubule.|ナトリウムと水は近位尿細管に沿って大量に再吸収される。
+uremia|名|尿毒症|ユリーミア|ur=尿+em=血+ia=状態|Severe uremia causes confusion, pericarditis, and persistent nausea.|高度の尿毒症は錯乱、心膜炎、持続する吐き気を引き起こす。
+ureteral|形|尿管の|ユリータラル||A ureteral stent relieved the blockage and restored urine drainage.|尿管ステントが閉塞を解除し尿の排出を回復させた。
+urethral|形|尿道の|ユリースラル||Urethral stricture can cause weak urinary stream and incomplete emptying.|尿道狭窄は尿勢低下や残尿感を引き起こしうる。
+urinalysis|名|尿検査|ユリナリシス||Routine urinalysis detected microscopic blood and mild protein excretion.|定期尿検査で顕微鏡的血尿と軽度の蛋白尿が検出された。
 # 神経
 stroke|名|脳卒中|ストロウク||He was treated within three hours of stroke onset.|彼は脳卒中の発症から3時間以内に治療を受けた。
 meningitis|名|髄膜炎|メニンジャイティス|mening=髄膜+itis=炎症|Neck stiffness is a sign of meningitis.|項部硬直は髄膜炎の徴候である。
@@ -140,6 +263,31 @@ hematoma|名|血腫|ヒーマトウマ|hemat=血+oma=かたまり|The subdural h
 cerebral|形|大脳の,脳の|セリーブラル|cerebr=大脳+al=の|Cerebral blood flow was reduced.|脳の血流は低下していた。
 cerebellum|名|小脳|セレベラム|cerebellum=小さな脳|The lesion was in the cerebellum.|病変は小脳にあった。
 spinal|形|脊髄の,脊椎の|スパイナル|spin=背骨+al=の|Spinal cord compression is an emergency.|脊髄の圧迫は緊急事態である。
+akinesia|名|無動|エイカイニージャ|a=無+kines=動き+ia=状態|Progressive akinesia significantly impairs daily mobility in Parkinson disease.|進行性の無動はパーキンソン病における日常の移動能力を著しく損なう。
+amnesia|名|健忘|アムニージア|a=無+mnes=記憶+ia=状態|Transient global amnesia resolves completely within twenty-four hours.|一過性全健忘は24時間以内に完全に回復する。
+anosmia|名|嗅覚消失|アノズミア|an=無+osm=匂い+ia=状態|Sudden anosmia became a recognized early symptom of viral infection.|突然の嗅覚消失はウイルス感染の早期症状として認識された。
+apraxia|名|失行|アプラクシア|a=無+prax=行為+ia=状態|Constructional apraxia prevented the patient from copying a simple drawing.|構成失行のため患者は簡単な図形を模写できなかった。
+atrophy|名|萎縮|アトロフィー|a=無+troph=栄養+y=状態|Diffuse cerebral atrophy was noted on the follow-up brain scan.|経過観察の脳画像でびまん性の大脳萎縮が認められた。
+bradykinesia|名|動作緩慢,寡動|ブラディキニージャ|brady=遅い+kines=動き+ia=状態|Bradykinesia manifests as slow movement and difficulty initiating walking.|動作緩慢は動作の遅さや歩行開始の困難として現れる。
+clonus|名|クローヌス,間代|クロウナス||Sustained ankle clonus indicates an upper motor neuron lesion.|持続性の足クローヌスは上位運動ニューロン病変を示唆する。
+concussion|名|脳震盪|コンカッション||Rest is strongly recommended after a sports-related mild concussion.|スポーツに関連した軽度の脳震盪の後は安静が強く推奨される。
+demyelination|名|脱髄|ディマイエリネーション||Patchy demyelination disrupts nerve conduction in multiple sclerosis.|斑状の脱髄は多発性硬化症において神経伝導を障害する。
+dysarthria|名|構音障害|ディスアースリア|dys=困難+arthr=調音+ia=状態|Slurred speech from dysarthria appeared immediately after the brainstem stroke.|脳幹梗塞の直後に構音障害によるろれつ不良が出現した。
+fasciculation|名|線維束性収縮|ファシキュレーション||Widespread fasciculation alongside weakness raises concern for motor neuron disease.|筋力低下を伴う広範な線維束性収縮は運動ニューロン疾患を懸念させる。
+hemiplegia|名|片麻痺|ヘミプリージャ|hemi=半+pleg=麻痺+ia=状態|Dense right hemiplegia followed the occlusion of the middle cerebral artery.|中大脳動脈閉塞の後に高度の右片麻痺が生じた。
+hyperreflexia|名|腱反射亢進|ハイパーリフレクシア|hyper=過剰+reflex=反射+ia=状態|Marked hyperreflexia is a classic sign of corticospinal tract damage.|著明な腱反射亢進は皮質脊髄路障害の典型的徴候である。
+hypesthesia|名|感覚鈍麻|ハイペスシージャ|hyp=低+esthes=感覚+ia=状態|Dermatomal hypesthesia helped localize the compressed cervical nerve root.|皮膚分節に沿った感覚鈍麻は圧迫された頚神経根の局在診断に役立った。
+migraine|名|片頭痛|マイグレイン||Visual aura frequently precedes the throbbing headache of migraine.|視覚的前兆はしばしば片頭痛の拍動性頭痛に先行する。
+myasthenia|名|筋無力症|マイアスシーニア|my=筋+a=無+sthen=力+ia=状態|Fatigable muscle weakness is the defining feature of myasthenia gravis.|易疲労性の筋力低下は重症筋無力症の特徴である。
+myoclonus|名|ミオクローヌス|マイオクロウナス|myo=筋+clon=痙攣+us=状態|Brief sudden jerks known as myoclonus can occur during sleep.|ミオクローヌスとして知られる短く突然のぴくつきは睡眠中にも起こりうる。
+nystagmus|名|眼振|ニスタグマス||Horizontal nystagmus was elicited when testing lateral eye movements.|側方眼球運動の検査中に水平性眼振が誘発された。
+paraplegia|名|対麻痺|パラプリージャ|para=傍・側+pleg=麻痺+ia=状態|Severe thoracic spinal cord injury resulted in complete paraplegia.|重度の胸髄損傷により完全な対麻痺が生じた。
+radiculopathy|名|神経根症|ラディキュロパシー|radiculo=根+pathy=病態|Cervical radiculopathy causes shooting pain radiating down the affected arm.|頚椎神経根症は患側の腕へ放散する電撃痛を引き起こす。
+rigidity|名|固縮,筋強剛|リジディティ||Cogwheel rigidity is commonly felt during passive movement of the wrist.|歯車様固縮は手関節の他動運動時にしばしば触知される。
+sciatica|名|坐骨神経痛|サイアティカ||Lumbar disc herniation is the most common cause of acute sciatica.|腰椎椎間板ヘルニアは急性坐骨神経痛の最も一般的な原因である。
+somnolence|名|傾眠|ソムノレンス||Excessive somnolence developed after increasing the sedating medication dose.|鎮静作用のある薬剤の増量後に過度な傾眠が生じた。
+spasticity|名|痙縮|スパスティシティ||Velocity-dependent spasticity interferes with gait following a stroke.|速度依存性の痙縮は脳卒中後の歩行を妨げる。
+stupor|名|昏迷|ステューパー||Deep stupor indicates serious metabolic or structural brain dysfunction.|深い昏迷は重篤な代謝性または器質的な脳機能障害を示唆する。
 # 内分泌・代謝
 diabetes|名|糖尿病|ダイアビーティーズ|dia=通って+betes=行く|Diabetes was diagnosed at the age of 45.|45歳で糖尿病と診断された。
 insulin|名|インスリン|インスリン|insul=島+in=物質|Insulin was started because of poor glucose control.|血糖コントロール不良のためインスリンが開始された。
@@ -161,6 +309,31 @@ obesity|名|肥満|オウビースィティ||Obesity is a risk factor for sleep 
 gout|名|痛風|ガウト||An attack of gout affected his big toe.|痛風の発作が彼の足の親指に起こった。
 dyslipidemia|名|脂質異常症|ディスリピディーミア|dys=異常+lipid=脂質+emia=血液|Dyslipidemia was treated with a statin.|脂質異常症はスタチンで治療された。
 metabolism|名|代謝|メタボリズム|meta=変化+bol=投げる+ism=状態|Bilirubin metabolism takes place in the liver.|ビリルビンの代謝は肝臓で行われる。
+acromegaly|名|先端巨大症|アクロメガリー|acro=先端+megal=大きい+y=状態|Excess growth hormone production in adulthood causes progressive acromegaly.|成人期における成長ホルモン過剰産生は進行性の先端巨大症を引き起こす。
+aldosterone|名|アルドステロン|アルダスタロウン||Excess aldosterone leads to resistant hypertension and low serum potassium.|アルドステロンの過剰は治療抵抗性高血圧と低カリウム血症を招く。
+androgen|名|アンドロゲン,男性ホルモン|アンドロゲン||Elevated androgen levels contribute to hirsutism and irregular menstrual cycles.|アンドロゲン値の上昇は多毛症と月経不順の一因となる。
+calcitonin|名|カルシトニン|カルシトニン||Calcitonin acts as a tumor marker for medullary thyroid carcinoma.|カルシトニンは甲状腺髄様癌の腫瘍マーカーとして機能する。
+cortisol|名|コルチゾール|コーティゾール||Morning serum cortisol levels help screen for adrenal insufficiency.|早朝血清コルチゾール値は副腎不全のスクリーニングに役立つ。
+cretinism|名|クレチン症|クレティニズム||Newborn screening prevents intellectual disability caused by congenital cretinism.|新生児スクリーニングは先天性クレチン症による知的障害を予防する。
+endocrine|形|内分泌の|エンドクリン|endo=内+crine=分泌|Endocrine disorders often present with subtle and nonspecific systemic symptoms.|内分泌疾患はしばしば軽微で非特異的な全身症状で発症する。
+euthyroid|形|甲状腺機能正常の|ユーサイロイド|eu=正常+thyroid=甲状腺|The patient became euthyroid after six weeks of antithyroid therapy.|抗甲状腺薬治療の6週間後、患者は甲状腺機能正常となった。
+glucagon|名|グルカゴン|グルカゴン||Intramuscular glucagon rapidly treats severe hypoglycemia in unconscious patients.|グルカゴンの筋肉注射は意識障害患者の重症低血糖を速やかに治療する。
+hirsutism|名|多毛症|ハーサティズム||Facial hirsutism is a frequent sign of polycystic ovary syndrome.|顔面の多毛症は多嚢胞性卵巣症候群の頻度の高い徴候である。
+hormonal|形|ホルモンの|ホーモウナル||Hormonal fluctuations throughout the cycle can worsen migraine frequency.|周期を通じたホルモンの変動は片頭痛の頻度を悪化させうる。
+hypercalcemic|形|高カルシウム血症の|ハイパーカルシーミック|hyper=過剰+calc=カルシウム+em=血+ic=の|The hypercalcemic patient received aggressive intravenous normal saline infusion.|高カルシウム血症の患者は積極的な生理食塩水の静脈内投与を受けた。
+glycemic|形|血糖の|グライシーミック|glyc=糖+em=血+ic=の|Strict glycemic control reduces microvascular complications in diabetic patients.|厳格な血糖管理は糖尿病患者の細小血管合併症を軽減する。
+hypernatremia|名|高ナトリウム血症|ハイパーナトリーミア|hyper=過剰+natr=ナトリウム+em=血+ia=状態|Severe hypernatremia usually reflects a net loss of free water.|高度の高ナトリウム血症は通常、自由水の純喪失を反映する。
+hyperparathyroidism|名|副甲状腺機能亢進症|ハイパーパラサイロイディズム|hyper=過剰+para=副+thyroid=甲状腺+ism=状態|Primary hyperparathyroidism frequently causes elevated serum calcium and bone loss.|原発性副甲状腺機能亢進症はしばしば血清カルシウム上昇と骨量減少を引き起こす。
+hypocalcemia|名|低カルシウム血症|ハイポカルシーミア|hypo=低+calc=カルシウム+em=血+ia=状態|Acute hypocalcemia can trigger muscle cramps, paresthesia, and dangerous arrhythmias.|急性の低カルシウム血症は筋痙攣、異常感覚、危険な不整脈を誘発しうる。
+hypoglycemic|形|低血糖の|ハイポグライシーミック|hypo=低+glyc=糖+em=血+ic=の|Frequent hypoglycemic episodes require prompt adjustment of the insulin dose.|頻回の低血糖発作はインスリン投与量の速やかな調整を要する。
+ketosis|名|ケトーシス|キートウシス|ket=ケトン+osis=状態|Prolonged fasting shifts hepatic metabolism toward fatty acid ketosis.|長時間の絶食は肝代謝を脂肪酸のケトーシスへと傾ける。
+lipid|名|脂質|リピッド||Annual lipid profiling screens patients for elevated cardiovascular risk.|毎年の脂質プロファイル検査は心血管リスク上昇のスクリーニングを行う。
+metabolic|形|代謝の|メタボリック|meta=変化+bol=投げる+ic=の|Metabolic acidosis commonly develops in severe sepsis and renal failure.|代謝性アシドーシスは重症敗血症や腎不全においてよく発症する。
+parathyroid|形|副甲状腺の|パラサイロイド|para=副+thyroid=甲状腺|Parathyroid hormone regulates calcium balance between bone and kidneys.|副甲状腺ホルモンは骨と腎臓の間のカルシウム平衡を調節する。
+pheochromocytoma|名|褐色細胞腫|フィオクロウモサイトウマ||Paroxysmal hypertension and palpitations raise suspicion for pheochromocytoma.|発作性高血圧と動悸は褐色細胞腫を疑わせる。
+prolactin|名|プロラクチン|プロラクチン||Elevated prolactin suppresses gonadotropin release and causes secondary amenorrhea.|プロラクチン上昇は性腺刺激ホルモンの分泌を抑制し続発性無月経を引き起こす。
+thyroiditis|名|甲状腺炎|サイロイダイティス|thyroid=甲状腺+itis=炎症|Subacute thyroiditis typically presents with a painful, tender thyroid gland.|亜急性甲状腺炎は典型的には疼痛と圧痛を伴う甲状腺を呈する。
+thyrotoxicosis|名|甲状腺中毒症|サイロトキシコウシス|thyro=甲状腺+toxic=毒+osis=状態|Severe thyrotoxicosis produces tachycardia, heat intolerance, and fine tremor.|高度の甲状腺中毒症は頻脈、暑がり、微細な振戦を生じさせる。
 # 血液・腫瘍
 anemia|名|貧血|アニーミア|an=ない+emia=血液|Iron deficiency is the most common cause of anemia.|鉄欠乏は貧血の最も多い原因である。
 leukemia|名|白血病|ルーキーミア|leuk=白い+emia=血液|Acute leukemia was diagnosed by bone marrow examination.|骨髄検査で急性の白血病と診断された。
@@ -181,6 +354,31 @@ benign|形|良性の|ビナイン|ben=よい+gn=生まれる|The polyp was benig
 remission|名|寛解|リミッション|re=後ろへ+miss=送る+ion=こと|The patient has been in complete remission for two years.|患者は2年間、完全な寛解の状態にある。
 relapse|名|再発,再燃|リラプス|re=再び+lapse=滑る|A relapse occurred six months after treatment.|治療の6か月後に再発した。
 bone|名|骨|ボウン||The cancer had spread to the bone.|癌は骨に広がっていた。
+agranulocytosis|名|無顆粒球症|エイグラニュロサイトウシス|a=無+granul=顆粒+o=連結+cyt=細胞+osis=状態|Rare agranulocytosis is a life-threatening adverse effect of antithyroid drugs.|まれな無顆粒球症は抗甲状腺薬の致死的な副作用である。
+aplastic|形|再生不良性の|エイプラスティック|a=無+plast=形成+ic=の|Severe aplastic anemia causes pancytopenia due to bone marrow failure.|重症再生不良性貧血は骨髄不全により汎血球減少を引き起こす。
+blast|名|芽球|ブラスト||Numerous circulating blasts on the smear confirmed acute leukemia.|塗抹標本上の多数の末梢血芽球により急性白血病が確定した。
+coagulopathy|名|凝固障害|コウアギュロパシー|coagul=凝固+o=連結+pathy=病態|Severe liver disease commonly produces coagulopathy and prolonged bleeding.|重度の肝疾患はしばしば凝固障害と出血延長を引き起こす。
+cytopenia|名|血球減少|サイトピーニア|cyto=細胞+pen=不足+ia=状態|Drug-induced cytopenia typically resolves after stopping the offending agent.|薬剤性の血球減少は通常、原因薬剤の中止後に回復する。
+erythrocyte|名|赤血球|エリスロサイト|erythro=赤+cyte=細胞|Each mature erythrocyte carries oxygen bound to intracellular hemoglobin.|各成熟赤血球は細胞内ヘモグロビンに結合した酸素を運ぶ。
+ferritin|名|フェリチン|フェリチン||Low serum ferritin is the most specific indicator of iron deficiency.|低血清フェリチン値は鉄欠乏の最も特異的な指標である。
+fibrin|名|フィブリン|フィブリン||Fibrin strands stabilize the platelet plug during secondary hemostasis.|フィブリン線維は二次止血において血小板血栓を安定化させる。
+hematopoietic|形|造血の|ヒーマトポイエティック|hemato=血+poiet=作る+ic=の|Allogeneic hematopoietic stem cell transplantation can cure certain leukemias.|同種造血幹細胞移植は特定の白血病を治癒させうる。
+hemophilia|名|血友病|ヒーモフィリア|hemo=血+phil=好む+ia=状態|Patients with severe hemophilia experience spontaneous bleeding into large joints.|重症血友病患者は大関節内への自然出血を経験する。
+leukocyte|名|白血球|リューコサイト|leuko=白+cyte=細胞|Elevated leukocyte counts generally reflect infection or tissue inflammation.|白血球数の上昇は一般に感染または組織炎症を反映する。
+lymphadenopathy|名|リンパ節腫脹|リンファデノパシー|lymph=リンパ+aden=腺+o=連結+pathy=病態|Painless cervical lymphadenopathy warrants evaluation for lymphoma or metastasis.|無痛性の頚部リンパ節腫脹はリンパ腫や転移の評価を要する。
+megaloblastic|形|巨赤芽球性の|メガロブラスティック|megalo=巨大+blast=芽球+ic=の|Vitamin B12 deficiency is a classic cause of megaloblastic anemia.|ビタミンB12欠乏は巨赤芽球性貧血の代表的な原因である。
+myelodysplastic|形|骨髄異形成の|マイエロディスプラスティック|myelo=骨髄+dys=異常+plast=形成+ic=の|Myelodysplastic syndromes frequently progress to acute myeloid leukemia.|骨髄異形成症候群はしばしば急性骨髄性白血病へ進行する。
+myelofibrosis|名|骨髄線維症|マイエロファイブロウシス|myelo=骨髄+fibr=線維+osis=状態|Primary myelofibrosis leads to progressive bone marrow scarring and splenomegaly.|原発性骨髄線維症は進行性の骨髄瘢痕化と脾腫を招く。
+neoplastic|形|腫瘍性の|ニーオプラスティック|neo=新+plast=形成+ic=の|Histological examination confirmed a neoplastic proliferation of glandular cells.|組織学的検査により腺細胞の腫瘍性増殖が確認された。
+oncogene|名|がん遺伝子|オンコジーン|onco=腫瘍+gene=遺伝子|Activation of an oncogene drives uncontrolled cellular division and growth.|がん遺伝子の活性化は制御不能な細胞分裂と増殖を促す。
+pancytopenia|名|汎血球減少|パンサイトピーニア|pan=全+cyto=細胞+pen=不足+ia=状態|New-onset pancytopenia requires a comprehensive bone marrow biopsy.|新規発症の汎血球減少は包括的な骨髄生検を要する。
+plasma|名|血漿|プラズマ||Fresh frozen plasma supplies clotting factors in actively bleeding patients.|新鮮凍結血漿は活動性出血患者に凝固因子を補充する。
+polycythemia|名|多血症|ポリサイシーミア|poly=多+cyt=細胞+hem=血+ia=状態|Secondary polycythemia develops in response to chronic arterial hypoxemia.|二次性多血症は慢性の動脈血低酸素血症に反応して発症する。
+reticulocyte|名|網赤血球|レティキュロサイト||A high reticulocyte count indicates an active bone marrow response.|網赤血球数の上昇は活発な骨髄反応を示す。
+smear|名|塗抹標本|スミア||Reviewing the peripheral blood smear revealed fragmented red blood cells.|末梢血塗抹標本の確認で破砕赤血球が認められた。
+spherocyte|名|球状赤血球|スフィーロサイト|sphero=球+cyte=細胞|Hereditary spherocytosis produces numerous spherocytes on the blood smear.|遺伝性球状赤血球症では、血液塗抹標本に多数の球状赤血球がみられる。
+thrombocytosis|名|血小板増多症|スロンボサイトウシス|thrombo=血栓・血小板+cyt=細胞+osis=状態|Reactive thrombocytosis commonly occurs following acute infection or blood loss.|反応性血小板増多症は急性感染や失血の後にしばしば起こる。
+hemolytic|形|溶血性の|ヒーモリティック|hemo=血+lyt=溶かす+ic=の|Autoimmune hemolytic anemia destroys circulating red blood cells prematurely.|自己免疫性溶血性貧血は循環赤血球を早期に破壊する。
 # 感染症・免疫
 sepsis|名|敗血症|セプスィス|seps=腐敗|Early antibiotics improve survival in sepsis.|早期の抗菌薬投与は敗血症の生存率を改善する。
 bacteremia|名|菌血症|バクテリーミア|bacter=細菌+emia=血液|Bacteremia was confirmed by two sets of blood cultures.|菌血症は2セットの血液培養で確認された。
@@ -203,6 +401,31 @@ lupus|名|ループス,全身性エリテマトーデス|ルーパス|lup=オオ
 culture|名|培養|カルチャ||Blood cultures were taken before antibiotics were given.|抗菌薬の投与前に血液培養が採取された。
 pathogen|名|病原体|パソジェン|patho=病気+gen=生む|The pathogen was identified as Staphylococcus aureus.|病原体は黄色ブドウ球菌と同定された。
 incubation|名|潜伏,潜伏期間|インキュベイション|in=上に+cub=横たわる+ation=こと|The incubation period is about ten days.|潜伏期間は約10日である。
+antimicrobial|形|抗菌の,抗微生物の|アンティマイクロウビアル|anti=抗+microb=微生物+ial=の|Broad-spectrum antimicrobial therapy was initiated immediately after blood cultures.|血液培養採取後、直ちに広域抗菌薬治療が開始された。
+autoimmune|形|自己免疫性の|オートイミューン|auto=自己+immune=免疫の|Autoimmune thyroiditis is the most common cause of primary hypothyroidism.|自己免疫性甲状腺炎は原発性甲状腺機能低下症の最も一般的な原因である。
+cellulitis|名|蜂窩織炎|セルライティス||Warm, spreading erythema on the lower leg strongly suggests cellulitis.|下腿に広がる熱感を伴う紅斑は蜂窩織炎を強く示唆する。
+colonization|名|定着,保菌|コロナイゼーション||Asymptomatic bacterial colonization does not usually require antibiotic treatment.|無症候性の細菌定着は通常、抗菌薬治療を必要としない。
+cytokine|名|サイトカイン|サイトカイン|cyto=細胞+kine=動かす|Excessive cytokine release drives systemic hyperinflammation during severe sepsis.|過剰なサイトカイン放出は重症敗血症時の全身性過炎症を引き起こす。
+disseminated|形|播種性の|ディセミネイテッド||Disseminated tuberculosis can involve the lungs, liver, and bone marrow.|播種性結核は肺、肝臓、骨髄を侵しうる。
+endotoxin|名|エンドトキシン,内毒素|エンドトキシン|endo=内+toxin=毒素|Gram-negative bacteria release potent endotoxin from their outer membranes.|グラム陰性菌は外膜から強力なエンドトキシンを放出する。
+fungal|形|真菌の|ファンガル||Invasive fungal infections predominantly affect severely immunocompromised hosts.|侵襲性真菌感染症は主に高度の免疫不全宿主に発症する。
+fungemia|名|真菌血症|ファンジーミア|fung=真菌+em=血+ia=状態|Indwelling central venous catheters markedly increase the risk of fungemia.|留置中心静脈カテーテルは真菌血症のリスクを著しく高める。
+gastroenteritis|名|胃腸炎|ガストロエンテライティス|gastro=胃+enter=腸+itis=炎症|Viral gastroenteritis spreads rapidly through contaminated food or direct contact.|ウイルス性胃腸炎は汚染食品や直接接触を通じて急速に広がる。
+granuloma|名|肉芽腫|グラニュロウマ|granul=顆粒+oma=腫瘤|Caseating granuloma is a classic histological hallmark of tuberculosis.|乾酪壊死を伴う肉芽腫は結核の典型的な組織学的特徴である。
+herpes|名|ヘルペス|ハーピーズ||Grouped vesicles on an erythematous base suggest cutaneous herpes infection.|紅斑上に集簇する小水疱は皮膚ヘルペス感染を示唆する。
+immunodeficiency|名|免疫不全|イミュノディフィシェンシー|immuno=免疫+deficiency=欠乏|Primary immunodeficiency often presents with recurrent childhood bacterial infections.|原発性免疫不全症はしばしば小児期の反復性細菌感染で発症する。
+immunoglobulin|名|免疫グロブリン|イミュノグロブリン||Intravenous immunoglobulin is used to treat several autoimmune neuropathies.|免疫グロブリン静注療法はいくつかの自己免疫性ニューロパチーの治療に用いられる。
+lymphocyte|名|リンパ球|リンフォサイト|lympho=リンパ+cyte=細胞|Each T lymphocyte plays a crucial role in cell-mediated immunity.|各Tリンパ球は細胞性免疫において重要な役割を果たす。
+opportunistic|形|日和見の|オポテュニスティック||Opportunistic infections occur when cellular immunity is profoundly suppressed.|日和見感染症は細胞性免疫が高度に抑制されたときに発生する。
+candidiasis|名|カンジダ症|キャンディダイアシス||Oral candidiasis frequently appears in patients using inhaled corticosteroids.|口腔カンジダ症は吸入ステロイド薬を使用する患者によくみられる。
+parasite|名|寄生虫|パラサイト||Intestinal parasites remain a major health burden in tropical regions.|腸管寄生虫は熱帯地域において依然として大きな健康負担である。
+tonsillitis|名|扁桃炎|トンシライティス|tonsill=扁桃+itis=炎症|Acute tonsillitis commonly presents with sore throat and painful swallowing.|急性扁桃炎は一般に咽頭痛と嚥下時痛を呈する。
+pharyngitis|名|咽頭炎|ファリンジャイティス|pharyng=咽頭+itis=炎症|Streptococcal pharyngitis requires prompt antibiotics to prevent rheumatic fever.|溶連菌性咽頭炎はリウマチ熱予防のため速やかな抗菌薬を要する。
+purulent|形|膿性の|ピュルーレント||Purulent drainage from the surgical wound indicated a local infection.|手術創からの膿性排液は局所感染を示唆した。
+sinusitis|名|副鼻腔炎|サイナサイティス|sinus=洞+itis=炎症|Acute bacterial sinusitis causes facial pressure and purulent nasal discharge.|急性細菌性副鼻腔炎は顔面圧迫感と膿性鼻漏を引き起こす。
+urethritis|名|尿道炎|ユリスライティス|urethr=尿道+itis=炎症|Infectious urethritis commonly manifests with dysuria and urethral discharge.|感染性尿道炎は一般に排尿時痛と尿道分泌物を呈する。
+viremia|名|ウイルス血症|ヴァイリーミア|vir=ウイルス+em=血+ia=状態|Transient viremia allows the virus to spread to distant organs.|一過性のウイルス血症によりウイルスは遠隔臓器へ広がる。
+zoonotic|形|人獣共通の|ズーオノティック||Zoonotic diseases transmit naturally between vertebrate animals and humans.|人獣共通感染症は脊椎動物とヒトの間で自然に伝播する。
 # 産婦人科・小児
 pregnancy|名|妊娠|プレグナンスィ|pre=前+gn=生まれる+ancy=状態|Pregnancy was confirmed at six weeks.|妊娠6週で妊娠が確認された。
 delivery|名|分娩|デリヴァリ||The delivery was uncomplicated.|分娩に異常はなかった。
@@ -224,6 +447,31 @@ congenital|形|先天性の|カンジェニトル|con=ともに+genit=生まれ�
 premature|形|早産の,早期の|プリーマチュア|pre=前+mature=熟した|Premature infants are at risk of respiratory distress.|早産の児には呼吸窮迫の危険がある。
 asphyxia|名|仮死,窒息|アスフィクスィア|a=ない+sphyx=脈+ia=状態|Birth asphyxia can cause brain damage.|新生児仮死は脳の障害を起こすことがある。
 intussusception|名|腸重積|インタサセプション|intus=内側へ+suscept=受け入れる+ion=こと|Bloody stool in an infant suggests intussusception.|乳児の血便は腸重積を示唆する。
+amenorrhea|名|無月経|エイメノリーア|a=無+men=月+o=連結+rrhea=流れ|Secondary amenorrhea warrants a pregnancy test as the first step.|続発性無月経では最初のステップとして妊娠検査を行う必要がある。
+amniotic|形|羊水の,羊膜の|アムニオティック||Premature rupture of amniotic membranes increases neonatal infection risk.|早期破水は新生児感染のリスクを高める。
+antenatal|形|出生前の,妊娠中の|アンティネイタル|ante=前+nat=誕生+al=の|Routine antenatal screening detects gestational diabetes and maternal hypertension.|定期的な出生前スクリーニングは妊娠糖尿病と母体高血圧を検出する。
+breech|名|骨盤位,逆子|ブリーチ||Persistent breech presentation may require planned cesarean delivery.|持続する骨盤位では予定帝王切開が必要となる場合がある。
+cesarean|形|帝王切開の|シゼリアン||An emergency cesarean section was performed for acute fetal distress.|急性の胎児機能不全のため緊急帝王切開が施行された。
+colposcopy|名|コルポスコピー,腟拡大鏡検査|コルポスコピー|colpo=腟+scopy=観察|Colposcopy evaluates abnormal cervical cytology findings under magnification.|コルポスコピーは異常な子宮頚部細胞診所見を拡大下で評価する。
+croup|名|クループ|クループ||Viral croup typically produces a barking cough and inspiratory stridor.|ウイルス性クループは典型的には犬吠様咳嗽と吸気性喘鳴を生じさせる。
+dysmenorrhea|名|月経困難症|ディスメノリーア|dys=困難+men=月+o=連結+rrhea=流れ|Primary dysmenorrhea is commonly managed with nonsteroidal anti-inflammatory drugs.|原発性月経困難症は一般に非ステロイド性抗炎症薬で管理される。
+eclampsia|名|子癇|イクラムプシア||Eclampsia is characterized by new-onset seizures in severe preeclampsia.|子癇は重症妊娠高血圧腎症における新規発症の痙攣を特徴とする。
+endometrium|名|子宮内膜|エンドメトリアム|endo=内+metr=子宮+ium=組織|Transvaginal ultrasound measures the thickness of the postmenopausal endometrium.|経腟超音波検査は閉経後の子宮内膜の厚さを測定する。
+fibroid|名|子宮筋腫|ファイブロイド||A large uterine fibroid can cause heavy menstrual bleeding.|大きな子宮筋腫は過多月経を引き起こしうる。
+gestation|名|妊娠,在胎期間|ジェステイション||Normal human gestation lasts approximately forty weeks from last menses.|ヒトの正常な妊娠期間は約40週間である。
+gestational|形|妊娠の,妊娠性の|ジェステイショナル||Gestational diabetes typically resolves shortly after delivery of the infant.|妊娠糖尿病は通常、児の出産後まもなく改善する。
+hysterectomy|名|子宮摘出術|ヒステレクトミー|hyster=子宮+ectomy=切除|A total abdominal hysterectomy was performed for symptomatic fibroids.|症候性子宮筋腫に対して腹式子宮全摘術が施行された。
+macrosomia|名|巨大児|マクロソウミア|macro=大きい+som=体+ia=状態|Poorly controlled maternal diabetes increases the risk of fetal macrosomia.|母体糖尿病のコントロール不良は巨大児のリスクを高める。
+lactation|名|授乳,泌乳|ラクテイション||Medication safety must always be carefully verified during maternal lactation.|授乳中は薬剤の安全性を常に慎重に確認する必要がある。
+meconium|名|胎便|ミコウニアム||Meconium aspiration can cause severe respiratory distress in newborns.|胎便吸引は新生児に重篤な呼吸窮迫を引き起こしうる。
+menarche|名|初経|メナーキー|men=月+arche=始まり|Delayed menarche may indicate hormonal or chromosomal abnormalities.|初経の遅延はホルモン異常や染色体異常を示唆しうる。
+neonatal|形|新生児の|ニーオネイタル|neo=新+nat=誕生+al=の|Neonatal sepsis requires empiric intravenous antibiotics without any delay.|新生児敗血症は遅滞なく経験的な静注抗菌薬を要する。
+obstetric|形|産科の|オブステトリック||Obstetric hemorrhage remains a leading cause of maternal mortality worldwide.|産科出血は世界的に母体死亡の主要な原因であり続けている。
+ovulation|名|排卵|オヴュレーション||A sharp surge in luteinizing hormone triggers monthly ovulation.|黄体形成ホルモンの急激な上昇が毎月の排卵を引き起こす。
+placental|形|胎盤の|プラセンタル||Placental abruption presents with sudden vaginal bleeding and abdominal pain.|常位胎盤早期剥離は突然の性器出血と腹痛を呈する。
+postpartum|形|産後の|ポストパータム|post=後+partum=出産|Postpartum depression requires early screening and appropriate clinical support.|産後うつ病は早期のスクリーニングと適切な臨床支援を要する。
+umbilical|形|臍帯の,臍の|アンビリカル||The umbilical cord normally contains two arteries and one vein.|臍帯は通常2本の動脈と1本の静脈を含む。
+vaginitis|名|腟炎|ヴァジャイナイティス|vagin=腟+itis=炎症|Infectious vaginitis is diagnosed using microscopy and pH testing.|感染性腟炎は顕微鏡検査とpH検査を用いて診断される。
 # 整形・皮膚・感覚器
 fracture|名|骨折|フラクチャ|fract=折る+ure=こと|The hip fracture was treated surgically.|大腿骨近位部の骨折は手術で治療された。
 dislocation|名|脱臼|ディスロウケイション|dis=離れて+loc=場所+ation=こと|The shoulder dislocation was reduced immediately.|肩の脱臼は直ちに整復された。
@@ -248,6 +496,31 @@ conjunctivitis|名|結膜炎|カンジャンクティヴァイティス|conjunct
 retina|名|網膜|レティナ|ret=網|The retina was detached.|網膜が剥離していた。
 tinnitus|名|耳鳴り|ティナイタス|tinn=鳴る|He complained of tinnitus in the left ear.|彼は左耳の耳鳴りを訴えた。
 epistaxis|名|鼻出血|エピスタクスィス|epi=上から+staxis=したたり|Epistaxis stopped after ten minutes of pressure.|鼻出血は10分間の圧迫で止まった。
+alopecia|名|脱毛症|アロピーシア||Patchy nonscarring alopecia is characteristic of autoimmune alopecia areata.|斑状の非瘢痕性脱毛症は自己免疫性の円形脱毛症に特徴的である。
+ankylosis|名|強直|アンキロウシス||Bony ankylosis severely restricts range of motion in affected joints.|骨性強直は罹患関節の可動域を著しく制限する。
+astigmatism|名|乱視|アスティグマティズム||Uncorrected astigmatism causes blurred vision at both near and far distances.|未矯正の乱視は遠近両方で視力のかすみを引き起こす。
+atopic|形|アトピー性の|エイトピック||Atopic dermatitis typically starts in early childhood with itchy rashes.|アトピー性皮膚炎は通常、乳幼児期に痒みを伴う皮疹で始まる。
+bursitis|名|滑液包炎|バーサイティス|burs=滑液包+itis=炎症|Acute shoulder bursitis causes pain when lifting the arm overhead.|急性の肩滑液包炎は腕を頭上に挙げた際に痛みを生じさせる。
+impetigo|名|伝染性膿痂疹,とびひ|インパティーゴウ||Honey-colored crusts around the mouth are characteristic of childhood impetigo.|口周囲の蜂蜜色の痂皮は小児の伝染性膿痂疹に特徴的である。
+cerumen|名|耳垢|シルーメン||Impacted cerumen is a common reversible cause of conductive hearing loss.|耳垢栓塞は伝音難聴のよくある可逆的原因である。
+chalazion|名|霰粒腫|カレイジアン||A painless eyelid chalazion often resolves with warm compresses alone.|無痛性の眼瞼霰粒腫は温罨法のみでしばしば軽快する。
+hyperopia|名|遠視|ハイパーオウピア|hyper=過+op=視+ia=状態|Mild hyperopia often goes unnoticed until reading fatigue develops.|軽度の遠視は読書時の眼精疲労が生じるまで気づかれないことが多い。
+eczema|名|湿疹|エクジマ||Frequent emollient application helps control flares of chronic eczema.|頻回の保湿剤塗布は慢性湿疹の増悪を抑えるのに役立つ。
+exophthalmos|名|眼球突出|エクソフサルモス|ex=外+ophthalm=眼+os=状態|Bilateral exophthalmos is strongly associated with autoimmune Graves disease.|両側性の眼球突出は自己免疫性のバセドウ病と強く関連する。
+keloid|名|ケロイド|キーロイド||A raised keloid extends well beyond the original wound margin.|隆起したケロイドは元の創縁を大きく越えて広がる。
+kyphosis|名|後弯,円背|カイフォウシス||Severe thoracic kyphosis often results from osteoporotic vertebral compression fractures.|高度な胸椎後弯はしばしば骨粗鬆症性椎体圧迫骨折によって生じる。
+macula|名|黄斑|マキュラ||Damage to the macula severely impairs central sharp visual acuity.|黄斑の障害は中心の鮮明な視力を著しく損なう。
+meniscus|名|半月板|メニスカス||A torn medial meniscus causes knee locking and joint swelling.|内側半月板損傷は膝のロッキングと関節腫脹を引き起こす。
+myopia|名|近視|マイオウピア||High myopia increases the lifetime risk of retinal detachment.|強度近視は網膜剥離の生涯リスクを高める。
+otitis|名|中耳炎,耳炎|オウタイティス|ot=耳+itis=炎症|Acute otitis media causes ear pain and fever in young children.|急性中耳炎は幼児に耳痛と発熱を引き起こす。
+pruritic|形|掻痒性の,痒みのある|プルリティック|prurit=痒み+ic=の|Pruritic plaques covered the extensor surfaces of both elbows.|掻痒性の局面が両肘の伸側を覆っていた。
+pustule|名|膿疱|パスチュール||Small follicular pustules developed across the chest and upper back.|小さな毛包性膿疱が胸部および上背部に出現した。
+rhinitis|名|鼻炎|ライナイティス|rhin=鼻+itis=炎症|Allergic rhinitis responds well to intranasal corticosteroid sprays.|アレルギー性鼻炎は点鼻ステロイド薬に良好に反応する。
+scoliosis|名|側弯症|スコウリオウシス||Adolescent idiopathic scoliosis requires regular monitoring of spinal curvature.|思春期特発性側弯症は脊柱弯曲の定期的な経過観察を要する。
+spondylosis|名|脊椎症|スポンディロウシス|spondyl=脊椎+osis=状態|Cervical spondylosis causes chronic neck stiffness in older adults.|頚椎症は高齢者に慢性的な頚部のこわばりを引き起こす。
+strabismus|名|斜視|ストラビズマス||Early correction of childhood strabismus helps prevent permanent amblyopia.|小児斜視の早期矯正は永続的な弱視を防ぐのに役立つ。
+tendinitis|名|腱炎|テンディナイティス|tendin=腱+itis=炎症|Overuse tendinitis improves with rest, ice, and gentle stretching.|過使用による腱炎は安静、冷却、穏やかなストレッチで改善する。
+vitiligo|名|尋常性白斑|ヴィティライゴウ||Well-demarcated depigmented patches are the classic hallmark of vitiligo.|境界明瞭な脱色素斑は尋常性白斑の典型的特徴である。
 # 手術・救急・処置
 surgery|名|手術,外科|サージャリ|surg=手の仕事+ery=こと|Surgery was performed under general anesthesia.|手術は全身麻酔下に行われた。
 anesthesia|名|麻酔|アネススィージャ|an=ない+esthes=感覚+ia=状態|Anesthesia was induced with propofol.|麻酔はプロポフォールで導入された。
@@ -269,6 +542,31 @@ hemostasis|名|止血|ヒーモウステイスィス|hemo=血+stasis=止まる�
 complication|名|合併症|コンプリケイション|com=ともに+plic=折る+ation=こと|No complications occurred after surgery.|術後に合併症は起こらなかった。
 sedation|名|鎮静|セデイション|sed=落ち着かせる+ation=こと|The examination was performed under sedation.|検査は鎮静下に行われた。
 infusion|名|点滴,注入|インフュージョン|in=中に+fus=注ぐ+ion=こと|The infusion was stopped because of a rash.|発疹のため点滴は中止された。
+ablation|名|アブレーション,焼灼術|アブレイション||Catheter ablation is an effective treatment for recurrent atrial fibrillation.|カテーテルアブレーションは反復性心房細動に対する有効な治療である。
+appendectomy|名|虫垂切除術|アペンデクトミー|append=虫垂+ectomy=切除|Laparoscopic appendectomy offers faster recovery than open surgery.|腹腔鏡下虫垂切除術は開腹手術よりも早い回復をもたらす。
+cannula|名|カニューレ|キャニュラ||Oxygen was delivered through a soft nasal cannula at low flow.|酸素は柔らかい経鼻カニューレから低流量で投与された。
+cardioversion|名|同期電気的除細動,カルディオバージョン|カーディオヴァージョン|cardio=心+version=転換|Synchronized cardioversion restored sinus rhythm in the unstable patient.|同期電気的除細動により不安定な患者の洞調律が回復した。
+cauterization|名|焼灼術|コーテリゼイション||Chemical cauterization quickly stopped the anterior nasal mucosal bleeding.|化学的焼灼術により鼻腔前方の粘膜出血が速やかに止血された。
+cholecystectomy|名|胆嚢摘出術|コウリシステクトミー|cholecyst=胆嚢+ectomy=切除|Elective laparoscopic cholecystectomy prevents future episodes of biliary colic.|待機的腹腔鏡下胆嚢摘出術は今後の胆道仙痛発作を予防する。
+debridement|名|デブリードマン,壊死組織切除|ディブリードメント||Surgical debridement removes necrotic tissue to promote healthy wound healing.|外科的デブリードマンは壊死組織を除去し健全な創傷治癒を促す。
+defibrillation|名|除細動|ディフィブリレイション||Early defibrillation dramatically improves survival in ventricular fibrillation.|早期の除細動は心室細動の生存率を劇的に改善する。
+excision|名|切除,摘出|エクシジョン||Complete surgical excision with clear margins cured the skin lesion.|十分な切除縁を確保した完全外科的切除により皮膚病変は治癒した。
+extubation|名|抜管|エクスチュベイション|ex=外+tub=管+ation=過程|Safe extubation requires adequate spontaneous breathing and airway reflexes.|安全な抜管には十分な自発呼吸と気道反射が必要である。
+hemodialysis|名|血液透析|ヒーモダイアリシス|hemo=血+dialysis=透析|Urgent hemodialysis corrected the severe hyperkalemia and metabolic acidosis.|緊急血液透析により高度の高カリウム血症と代謝性アシドーシスが補正された。
+laceration|名|裂創|ラセレイション||The deep facial laceration was closed using fine nylon sutures.|深い顔面裂創は細いナイロン糸で縫合された。
+lavage|名|洗浄|ラヴァージュ||Abdominal lavage cleared remaining purulent fluid during emergency surgery.|緊急手術中に腹腔洗浄により残存する膿性液体を除去した。
+ligation|名|結紮|ライゲイション||Vessel ligation achieved immediate hemostasis inside the operative field.|血管結紮により術野内で直ちに止血が得られた。
+paracentesis|名|腹腔穿刺|パラセンティーシス|para=傍+centesis=穿刺|Therapeutic paracentesis relieved abdominal distension caused by tense ascites.|治療的腹腔穿刺により緊張性腹水による腹部膨満が軽減した。
+pericardiocentesis|名|心嚢穿刺|ペリカーディオセンティーシス|pericardio=心嚢+centesis=穿刺|Emergent pericardiocentesis rapidly improved hemodynamics in cardiac tamponade.|緊急心嚢穿刺により心タンポナーデの血行動態が急速に改善した。
+hemostatic|形|止血の|ヒーモスタティック|hemo=血+stat=止める+ic=の|Surgeons applied a topical hemostatic agent to control oozing.|外科医はじわじわした出血を抑えるため局所止血剤を適用した。
+splinting|名|副木固定|スプリンティング||Immediate splinting stabilized the fractured forearm before hospital transport.|病院搬送前に副木固定により骨折した前腕を安定させた。
+stent|名|ステント|ステント||A drug-eluting stent kept the narrowed coronary artery wide open.|薬剤溶出性ステントにより狭窄した冠動脈が広く開存した。
+sternotomy|名|胸骨正中切開術|スターノトミー|stern=胸骨+o=連結+tomy=切開|Median sternotomy provides direct access during open heart surgery.|胸骨正中切開は開心術中に直接的なアプローチを提供する。
+tampon|名|タンポン|タンポン||Sterile nasal tampons controlled the refractory posterior nosebleed.|滅菌鼻腔タンポンにより難治性の後方鼻出血が止血された。
+tourniquet|名|止血帯|ターニケット||Applying a tourniquet halted life-threatening arterial hemorrhage from the leg.|止血帯の装着により下肢からの致死的動脈出血が止まった。
+tracheostomy|名|気管切開術|トレイキオストミー|tracheo=気管+stomy=造口|Tracheostomy is performed when prolonged mechanical ventilation is anticipated.|長期の人工呼吸管理が予想される場合に気管切開術が行われる。
+triage|名|トリアージ|トリアージュ||Rapid emergency triage prioritizes patients with unstable vital signs.|迅速な救急トリアージはバイタルサインが不安定な患者を優先する。
+vasopressor|名|昇圧薬|ヴェイゾプレッサー|vaso=血管+pressor=圧迫物|Vasopressor support maintained adequate perfusion pressure in septic shock.|昇圧薬の投与により敗血症性ショックで十分な灌流圧が維持された。
 # 診察・検査
 auscultation|名|聴診|オースカルテイション|auscult=耳を傾ける+ation=こと|Auscultation of the lungs was normal.|肺の聴診は正常だった。
 palpation|名|触診|パルペイション|palp=触る+ation=こと|The mass was firm on palpation.|触診で腫瘤は硬かった。
@@ -294,6 +592,31 @@ chronic|形|慢性の|クロニック|chron=時間+ic=の|Chronic pain affects s
 acute|形|急性の|アキュート|acu=針・鋭い|Acute kidney injury developed after surgery.|術後に急性の腎障害が生じた。
 bilateral|形|両側の|バイラテラル|bi=2つ+later=側+al=の|Bilateral pleural effusions were noted.|両側の胸水が認められた。
 unilateral|形|片側の|ユーニラテラル|uni=1つ+later=側+al=の|Unilateral leg swelling suggests thrombosis.|片側の脚の腫脹は血栓症を示唆する。
+albumin|名|アルブミン|アルブミン||Low serum albumin reflects poor nutrition or chronic liver disease.|低血清アルブミン値は栄養不良や慢性肝疾患を反映する。
+amylase|名|アミラーゼ|アミレイス||Serum amylase rises rapidly within hours of acute pancreatitis onset.|血清アミラーゼは急性膵炎発症から数時間以内に急速に上昇する。
+anaerobic|形|嫌気性の|アナロウビック||Anaerobic blood cultures should always be drawn alongside aerobic bottles.|嫌気性血液培養ボトルは好気性ボトルとともに常に採取すべきである。
+assay|名|測定,アッセイ|アセイ||A high-sensitivity troponin assay detects subtle myocardial injury early.|高感度トロポニン測定法は微細な心筋障害を早期に検出する。
+baseline|名|ベースライン,基準値|ベースライン||Obtain baseline kidney function labs before starting contrast imaging.|造影検査を開始する前に腎機能の基準値検査を取得する。
+biomarker|名|バイオマーカー|バイオマーカー|bio=生体+marker=指標|Brain natriuretic peptide serves as a useful heart failure biomarker.|脳性ナトリウム利尿ペプチドは有用な心不全バイオマーカーとして機能する。
+calibrate|動|校正する|キャリブレート||Technicians calibrate the spirometer daily to ensure accurate lung measurements.|技師は正確な肺機能測定を保証するため毎日スパイロメーターを校正する。
+cohort|名|コホート,集団|コウホート||The prospective cohort followed ten thousand adults over fifteen years.|この前向きコホート研究は成人1万人を15年間追跡した。
+confounder|名|交絡因子|コンファウンダー||Age acted as a major confounder in the observational study.|年齢はこの観察研究において主要な交絡因子として作用した。
+contrast|名|造影剤,コントラスト|コントラスト||Intravenous contrast markedly improves tumor detection on computed tomography.|静脈内造影剤はCTにおける腫瘍の検出を著しく向上させる。
+echogenic|形|エコー源性の,高エコーの|エコジェニック|echo=反響+gen=生む+ic=の|The gallbladder contained several strongly echogenic mobile stones.|胆嚢内に複数の強い高エコーを示す可動性結石が認められた。
+electrolyte|名|電解質|エレクトロライト||Routine electrolyte panels measure sodium, potassium, chloride, and bicarbonate.|通常の電解質パネルはナトリウム、カリウム、クロール、重炭酸を測定する。
+fluoroscopy|名|透視,X線透視|フルオロスコピー||Real-time fluoroscopy guided the accurate placement of the pacing wire.|リアルタイム透視によりペーシングワイヤーの正確な留置が誘導された。
+histology|名|組織学|ヒストロジー|hist=組織+o=連結+logy=学問|Final histology is required to distinguish benign from malignant tumors.|良性腫瘍と悪性腫瘍を鑑別するには最終的な組織学的検査が必要である。
+immunoassay|名|免疫測定法|イミュノアセイ|immuno=免疫+assay=測定|Rapid immunoassay kits confirm influenza infection within fifteen minutes.|迅速免疫測定キットは15分以内にインフルエンザ感染を確認する。
+lipase|名|リパーゼ|ライペイス||Serum lipase is more specific than amylase for acute pancreatitis.|血清リパーゼは急性膵炎においてアミラーゼよりも特異的である。
+marker|名|マーカー,指標|マーカー||C-reactive protein is a widely used systemic inflammatory marker.|CRPは広く用いられる全身性炎症マーカーである。
+microscopy|名|顕微鏡検査|マイクロスコピー|micro=微小+scopy=観察|Direct microscopy identified motile parasites in the fresh stool sample.|直接顕微鏡検査により新鮮便検体中に運動性のある寄生虫が確認された。
+normocytic|形|正球性の|ノーモシティック|normo=正常+cyt=細胞+ic=の|Anemia of chronic disease is typically normocytic and mild.|慢性疾患に伴う貧血は典型的には正球性で軽度である。
+occult|形|潜伏性の,潜在性の|オカルト||Fecal occult blood testing screens for hidden gastrointestinal bleeding.|便潜血検査は隠れた消化管出血のスクリーニングを行う。
+ophthalmoscope|名|検眼鏡|オフサルモスコープ|ophthalm=眼+o=連結+scope=鏡|Examination with an ophthalmoscope revealed optic disc swelling.|検眼鏡による診察で視神経乳頭浮腫が認められた。
+palpable|形|触知可能な|パルパブル||No palpable abdominal mass was found during gentle physical examination.|穏やかな身体診察中に触知可能な腹部腫瘤は認められなかった。
+serology|名|血清学,血清検査|シロロジー|ser=血清+o=連結+logy=学問|Viral serology distinguishes acute infection from past protective immunity.|ウイルス血清検査は急性感染と過去の防御免疫を鑑別する。
+stethoscope|名|聴診器|ステソスコープ|steth=胸+o=連結+scope=鏡|The physician placed the stethoscope directly against the anterior chest.|医師は聴診器を前胸部に直接当てた。
+troponin|名|トロポニン|トロウパニン||Serial troponin levels confirmed evolving acute myocardial infarction.|経時的なトロポニン値により進行する急性心筋梗塞が確認された。
 # 薬・治療・精神
 analgesic|名|鎮痛薬|アナルジーズィック|an=ない+alges=痛み+ic=の|An analgesic was given every six hours.|鎮痛薬が6時間ごとに投与された。
 diuretic|名|利尿薬|ダイユレティック|di=通して+uret=尿を出す+ic=の|The diuretic reduced the edema.|利尿薬で浮腫が軽減した。
@@ -312,3 +635,28 @@ anxiety|名|不安|アングザイエティ|anx=締めつける+iety=こと|Anxi
 insomnia|名|不眠症|インソムニア|in=ない+somn=眠り+ia=状態|Insomnia was treated without medication.|不眠症は薬を使わずに治療された。
 schizophrenia|名|統合失調症|スキツォフリーニア|schizo=分かれた+phren=心+ia=状態|Schizophrenia often begins in early adulthood.|統合失調症は成人期の早い時期に発症することが多い。
 hallucination|名|幻覚|ハルースィネイション|hallucin=心がさまよう+ation=こと|Visual hallucinations are common in this disease.|この疾患では幻視（視覚の幻覚）がよくみられる。
+agonist|名|作動薬,アゴニスト|アゴニスト||An inhaled beta agonist rapidly relaxes constricted bronchial smooth muscle.|吸入β作動薬は収縮した気管支平滑筋を速やかに弛緩させる。
+anhedonia|名|快感消失|アンヒドウニア|an=無+hedon=快楽+ia=状態|Severe anhedonia prevents patients from enjoying previously pleasurable activities.|高度の快感消失により患者は以前楽しんでいた活動を楽しめなくなる。
+antagonist|名|拮抗薬,アンタゴニスト|アンタゴニスト|ant=反+agon=作用+ist=物|An opioid antagonist rapidly reverses life-threatening respiratory depression.|オピオイド拮抗薬は致死的な呼吸抑制を速やかに回復させる。
+antidepressant|名|抗うつ薬|アンティディプレサント|anti=抗+depressant=抑うつ薬|An antidepressant typically requires several weeks to achieve full effect.|抗うつ薬は通常、十分な効果を得るまでに数週間を要する。
+antipsychotic|名|抗精神病薬|アンティサイコティック|anti=抗+psych=精神+otic=薬|Clinicians prescribed an atypical antipsychotic to manage acute psychosis.|臨床医は急性精神病を管理するため非定型抗精神病薬を処方した。
+anxiolytic|名|抗不安薬|アングジオリティック|anxio=不安+lyt=溶かす+ic=薬|Short-term anxiolytic therapy helped reduce severe panic symptoms.|短期の抗不安薬治療が重度のパニック症状の軽減に役立った。
+benzodiazepine|名|ベンゾジアゼピン|ベンゾダイアゼピン||A benzodiazepine was given intravenously to terminate the prolonged seizure.|遷延する痙攣を停止させるためベンゾジアゼピンが静脈内投与された。
+bipolar|形|双極性の|バイポーラー|bi=二+pol=極+ar=の|Bipolar disorder alternates between depressive episodes and manic highs.|双極性障害はうつ病相と躁病相の間を交互に行き来する。
+catatonic|形|緊張病性の|カタトニック||The catatonic patient remained completely mute and immobile for hours.|緊張病性の患者は何時間も完全に無言で不動のままであった。
+compulsion|名|強迫行為|コンパルション||Handwashing compulsion temporarily relieved the patient's intense obsessive anxiety.|手洗いの強迫行為が患者の強い強迫的不安を一時的に和らげた。
+delusion|名|妄想|ディルージョン||A fixed paranoid delusion resisted all logical attempts at reassurance.|固定した被害妄想はあらゆる論理的な説得にも抵抗した。
+dosage|名|用量,投与量|ドウシッジ||Kidney function must guide the final antibiotic dosage selection.|腎機能に基づいて最終的な抗菌薬の用量を選択する必要がある。
+efficacy|名|有効性|エフィカシー||Large randomized trials proved the clinical efficacy of the vaccine.|大規模無作為化試験がそのワクチンの臨床的有効性を証明した。
+empiric|形|経験的な|エンピリック||Empiric broad-spectrum antibiotics are started before culture results return.|培養結果が判明する前に経験的な広域抗菌薬が開始される。
+clearance|名|クリアランス,排泄|クリアランス||Reduced renal clearance requires lowering the maintenance drug dose.|腎クリアランスの低下は維持投与量の減量を必要とする。
+infuse|動|点滴する,注入する|インフューズ||Nurses slowly infuse the potassium solution through a dedicated line.|看護師は専用ルートからカリウム溶液をゆっくりと点滴する。
+lithium|名|リチウム|リシアム||Serum lithium concentrations require careful monitoring to prevent toxicity.|毒性を防ぐため血清リチウム濃度は慎重な監視を要する。
+mania|名|躁病,躁状態|メイニア||Acute mania presents with decreased sleep need and pressured speech.|急性躁状態は睡眠欲求の減少と多弁を呈する。
+naloxone|名|ナロキソン|ナロクソン||Intranasal naloxone serves as a lifesaving antidote for opioid overdose.|経鼻ナロキソンはオピオイド過量投与に対する救命的な解毒薬である。
+opioid|名|オピオイド|オピオイド||High-dose opioid therapy carries a serious risk of respiratory depression.|高用量オピオイド療法は呼吸抑制の重大なリスクを伴う。
+phobia|名|恐怖症|フォウビア|phob=恐れ+ia=状態|Specific phobia often responds effectively to gradual exposure therapy.|限局性恐怖症は段階的な曝露療法にしばしば有効に反応する。
+psychosis|名|精神病,精神病状態|サイコウシス|psych=精神+osis=状態|Acute psychosis involves hallucinations, delusions, and disorganized thinking.|急性精神病は幻覚、妄想、思考の解体を含む。
+sedative|名|鎮静薬|セダティブ||A gentle sedative kept the patient calm during the procedure.|穏やかな鎮静薬が処置中の患者を落ち着かせた。
+serotonin|名|セロトニン|セロトニン||Excess synaptic serotonin can trigger fever, tremor, and neuromuscular clonus.|シナプスのセロトニン過剰は発熱、振戦、クローヌスを誘発しうる。
+titrate|動|漸増する,滴定する|タイトレイト||Physicians gradually titrate antihypertensive agents to achieve target pressure.|医師は目標血圧を達成するため降圧薬を徐々に漸増する。
