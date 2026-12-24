@@ -11,6 +11,9 @@
 - 続き: 英検・TOEFL・大学受験の語で例文の無かった主要語義に、書き下ろしを約400文追加（`examples_sense.tsv`）。残りは古い用法や、ほかの語義とほぼ同じものが中心。
 - 検索対象: 独自の内容（語源解説・書き下ろし例文）がある単語ページと試験リストだけ noindex を外し、sitemap に載せた（`build.py` の `indexable()`）。Search Console で反応を見て増減する。
 - 解説記事: `tools/content/guide/*.txt`（書式は `build.py` の `load_guides()`）。追加したら `GUIDE_ORDER` に足す。Search Console に登録済み。
+- 医学英語: `igaku_terms.txt`（診療科ごと300語。語|品詞|訳|読み|部品|英文|和訳）を足して440語にした。読みは `igaku_yomi.txt`、CMUdictに無い発音記号は `ipa_extra.txt`。一般の意味を先に出す語は `build.py` の `GENERAL`。
+- 単語帳: `tango.html`＋`assets/tango.js`、データは `assets/deck/`（build.py が生成）。記録は localStorage（eigo-tango, eigo-tango-state）だけで、端末間の同期は無い。
+- 読み上げの声は `search.js` の `GOOD`。Macの冗談用の声を選ばないように、一覧が届くのを待って選ぶ。テストは `tools/test-voice.cjs`、`tools/test-tango.cjs`。
 - 以下は以前の記録。`tools/data/` の辞書・試験リスト・語源を使う説明は古い。
 
 ## 進捗
