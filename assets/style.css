@@ -55,3 +55,9 @@ ol.wl{list-style:decimal;padding-left:2.2em}ol.wl li a{margin-left:-.2em}
 .flow-arrow{color:var(--accent);font-weight:700;font-size:1.1rem}
 details.etym{margin-top:8px;background:none}details.etym summary{cursor:pointer;color:var(--soft);font-size:.85rem}
 .senses .ex{margin:.45em 0 .1em}.senses .ex li{background:none;border:0;border-left:3px solid var(--accent-soft);border-radius:0;padding:1px 0 1px 12px;margin:.35em 0}.senses .ex .en{font-size:1rem}.senses .ex .ja{font-size:.92rem}.senses .ex .src{font-size:.7rem;text-align:left;opacity:.75}
+/* 大辞典（word.html と、例文つきページの追加欄） */
+.jl{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}.jl li{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:5px 14px;line-height:1.5}
+.jl small{display:block;color:var(--soft);font-size:.75rem}.jl .n{display:block}
+.wn{list-style:none;padding:0}.wn li{padding:8px 0;border-bottom:1px dashed var(--rule)}.wn .def{margin:2px 0 0;color:var(--soft);font-size:.9rem}
+.more{margin:8px 0}.more summary{cursor:pointer;color:var(--accent);padding:6px 0}
+.wl li a b{min-width:9em}@media(max-width:520px){.wl li a{flex-direction:column;gap:0}.wl b{min-width:0}.wl span{white-space:normal}}

@@ -436,7 +436,7 @@ def head(title, desc, path, extra=""):
 <header class="site-head"><div class="wrap">
   <a class="brand" href="{up}index.html">{SITE}</a>
   <form class="sform" role="search" autocomplete="off" onsubmit="return false">
-    <input id="q" type="search" placeholder="英単語を入力（例: run, running）" aria-label="英単語を検索">
+    <input id="q" type="search" placeholder="英単語・表現を入力（例: run, take care of）" aria-label="英単語を検索">
     <ul id="sug" class="sug" hidden></ul>
   </form>
 </div></header>
@@ -696,6 +696,7 @@ def build_site(words, eng, pairs, form_of):
 <p>調べたい英単語を入力するだけ。意味・発音・日本語訳つきの例文まで、1ページで確認できます。</p>
 <p class="small">カタカナ（シャープ、サービス など）でも検索できます。活用形（running など）は、もとの単語のページに案内します。</p>
 </section>
+<p class="small"><b>NEW</b>　2026/12/24　見出しを約1.5万語から約25万項目に増やしました。take care of のような表現や、heart failure のような専門用語も引けます。単語のページでは、その語を含む表現も見られます。</p>
 <h2>よく使われる単語</h2>
 <p class="chips">{" ".join(f'<a href="w/{w}.html">{w}</a>' for w in [x for x in order if x not in FEATURED_EXCLUDE][:80])}</p>
 <h2>頻度順で探す</h2>
@@ -715,6 +716,7 @@ def build_site(words, eng, pairs, form_of):
 <h2>データの出典</h2>
 <ul>
 <li><b>語義</b>: <a href="https://github.com/kujirahand/EJDict" rel="noopener">EJDict-hand</a>（パブリックドメイン／CC0）。収録語義は簡潔なため、辞書としての網羅性は市販の辞書に及びません。</li>
+<li><b>大辞典（例文のない項目・語を含む表現・日本語での言い方）</b>: <a href="https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project" rel="noopener">JMdict</a>（<a href="https://www.edrdg.org/" rel="noopener">EDRDG</a>、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" rel="noopener">CC BY-SA 4.0</a>）を英語から引けるように並べ替えたものと、<a href="https://bond-lab.github.io/wnja/" rel="noopener">日本語WordNet</a>（© 2009, 2010 NICT）、英語の説明は <a href="https://wordnet.princeton.edu/" rel="noopener">WordNet 3.0</a>（© Princeton University）です。並べ替えたデータ（big/ 以下）も CC BY-SA 4.0 で利用できます。機械的に並べ替えているため、その英語の訳として合わない日本語が混じることがあります。</li>
 <li><b>例文</b>: <a href="https://tatoeba.org/" rel="noopener">Tatoeba</a> プロジェクトの投稿文（<a href="https://creativecommons.org/licenses/by/2.0/fr/" rel="noopener">CC BY 2.0 FR</a>）。各例文のリンクから原文と投稿者を確認できます。例文はユーザー投稿のため、不自然な表現を含む場合があります。Tatoebaに例文が無い単語には、当サイトで書いた例文（出典リンクの無いもの）を載せています。</li>
 <li><b>頻度</b>: Tatoeba の英文中の出現頻度から算出しています。一般的な英語全体の頻度とは異なる場合があります。</li>
 <li><b>語源</b>: <a href="https://en.wiktionary.org/" rel="noopener">Wiktionary</a>（<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" rel="noopener">CC BY-SA 4.0</a>）の語源欄を、加工せず原文（英語）のまま一部抜粋して掲載しています。各ページのリンクから原典と編集履歴を確認できます。</li>
