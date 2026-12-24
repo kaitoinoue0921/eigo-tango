@@ -1,0 +1,36 @@
+title: -ectomy・-otomy・-ostomyの違い｜手術の英語は語尾で読める
+desc: 切除、切開、造瘻を表す -ectomy、-otomy、-ostomy の違いと、-plasty、-pexy、-centesis などの語尾を一覧で整理しました。確認問題つき。
+date: 2026-12-24
+lead: 手術名の英語は「臓器＋何をしたか」でできています。語尾を10個ほど覚えると、初めて見る手術名でも意味を推測できます。
+## まず3つ：取る・切る・穴を作る
+| 語尾 | すること | 例 | 日本語 |
+| -ectomy | 切り取る | appendectomy | 虫垂切除術 |
+| -otomy | 切り開く | [[craniotomy]] | 開頭術 |
+| -ostomy | 開口部を作って残す | colostomy | 人工肛門造設術 |
+見分け方は、手術が終わったあとに何が残るかです。-ectomy は臓器がなくなり、-otomy は切ったところを閉じ、-ostomy は口が開いたまま残ります。
+## 覚え方：ギリシャ語の3つの部品
+- tom：切る（atom は「それ以上切れないもの」）
+- ec：外へ。ec＋tom で「切って外へ出す」＝切除
+- stom：口（stomatitis は口内炎）。ostomy は「口を作る」
+## 1文字違いで意味が変わる組み合わせ
+| 切り開く | 取り除く・口を作る | 違い |
+| [[craniotomy]] 開頭術 | craniectomy 頭蓋骨切除術 | 骨を最後に戻すのが craniotomy、戻さないのが craniectomy |
+| gastrotomy 胃切開術 | gastrostomy 胃瘻造設術 | 胃を切って閉じるか、口を残すか |
+| laparotomy 開腹術 | ― | lapar- は腹壁。臓器を取る意味はない |
+! tracheotomy（気管切開）と tracheostomy（気管瘻造設）は、実際の文章では同じ意味で使われることもあります。
+## 取らない・作らない手術の語尾
+| 語尾 | すること | 例 |
+| -plasty | 形を整える | angioplasty 血管形成術 |
+| -pexy | 固定する | orchiopexy 精巣固定術 |
+| -rrhaphy | 縫い合わせる | herniorrhaphy ヘルニア縫合術 |
+| -centesis | 針を刺して液を抜く | thoracentesis 胸腔穿刺 |
+| -desis | 動かないように固める | arthrodesis 関節固定術 |
+| -lysis | はがす・溶かす | adhesiolysis 癒着剥離術 |
+| -scopy | 中をのぞいて見る | colonoscopy 大腸内視鏡検査 |
+## 例文
+> The patient underwent laparoscopic cholecystectomy. | 患者は腹腔鏡下胆嚢摘出術を受けた。
+> A gastrostomy was performed for long-term feeding. | 長期の栄養管理のために胃瘻造設術が行われた。
+## 確認問題
+? nephrectomy は何をする手術？（nephr- は腎臓） | 腎臓を切り取る手術（腎摘除術）。-ectomy は「切り取る」です。
+? nephrostomy は？ | 腎臓に口を作る手術（腎瘻造設術）。尿を体の外へ出す道を残します。
+? amniocentesis は？（amnio- は羊膜） | 羊水穿刺。-centesis は「針を刺して液を抜く」です。

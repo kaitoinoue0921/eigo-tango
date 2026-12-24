@@ -20,7 +20,7 @@ DATA = os.environ.get("DATA_DIR") or os.path.join(ROOT, "tools", "data")   # cmu
 OUT = ROOT
 BASE_URL = os.environ.get("BASE_URL", "https://kaitoinoue0921.github.io/eigo-tango").rstrip("/")
 SITE = "サクッと英和"
-VER = "?v=20261224b"     # style.css・search.js を変えたら上げる（word.html も）
+VER = "?v=20261224c"     # style.css・search.js を変えたら上げる（word.html も）
 THEME = """<script>try{var t=localStorage.getItem('eigo-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 """
 MAX_EX = 3
@@ -290,8 +290,9 @@ def export_db(path, words, form_of):
 # ---------- HTML ----------
 # トップ・about・privacy に付けるOGPと構造化データ（単語ページには付けていない）
 SEO_PAGES = ("", "about.html", "privacy.html")
-def seo_head(title, desc, canon, is_top):
-    if is_top:
+def seo_head(title, desc, canon, is_top, ld=None):
+    if ld: pass
+    elif is_top:
         ld = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": BASE_URL + "/",
               "inLanguage": "ja", "description": desc}
     else:
@@ -317,6 +318,76 @@ def indexable(x):
     w = x["w"]
     n = sum(map(len, x["sx"].values())) + len(x["rest"]) + len(load_examples_extra().get(w, [])) + len(load_examples_sense().get(w, []))
     return n >= 2 and (any(k == "igaku" for k, _, _ in x["exam"]) or w in load_etym_ja())
+
+# ---------- 解説記事（tools/content/guide/*.txt） ----------
+GUIDE_ORDER = ["case-report-phrases", "lesion-mass-nodule", "imaging-findings", "present-complain-history",
+               "ectomy-otomy-ostomy", "itis-osis-oma", "organ-roots", "irregular-plurals"]
+_GUIDE = {}
+def load_guides():
+    """## 見出し / | 表 | / - 箇条書き / > 英文 | 和訳 / ! 注意 / ? 問題 | 答え / [[単語]]・[[表記|見出し語]] は単語ページへのリンク"""
+    if not _GUIDE:
+        for slug in GUIDE_ORDER:
+            g = {"body": [], "words": []}
+            for line in open(os.path.join(CONTENT, "guide", slug + ".txt"), encoding="utf-8").read().split("\n"):
+                m = re.match(r"(title|desc|date|lead): (.*)", line)
+                if m and not g["body"]: g[m[1]] = m[2]
+                elif line.strip():
+                    g["body"].append(line)
+                    for t in re.findall(r"\[\[([^\]]+)\]\]", line):
+                        w = t.split("|")[-1].lower()
+                        if w not in g["words"]: g["words"].append(w)
+            _GUIDE[slug] = g
+    return _GUIDE
+
+def guide_html(g, words):
+    def inl(t):
+        def link(m):
+            a, _, b = m[1].partition("|"); w = (b or a).lower()
+            return f'<a href="../w/{w}.html">{a}</a>' if w in words else a
+        return re.sub(r"\[\[([^\]]+)\]\]", link, esc(t, quote=False))
+    out, i, L = [], 0, g["body"]
+    def cells(l): return [c.strip() for c in re.sub(r"\[\[([^\]|]+)\|([^\]]+)\]\]", "[[\\1\x00\\2]]", l).strip("| ").split(" | ")]
+    while i < len(L):
+        k = L[i][:2]; j = i
+        while j < len(L) and L[j][:2] == k: j += 1
+        block = L[i:j]
+        if L[i].startswith("## "):
+            out.append(f"<h2>{inl(L[i][3:])}</h2>"); i += 1; continue
+        if k == "| ":
+            rows = [[inl(c.replace("\x00", "|")) for c in cells(l)] for l in block]
+            out.append('<div class="tw"><table><thead><tr>' + "".join(f"<th>{c}</th>" for c in rows[0]) + "</tr></thead><tbody>" +
+                       "".join("<tr>" + "".join(f"<td>{c}</td>" for c in x) + "</tr>" for x in rows[1:]) + "</tbody></table></div>")
+        elif k == "> ":
+            out.append('<ul class="ex">' + "".join('<li><p class="en">{}</p><p class="ja">{}</p></li>'.format(*map(inl, l[2:].rsplit(" | ", 1))) for l in block) + "</ul>")
+        elif k == "- ": out.append("<ul>" + "".join(f"<li>{inl(l[2:])}</li>" for l in block) + "</ul>")
+        elif k == "! ": out += [f'<p class="note">{inl(l[2:])}</p>' for l in block]
+        elif k == "? ":
+            out.append('<ol class="quiz">' + "".join('<li>{}<details><summary>答えを見る</summary><p>{}</p></details></li>'.format(*map(inl, l[2:].split(" | ", 1))) for l in block) + "</ol>")
+        else:
+            out.append(f"<p>{inl(L[i])}</p>"); i += 1; continue
+        i = j
+    return "\n".join(out)
+
+def build_guides(words):
+    G = load_guides()
+    shutil.rmtree(os.path.join(OUT, "guide"), ignore_errors=True)
+    for slug, g in G.items():
+        path = f"guide/{slug}.html"
+        ld = {"@context": "https://schema.org", "@type": "Article", "headline": g["title"], "description": g["desc"], "datePublished": g["date"],
+              "inLanguage": "ja", "url": f"{BASE_URL}/{path}", "image": f"{BASE_URL}/assets/ogp.png", "publisher": {"@type": "Organization", "name": SITE}}
+        h = head(f'{g["title"]} | {SITE}', g["desc"], path, seo_head(g["title"], g["desc"], f"{BASE_URL}/{path}", False, ld))
+        h += f'<article class="guide"><p class="crumb"><a href="../index.html">トップ</a> › <a href="index.html">医学英語の解説</a></p>\n<h1>{esc(g["title"])}</h1>\n'
+        h += f'<p class="small">{g["date"].replace("-", "/")} 公開</p>\n<p class="lead">{esc(g["lead"])}</p>\n' + guide_html(g, words)
+        h += '\n<h2>ほかの解説</h2>\n<ul class="gl">' + "".join(f'<li><a href="{s}.html">{esc(o["title"])}</a></li>' for s, o in G.items() if s != slug) + "</ul>\n"
+        h += '<p class="small">英語の学習のための解説です。診断や治療の判断には使わないでください。例文は当サイトで書いたものです。</p></article>\n' + foot("../")
+        write(path, h)
+    t, d = "医学英語の解説", "症例報告の表現、画像所見、語尾と語根、似た言葉の使い分けなど、医学英語をパターンで覚えるための解説です。"
+    h = head(f"{t} | {SITE}", d, "guide/index.html", seo_head(t, d, f"{BASE_URL}/guide/index.html", False))
+    h += f'<article class="guide"><p class="crumb"><a href="../index.html">トップ</a> › {t}</p><h1>{t}</h1><p class="lead">{d}</p>\n<ul class="gl">'
+    h += "".join(f'<li><a href="{s}.html">{esc(g["title"])}</a><p>{esc(g["desc"])}</p></li>' for s, g in G.items())
+    h += '</ul>\n<p><a href="../list/igaku.html">医学英語の単語一覧を見る</a></p></article>\n' + foot("../")
+    write("guide/index.html", h)
+    INDEXED.update(["guide/index.html"] + [f"guide/{s}.html" for s in G])
 
 def head(title, desc, path, extra=""):
     canon = f"{BASE_URL}/{path}".rstrip("/") if path else BASE_URL + "/"
@@ -353,7 +424,7 @@ def head(title, desc, path, extra=""):
 def foot(up):
     return f"""</main>
 <footer class="site-foot"><div class="wrap">
-  <p><a href="{up}index.html">トップ</a> ・ <a href="{up}list/rank-1.html">頻度順リスト</a> ・ <a href="{up}about.html">このサイトについて・出典</a> ・ <a href="{up}privacy.html">プライバシーポリシー</a></p>
+  <p><a href="{up}index.html">トップ</a> ・ <a href="{up}guide/index.html">医学英語の解説</a> ・ <a href="{up}list/rank-1.html">頻度順リスト</a> ・ <a href="{up}about.html">このサイトについて・出典</a> ・ <a href="{up}privacy.html">プライバシーポリシー</a></p>
   <p class="small">語義: EJDict-hand（パブリックドメイン）／例文: Tatoeba（CC BY 2.0 FR）、日本語WordNet（NICT）／語源: Wiktionary（CC BY-SA）／発音: CMUdict</p>
 </div></footer>
 <script src="{up}assets/search.js{VER}" defer></script>
@@ -542,6 +613,8 @@ def word_page(x, words, back):
     neigh = [n for n in alpha[max(0, k - 3):k + 4] if n != w]
     if rel:
         h += '<h2>関連する単語</h2>\n<p class="chips">' + " ".join(f'<a href="{n}.html">{n}</a>' for n in rel) + "</p>\n"
+    gs = [(s, g) for s, g in load_guides().items() if w in g["words"]]
+    if gs: h += '<h2>この単語が出てくる解説</h2>\n<ul class="gl">' + "".join(f'<li><a href="../guide/{s}.html">{esc(g["title"])}</a></li>' for s, g in gs) + "</ul>\n"
     h += '<h2>辞書順で近い単語</h2>\n<p class="chips">' + " ".join(f'<a href="{n}.html">{n}</a>' for n in neigh) + "</p>\n"
     h += "</article>\n" + foot(up)
     return h
@@ -553,6 +626,7 @@ def build_site(words, form_of, n_big):
     back = defaultdict(set)
     for f, b in form_of.items(): back[b].add(f)
     for f, b in json.load(open(os.path.join(ROOT, "big/irr.json"), encoding="utf-8")).items(): back[b].add(f)
+    build_guides(words)
     INDEXED.update(f"w/{w}.html" for w in order if indexable(words[w]))
     INDEXED.update([f'list/{sp["key"]}.html' for sp in EXAM_LISTS] + ["list/katakana.html"])
     for w in order:
@@ -616,7 +690,9 @@ def build_site(words, form_of, n_big):
         for w in ew:
             note = next((n for k, _, n in words[w]["exam"] if k == spec["key"]), "")
             h += f'<li><a href="../w/{w}.html"><b>{w}</b><span>{esc(note or words[w]["summary"])}</span></a></li>\n'
-        h += "</ul>\n" + foot("../")
+        h += "</ul>\n"
+        if spec["key"] == "igaku": h += '<h2>医学英語の解説</h2>\n<ul class="gl">' + "".join(f'<li><a href="../guide/{s}.html">{esc(g["title"])}</a></li>' for s, g in load_guides().items()) + "</ul>\n"
+        h += foot("../")
         write(f'list/{spec["key"]}.html', h)
 
     # トップ
@@ -627,7 +703,9 @@ def build_site(words, form_of, n_big):
 <p>英単語や表現を入力するだけ。意味・発音・日本語訳つきの例文まで、1ページで確認できます。</p>
 <p class="small">「心不全」のような日本語や、「シャープ」のようなカタカナからも引けます。活用形（running など）は、もとの単語に案内します。</p>
 </section>
-<p class="small news"><b>NEW</b>　2026/12/24　語義を品詞ごとに分け、基本語の語義の誤りを直しました。語義に合う例文を増やし（英検・TOEFL・大学受験・医学英語は書き下ろしも追加）、日本語からの検索、つづり間違いの候補、音声の読み上げ、昼モードと夜モードの切り替えに対応しました。</p>
+<p class="small news"><b>NEW</b>　2026/12/24　<a href="guide/index.html">医学英語の解説</a>を8本公開しました。症例報告の定番表現、画像所見、語尾と語根などをパターンで覚えられます。ほかに、品詞の表示、例文の追加、日本語からの検索、音声、昼モードにも対応しました。</p>
+<h2>医学英語の解説</h2>
+<ul class="gl">{"".join(f'<li><a href="guide/{s}.html">{esc(g["title"])}</a></li>' for s, g in list(load_guides().items())[:5])}<li><a href="guide/index.html">すべての解説（{len(load_guides())}本）</a></li></ul>
 <section id="recent" hidden><h2>最近調べた単語</h2><p class="chips"></p></section>
 {"".join(f'<h2>{esc(spec["title"])}</h2><p class="chips"><a class="all" href="list/{spec["key"]}.html">一覧（{len(ew)}語）</a> ' + " ".join(f'<a href="w/{w}.html">{w}</a>' for w in ew[:16]) + "</p>" for spec, ew in sorted(exam_pages, key=lambda t: t[0]["key"] != "igaku"))}
 <h2>カタカナ語から探す</h2>
@@ -685,7 +763,7 @@ def build_site(words, form_of, n_big):
     pv += foot("")
     write("privacy.html", pv)
 
-    urls = [""] + ["about.html", "privacy.html"] + [f"list/{L}.html" for L in letters] + ["list/katakana.html"] + \
+    urls = [""] + ["about.html", "privacy.html", "guide/index.html"] + [f"guide/{s}.html" for s in load_guides()] + [f"list/{L}.html" for L in letters] + ["list/katakana.html"] + \
            [f'list/{spec["key"]}.html' for spec, _ in exam_pages] + \
            [f"list/rank-{n}.html" for n in range(1, len(bands) + 1)] + [f"w/{w}.html" for w in order]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

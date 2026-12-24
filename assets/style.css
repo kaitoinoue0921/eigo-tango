@@ -73,3 +73,12 @@ a.base{display:inline-block;font-size:.9rem;margin-left:.4em}
 .theme{font:inherit;font-size:.85rem;padding:6px 12px;border:1px solid var(--rule);border-radius:99px;background:var(--bg);color:var(--ink);cursor:pointer;white-space:nowrap}
 .theme:hover{background:var(--accent-soft)}
 @media(max-width:520px){.brand{flex:1}.theme{order:1}.sform{order:2;flex-basis:100%}}
+/* 解説記事 */
+.lead{font-size:1.05rem}.tw{overflow-x:auto;margin:10px 0}
+.guide table{border-collapse:collapse;width:100%;font-size:.95rem;background:var(--surface)}
+.guide th,.guide td{border:1px solid var(--rule);padding:7px 10px;text-align:left;vertical-align:top;line-height:1.6;min-width:6em}
+.guide th{background:var(--accent-soft);font-size:.88rem}
+.note{border-left:4px solid var(--exam);background:var(--exam-soft);padding:8px 12px;border-radius:0 8px 8px 0;font-size:.95rem}
+.quiz{padding-left:1.4em}.quiz>li{margin:12px 0}.quiz summary{cursor:pointer;color:var(--accent);font-size:.92rem}.quiz details p{margin:4px 0;padding:8px 12px;background:var(--accent-soft);border-radius:8px}
+.gl{padding-left:1.2em}.gl li{margin:6px 0}.gl p{margin:0;color:var(--soft);font-size:.88rem}
+h1{overflow-wrap:anywhere}

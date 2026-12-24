@@ -1,0 +1,39 @@
+title: present with・complain of・history ofの違い｜病歴を書く英語
+desc: 病歴の英語でよく使う present with、complain of、deny、a history of の違いと、痛みの性質・時間の言い方をまとめました。例文と確認問題つき。
+date: 2026-12-24
+lead: 病歴の英語は、「だれの目から見た情報か」で動詞を選びます。患者が感じたことか、受診時の事実かを分けると迷いません。
+## 動詞の使い分け
+| 表現 | 使う場面 | 後ろに来るもの |
+| present with | 受診時にその症状・所見があった | 症状も所見も可（fever, a mass） |
+| complain of | 患者がつらいと訴えた | 自覚症状だけ（pain, nausea） |
+| report | 患者がそう話した（中立的） | 自覚症状、出来事 |
+| deny | 尋ねたが「ない」と答えた | ないと言った症状 |
+| have a history of | 以前からある・かかったことがある | 病名、手術、喫煙など |
+! complain には「文句を言う」という響きもあるため、患者に配慮して report を勧める意見もあります。
+## 例文で比べる
+> He presented with jaundice. | 彼は黄疸で受診した。（見てわかる所見）
+> She complained of severe abdominal pain. | 彼女は強い腹痛を訴えた。（本人が感じること）
+> She denied chest pain and shortness of breath. | 胸痛と息切れはないとのことだった。
+> He has a 20-year history of smoking. | 彼には20年の喫煙歴がある。
+## symptom と sign も同じ分け方
+| 英語 | 日本語 | だれがわかるか |
+| [[symptom]] | 症状（自覚） | 患者本人 |
+| sign | 徴候（他覚） | 診察した人 |
+頭痛や吐き気は symptom、発疹や腫れは sign です。
+## 痛みの性質
+| 英語 | 日本語 | 英語 | 日本語 |
+| sharp | 鋭い | dull | 鈍い |
+| throbbing | ズキズキする | burning | 焼けるような |
+| stabbing | 刺すような | cramping | 差し込むような |
+| tingling | チクチク・ピリピリする | radiating | 放散する |
+> The pain is dull and radiates to the left shoulder. | 痛みは鈍く、左肩に放散する。
+## 時間の言い方
+| 英語 | 日本語 |
+| sudden onset / gradual onset | 突然発症 / 徐々に発症 |
+| [[acute]] / chronic | 急性の / 慢性の |
+| intermittent / constant | 間欠的な / 持続的な |
+| worsening / improving | 悪くなっている / よくなっている |
+## 確認問題
+? 本人は気づいていない腫瘤が健診で見つかった。complain of a mass と書ける？ | 書けません。本人の訴えではないからです。A mass was found incidentally. などとします。
+? 「発熱はないと言っている」を1語の動詞で書くと？ | He denied fever.
+? 発疹は symptom と sign のどちら？ | 診察した人が見てわかるので sign です。

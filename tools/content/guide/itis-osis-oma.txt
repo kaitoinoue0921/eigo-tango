@@ -1,0 +1,45 @@
+title: -itis・-osis・-oma・-emiaの意味｜病名の英語は語尾で分かる
+desc: 炎症の -itis、状態の -osis、腫瘍の -oma、血液の -emia、尿の -uria。病名の英語を読むための語尾を一覧にし、例外もまとめました。確認問題つき。
+date: 2026-12-24
+lead: 病名の英語は「場所＋何が起きているか」です。語尾がわかれば、知らない病名でも何の種類の病気かが見当つきます。
+## 基本の5つ
+| 語尾 | 意味 | 例 | 日本語 |
+| -itis | 炎症 | appendicitis | 虫垂炎 |
+| -osis | 状態・変化 | [[necrosis]] | 壊死 |
+| -oma | 腫瘍・かたまり | [[adenoma]] | 腺腫 |
+| -emia | 血液の状態 | anemia | 貧血 |
+| -uria | 尿の状態 | hematuria | 血尿 |
+## -itis と -osis の違い
+同じ場所でも、炎症が主なら -itis、炎症以外の変化が主なら -osis を使います。
+| -itis（炎症） | -osis（変化） |
+| arthritis 関節炎 | arthrosis 関節症（すり減りなど） |
+| nephritis 腎炎 | nephrosis ネフローゼ |
+| dermatitis 皮膚炎 | dermatosis 皮膚症（皮膚疾患の総称） |
+## -oma：良性か悪性かは語尾だけでは決まらない
+| 語 | 日本語 | 性質 |
+| lipoma | 脂肪腫 | 良性 |
+| [[adenoma]] | 腺腫 | 良性 |
+| [[carcinoma]] | 癌腫 | 悪性（上皮から） |
+| sarcoma | 肉腫 | 悪性（上皮以外から） |
+| [[melanoma]] | 黒色腫 | 悪性 |
+| hematoma | 血腫 | 腫瘍ではなく、血のかたまり |
+! 良性に見える名前でも、lymphoma（リンパ腫）や [[melanoma]] は悪性です。carcin- と sarc- が付けば悪性、と覚え、残りは個別に確認します。
+## 前に付く言葉と組み合わせる
+| 頭 | 意味 | 例 |
+| hyper- | 多い・高い | hyperglycemia 高血糖 |
+| hypo- | 少ない・低い | hyponatremia 低ナトリウム血症 |
+| a- / an- | ない | anuria 無尿 |
+| poly- | 多い | polyuria 多尿 |
+| dys- | うまくいかない | dysuria 排尿困難・排尿痛 |
+hyper＋glyc（糖）＋emia で「血液中の糖が多い」。部品に分けると、長い病名も読めます。
+## 痛み・病気・麻痺の語尾
+| 語尾 | 意味 | 例 |
+| -algia | 痛み | neuralgia 神経痛 |
+| -pathy | 病気・障害 | neuropathy 神経障害 |
+| -plegia | 完全な麻痺 | hemiplegia 片麻痺 |
+| -paresis | 軽い麻痺（力が弱い） | [[hemiparesis]] 不全片麻痺 |
+| -penia | 減少 | leukopenia 白血球減少症 |
+## 確認問題
+? hypokalemia はどんな状態？（kal- はカリウム） | 血液中のカリウムが低い状態（低カリウム血症）です。
+? hematoma は腫瘍？ | 腫瘍ではありません。出血した血がたまってかたまったもの（血腫）です。
+? hemiplegia と hemiparesis の違いは？ | 半身がまったく動かないのが hemiplegia、力が弱くなっているのが hemiparesis です。

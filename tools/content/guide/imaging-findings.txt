@@ -1,0 +1,35 @@
+title: CT・MRI・X線の画像所見の英語｜明るさ・境界・造影の表し方
+desc: 画像所見で使う英語を、検査ごとの明るさの言い方、境界、造影効果に分けて整理しました。hypodense と hypointense の違いがわかります。
+date: 2026-12-24
+lead: 画像所見は「どこに・どんな明るさの・どんな形のものがあるか」の順に書けば伝わります。明るさの言葉は、検査ごとに決まっています。
+## 明るさの言い方は検査で変わる
+| 検査 | 白い（高い） | 同じ | 黒い（低い） | もとの言葉 |
+| CT | hyperdense | isodense | hypodense | density 吸収の度合い |
+| MRI | hyperintense | isointense | hypointense | intensity 信号の強さ |
+| 超音波 | hyperechoic | isoechoic | hypoechoic | echo 音の反射 |
+| X線 | radiopaque | ― | radiolucent | 通さない・通す |
+hyper- は高い、iso- は同じ、hypo- は低い。後ろの言葉だけ、検査に合わせて替えます。何と比べているかも書くと正確です（relative to gray matter など）。
+## 境界と形
+| 英語 | 日本語 | 受ける印象 |
+| well-defined / well-circumscribed | 境界明瞭な | おとなしい |
+| ill-defined | 境界不明瞭な | 周りに広がっている |
+| [[lobulated]] | 分葉状の | でこぼこしている |
+| spiculated | 棘状の | とげが出ている |
+| [[cystic]] / solid | 嚢胞性の / 充実性の | 液体か、中身が詰まっているか |
+! 形だけで良性か悪性かは決められません。所見では「どう見えるか」までにとどめます。
+## 造影したとき
+> The lesion showed homogeneous [[enhancement]] after contrast administration. | 病変は造影剤投与後に均一に造影された。
+> T1-[[weighted]] images revealed a ring-enhancing lesion. | T1強調画像でリング状に造影される病変が認められた。
+| 英語 | 日本語 |
+| homogeneous | 均一な |
+| heterogeneous | 不均一な |
+| ring-enhancing | リング状に造影される |
+| non-enhancing | 造影されない |
+## そのまま使える型
+> A 2-cm well-defined hypodense lesion was seen in the right hepatic lobe. | 肝右葉に2センチの境界明瞭な低吸収の病変が認められた。
+> The mass was hyperintense on T2-weighted images, with surrounding [[edema]]. | 腫瘤はT2強調画像で高信号を示し、周囲に浮腫を伴っていた。
+> No [[abnormality|abnormal]] was detected on the chest radiograph. | 胸部X線写真で異常は認められなかった。
+## 確認問題
+? CTで周りより黒く写る部分は hypodense と hypointense のどちら？ | hypodense。hypointense は MRI の信号に使います。
+? 超音波で黒く写る腫瘤は？ | hypoechoic mass。反射（echo）が少ない、という意味です。
+? 「境界不明瞭な」は？ | ill-defined。反対は well-defined です。

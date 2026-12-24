@@ -1,0 +1,38 @@
+title: 症例報告の英語表現｜場面ごとの定番パターン
+desc: 症例報告（case report）でよく使う英語表現を、現病歴、診察、検査、治療、経過、考察の順にパターンでまとめました。時制の決まりと確認問題つき。
+date: 2026-12-24
+lead: 症例報告の英語は、場面ごとに型が決まっています。型に単語を入れ替えて使えば、自然な文になります。
+## 時制の決まり
+| 内容 | 時制 | 例 |
+| 患者に起きたこと | 過去形 | She underwent surgery. |
+| 一般に知られている事実 | 現在形 | This tumor is rare in children. |
+| これまでの報告 | 現在完了形 | Few cases have been reported. |
+## 1. 受診まで（型：年齢＋性別＋presented with）
+> A 58-year-old woman presented with a three-day history of fever. | 58歳女性が、3日前からの発熱を主訴に受診した。
+> He was referred to our hospital for further evaluation. | 彼は精査のため当院に紹介された。
+! 58-year-old は形容詞なので、year に s を付けません。She was 58 years old. のときは付けます。
+## 2. 既往歴（型：had a history of）
+> She had a history of hypertension and type 2 diabetes. | 彼女には高血圧と2型糖尿病の既往があった。
+> His family history was unremarkable. | 家族歴に特記すべきことはなかった。
+## 3. 診察と検査（型：検査＋revealed / showed）
+> Physical examination revealed tenderness in the right lower abdomen. | 身体診察で右下腹部の圧痛が認められた。
+> Laboratory tests showed an elevated white blood cell count. | 血液検査で白血球数の上昇がみられた。
+> [[Biopsy|biopsy]] confirmed the diagnosis. | 生検で診断が確定した。
+| 動詞 | 言い切りの強さ |
+| suggested | 示唆した（可能性がある） |
+| showed / revealed | 認めた（事実としてあった） |
+| confirmed | 確定した（ほかの可能性がなくなった） |
+## 4. 治療（型：underwent ＋ 手術 / was treated with ＋ 薬）
+> The patient underwent total [[resection]] of the tumor. | 患者は腫瘍の全摘出術を受けた。
+> He was treated with intravenous antibiotics for two weeks. | 彼は2週間、抗菌薬の静脈内投与を受けた。
+! 主語が患者なら underwent、手術なら was performed です。The patient performed surgery では、患者が手術をしたことになります。
+## 5. 経過（型：course / recurrence）
+> The [[postoperative]] course was uneventful, and she was discharged on day 7. | 術後経過は良好で、第7病日に退院した。
+> There was no evidence of [[recurrence]] at the one-year follow-up. | 1年後の経過観察で再発の所見はなかった。
+## 6. 考察（型：to our knowledge）
+> To our knowledge, this is the first reported case of this complication. | われわれの知る限り、この合併症の報告は本例が初めてである。
+> This case highlights the importance of early diagnosis. | 本症例は早期診断の重要性を示している。
+## 確認問題
+? 「患者は手術を受けた」を patient を主語にして書くと？ | The patient underwent surgery.
+? CTの所見だけで癌が疑われるとき、confirmed と suggested のどちら？ | suggested。確定には病理などが必要です。
+? 誤りを直す：A 45-years-old man presented with chest pain. | A 45-year-old man。名詞の前に置くときは year に s を付けません。

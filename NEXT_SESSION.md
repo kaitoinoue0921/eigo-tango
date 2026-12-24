@@ -10,6 +10,7 @@
 - 残り: 例文ゼロのページが約2,600（頻度の低い語）。主要語義で例文が無いものは 1001位以降に多い（`DEBUG_GAPS` で一覧が出る）。
 - 続き: 英検・TOEFL・大学受験の語で例文の無かった主要語義に、書き下ろしを約400文追加（`examples_sense.tsv`）。残りは古い用法や、ほかの語義とほぼ同じものが中心。
 - 検索対象: 独自の内容（語源解説・書き下ろし例文）がある単語ページと試験リストだけ noindex を外し、sitemap に載せた（`build.py` の `indexable()`）。Search Console で反応を見て増減する。
+- 解説記事: `tools/content/guide/*.txt`（書式は `build.py` の `load_guides()`）。追加したら `GUIDE_ORDER` に足す。Search Console に登録済み。
 - 以下は以前の記録。`tools/data/` の辞書・試験リスト・語源を使う説明は古い。
 
 ## 進捗

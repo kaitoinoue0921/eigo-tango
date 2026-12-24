@@ -1,0 +1,28 @@
+title: lesion・mass・nodule・tumorの違いと使い分け
+desc: 病変・腫瘤・結節・腫瘍を表す英語 lesion、mass、nodule、tumor の違いを、意味の広さと大きさで整理しました。例文と確認問題つき。
+date: 2026-12-24
+lead: どれも「何かできている」ときに使いますが、言い切っている内容の量が違います。迷ったら、いちばん広い lesion を使えば間違いになりにくいです。
+## 結論：言い切り方が違う
+| 英語 | 日本語 | 言っていること | 言っていないこと |
+| [[lesion]] | 病変 | 正常と違う部分がある | 形、大きさ、原因 |
+| mass | 腫瘤 | かたまりがある | 良性か悪性か |
+| [[nodule|nodular]] | 結節 | 小さく丸いかたまりがある | 良性か悪性か |
+| [[tumor]] | 腫瘍 | 細胞が増えてできたもの | 良性か悪性か |
+| cancer | 癌 | 悪性である | ― |
+下に行くほど、病気の正体に踏み込んだ言葉になります。画像を見ただけの段階では lesion や mass、病理で確かめた後に tumor の名前や cancer を使う、という順番で考えると選びやすくなります。
+## lesion：形がなくてもよい
+潰瘍、梗塞、炎症のように、かたまりになっていない異常にも使えます。mass や nodule は、立体的なかたまりにしか使えません。
+> An ulcerative lesion was found in the stomach. | 胃に潰瘍性の病変が見つかった。
+> MRI showed multiple high-intensity lesions in the white matter. | MRIで白質に多発する高信号の病変が認められた。
+## nodule と mass：肺では3cmが境目
+胸部画像では、丸い陰影が3cm以下なら nodule、3cmを超えれば mass と呼び分けるのが一般的です（Fleischner Society の用語集）。
+> A 9-mm nodule was seen in the right upper lobe. | 右上葉に9ミリの結節が認められた。
+> A 5-cm mass was found in the left lower lobe. | 左下葉に5センチの腫瘤が見つかった。
+! 3cmは肺の画像での約束です。皮膚や甲状腺など、ほかの臓器にそのまま当てはめないでください。
+## tumor：「癌」とは限らない
+tumor には良性のものも含まれます。悪性とはっきり言うときは malignant tumor や cancer を使います。もとのラテン語は「腫れ」という意味で、炎症の四徴（発赤・腫脹・熱感・疼痛）の「腫脹」も tumor です。
+> The tumor was benign and did not require further treatment. | 腫瘍は良性で、それ以上の治療は必要なかった。
+## 確認問題
+? 胃カメラで浅い潰瘍が見つかった。mass と lesion のどちらを使う？ | lesion。潰瘍はかたまりではないので、mass は使えません。
+? 胸部CTで直径12mmの丸い陰影。nodule と mass のどちら？ | nodule。肺では3cm以下が nodule です。
+? 病理の結果が出ていない脳のかたまりを cancer と書いてよい？ | 避けます。悪性と確かめられていないので、mass や lesion とします。

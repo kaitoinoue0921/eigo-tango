@@ -1,0 +1,35 @@
+title: 医学英語の複数形｜metastasis→metastasesなど不規則変化のパターン
+desc: metastasis の複数形は metastases。医学英語の不規則な複数形を、語尾の5つのパターンで整理しました。読み方と確認問題つき。
+date: 2026-12-24
+lead: 医学英語の複数形はばらばらに見えますが、語尾ごとに5つの型に分かれます。1語ずつではなく、型で覚えるのが早道です。
+## 5つの型
+| 単数の語尾 | 複数の語尾 | 例 | 日本語 |
+| -is | -es | [[metastasis]] → metastases | 転移 |
+| -us | -i | bronchus → bronchi | 気管支 |
+| -um | -a | bacterium → bacteria | 細菌 |
+| -a | -ae | [[sequela]] → sequelae | 後遺症 |
+| -on | -a | ganglion → ganglia | 神経節 |
+## 読み方も変わる
+-is は「イス」、-es は「イーズ」と読みます。diagnosis（ダイアグノウシス）の複数形 diagnoses は「ダイアグノウシーズ」です。つづりは1文字しか違わないので、発表や会話では最後の音で区別します。
+| 単数 | 複数 | 日本語 |
+| diagnosis | diagnoses | 診断 |
+| [[prognosis]] | prognoses | 予後 |
+| [[necrosis]] | necroses | 壊死 |
+| thrombosis | thromboses | 血栓症 |
+| crisis | crises | 危機・クリーゼ |
+## そのほかの型
+| 単数 | 複数 | 日本語 |
+| -ix / -ex：appendix | appendices | 虫垂 |
+| -nx：phalanx | phalanges | 指骨・趾骨 |
+| -oma：[[carcinoma]] | carcinomas / carcinomata | 癌腫 |
+! 規則どおりにならない語もあります。virus の複数形は viruses、sinus は sinuses で、viri や sini にはしません。
+## 文で確認
+動詞も単数・複数に合わせます。複数形だと気づかないと、is と are を間違えます。
+> Multiple brain metastases were found on MRI. | MRIで多発脳転移が見つかった。
+> The bacteria were resistant to penicillin. | その細菌はペニシリンに耐性だった。
+> These data suggest that early treatment is effective. | これらのデータは早期治療が有効であることを示唆する。
+! data はもともと datum の複数形です。論文では複数として扱うことが多く、日常の文では単数扱いも広く使われます。
+## 確認問題
+? sequela の複数形は？ | sequelae。-a → -ae の型です。
+? This bacteria is … のどこが不自然？ | bacteria は複数形です。1種類なら This bacterium is … とします。
+? 「2つの診断」は？ | two diagnoses。-is → -es の型です。
