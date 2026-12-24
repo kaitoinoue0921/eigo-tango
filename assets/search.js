@@ -1,14 +1,15 @@
 // 検索と、大辞典（big/）の表示。
 //   assets/index.json … 例文・語源つきのページがある約1.5万語（活用形・カタカナからも引ける）
+//   big/ja/<先頭の文字コード>.json … 日本語 → 英語
 //   big/e/<頭3文字>.json … 約25万項目の見出しと訳。 big/p/<頭2文字>.json … その語を含む表現
 (function(){
   var up=document.body.getAttribute('data-up')||'';
   var q=document.getElementById('q'),sug=document.getElementById('sug');
-  var idx=null,loading=null,cur=-1,hits=[],cache={},turn=0;
+  var idx=null,by={},loading=null,cur=-1,hits=[],cache={},turn=0;
   function get(u){return cache[u]||(cache[u]=fetch(up+u).then(function(r){return r.ok?r.json():{}}).catch(function(){delete cache[u];return {}}))}
   function load(){
     if(idx)return Promise.resolve(idx);
-    if(!loading)loading=fetch(up+'assets/index.json').then(function(r){return r.json()}).then(function(j){idx=j;return j}).catch(function(){loading=null;return []});
+    if(!loading)loading=fetch(up+'assets/index.json').then(function(r){return r.json()}).then(function(j){j.forEach(function(r){if(r.length>2)by[r[0]]=r});j.forEach(function(r){if(r.length<3){r[2]=(by[r[1]]||[])[2]||'';if(!by[r[0]])by[r[0]]=r}});idx=j;return j}).catch(function(){loading=null;return []});
     return loading;
   }
   function norm(t){return t.toLowerCase().replace(/[’]/g,"'").replace(/\s+/g,' ').trim()}
@@ -16,27 +17,56 @@
   function shard(t){return get('big/e/'+key(t,3)+'.json')}
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   function bigUrl(k){return up+'word.html#'+encodeURIComponent(k)}
-  function page(k){for(var i=0;i<idx.length;i++)if(idx[i][0]===k)return idx[i];return null} // 例文つきのページ
+  function page(k){return Object.prototype.hasOwnProperty.call(by,k)?by[k]:null} // 例文つきのページ
   function url(k){var r=page(k);return r&&r[1]===k?up+'w/'+encodeURIComponent(k)+'.html':bigUrl(k)}
+
+  var JA=/[^\x00-\x7f]/;
+  function jaShard(t){return get('big/ja/'+t.charCodeAt(0).toString(16)+'.json')}
+  function item(en,ja){var k=norm(en),r=page(k);return {label:en,k:k,s:r?r[2]:ja,u:url(k)}}
+  // 日本語 → 英語。言葉がちょうど合うもの、次に前方一致
+  function fromJa(t){return jaShard(t).then(function(d){
+    var ex=(d[t]||[]).map(function(en){return item(en,t)}),more=[];
+    if(ex.length<8)Object.keys(d).filter(function(k){return k!==t&&k.indexOf(t)===0}).sort(function(a,b){return a.length-b.length}).slice(0,8-ex.length)
+      .forEach(function(k){var x=item(d[k][0],k);x.label=k+' → '+d[k][0];more.push(x)});
+    return {ex:ex,more:more};
+  })}
+  // つづり間違い: 1字の違い・抜け・余分・隣どうしの入れ替わりを数える
+  function dist(a,b,max){
+    if(Math.abs(a.length-b.length)>max)return 9;
+    var p2=[],p=[],c=[],i,j;for(j=0;j<=b.length;j++)p[j]=j;
+    for(i=1;i<=a.length;i++){c=[i];var low=i;
+      for(j=1;j<=b.length;j++){var x=a[i-1]===b[j-1]?0:1;c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+x);
+        if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])c[j]=Math.min(c[j],p2[j-2]+1);if(c[j]<low)low=c[j]}
+      if(low>max)return 9;p2=p;p=c}
+    return p[b.length];
+  }
+  function typo(t){
+    if(t.length<4||JA.test(t)||/ /.test(t))return [];
+    var max=t.length<6?1:2,out=[];
+    for(var i=0;i<idx.length;i++){var r=idx[i];if(JA.test(r[0]))continue;var d=dist(t,r[0],max);if(d<=max)out.push([d+(r[0][0]===t[0]?0:.6)+(r[0]===r[1]?0:.3)+i/idx.length,r])}
+    out.sort(function(a,b){return a[0]-b[0]});var seen={};
+    return out.filter(function(o){var k=o[1][1];if(seen[k])return false;seen[k]=1;return true}).slice(0,5).map(function(o){var r=o[1];return {label:'もしかして: '+r[0],k:r[0],guess:true,s:r[2],u:up+'w/'+encodeURIComponent(r[1])+'.html'}});
+  }
 
   /* ---------- 候補 ---------- */
   function small(t){
-    var pre=[],inc=[],seen={},i,r;
+    var pre=[],seen={},i,r;
     for(i=0;i<idx.length;i++)if(idx[i][0]===t)pre.push(idx[i]);
     for(i=0;i<idx.length&&pre.length<8;i++){r=idx[i];if(r[0]!==t&&r[0].indexOf(t)===0)pre.push(r)}
-    if(pre.length<8)for(i=0;i<idx.length&&pre.length+inc.length<8;i++){r=idx[i];if(/[^\x00-\x7f]/.test(t)&&(r[0].indexOf(t)>0||r[2].indexOf(t)>=0))inc.push(r)}
-    return pre.concat(inc).filter(function(r){var k=r[0]+'>'+r[1];if(seen[k])return false;seen[k]=1;return true})
+    return pre.filter(function(r){var k=r[0]+'>'+r[1];if(seen[k])return false;seen[k]=1;return true})
       .map(function(r){return{label:r[0]!==r[1]?r[0]+' → '+r[1]:r[0],k:r[0]===r[1]?r[0]:'',exact:r[0]===t,s:r[2],u:up+'w/'+encodeURIComponent(r[1])+'.html'}});
   }
   function search(t){
     var a=small(t);
-    if(t.length<3||/[^\x00-\x7f]/.test(t))return Promise.resolve(a);
+    if(JA.test(t))return fromJa(t).then(function(j){
+      var have={};return a.filter(function(x){return x.exact}).concat(j.ex,a.filter(function(x){return !x.exact}),j.more).filter(function(x){if(have[x.u])return false;have[x.u]=1;return true}).slice(0,12)});
+    if(t.length<3)return Promise.resolve(a);
     return shard(t).then(function(d){
       var have={},b=[],ex=[];a.forEach(function(x){if(x.k)have[x.k]=1});
       Object.keys(d).forEach(function(k){if(k.indexOf(t)===0&&!have[k])(k===t?ex:b).push({label:d[k].h||k,k:k,s:d[k].s,u:url(k)})});
       b.sort(function(x,y){return x.k.length-y.k.length});
       var first=a.filter(function(x){return x.exact}),rest=a.filter(function(x){return !x.exact});
-      return ex.concat(first,rest.slice(0,5),b).slice(0,12);
+      var o=ex.concat(first,rest.slice(0,5),b).slice(0,12);return o.length?o:typo(t);
     });
   }
   function render(){
@@ -47,11 +77,11 @@
   function update(){var n=++turn,t=norm(q.value);if(!t){hits=[];render();return}load().then(function(){return search(t)}).then(function(h){if(n===turn){hits=h;cur=-1;render()}})}
 
   /* ---------- 訳の表示 ---------- */
-  var POS={'自':'自動詞','他':'他動詞','名':'名詞','形':'形容詞','副':'副詞','前':'前置詞','接':'接続詞','代':'代名詞','助':'助動詞','間':'間投詞','略':'略語'};
+  var POS={'自':'自動詞','他':'他動詞','名':'名詞','C':'名詞','U':'名詞','動':'動詞','固':'固有名詞','冠':'冠詞','形':'形容詞','副':'副詞','前':'前置詞','接':'接続詞','代':'代名詞','助':'助動詞','間':'間投詞','略':'略語'};
   function mean(m){ // EJDict の記法を読みやすくする
     var ipa='';m=m.replace(/【([^】]*)】/,function(_,x){ipa=x;return ''});
     var last='',html=m.split(' / ').map(function(x){
-      var p='';x=x.replace(/^《(自|他|名|形|副|前|接|代|助|間|略)》/,function(_,a){p=POS[a];return ''});
+      var p='';x=x.replace(/^(?:《(?:自|他|名|形|副|前|接|代|助|間|略|C|U|動|固|冠)》\s*)+/,function(a){p=POS[a[1]];return ''});
       x=esc(x.replace(/〈[CU]〉|^《[CU]》/g,'').replace(/《\+[^》]*》/g,'')).replace(/『([^』]*)』/g,'<b>$1</b>').replace(/《([^》]*)》/g,'<span class="n">［$1］</span>').trim();
       if(!x)return '';
       var h=(p&&p!==last?'<span class="tag">'+p+'</span> ':'')+x;if(p)last=p;return '<li>'+h+'</li>';
@@ -72,21 +102,26 @@
   }
   // took care of → take care of のように、活用形を元に戻して引き直す
   function lemmas(t,irr){var a=t.split(' '),out=[];a.forEach(function(w,i){var r=page(w),m=irr[w]||(r&&r[1]);if(m&&m!==w){var b=a.slice();b[i]=m;out.push(b.join(' '))}});return out}
-  function find(t){return shard(t).then(function(d){
+  function find(t){if(JA.test(t))return Promise.resolve(null);return shard(t).then(function(d){
     if(d[t])return [t,d[t]];
     return get('big/irr.json').then(function(irr){
       var l=lemmas(t,irr);
       return Promise.all(l.map(shard)).then(function(es){for(var i=0;i<l.length;i++)if(es[i][l[i]])return [l[i],es[i][l[i]]];return null});
     });
   })}
+  function list(h){return '<ul class="wl">'+h.map(function(x){return '<li><a href="'+x.u+'"><b>'+esc(x.label)+'</b><span>'+esc(x.s)+'</span></a></li>'}).join('')+'</ul>'}
   function show(){
     var root=document.getElementById('big');if(!root)return;
     var t='';try{t=norm(decodeURIComponent(location.hash.slice(1)))}catch(e){}
     if(!t)return;
     load().then(function(){return find(t)}).then(function(r){
+      if(!r&&JA.test(t))return fromJa(t).then(function(j){
+        document.title=t+' を英語で | サクッと英和';
+        root.innerHTML='<h1>'+esc(t)+'<small>を英語で</small></h1>'+(j.ex.length?list(j.ex):'<p>この言葉は見つかりませんでした。短い言葉に区切ると、見つかることがあります。</p>')+(j.more.length?'<h2>「'+esc(t)+'」で始まる言葉</h2>'+list(j.more):'');
+      });
       if(!r){
         document.title=t+' | サクッと英和';
-        return search(t.slice(0,Math.max(3,t.length-2))).then(function(h){root.innerHTML='<h1>'+esc(t)+'</h1><p>この見出しはありません。</p>'+(h.length?'<h2>近い見出し</h2><ul class="wl">'+h.map(function(x){return '<li><a href="'+x.u+'"><b>'+esc(x.label)+'</b><span>'+esc(x.s)+'</span></a></li>'}).join('')+'</ul>':'')});
+        return search(t).then(function(h){return h.length?h:search(t.slice(0,Math.max(3,t.length-2)))}).then(function(h){root.innerHTML='<h1>'+esc(t)+'</h1><p>この見出しはありません。</p>'+(h.length?'<h2>近い見出し</h2>'+list(h):'')});
       }
       var k=r[0],e=r[1],h=e.h||k,ms=(e.e||[]).map(mean),ipa=ms.map(function(m){return m.ipa}).filter(Boolean)[0];
       document.title=h+'の意味 | サクッと英和';
@@ -94,14 +129,14 @@
         root.innerHTML='<h1>'+esc(h)+'</h1>'+(ipa?'<p class="meta"><span class="ipa">/'+esc(ipa)+'/</span></p>':'')+
           (ms.length?'<h2>意味</h2>'+ms.map(function(m){return '<ol class="senses">'+m.html+'</ol>'}).join(''):'')+
           (e.j?'<h2>'+(ms.length?'日本語での言い方':'意味')+'</h2>'+jList(e.j):'')+(e.w?'<h2>意味ごとの類語と英語の説明</h2>'+wList(e.w):'')+p;
-        window.scrollTo(0,0);
+        window.scrollTo(0,0);voice(root,h);remember(h,bigUrl(k).replace(up,''));
       });
     });
   }
   // 例文つきのページ（w/*.html）に、大辞典の訳と表現を足す
   function extend(){
     var m=location.pathname.match(/\/w\/([^\/]+)\.html$/),art=document.querySelector('article.entry');if(!m||!art)return;
-    var k=norm(decodeURIComponent(m[1]));
+    var k=norm(decodeURIComponent(m[1]));voice(art,k);remember(k,'w/'+m[1]+'.html');
     load().then(function(){return Promise.all([shard(k),phrases(k)])}).then(function(r){
       var e=r[0][k]||{},box=document.createElement('div');
       box.innerHTML=(e.j?'<h2>日本語での言い方</h2>'+jList(e.j):'')+(e.w?'<details class="more"><summary>意味ごとの類語と英語の説明</summary>'+wList(e.w)+'</details>':'')+r[1];
@@ -109,6 +144,35 @@
       art.insertBefore(box,near||null);
     });
   }
+
+  /* ---------- 昼モード・夜モード（選ぶまでは端末の設定に従う） ---------- */
+  (function(){var h=document.querySelector('.site-head .wrap'),r=document.documentElement,mq=window.matchMedia('(prefers-color-scheme:dark)');if(!h)return;
+    var b=document.createElement('button');b.type='button';b.className='theme';
+    function dark(){return r.dataset.theme?r.dataset.theme==='dark':mq.matches}
+    function draw(){b.textContent=dark()?'昼モード':'夜モード';b.setAttribute('aria-label',b.textContent+'に切り替える')}
+    b.onclick=function(){r.dataset.theme=dark()?'light':'dark';try{localStorage.setItem('eigo-theme',r.dataset.theme)}catch(e){}draw()};
+    if(mq.addEventListener)mq.addEventListener('change',draw);draw();h.appendChild(b)})();
+
+  /* ---------- 音声（端末の読み上げ機能） ---------- */
+  function say(t){var s=speechSynthesis,u=new SpeechSynthesisUtterance(t),v=s.getVoices().filter(function(x){return /^en[-_]US/i.test(x.lang)});
+    u.lang='en-US';u.rate=.9;if(v.length)u.voice=v.filter(function(x){return /Samantha|Google US|Aria|Jenny/.test(x.name)})[0]||v[0];s.cancel();s.speak(u)}
+  function voice(root,w){
+    if(!('speechSynthesis' in window))return;
+    function add(el,t,label){var b=document.createElement('button');b.type='button';b.className='say';b.setAttribute('aria-label',label);b.title=label;
+      b.innerHTML='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4 9v6h4l5 4V5L8 9z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg>';
+      b.onclick=function(){say(t)};el.appendChild(b)}
+    var h=root.querySelector('h1');if(h)add(h,w,w+' の発音を聞く');
+    [].forEach.call(root.querySelectorAll('.ex .en'),function(p){add(p,p.textContent,'例文を聞く')});
+  }
+
+  /* ---------- 最近調べた単語（この端末だけに保存） ---------- */
+  function recent(){try{return JSON.parse(localStorage.getItem('eigo-recent'))||[]}catch(e){return []}}
+  function remember(w,u){try{localStorage.setItem('eigo-recent',JSON.stringify([[w,u]].concat(recent().filter(function(x){return x[0]!==w})).slice(0,24)))}catch(e){}}
+  (function(){var s=document.getElementById('recent'),r=recent();if(!s||!r.length)return;
+    s.querySelector('p').innerHTML=r.map(function(x){return '<a href="'+esc(up+x[1])+'">'+esc(x[0])+'</a>'}).join(' ');s.hidden=false})();
+  // 404: 無い単語ページに来たときは、その語を大辞典で探せるようにする
+  (function(){var n=document.getElementById('nf'),m=location.pathname.match(/\/w\/([^\/]+)\.html$/);if(!n||!m)return;
+    var w='';try{w=decodeURIComponent(m[1])}catch(e){return}n.innerHTML='<p><a href="'+bigUrl(norm(w))+'"><b>'+esc(w)+'</b> を辞書で探す</a></p>'})();
 
   if(q){
     q.addEventListener('input',update);
@@ -121,7 +185,7 @@
         var t=norm(q.value);if(!t)return;
         if(cur>=0){location.href=hits[cur].u;sug.hidden=true;return}
         load().then(function(){return search(t)}).then(function(h){
-          var x=h.filter(function(r){return r.k===t||r.exact})[0]||(/[^\x00-\x7f]/.test(t)?h[0]:null);
+          var x=h.filter(function(r){return r.exact||(r.k===t&&!r.guess)})[0];
           location.href=x?x.u:bigUrl(t);sug.hidden=true;
         });
       }

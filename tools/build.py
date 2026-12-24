@@ -2,95 +2,68 @@
 """英和辞書サイトの静的ビルド。 python3 tools/build.py
 
 データ:
-  EJDict-hand (パブリックドメイン) … 語義
+  big/e/*.json（EJDict-hand、品詞つき） … 語義（tools/senses.py が読む。古い tools/data/ejdict.txt は誤字と欠けが多いので使わない）
+  tools/content/site_words.json      … 見出し語（頻度順）と試験リスト
   Tatoeba (CC BY 2.0 FR)            … 例文と出現頻度
   CMUdict (BSD系)                   … 発音
 環境変数 BASE_URL で sitemap / canonical の絶対URLを切り替える(独自ドメイン取得後)。
 """
-import os, re, json, html, random, shutil
-from collections import Counter, defaultdict
+import os, re, json, html, shutil, sys, bisect
+from collections import defaultdict
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import examples, senses as senses_mod
+from senses import MINOR
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(ROOT, "tools", "data")
+CONTENT = os.path.join(ROOT, "tools", "content")
+DATA = os.environ.get("DATA_DIR") or os.path.join(ROOT, "tools", "data")   # cmudict.txt と tagged.jsonl
 OUT = ROOT
 BASE_URL = os.environ.get("BASE_URL", "https://kaitoinoue0921.github.io/eigo-tango").rstrip("/")
 SITE = "サクッと英和"
-MIN_COUNT = 8          # 例文コーパスでの最低出現回数（薄いページを作らない）
-# Tatoebaの例文が "Tom and Mary..." を多用するため、頻度上位に人名が混入する。
-# 単語ページ自体は残すが、「よく使われる単語」等のおすすめ表示からは外す。
-FEATURED_EXCLUDE = {"tom", "mary"}
+VER = "?v=20261224b"     # style.css・search.js を変えたら上げる（word.html も）
+THEME = """<script>try{var t=localStorage.getItem('eigo-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+"""
 MAX_EX = 3
+SHOWN = 16     # はじめから見せる語義の数（残りは折りたたむ）
 
-random.seed(7)
 esc = html.escape
 
 # ---------- 辞書 ----------
-def load_ejdict():
-    d = {}
-    for fname in ("ejdict.txt", "ejdict_extra.txt"):
-        p = os.path.join(DATA, fname)
-        if not os.path.exists(p): continue
-        for line in open(p, encoding="utf-8"):
-            line = line.rstrip("\n")
-            if "\t" not in line or line.startswith("#"):
-                continue
-            heads, mean = line.split("\t", 1)
-            for h in [x.strip() for x in heads.split(",")]:
-                h = h.lower()
-                if re.fullmatch(r"[a-z]+", h):
-                    d.setdefault(h, []).append(mean)
-    return d
-
-KATA = re.compile(r"[ァ-ヶー]")
-def split_bullets(s):
-    out, cur, depth = [], "", 0
-    for i, ch in enumerate(s):
-        if ch in "〈《(（": depth += 1
-        elif ch in "〉》)）": depth = max(0, depth - 1)
-        if ch == "・" and depth == 0 and not (i > 0 and KATA.match(s[i-1]) and i+1 < len(s) and KATA.match(s[i+1])):
-            if cur.strip(): out.append(cur.strip())
-            cur = ""
-        else:
-            cur += ch
-    if cur.strip(): out.append(cur.strip())
-    return out
-
 def fmt_sense(t):
-    t = re.sub(r"〈[CU]〉", "", t)
-    t = t.replace("《", "<span class='n'>《").replace("》", "》</span>")
+    t = re.sub(r"^\([0-9]\)(?=[《…])", "", t)
+    t = esc(t, quote=False).replace("《", "<span class='n'>《").replace("》", "》</span>")
     t = re.sub(r"『([^』]*)』", r"<b>\1</b>", t)
-    return t
+    return t.replace("~", "〜").replace(",", "、")
 
-def key_terms(means):
+def key_terms(senses):
+    """要点に出す訳語（『』で示された核の訳語）。"""
     terms = []
-    for m in means:
-        for t in re.findall(r"『([^』]+)』", m):
-            t = t.strip()
+    for s in senses:
+        if "base" in s or MINOR.search(s["text"]) or s["pos"] == "略語": continue
+        for t in re.findall(r"『([^』]+)』", re.sub(r"《[^》]*》", "", s["text"])):
+            t = t.strip(" …")
             if t and t not in terms and re.search(r"[぀-ヿ一-鿿]", t) and not re.fullmatch(r"[名動形副]", t):
                 terms.append(t)
     return terms
 
-def plain_summary(means):
-    terms = key_terms(means)
-    if terms:
-        return "、".join(terms[:5])
-    m = re.sub(r"[《〈][^》〉]*[》〉]", "", means[0])
-    m = re.sub(r"[『』]", "", m).split("/")[0]
-    m = split_bullets(m)[0] if m.strip() else m
-    return m.strip()[:40]
+def gloss(t):
+    t = re.sub(r"《[^》]*》|〈[^〉]*〉|[『』]", "", t)
+    return re.split(r"[;,、]", re.sub(r"\([^)]*\)", "", t).strip(" …をにの,;") or t)[0].strip()[:40]
 
+def summarize(w, senses, all_senses, depth=0):
+    out = []
+    for s in senses:
+        if "base" in s and depth == 0 and not any("の" in o for o in out):
+            b = all_senses.get(s["base"])
+            m = "、".join(summarize(s["base"], b, all_senses, 1).split("、")[:2]) if b else ""
+            out.append(gloss(s["text"]) + (f"（{m}）" if m else ""))
+    terms = key_terms(senses)
+    out += terms[:5 - len(out)]
+    return "、".join(out) or next((g for g in (gloss(s["text"]) for s in senses) if g), "")
 
 # ---------- 語義と例文の対応づけ ----------
-MAX_SENSES = 14        # 1ページに出す語義の数
-MAX_SENSE_EX = 6       # 例文を添える語義の数（1語義につき1文）
 # 1文字だけでは語義の決め手にならない、ありふれた漢字
 WEAK_KANJI = set("人物事者方目手上下中出来行見言思大小本時間気何分自的性化用所内外前後高長新古多少同日月年一二三生地心力体合取付入立持")
-
-def sense_blocks(means):
-    blocks = []
-    for m in means:
-        blocks += [b.strip() for b in m.split(" / ") if b.strip()]
-    return blocks[:MAX_SENSES]
 
 _ROWS = ["かきくけこい", "がぎぐげごい", "さしすせそ", "たちつてとっ", "なにぬねのん", "ばびぶべぼん",
          "まみむめもん", "らりるれろっ", "わいうえおっ"]
@@ -122,24 +95,20 @@ def _term_key(term):
         return (re.escape(stem), len(stem)) if len(stem) >= 3 else None
     return None
 
-def sense_keys(block):
-    """語義の日本語から、和訳に出てきそうな手がかり（正規表現と重み）を取り出す。"""
+def sense_keys(block, kanji=None):
+    """語義の日本語から、和訳に出てきそうな手がかり（正規表現と重み）を取り出す。kanji は 読み → 漢字（いす → 椅子）。"""
     t = re.sub(r"《[^》]*》|〈[^〉]*〉|\([^)]*\)|（[^）]*）", " ", block)
     t = re.sub(r"[『』…]", "", t)
     keys = {}
     for term in re.split(r"[,;、，；/\s・]+", t):
         term = re.sub(r"^[をにがとでへの]+", "", term.strip())
         k = _term_key(term) if term else None
+        if term and re.fullmatch("[ぁ-ん]{2,}", term):      # いす: 漢字の表記でも、前後が仮名の並びに紛れない形でも探す
+            alt = [re.escape(x) for x in (kanji or {}).get(term, ())]
+            alt.append(f"(?<![ぁ-ん]){term}(?=[にをはがのでともへ。、？！])")
+            keys["|".join(alt)] = 3
         if k: keys[k[0]] = max(keys.get(k[0], 0), k[1])
     return [(re.compile(rx), wt) for rx, wt in keys.items()]
-
-def match_sense(jp, keysets):
-    """和訳に最もよく合う語義の番号と点数。合うものが無ければ (None, 0)。"""
-    top, at = 0, None
-    for k, ks in enumerate(keysets):
-        sc = max((wt for rx, wt in ks if rx.search(jp)), default=0)
-        if sc > top: top, at = sc, k
-    return at, top
 
 # ---------- カタカナ語 ----------
 def load_kata():
@@ -155,190 +124,129 @@ KATA_WORDS = {}
 # 収録から漏れる。専用リスト(tools/data/*_words.json: [{"word","note"}])に
 # ある語は、頻度フィルタを通らなくても見出し語として追加する。
 EXAM_LISTS = [
-    {"key": "eiken-p1", "label": "英検準1級", "file": "eiken_p1_words.json",
+    {"key": "eiken-p1", "label": "英検準1級",
      "title": "英検準1級レベルの単語", "desc": "英検準1級の読解・語彙問題に出てきそうな単語をまとめました。"},
-    {"key": "eiken-2", "label": "英検2級", "file": "eiken_2_words.json",
+    {"key": "eiken-2", "label": "英検2級",
      "title": "英検2級レベルの単語", "desc": "英検2級の読解・語彙問題に出てきそうな単語をまとめました。"},
-    {"key": "toefl", "label": "TOEFL", "file": "toefl_words.json",
+    {"key": "toefl", "label": "TOEFL",
      "title": "TOEFLレベルの単語", "desc": "TOEFLの講義・学術文献でよく使われるアカデミックな単語をまとめました。"},
-    {"key": "juken", "label": "大学受験", "file": "juken_words.json",
+    {"key": "juken", "label": "大学受験",
      "title": "大学受験英語の単語", "desc": "共通テスト〜MARCH・地方国公立レベルの長文読解に出てきそうな単語をまとめました。"},
-    {"key": "igaku", "label": "医学英語", "file": "igaku_words.json",
+    {"key": "igaku", "label": "医学英語",
      "title": "医学英語の単語", "desc": "医学論文・症例報告を読むときに出てくる単語をまとめました。"},
 ]
-EXAM_TAG = {}      # word -> [(key, label, note), ...]
-
-def load_exam_words():
-    out = {}
-    for spec in EXAM_LISTS:
-        p = os.path.join(DATA, spec["file"])
-        if not os.path.exists(p): continue
-        out[spec["key"]] = json.load(open(p, encoding="utf-8"))
-    return out
 
 # ---------- 発音 ----------
 ARPA = {"AA":"ɑ","AE":"æ","AH":"ʌ","AO":"ɔ","AW":"aʊ","AY":"aɪ","EH":"ɛ","ER":"ɚ","EY":"eɪ","IH":"ɪ","IY":"i",
         "OW":"oʊ","OY":"ɔɪ","UH":"ʊ","UW":"u","B":"b","CH":"tʃ","D":"d","DH":"ð","F":"f","G":"ɡ","HH":"h",
         "JH":"dʒ","K":"k","L":"l","M":"m","N":"n","NG":"ŋ","P":"p","R":"r","S":"s","SH":"ʃ","T":"t",
         "TH":"θ","V":"v","W":"w","Y":"j","Z":"z","ZH":"ʒ"}
+VOWEL = {"AA","AE","AH","AO","AW","AY","EH","ER","EY","IH","IY","OW","OY","UH","UW"}
+ONSET = {tuple(x.split()) for x in ("P R,B R,T R,D R,K R,G R,F R,TH R,SH R,P L,B L,K L,G L,F L,S L,S P,S T,S K,S M,S N,S W,T W,D W,K W,G W,HH W,S F,"
+         "S P R,S T R,S K R,S P L,S K W,P Y,B Y,K Y,F Y,V Y,M Y,HH Y,G Y,S P Y,S K Y").split(",")}
+def to_ipa(phones):
+    """CMUdictの音素列をIPAに。強勢記号は母音の直前ではなく、音節の頭に置く。"""
+    seq = [re.fullmatch(r"([A-Z]+)([012])?", p).groups() for p in phones]
+    if sum(b in VOWEL for b, _ in seq) <= 1: seq = [(b, "0" if st == "0" else None) for b, st in seq]
+    marks, last = {}, -1
+    for i, (b, st) in enumerate(seq):
+        if b not in VOWEL: continue
+        if st in ("1", "2"):
+            k = i
+            if last < 0: k = 0
+            else:
+                while k - 1 > last and seq[k-1][0] != "NG" and (k == i or tuple(x[0] for x in seq[k-1:i]) in ONSET): k -= 1
+            marks[k] = "ˈ" if st == "1" else "ˌ"
+        last = i
+    out = ""
+    for i, (b, st) in enumerate(seq):
+        out += marks.get(i, "") + ("ə" if b == "AH" and st == "0" else ARPA[b])
+    return out
+
 def load_cmu():
     d = {}
     for line in open(os.path.join(DATA, "cmudict.txt"), encoding="latin-1"):
         parts = line.split("#")[0].split()
-        if len(parts) < 2: continue
-        w = parts[0]
-        if "(" in w: continue
-        ph = []
-        for p in parts[1:]:
-            m = re.fullmatch(r"([A-Z]+)([012])?", p)
-            if not m: break
-            base, st = m.group(1), m.group(2)
-            if base == "AH" and st == "0": ipa = "ə"
-            elif base == "ER" and st == "0": ipa = "ɚ"
-            else: ipa = ARPA[base]
-            if st == "1": ph.append("ˈ")
-            elif st == "2": ph.append("ˌ")
-            ph.append(ipa)
-        else:
-            v = sum(1 for p in parts[1:] if p[:2] in ARPA and p[-1] in "012")
-            if v <= 1: ph = [x for x in ph if x not in ("ˈ", "ˌ")]
-            d[w] = "".join(ph)
+        if len(parts) < 2 or "(" in parts[0]: continue
+        if all(re.fullmatch(r"[A-Z]+[012]?", p) for p in parts[1:]): d[parts[0]] = to_ipa(parts[1:])
     return d
 
-# ---------- 屈折形 ----------
+# ---------- 活用形 ----------
 def forms(w):
-    f = {w + "s", w + "ed", w + "ing"}
-    if w.endswith("e"):
-        f |= {w + "d", w[:-1] + "ing"}
-    if w.endswith(("s", "x", "z", "ch", "sh")): f.add(w + "es")
-    if w.endswith("y") and len(w) > 2 and w[-2] not in "aeiou":
-        f |= {w[:-1] + "ies", w[:-1] + "ied"}
-    if re.search(r"[^aeiou][aeiou][bdgmnprt]$", w):
-        f |= {w + w[-1] + "ed", w + w[-1] + "ing"}
+    """例文の中で見出し語に印を付けるための、ゆるい活用形の集合。"""
+    f = {w + "s", w + "ed", w + "ing", w + "es", w + "er", w + "est", w + w[-1] + "ed", w + w[-1] + "ing"}
+    if w.endswith("e"): f |= {w + "d", w[:-1] + "ing", w + "r", w + "st"}
+    if w.endswith("y"): f |= {w[:-1] + "ies", w[:-1] + "ied", w[:-1] + "ier", w[:-1] + "iest"}
     return f
 
-# ---------- Tatoeba ----------
-def load_tatoeba():
-    eng = {}
-    for line in open(os.path.join(DATA, "eng.tsv"), encoding="utf-8"):
-        p = line.rstrip("\n").split("\t")
-        if len(p) == 3: eng[p[0]] = p[2]
-    jpn = {}
-    for line in open(os.path.join(DATA, "jpn.tsv"), encoding="utf-8"):
-        p = line.rstrip("\n").split("\t")
-        if len(p) == 3: jpn[p[0]] = p[2]
-    pairs = {}  # eng id -> jpn text
-    for line in open(os.path.join(DATA, "links.tsv"), encoding="utf-8"):
-        a, b = line.split()
-        if a in jpn and b in eng and b not in pairs:
-            pairs[b] = jpn[a]
-    return eng, pairs
+def real_forms(w, pos, attested):
+    """検索で引ける活用形。品詞に合うものだけを作る（sequelaed のような無い形を出さない）。"""
+    f = set(); double = re.search(r"[^aeiou][aeiou][bdgklmnprtvz]$", w)
+    one = len(re.findall(r"[aeiouy]+", w)) == 1
+    es = w.endswith(("s", "x", "z", "ch", "sh")); y = w.endswith("y") and w[-2:-1] not in "aeiou"
+    if "名詞" in pos or "動詞" in pos: f.add(w[:-1] + "ies" if y else w + "es" if es else w + "s")
+    if "動詞" in pos:
+        if w.endswith("e"): f |= {w + "d", w[:-1] + "ing" if not w.endswith(("ee", "oe", "ye")) else w + "ing"}
+        elif y: f |= {w[:-1] + "ied", w + "ing"}
+        else:
+            if not (double and one): f |= {w + "ed", w + "ing"}
+            if double: f |= {x for x in (w + w[-1] + "ed", w + w[-1] + "ing") if one or x in attested}
+    if "形容詞" in pos or "副詞" in pos:
+        b = w[:-1] if w.endswith("e") else w[:-1] + "i" if y else w + w[-1] if double and one else w
+        f |= {x for x in (b + "er", b + "est") if x in attested}
+    if "名詞" in pos:
+        for a, z in (("a", "ae"), ("sis", "ses"), ("us", "i"), ("um", "a"), ("oma", "omata")):
+            if w.endswith(a) and w[:-len(a)] + z in attested: f.add(w[:-len(a)] + z)
+    return f
 
 TOK = re.compile(r"[a-z]+(?:'[a-z]+)?")
 
 def main():
-    ej = load_ejdict()
     KATA_WORDS.update(load_kata())
+    site = json.load(open(os.path.join(CONTENT, "site_words.json"), encoding="utf-8"))
+    order = site["order"]
     cmu = load_cmu()
-    eng, pairs = load_tatoeba()
-    print("dict", len(ej), "eng", len(eng), "pairs", len(pairs))
-
-    cnt = Counter()
-    for s in eng.values():
-        cnt.update(set(TOK.findall(s.lower())))  # 文書頻度（1文に複数回出ても1）
-    ranked = [w for w, c in cnt.most_common() if w in ej and c >= MIN_COUNT]
-
-    have = set(ranked)
-    exam_lists = load_exam_words()
-    for spec in EXAM_LISTS:
-        items = exam_lists.get(spec["key"], [])
-        missing_from_dict = []
-        for item in items:
-            w = re.sub(r"[^a-z-]", "", item.get("word", "").strip().lower())
-            if not w: continue
-            if w not in ej:
-                missing_from_dict.append(w); continue
-            EXAM_TAG.setdefault(w, []).append((spec["key"], spec["label"], item.get("note", "")))
-            if w not in have:
-                ranked.append(w); have.add(w)
-        if missing_from_dict:
-            print(spec["key"], "辞書に見出しが無く追加できなかった語:", len(missing_from_dict), missing_from_dict[:15])
-
-    rank = {w: i + 1 for i, w in enumerate(ranked)}
-    print("pages", len(ranked), "うち受験リストから追加:", sum(1 for w in EXAM_TAG if rank.get(w, 0) > 0))
-
-    # 例文候補: 日本語訳つき・短め
-    cand = defaultdict(list)
-    need = set(ranked)
-    for sid, jp in pairs.items():
-        s = eng[sid]
-        if not (25 <= len(s) <= 90) or len(jp) > 90 or "\t" in s: continue
-        toks = set(TOK.findall(s.lower()))
-        for t in toks & need:
-            cand[t].append(sid)
-        # 屈折形経由
+    S, ipa2, big = senses_mod.load_senses(order, site["exam"]["igaku"])
+    cand = examples.load([os.path.join(DATA, f) for f in ("tagged.jsonl", "wn_tagged.jsonl")], set(order))
+    attested = set()
+    for line in open(os.path.join(DATA, "tagged.jsonl"), encoding="utf-8"):
+        attested.update(t[0].lower() for t in json.loads(line)[3])
+    irr = json.load(open(os.path.join(ROOT, "big/irr.json"), encoding="utf-8"))
+    attested |= set(irr)
     form_of = {}
-    for w in ranked:
-        if w.endswith(("ing", "ed")) or len(w) < 3:
-            continue
-        for f in forms(w):
-            if f not in rank and f not in ej:
-                form_of.setdefault(f, w)
-    for sid in pairs:
-        s = eng[sid]
-        if not (25 <= len(s) <= 90): continue
-        for t in set(TOK.findall(s.lower())):
-            b = form_of.get(t)
-            if b and len(cand[b]) < 400: cand[b].append(sid)
-
+    pages = set(order)
+    for f, b in irr.items():
+        if b in pages and f not in pages and re.fullmatch("[a-z]+", f): form_of[f] = b
+    for w in order:
+        for f in real_forms(w, {s["pos"] for s in S[w] if "base" not in s}, attested):
+            if f not in pages and "e" not in big.get(f, {}): form_of.setdefault(f, w)
     words = {}
-    for w in ranked:
-        ids = list(dict.fromkeys(cand.get(w, [])))
-        random.shuffle(ids)
-        ids.sort(key=lambda i: abs(len(eng[i]) - 48))  # 中くらいの長さを優先
-        pick = []
-        for i in ids:
-            if len(pick) >= MAX_EX: break
-            pick.append(i)
-        means = ej[w]
-        blocks = sense_blocks(means)
-        sx = {}
-        if len(blocks) == 1:
-            sx = {0: pick[:]}
-        elif ids:
-            keysets = [sense_keys(b) for b in blocks]
-            best = {}
-            for i in ids[:300]:
-                k, sc = match_sense(pairs[i], keysets)
-                if k is not None and sc > best.get(k, (0, None))[0]:
-                    best[k] = (sc, i)
-            for k in sorted(best)[:MAX_SENSE_EX]:
-                sx[k] = [best[k][1]]
-        used = {i for v in sx.values() for i in v}
-        rest = [i for i in pick if i not in used][:max(0, MAX_EX - len(used))]
-        words[w] = dict(w=w, rank=rank[w], means=means, ex=pick, ids=ids[:1000], sx=sx, rest=rest, ipa=cmu.get(w),
-                        summary=plain_summary(means), terms=key_terms(means), exam=EXAM_TAG.get(w))
-
-    if os.environ.get("EXPORT_DB"):
-        export_db(os.environ["EXPORT_DB"], words, eng, pairs, form_of)
+    for n, w in enumerate(order, 1):
+        kj = defaultdict(list)
+        for j in big.get(w, {}).get("j", []):
+            if len(j) > 1 and j[1]: kj[j[1]].append(j[0])
+        sx, rest = examples.assign(w, S[w], cand.get(w, []), lambda t: sense_keys(t, kj), MAX_EX)
+        exam = [(sp["key"], sp["label"], site["exam"][sp["key"]][w]) for sp in EXAM_LISTS if w in site["exam"][sp["key"]]]
+        ipa = cmu.get(w)
+        if not ipa and w in ipa2: ipa = ipa2[w].replace("(:)", "").replace(":", "ː")
+        words[w] = dict(w=w, rank=n, senses=S[w], sx=sx, rest=rest, ipa=ipa, summary=summarize(w, S[w], S),
+                        terms=key_terms(S[w]), exam=exam)
+    if os.environ.get("DEBUG_GAPS"):    # 核の訳語（『』）なのに例文が無い語義の一覧
+        own = load_examples_extra()
+        with open(os.environ["DEBUG_GAPS"], "w", encoding="utf-8") as f:
+            for w in order:
+                x = words[w]
+                for k, q in enumerate(x["senses"][:SHOWN]):
+                    if k in x["sx"] or "base" in q or any(max((wt for rx, wt in sense_keys(q["text"]) if rx.search(j)), default=0) for _, j in own.get(w, [])): continue
+                    f.write(f'{x["rank"]}\t{w}\t{q["pos"]}\t{k}\t{"核" if "『" in re.sub("《[^》]*》", "", q["text"]) else ""}\t{q["text"]}\t{sum(map(len, x["sx"].values())) + len(x["rest"])}\n')
         return
-    build_site(words, eng, pairs, form_of)
+    if os.environ.get("EXPORT_DB"):
+        export_db(os.environ["EXPORT_DB"], words, form_of)
+        return
+    build_site(words, form_of, len(big))
 
 # ---------- アプリ用SQLite ----------
-def app_examples(x, blocks, pairs, eng=None, word=None, pos=None):
-    """語義ごとに1文ずつ（novelなら「小説」と「斬新な」の文を1つずつ）。語義が決まった文が足りない語は、語義の数（最大MAX_EX）まで語義不明の文で補う。"""
-    import sense_tags
-    by_sense, other = {}, []
-    for sid in x["ids"]:
-        k = 0 if len(blocks) == 1 else sense_tags.match_sense(pairs[sid], blocks, eng and eng[sid], word, pos)
-        if k >= 0 and k not in by_sense: by_sense[k] = sid
-        elif k < 0 and len(other) < MAX_EX: other.append(sid)
-        if len(by_sense) == len(blocks): break
-    out = sorted(((sid, k) for k, sid in by_sense.items()), key=lambda t: t[1])
-    out += [(sid, -1) for sid in other[:max(0, min(MAX_EX, len(blocks)) - len(out))]]
-    return out
-
-def export_db(path, words, eng, pairs, form_of):
+def export_db(path, words, form_of):
     import sqlite3
     if os.path.exists(path): os.remove(path)
     db = sqlite3.connect(path)
@@ -357,27 +265,18 @@ def export_db(path, words, eng, pairs, form_of):
         db.execute("insert into exam_lists values(?,?,?,?,?)",
                    (spec["key"], spec["label"], spec["title"], spec["desc"], i))
     kata = load_kata()
-    etf = os.path.join(DATA, "etymology.json")
-    et = json.load(open(etf, encoding="utf-8")) if os.path.exists(etf) else {}
-    import sense_tags
-    wikt = sense_tags.load_wikt(DATA)
-    adj_stems = sense_tags.adjective_stems(m for x in words.values() for m in x["means"])
+    et = json.load(open(os.path.join(CONTENT, "etym_en.json"), encoding="utf-8"))
     for w, x in words.items():
-        blocks = []
-        for m in x["means"]:
-            blocks += [b.strip() for b in m.split(" / ") if b.strip()]
-        blocks = blocks[:40]
-        pos_l = sense_tags.tag_blocks(w, blocks, wikt, adj_stems)
-        pos = json.dumps(pos_l, ensure_ascii=False)
-        senses = json.dumps([[re.sub(r"〈[CU]〉", "", q) for q in split_bullets(b)[:10]] for b in blocks[:40]], ensure_ascii=False)
+        pos = json.dumps([q["pos"] for q in x["senses"][:40]], ensure_ascii=False)
+        senses = json.dumps([[q["text"]] for q in x["senses"][:40]], ensure_ascii=False)
         e = re.sub(r"\s+", " ", et.get(w, "")).strip()
         if len(e) > 700:
             cut = e[:700]; e = cut[:cut.rfind(". ") + 1] if ". " in cut[300:] else cut.rstrip() + "…"
         db.execute("insert into words values(?,?,?,?,?,?,?,?,?,?)",
                    (w, x["rank"], x["ipa"], x["summary"], "、".join(x["terms"][:6]), senses, e, "・".join(kata.get(w, [])),
                     json.dumps(load_etym_ja()[w], ensure_ascii=False) if w in load_etym_ja() else "", pos))
-        for sid, k in app_examples(x, blocks, pairs, eng, w, pos_l):
-            db.execute("insert into examples values(?,?,?,?,?)", (w, eng[sid], pairs[sid], int(sid), k))
+        for k, l in [*x["sx"].items(), (-1, x["rest"])]:
+            for c in l: db.execute("insert into examples values(?,?,?,?,?)", (w, c[1], c[2], 0 if c[0][0] == "W" else int(c[0]), k))
         db.execute("insert into idx values(?,?,0)", (w, w))
         for k in kata.get(w, []):
             db.execute("insert into idx values(?,?,2)", (k, w))
@@ -429,7 +328,7 @@ def head(title, desc, path, extra=""):
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{esc(canon)}">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%F0%9F%93%97</text></svg>">
-<link rel="stylesheet" href="{up}assets/style.css">
+{THEME}<link rel="stylesheet" href="{up}assets/style.css{VER}">
 {extra}
 </head>
 <body data-up="{up}">
@@ -447,9 +346,9 @@ def foot(up):
     return f"""</main>
 <footer class="site-foot"><div class="wrap">
   <p><a href="{up}index.html">トップ</a> ・ <a href="{up}list/rank-1.html">頻度順リスト</a> ・ <a href="{up}about.html">このサイトについて・出典</a> ・ <a href="{up}privacy.html">プライバシーポリシー</a></p>
-  <p class="small">語義: EJDict-hand（パブリックドメイン）／例文: Tatoeba（CC BY 2.0 FR）／語源: Wiktionary（CC BY-SA）／発音: CMUdict</p>
+  <p class="small">語義: EJDict-hand（パブリックドメイン）／例文: Tatoeba（CC BY 2.0 FR）、日本語WordNet（NICT）／語源: Wiktionary（CC BY-SA）／発音: CMUdict</p>
 </div></footer>
-<script src="{up}assets/search.js" defer></script>
+<script src="{up}assets/search.js{VER}" defer></script>
 </body></html>
 """
 
@@ -489,12 +388,21 @@ def load_examples_extra():
     if not _EXX:
         d = {}
         import glob
-        for f in sorted(glob.glob(os.path.join(ROOT, "tools", "content", "examples_extra*.tsv"))):
+        for f in sorted(glob.glob(os.path.join(ROOT, "tools", "content", "examples_[ei][xg]*.tsv"))):
             for line in open(f, encoding="utf-8"):
                 p = line.rstrip("\n").split("\t")
                 if len(p) == 3: d.setdefault(p[0], []).append((p[1], p[2]))
         _EXX["d"] = d
     return _EXX["d"]
+
+_EXS = {}
+def load_examples_sense():
+    """語義を指定して書き下ろした例文(tools/content/examples_sense.tsv: 語\\t品詞の頭文字\\t語義に含まれる言葉\\t英文\\t和訳)。"""
+    if not _EXS:
+        for line in open(os.path.join(CONTENT, "examples_sense.tsv"), encoding="utf-8"):
+            w, p, key, en, jp = line.rstrip("\n").split("\t")
+            _EXS.setdefault(w, []).append((p, key, en, jp))
+    return _EXS
 
 def story_flow_html(story):
     """語源の説明文（『→』でつなげて書いてある）を、矢印つきのチップの並びで見せる。
@@ -508,7 +416,7 @@ def story_flow_html(story):
 
 def etym_html(w):
     if not _ETYM:
-        f = os.path.join(DATA, "etymology.json")
+        f = os.path.join(CONTENT, "etym_en.json")
         _ETYM["d"] = json.load(open(f, encoding="utf-8")) if os.path.exists(f) else {}
     t = _ETYM["d"].get(w, "").strip()
     ja = load_etym_ja().get(w)
@@ -540,7 +448,7 @@ def etym_html(w):
               '（<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" rel="noopener">CC BY-SA 4.0</a>）</p></details>\n')
     return h
 
-def word_page(x, words, order, pos, eng, pairs, form_of):
+def word_page(x, words, back):
     w = x["w"]
     up = "../"
     summ = x["summary"]
@@ -563,48 +471,58 @@ def word_page(x, words, order, pos, eng, pairs, form_of):
     for _, lbl, _ in exam:
         h += f' <span class="tag exam">{esc(lbl)}</span>'
     h += "</p>\n"
-    terms_line = "、".join(x["terms"][:6])
+    terms_line = x["summary"] if any("base" in q for q in x["senses"]) else "、".join(x["terms"][:6])
     if exam:
         seen_notes = []
         for _, _, n in exam:
             if n and n not in seen_notes: seen_notes.append(n)
         notes = "、".join(esc(n) for n in seen_notes)
         h += f'<p class="core exam"><span>{esc("・".join(exam_labels))}</span>{notes or "受験でよく出る単語です。"}</p>\n'
-    if terms_line and not (exam and terms_line == x["summary"]):
+    if terms_line and not (exam and terms_line == x["summary"] and "の過去" not in terms_line):
         h += f'<p class="core"><span>要点</span>{esc(terms_line)}</p>\n'
     h += '<h2>意味</h2>\n'
-    blocks = sense_blocks(x["means"])
-    fx = {f for f, b in form_of.items() if b == w}
+    fx = back.get(w, set())
     def ex_li(en, jp, sid=None):
         src = (f'<p class="src"><a href="https://tatoeba.org/ja/sentences/show/{sid}" rel="nofollow noopener">Tatoeba #{sid}</a></p>'
-               if sid else "")
+               if sid and sid[0] != "W" else '<p class="src">日本語WordNet</p>' if sid else "")
         return f'<li><p class="en">{hl(en, w, fx)}</p><p class="ja">{esc(jp)}</p>{src}</li>\n'
-    under = {k: [ex_li(eng[i], pairs[i], i) for i in v] for k, v in x["sx"].items()}
-    below = [ex_li(eng[i], pairs[i], i) for i in x["rest"]]
-    # 書き下ろしの例文（Tatoebaに例文が足りない語）も、合う語義の下に置く
-    n_tatoeba = sum(len(v) for v in under.values()) + len(below)
-    own = load_examples_extra().get(w, [])[:max(0, MAX_EX - n_tatoeba)]
-    keysets = [sense_keys(b) for b in blocks] if own else []
+    ss = x["senses"]
+    under = {k: [ex_li(c[1], c[2], c[0]) for c in v] for k, v in x["sx"].items()}
+    below = [ex_li(c[1], c[2], c[0]) for c in x["rest"]]
+    # 書き下ろしの例文も、合う語義の下に置く。医学英語は必ず載せ、ほかの語はTatoebaの例文が足りないときに補う
+    n_ex = sum(len(v) for v in under.values()) + len(below)
+    own = load_examples_extra().get(w, [])
+    if not any(k == "igaku" for k, _, _ in x["exam"]): own = own[:max(0, MAX_EX - n_ex)]
+    keysets = [sense_keys(q["text"]) for q in ss]
     for en, jp in own:
-        k = 0 if len(blocks) == 1 else match_sense(jp, keysets)[0]
-        if k is None: below.append(ex_li(en, jp))
-        else: under.setdefault(k, []).append(ex_li(en, jp))
-    h += '<ol class="senses">\n'
-    for k, b in enumerate(blocks):
-        parts = split_bullets(b)
-        h += "<li>" + "<br>".join(fmt_sense(p) for p in parts[:10])
-        if k in under:
-            h += '\n<ul class="ex">\n' + "".join(under[k]) + "</ul>\n"
-        h += "</li>\n"
-    h += "</ol>\n"
-    if sum(len([b.strip() for b in m.split(" / ") if b.strip()]) for m in x["means"]) > MAX_SENSES:
-        h += '<p class="small">※ 一部の語義を省略しています。</p>\n'
+        sc = [max((wt for rx, wt in ks if rx.search(jp)), default=0) for ks in keysets]
+        k = 0 if len(ss) == 1 else sc.index(max(sc)) if max(sc) else None
+        if k is None: below.insert(0, ex_li(en, jp))
+        else: under.setdefault(k, []).insert(0, ex_li(en, jp))
+    for p, key, en, jp in load_examples_sense().get(w, []):
+        k = next((k for k, q in enumerate(ss) if q["pos"][:1] == p and key in re.sub("[『』]", "", q["text"])), None)
+        if k is None: print("語義が見つからない例文:", w, key)
+        else: under[k] = [ex_li(en, jp)] + under.get(k, [])[:1]
+    def sense_li(k):
+        q = ss[k]
+        t = "<li>" + "".join(f'<span class="sub">{g}</span>' for g in q["tags"]) + fmt_sense(q["text"])
+        b = q.get("base")
+        if b in words: t += f' <a class="base" href="{b}.html">{b}（{esc(words[b]["summary"].split("、")[0])}）を見る</a>'
+        if k in under: t += '\n<ul class="ex">\n' + "".join(under[k]) + "</ul>\n"
+        return t + "</li>\n"
+    def groups(ks):     # 品詞ごとにまとめる
+        g = {}
+        for k in ks: g.setdefault(ss[k]["pos"], []).append(k)
+        return "".join(f'<h3 class="pos">{p}</h3>\n<ol class="senses">\n{"".join(map(sense_li, v))}</ol>\n' for p, v in g.items())
+    first = [k for k in range(len(ss)) if k < SHOWN or k in under]
+    more = [k for k in range(len(ss)) if k not in first]
+    h += groups(first)
+    if more: h += f'<details class="more"><summary>ほかの語義（{len(more)}）</summary>\n{groups(more)}</details>\n'
     h += '<div class="adslot" data-slot="mid"></div>\n'
     if below:
         h += f"<h2>{'その他の例文' if under else '例文'}</h2>\n<ul class=\"ex\">\n" + "".join(below) + "</ul>\n"
     h += etym_html(w)
     alpha0 = _ALPHA.setdefault("a", sorted(words))
-    import bisect
     lo = bisect.bisect_left(alpha0, w)
     rel = []
     while lo < len(alpha0) and alpha0[lo].startswith(w) and len(rel) < 30:
@@ -620,23 +538,25 @@ def word_page(x, words, order, pos, eng, pairs, form_of):
     h += "</article>\n" + foot(up)
     return h
 
-def build_site(words, eng, pairs, form_of):
+def build_site(words, form_of, n_big):
     for sub in ("w", "list"):
         shutil.rmtree(os.path.join(OUT, sub), ignore_errors=True)
     order = sorted(words, key=lambda w: words[w]["rank"])
-    pos = {w: i for i, w in enumerate(order)}
+    back = defaultdict(set)
+    for f, b in form_of.items(): back[b].add(f)
+    for f, b in json.load(open(os.path.join(ROOT, "big/irr.json"), encoding="utf-8")).items(): back[b].add(f)
     for w in order:
-        write(f"w/{w}.html", word_page(words[w], words, order, pos, eng, pairs, form_of))
+        write(f"w/{w}.html", word_page(words[w], words, back))
 
-    # 検索インデックス: [表記, 遷移先, 要約]
+    # 検索インデックス: [見出し, 見出し, 要約]、活用形とカタカナは [表記, 見出し]
     idx = [[w, w, words[w]["summary"]] for w in order]
     for f, b in form_of.items():
         if b in words:
-            idx.append([f, b, words[b]["summary"]])
+            idx.append([f, b])
     for w, ks in KATA_WORDS.items():
         if w in words:
             for k in ks:
-                idx.append([k, w, words[w]["summary"]])
+                idx.append([k, w])
     idx.sort(key=lambda r: (words.get(r[1], {}).get("rank", 10**9), r[0]))
     write("assets/index.json", json.dumps(idx, ensure_ascii=False, separators=(",", ":")))
 
@@ -690,20 +610,21 @@ def build_site(words, eng, pairs, form_of):
         write(f'list/{spec["key"]}.html', h)
 
     # トップ
-    h = head(f"{SITE} — 広告の少ない、読みやすい英和辞書", f"英単語の意味・発音・例文をすばやく調べられる無料の英和辞書。{len(words)}語収録。", "")
+    rank_links = [f'<a href="list/rank-{k}.html">{(k-1)*step+1}〜{min(k*step, len(order))}位</a>' for k in range(1, len(bands)+1)]
+    h = head(f"{SITE} — 広告の少ない、読みやすい英和辞書", f"英単語の意味・発音・例文をすばやく調べられる無料の英和辞書。表現・専門用語を含む約{n_big // 10000}万項目。", "")
     h += f"""<section class="hero">
 <h1>{SITE}</h1>
-<p>調べたい英単語を入力するだけ。意味・発音・日本語訳つきの例文まで、1ページで確認できます。</p>
-<p class="small">カタカナ（シャープ、サービス など）でも検索できます。活用形（running など）は、もとの単語のページに案内します。</p>
+<p>英単語や表現を入力するだけ。意味・発音・日本語訳つきの例文まで、1ページで確認できます。</p>
+<p class="small">「心不全」のような日本語や、「シャープ」のようなカタカナからも引けます。活用形（running など）は、もとの単語に案内します。</p>
 </section>
-<p class="small"><b>NEW</b>　2026/12/24　見出しを約1.5万語から約25万項目に増やしました。take care of のような表現や、heart failure のような専門用語も引けます。単語のページでは、その語を含む表現も見られます。</p>
-<h2>よく使われる単語</h2>
-<p class="chips">{" ".join(f'<a href="w/{w}.html">{w}</a>' for w in [x for x in order if x not in FEATURED_EXCLUDE][:80])}</p>
-<h2>頻度順で探す</h2>
-<p class="chips">{" ".join(f'<a href="list/rank-{k}.html">{(k-1)*step+1}〜{min(k*step, len(order))}位</a>' for k in range(1, len(bands)+1))}</p>
+<p class="small news"><b>NEW</b>　2026/12/24　語義を品詞ごとに分け、基本語の語義の誤りを直しました。語義に合う例文を増やし、日本語からの検索、つづり間違いの候補、音声の読み上げ、昼モードと夜モードの切り替えに対応しました。</p>
+<section id="recent" hidden><h2>最近調べた単語</h2><p class="chips"></p></section>
+{"".join(f'<h2>{esc(spec["title"])}</h2><p class="chips"><a class="all" href="list/{spec["key"]}.html">一覧（{len(ew)}語）</a> ' + " ".join(f'<a href="w/{w}.html">{w}</a>' for w in ew[:16]) + "</p>" for spec, ew in sorted(exam_pages, key=lambda t: t[0]["key"] != "igaku"))}
 <h2>カタカナ語から探す</h2>
-<p class="chips"><a href="list/katakana.html">カタカナ語の英語 一覧</a> {" ".join(f'<a href="w/{w}.html">{KATA_WORDS[w][0]}</a>' for w in kw[:24])}</p>
-{"".join(f'<h2>{esc(spec["title"])}</h2><p class="chips"><a href="list/{spec["key"]}.html">{esc(spec["title"])} 一覧（{len(ew)}語）</a> ' + " ".join(f'<a href="w/{w}.html">{w}</a>' for w in ew[:24]) + "</p>" for spec, ew in exam_pages)}
+<p class="chips"><a class="all" href="list/katakana.html">一覧（{len(kw)}語）</a> {" ".join(f'<a href="w/{w}.html">{KATA_WORDS[w][0]}</a>' for w in kw[:16])}</p>
+<h2>頻度順で探す</h2>
+<p class="chips">{" ".join(rank_links[:6])}</p>
+<details class="more"><summary>{6 * step + 1}位から先を見る</summary><p class="chips">{" ".join(rank_links[6:])}</p></details>
 <h2>頭文字で探す</h2>
 <p class="chips">{" ".join(f'<a href="list/{L}.html">{L.upper()}</a>' for L in letters)}</p>
 """
@@ -715,12 +636,12 @@ def build_site(words, eng, pairs, form_of):
 <p>{SITE}は、英単語の意味・発音・例文をすばやく調べるための無料の英和辞書です。個人が運営しています。</p>
 <h2>データの出典</h2>
 <ul>
-<li><b>語義</b>: <a href="https://github.com/kujirahand/EJDict" rel="noopener">EJDict-hand</a>（パブリックドメイン／CC0）。収録語義は簡潔なため、辞書としての網羅性は市販の辞書に及びません。</li>
+<li><b>語義</b>: <a href="https://github.com/kujirahand/EJDict" rel="noopener">EJDict-hand</a>（パブリックドメイン／CC0）。収録語義は簡潔なため、辞書としての網羅性は市販の辞書に及びません。医学英語などの一部の語義は、当サイトで書き足しています。</li>
 <li><b>大辞典（例文のない項目・語を含む表現・日本語での言い方）</b>: <a href="https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project" rel="noopener">JMdict</a>（<a href="https://www.edrdg.org/" rel="noopener">EDRDG</a>、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" rel="noopener">CC BY-SA 4.0</a>）を英語から引けるように並べ替えたものと、<a href="https://bond-lab.github.io/wnja/" rel="noopener">日本語WordNet</a>（© 2009, 2010 NICT）、英語の説明は <a href="https://wordnet.princeton.edu/" rel="noopener">WordNet 3.0</a>（© Princeton University）です。並べ替えたデータ（big/ 以下）も CC BY-SA 4.0 で利用できます。機械的に並べ替えているため、その英語の訳として合わない日本語が混じることがあります。</li>
-<li><b>例文</b>: <a href="https://tatoeba.org/" rel="noopener">Tatoeba</a> プロジェクトの投稿文（<a href="https://creativecommons.org/licenses/by/2.0/fr/" rel="noopener">CC BY 2.0 FR</a>）。各例文のリンクから原文と投稿者を確認できます。例文はユーザー投稿のため、不自然な表現を含む場合があります。Tatoebaに例文が無い単語には、当サイトで書いた例文（出典リンクの無いもの）を載せています。</li>
+<li><b>例文</b>: <a href="https://tatoeba.org/" rel="noopener">Tatoeba</a> プロジェクトの投稿文（<a href="https://creativecommons.org/licenses/by/2.0/fr/" rel="noopener">CC BY 2.0 FR</a>）。各例文のリンクから原文と投稿者を確認できます。例文はユーザー投稿のため、不自然な表現を含む場合があります。足りない語義は、日本語WordNet（© 2009, 2010 NICT）と Princeton WordNet の例文で補っています。どちらにも例文が無い単語には、当サイトで書いた例文（出典リンクの無いもの）を載せています。どの語義の例文かは、和訳と品詞から機械的に決めているため、合っていないことがあります。</li>
 <li><b>頻度</b>: Tatoeba の英文中の出現頻度から算出しています。一般的な英語全体の頻度とは異なる場合があります。</li>
-<li><b>語源</b>: <a href="https://en.wiktionary.org/" rel="noopener">Wiktionary</a>（<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" rel="noopener">CC BY-SA 4.0</a>）の語源欄を、加工せず原文（英語）のまま一部抜粋して掲載しています。各ページのリンクから原典と編集履歴を確認できます。</li>
-<li><b>発音記号</b>: <a href="https://github.com/cmusphinx/cmudict" rel="noopener">CMU Pronouncing Dictionary</a>（米国発音）から自動変換しています。Copyright (C) 1993-2015 Carnegie Mellon University. All rights reserved.</li>
+<li><b>語源</b>: <a href="https://en.wiktionary.org/" rel="noopener">Wiktionary</a>（<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" rel="noopener">CC BY-SA 4.0</a>）の語源欄を、「英語の原文」に一部抜粋して掲載しています。各ページのリンクから原典と編集履歴を確認できます。日本語の図解は、当サイトで書いたものです。</li>
+<li><b>発音記号</b>: <a href="https://github.com/cmusphinx/cmudict" rel="noopener">CMU Pronouncing Dictionary</a>（米国発音）から自動変換しています。無い語は EJDict-hand の発音記号です。音声は、お使いの端末の読み上げ機能によるもので、発音記号と一致しないことがあります。Copyright (C) 1993-2015 Carnegie Mellon University. All rights reserved.</li>
 </ul>
 <h2>広告について</h2>
 <p>運営費をまかなうため、将来的に広告を表示することがあります。読みやすさを損なわないよう、表示は最小限にします。</p>
@@ -729,6 +650,15 @@ def build_site(words, eng, pairs, form_of):
 """
     about += foot("")
     write("about.html", about)
+
+    # 404（どの階層からも効くように、絶対パスで書く）
+    base = "/" + BASE_URL.split("//", 1)[1].partition("/")[2]
+    base = base.rstrip("/") + "/"
+    nf = head(f"ページが見つかりません | {SITE}", "ページが見つかりません", "404.html", '<meta name="robots" content="noindex">')
+    nf += '<h1>ページが見つかりません</h1>\n<p>上の欄から、単語を検索してください。</p>\n<div id="nf"></div>\n<p><a href="index.html">トップへ戻る</a></p>\n' + foot("")
+    nf = nf.replace('data-up=""', f'data-up="{base}"')
+    nf = re.sub(r'(href|src)="(?!https?:|data:|/|#)([^"]+)"', lambda m: f'{m[1]}="{base}{m[2]}"', nf)
+    write("404.html", nf)
 
     pv = head(f"プライバシーポリシー | {SITE}", "プライバシーポリシー", "privacy.html")
     pv += f"""<h1>プライバシーポリシー</h1>
