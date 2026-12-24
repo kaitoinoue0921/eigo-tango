@@ -311,13 +311,21 @@ def seo_head(title, desc, canon, is_top):
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>"""
 
+INDEXED = set()
+def indexable(x):
+    """検索に出す単語ページ: 医学英語と、日本語の語源解説がある語。どちらも例文が2文以上あるもの。"""
+    w = x["w"]
+    n = sum(map(len, x["sx"].values())) + len(x["rest"]) + len(load_examples_extra().get(w, [])) + len(load_examples_sense().get(w, []))
+    return n >= 2 and (any(k == "igaku" for k, _, _ in x["exam"]) or w in load_etym_ja())
+
 def head(title, desc, path, extra=""):
     canon = f"{BASE_URL}/{path}".rstrip("/") if path else BASE_URL + "/"
     up = "../" * path.count("/")
     if path in SEO_PAGES:
         extra += seo_head(title, desc, canon, path == "")
     # 自動生成の単語・一覧ページは検索/AdSense審査の対象から外す(2026-10-22 有用性の低いコンテンツで不合格)
-    if path.startswith(("w/", "list/")):
+    # 2026-12-24: 独自の内容があるページ(INDEXED)だけ検索対象に戻した。減らすときは indexable() の条件を厳しくする
+    if path.startswith(("w/", "list/")) and path not in INDEXED:
         extra = '<meta name="robots" content="noindex">\n' + extra
     return f"""<!doctype html>
 <html lang="ja">
@@ -457,7 +465,7 @@ def word_page(x, words, back):
     exam = x.get("exam") or []
     exam_labels = [lbl for _, lbl, _ in exam]
     exam_title = f"【{'・'.join(exam_labels)}】" if exam_labels else ""
-    title = f"{exam_title}{w}{kmain}の意味・発音・例文・語源 | {SITE}"
+    title = f"{exam_title}{w}{kmain}の意味は「{'、'.join((exam[0][2].split(chr(12290))[0] if exam and exam[0][0] == 'igaku' else summ).split('、')[:2])}」発音・例文・語源 | {SITE}"
     desc = f"英単語 {w}" + (f"（カタカナ語「{'・'.join(kt)}」）" if kt else "") + f" の意味は「{summ}」。" + (f"{'・'.join(exam_labels)}レベルの単語です。" if exam_labels else "") + (f"発音記号 /{x['ipa']}/。" if x["ipa"] else "") + "日本語訳つきの例文で使い方を確認できます。"
     ld = json.dumps({"@context": "https://schema.org", "@type": "DefinedTerm", "name": w,
                      "description": summ, "inLanguage": "en",
@@ -545,6 +553,8 @@ def build_site(words, form_of, n_big):
     back = defaultdict(set)
     for f, b in form_of.items(): back[b].add(f)
     for f, b in json.load(open(os.path.join(ROOT, "big/irr.json"), encoding="utf-8")).items(): back[b].add(f)
+    INDEXED.update(f"w/{w}.html" for w in order if indexable(words[w]))
+    INDEXED.update([f'list/{sp["key"]}.html' for sp in EXAM_LISTS] + ["list/katakana.html"])
     for w in order:
         write(f"w/{w}.html", word_page(words[w], words, back))
 
@@ -617,7 +627,7 @@ def build_site(words, form_of, n_big):
 <p>英単語や表現を入力するだけ。意味・発音・日本語訳つきの例文まで、1ページで確認できます。</p>
 <p class="small">「心不全」のような日本語や、「シャープ」のようなカタカナからも引けます。活用形（running など）は、もとの単語に案内します。</p>
 </section>
-<p class="small news"><b>NEW</b>　2026/12/24　語義を品詞ごとに分け、基本語の語義の誤りを直しました。語義に合う例文を増やし、日本語からの検索、つづり間違いの候補、音声の読み上げ、昼モードと夜モードの切り替えに対応しました。</p>
+<p class="small news"><b>NEW</b>　2026/12/24　語義を品詞ごとに分け、基本語の語義の誤りを直しました。語義に合う例文を増やし（英検・TOEFL・大学受験・医学英語は書き下ろしも追加）、日本語からの検索、つづり間違いの候補、音声の読み上げ、昼モードと夜モードの切り替えに対応しました。</p>
 <section id="recent" hidden><h2>最近調べた単語</h2><p class="chips"></p></section>
 {"".join(f'<h2>{esc(spec["title"])}</h2><p class="chips"><a class="all" href="list/{spec["key"]}.html">一覧（{len(ew)}語）</a> ' + " ".join(f'<a href="w/{w}.html">{w}</a>' for w in ew[:16]) + "</p>" for spec, ew in sorted(exam_pages, key=lambda t: t[0]["key"] != "igaku"))}
 <h2>カタカナ語から探す</h2>
@@ -679,7 +689,7 @@ def build_site(words, form_of, n_big):
            [f'list/{spec["key"]}.html' for spec, _ in exam_pages] + \
            [f"list/rank-{n}.html" for n in range(1, len(bands) + 1)] + [f"w/{w}.html" for w in order]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    sm += "".join(f"<url><loc>{BASE_URL}/{u}</loc></url>\n" for u in urls if not u.startswith(("w/", "list/"))) + "</urlset>\n"
+    sm += "".join(f"<url><loc>{BASE_URL}/{u}</loc></url>\n" for u in urls if u in INDEXED or not u.startswith(("w/", "list/"))) + "</urlset>\n"
     write("sitemap.xml", sm)
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE_URL}/sitemap.xml\n")
     print("built", len(order), "words,", len(urls), "urls")
