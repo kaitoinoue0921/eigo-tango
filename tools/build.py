@@ -209,6 +209,9 @@ def main():
     for w in MED:
         site["exam"]["igaku"].setdefault(w, "、".join(MED[w]["terms"]))
         if w not in order: order.append(w)     # 頻度順には入れない（new）
+    for w, m in load_exam_terms().items():
+        site["exam"][m["key"]].setdefault(w, "・".join(m["terms"]))
+        if w not in order: order.append(w)
     cmu = load_cmu()
     S, ipa2, big = senses_mod.load_senses(order, site["exam"]["igaku"])
     for w, m in MED.items():       # 元の辞書に医学の訳が無い語に足す
@@ -216,6 +219,8 @@ def main():
         if m["terms"][0] in miss or not S[w]:
             q = dict(pos=m["pos"], tags=[], text="『" + m["terms"][0] + "』" + "".join("," + t for t in m["terms"][1:]))
             S[w].insert(len(S[w]) if w in GENERAL else 0, q)
+    for w, m in load_exam_terms().items():   # 辞書に語義が無い語だけ、書いた訳を使う
+        if not S[w]: S[w].append(dict(pos={"名": "名詞", "形": "形容詞", "動": "動詞", "副": "副詞"}[m["pos"]], tags=[], text="『" + m["terms"][0] + "』" + "".join("," + t for t in m["terms"][1:])))
     ipa_x = dict(l.split() for l in open(os.path.join(CONTENT, "ipa_extra.txt"), encoding="utf-8"))
     cand = examples.load([os.path.join(DATA, f) for f in ("tagged.jsonl", "wn_tagged.jsonl")], set(order))
     attested = set()
@@ -407,7 +412,8 @@ GENERAL = set("culture delivery labor shock burn outcome reflex inspection percu
               "drainage relapse dissection obstruction sentinel axial resonance shunt perforation temporal indolent cavernous inhibitor recurrence adjuvant "
               "imaging enhancement infiltration permeability proliferation irradiation degeneration systemic receptor ventilation trauma depression anxiety "
               "wound bone muscle infection complication screening sensitivity specificity toxicity rehabilitation immunity premature coma obesity stroke cough "
-              "fever bleeding pregnancy surgery vaccine fatigue numbness chronic acute symptom steroid malformation occipital outcome".split())
+              "fever bleeding pregnancy surgery vaccine fatigue numbness chronic acute symptom steroid malformation occipital outcome "
+              "flutter aspiration blast smear colonization contrast marker occult antagonist compulsion clearance".split())
 def load_med():
     if MED: return MED
     MED_CATS.append(("脳腫瘍・放射線・病理", []))
@@ -422,6 +428,20 @@ def load_med():
     for l in open(os.path.join(CONTENT, "igaku_yomi.txt"), encoding="utf-8"):
         w, y = l.split(); YOMI[w] = y; MED_CATS[0][1].append(w)
     return MED
+
+# ---------- 試験の追加語（tools/content/exam_terms.txt: 語|品詞|訳|英文|和訳。「# リストのkey」で区切る） ----------
+_EXT = {}
+def load_exam_terms():
+    """語 -> dict(key, pos, terms, en, ja)"""
+    f = os.path.join(CONTENT, "exam_terms.txt")
+    if not _EXT and os.path.exists(f):
+        key = None
+        for l in open(f, encoding="utf-8"):
+            l = l.rstrip("\n")
+            if l.startswith("# "): key = l[2:]; continue
+            w, pos, terms, en, ja = l.split("|")
+            _EXT[w] = dict(key=key, pos=pos, terms=terms.split(","), en=en, ja=ja)
+    return _EXT
 
 def med_gloss(x):
     """医学英語としての短い訳。"""
@@ -530,6 +550,7 @@ def load_examples_extra():
                 p = line.rstrip("\n").split("\t")
                 if len(p) == 3: d.setdefault(p[0], []).append((p[1], p[2]))
         for w, m in load_med().items(): d.setdefault(w, []).insert(0, (m["en"], m["ja"]))
+        for w, m in load_exam_terms().items(): d.setdefault(w, []).insert(0, (m["en"], m["ja"]))
         _EXX["d"] = d
     return _EXX["d"]
 
@@ -787,7 +808,7 @@ def build_site(words, form_of, n_big):
 <p>英単語や表現を入力するだけ。意味・発音・日本語訳つきの例文まで、1ページで確認できます。</p>
 <p class="small">「心不全」のような日本語や、「シャープ」のようなカタカナからも引けます。活用形（running など）は、もとの単語に案内します。</p>
 </section>
-<p class="small news"><b>NEW</b>　2026/12/24　医学英語を診療科ごとに約440語へ増やし、読み方と語の部品を付けました。答えを隠して覚える<a href="tango.html">単語帳</a>も使えます。<a href="guide/index.html">医学英語の解説</a>は8本です。</p>
+<p class="small news"><b>NEW</b>　2026/12/25　<a href="tango.html">単語帳</a>の語を増やしました。医学英語は788語、英検準1級は950語、英検2級は835語、TOEFLは988語、大学受験は939語です。<a href="guide/index.html">医学英語の解説</a>は8本です。</p>
 <h2>単語帳</h2>
 <p>単語ページの「単語帳に入れる」で集めた語と、医学英語・英検・TOEFL・大学受験の語を、答えを隠して確認できます。</p>
 <p><a class="btn" href="tango.html">単語帳を開く</a></p>

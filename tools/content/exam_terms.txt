@@ -1,0 +1,704 @@
+# eiken-p1
+acclaim|名|称賛,喝采|The young pianist earned wide acclaim for her debut concert.|若いピアニストはデビュー公演で幅広い称賛を得た。
+allude|動|ほのめかす,言及する|The speaker briefly alluded to the ongoing budget dispute.|講演者は進行中の予算論争に簡潔に言及した。
+annihilate|動|全滅させる,壊滅させる|The sudden frost nearly annihilated the region's orange crop.|突然の霜がその地域のオレンジの収穫をほぼ壊滅させた。
+ardent|形|熱心な,情熱的な|He has been an ardent supporter of local libraries for years.|彼は長年にわたり地域図書館の熱心な支援者である。
+assault|名|暴行,襲撃|Police arrested the suspect after the late-night street assault.|警察は深夜の路上暴行の後に容疑者を逮捕した。
+atrocity|名|残虐行為,凶悪犯罪|Historians documented every atrocity committed during the brutal war.|歴史家たちはその苛烈な戦争中に起きたあらゆる残虐行為を記録した。
+avalanche|名|雪崩|Heavy spring snowfall triggered a dangerous avalanche near the pass.|春の大量降雪が峠付近で危険な雪崩を引き起こした。
+banal|形|ありふれた,陳腐な|The movie relied on banal dialogue and predictable plot twists.|その映画はありふれた会話と予想どおりの展開に頼っていた。
+barricade|名|バリケード,遮断壁|Workers erected a wooden barricade around the damaged bridge.|作業員たちは損傷した橋の周囲に木製のバリケードを設置した。
+bizarre|形|奇妙な,風変わりな|Residents reported a bizarre bright light moving across the sky.|住民たちは空を横切る奇妙な明るい光を目撃したと報告した。
+boycott|動|不買する,ボイコットする|Consumers decided to boycott the brand over poor factory conditions.|消費者は劣悪な工場環境を理由にそのブランドを不買することにした。
+brawl|名|乱闘,大げんか|Security officers quickly broke up a brawl near the exit.|警備員たちは出口付近で起きた乱闘を素早く鎮めた。
+breach|名|違反,侵害|The company faced heavy fines for a serious data breach.|その企業は重大な情報漏洩で多額の罰金を科された。
+brisk|形|きびきびした,活発な|A brisk morning walk boosted her energy before work.|きびきびした朝の散歩が出勤前の彼女の活力を高めた。
+burgeon|動|急成長する,芽生える|Interest in urban gardening began to burgeon across the city.|都市園芸への関心が市内各地で急成長し始めた。
+calamity|名|大災害,惨事|Poor drainage turned the heavy storm into an urban calamity.|排水不良がその激しい嵐を都市の大災害に変えた。
+camaraderie|名|仲間意識,連帯感|Long training sessions built strong camaraderie among the teammates.|長時間の練習がチームメイト間に強い仲間意識を育んだ。
+chasm|名|深い裂け目,溝|A deep chasm divided the two rocky mountain ridges.|深い裂け目が二つの岩山の尾根を隔てていた。
+clamor|名|騒ぎ,要求の声|Public clamor forced the council to reconsider the parking fee.|世間の強い要求の声により議会は駐車料金を再検討した。
+clench|動|固く握る,食いしばる|She clenched her fists to stay calm during the speech.|彼女は演説中に落ち着きを保つため拳を固く握った。
+collude|動|共謀する,結託する|Investigators proved that two contractors colluded to inflate prices.|捜査官は2社の請負業者が価格をつり上げるため共謀したと証明した。
+commute|動|通勤する,通学する|Many residents commute over an hour into the central district.|多くの住民が中心地区へ1時間以上かけて通勤している。
+compassionate|形|思いやりがある,慈悲深い|A compassionate nurse comforted the frightened child before surgery.|思いやりのある看護師が手術前に怯える子どもを慰めた。
+compliment|名|ほめ言葉,賛辞|The chef smiled warmly at the guest's sincere compliment.|料理長は客の心のこもったほめ言葉に温かく微笑んだ。
+condolence|名|哀悼,お悔やみ|Neighbors sent flowers and heartfelt condolences to the grieving family.|近所の人々は悲しむ家族に花と心からの哀悼を送った。
+confide|動|打ち明ける,信用する|He finally confided his career worries to a trusted mentor.|彼はついに信頼する助言者に仕事の悩みを打ち明けた。
+congested|形|混雑した,渋滞した|Expressway lanes remained heavily congested throughout the holiday weekend.|高速道路の車線は連休中ずっと激しく渋滞していた。
+connoisseur|名|目利き,鑑定家|As a tea connoisseur, she recognized the rare harvest immediately.|茶の目利きとして彼女は希少な新茶をすぐに見分けた。
+conscript|動|徴兵する,強制的に集める|The empire began to conscript young farmers during the crisis.|その帝国は危機の際に若い農民を徴兵し始めた。
+convalesce|動|回復する,静養する|He stayed at his parents' house to convalesce after pneumonia.|彼は肺炎の後、静養するため両親の家に滞在した。
+corrode|動|腐食する,むしばむ|Salty sea air can rapidly corrode exposed iron railings.|塩分を含む海風はむき出しの鉄製手すりを急速に腐食させる。
+corrupt|形|腐敗した,汚職の|A corrupt official accepted bribes from local construction firms.|腐敗した役人が地元の建設会社から賄賂を受け取っていた。
+counterfeit|形|偽造の,にせの|Bank tellers quickly spotted the counterfeit bill under bright light.|銀行窓口係は明るい光の下で偽造紙幣をすぐに見抜いた。
+coup|名|クーデター,政変|A sudden military coup overthrew the elected president overnight.|突然の軍事クーデターが一夜にして選ばれた大統領を打倒した。
+crave|動|切望する,強く求める|After the long marathon, runners crave cold water and rest.|長いマラソンの後、走者たちは冷たい水と休息を切望する。
+crevice|名|割れ目,隙間|Tiny lizards hid inside a narrow crevice in the cliff.|小さなトカゲが崖の狭い割れ目の中に隠れていた。
+culprit|名|犯人,原因|Faulty wiring turned out to be the culprit behind the fire.|配線不良がその火災の原因であることが判明した。
+daunting|形|気が遠くなるような,手ごわい|Learning three languages simultaneously seemed like a daunting challenge.|3つの言語を同時に学ぶことは手ごわい挑戦に思えた。
+deadlock|名|行き詰まり,膠着状態|Wage talks reached a deadlock after six hours of debate.|賃金交渉は6時間の議論の末に行き詰まりに達した。
+dearth|名|欠乏,不足|A dearth of affordable housing pushed young workers away.|手頃な住宅の不足が若い労働者を遠ざけた。
+debacle|名|大失敗,総崩れ|The poorly planned product launch ended in a costly debacle.|計画不足の新製品発表は多額の損失を伴う大失敗に終わった。
+debris|名|がれき,破片|Emergency crews cleared fallen debris from the flooded highway.|救急隊は冠水した高速道路から散乱したがれきを撤去した。
+decree|名|法令,布告|The king issued a decree lowering taxes on staple grains.|王は主食の穀物にかかる税を下げる法令を発布した。
+default|名|債務不履行,滞納|Rising interest rates pushed the struggling borrower into default.|金利上昇が苦境にある借り手を債務不履行に追い込んだ。
+defiant|形|反抗的な,挑戦的な|The defiant protesters refused to leave the plaza before midnight.|反抗的な抗議者たちは真夜中前に広場を離れることを拒んだ。
+deft|形|手際よい,巧みな|With a deft flick, the potter shaped the spinning clay.|手際よい手つきで陶工は回る粘土を成形した。
+defuse|動|鎮静化する,危機を回避する|Careful mediation helped defuse the tense dispute between departments.|慎重な仲介が部署間の緊迫した対立を鎮静化するのに役立った。
+dejected|形|落胆した,気落ちした|She looked dejected after narrowly missing the final round.|彼女は決勝進出を惜しくも逃して落胆した様子だった。
+delude|動|欺く,思い込ませる|He tried to delude himself into thinking the risk was minor.|彼は危険性が小さいと自分自身に思い込ませようとした。
+demeanor|名|態度,振る舞い|Her calm demeanor reassured everyone during the power outage.|彼女の落ち着いた態度が停電中の全員を安心させた。
+demote|動|降格させる|Management had to demote the director following repeated safety lapses.|経営陣は度重なる安全管理不備の後にその部長を降格させた。
+denigrate|動|けなす,中傷する|He never stooped to denigrate rivals during the election campaign.|彼は選挙運動中に相手をけなすようなことは決してしなかった。
+deplore|動|強く非難する,嘆く|Human rights groups strongly deplore violence against peaceful demonstrators.|人権団体は平和的なデモ参加者への暴力を強く非難している。
+deport|動|国外追放する|Authorities moved to deport visitors who overstayed their tourist visas.|当局は観光ビザの期限を超過した訪問者を国外追放する手続きをとった。
+derail|動|脱線させる,頓挫させる|A sudden strike threatened to derail the entire railway expansion.|突然のストライキが鉄道拡張計画全体を頓挫させる恐れがあった。
+deride|動|あざける,嘲笑する|Critics initially tended to deride the inventor's unusual solar design.|批評家たちは当初、発明家の風変わりな太陽光設計をあざける傾向があった。
+desolate|形|荒涼とした,わびしい|Only sparse grass survived across the desolate volcanic plain.|荒涼とした火山平原にはまばらな草だけが生き残っていた。
+destitute|形|極貧の,困窮した|Local charities distributed warm meals to destitute winter residents.|地元の慈善団体は冬の困窮した住民たちに温かい食事を配った。
+detest|動|激しく嫌う,憎む|She openly detests noisy crowds during rush hour commutes.|彼女は通勤ラッシュ時の騒がしい人混みを公然と嫌っている。
+detour|名|迂回路,遠回り|Road construction forced drivers onto a twenty-minute rural detour.|道路工事により運転手たちは20分の郊外への迂回路を強いられた。
+devastate|動|壊滅させる,ひどく打ちのめす|The massive typhoon devastated coastal farms and fishing ports.|巨大な台風が沿岸の農場と漁港を壊滅させた。
+dexterous|形|器用な,巧みな|Dexterous surgeons completed the delicate repair in under two hours.|器用な外科医たちが繊細な修復を2時間未満で完了させた。
+dignitary|名|高官,要人|Foreign dignitaries gathered at the hall for the peace summit.|外国の高官たちが平和首脳会議のため会場に集まった。
+dilapidated|形|荒廃した,老朽化した|The city voted to restore the dilapidated wooden library building.|市は老朽化した木造図書館の建物を修復することを決議した。
+diminutive|形|非常に小さい,小柄な|A diminutive sparrow perched quietly on the wet branch.|非常に小さなスズメが濡れた枝に静かに止まっていた。
+disgruntled|形|不満を抱いた,機嫌を損ねた|Several disgruntled customers demanded refunds after the delayed flight.|遅延便の後、数人の不満を抱いた客が払い戻しを要求した。
+dismal|形|陰気な,惨めな|The team suffered a dismal season with only three victories.|そのチームはわずか3勝という惨めなシーズンに終わった。
+dismay|名|狼狽,落胆|To her dismay, the morning train had already departed.|彼女が落胆したことに、朝の電車はすでに出発していた。
+disparage|動|見くびる,けなす|Do not disparage the volunteers who worked all weekend.|週末ずっと働いたボランティアたちを見くびってはいけない。
+dissident|名|反体制派,異議申立人|The exiled dissident continued publishing articles about press freedom.|亡命した反体制派は報道の自由についての記事を発表し続けた。
+divulge|動|漏らす,明かす|Reporters refused to divulge the identity of their anonymous source.|記者たちは匿名の情報源の身元を明かすことを拒んだ。
+dodge|動|かわす,巧みに避ける|The mayor tried to dodge the tough question about taxes.|市長は税金に関する厳しい質問をかわそうとした。
+drab|形|単調な,くすんだ|Fresh yellow curtains brightened the otherwise drab concrete office.|鮮やかな黄色のカーテンがくすんだコンクリートのオフィスを明るくした。
+dread|動|ひどく恐れる|Many students secretly dread speaking before a large audience.|多くの学生が大勢の聴衆の前で話すことを内心ひどく恐れている。
+drench|動|ずぶ濡れにする|A sudden downpour drenched hikers on the open ridge.|突然の豪雨が視界の開けた尾根の登山客たちをずぶ濡れにした。
+drowsy|形|眠い,だるい|Warm afternoon sunlight made everyone in the lecture hall drowsy.|暖かい午後の日差しが講義室の全員を眠くさせた。
+drudgery|名|単調な苦役,重労働|Automation freed clerks from hours of repetitive clerical drudgery.|自動化は事務員を何時間もの単調な事務の苦役から解放した。
+dupe|動|だます,かつぐ|Scammers tried to dupe elderly homeowners with fake inspection calls.|詐欺師たちは偽の点検電話で高齢の住宅所有者をだまそうとした。
+ecstatic|形|有頂天の,大喜びの|The students were ecstatic upon hearing their team had won.|学生たちはチームの勝利を聞いて有頂天になった。
+edible|形|食用の,食べられる|Our guide pointed out several edible berries along the trail.|ガイドは登山道沿いにいくつかの食用の実を示してくれた。
+eerie|形|不気味な,気味の悪い|An eerie silence fell over the abandoned coastal village.|見捨てられた沿岸の村に不気味な静けさが広がった。
+elated|形|大喜びした,意気揚々とした|She felt elated after passing the demanding bar examination.|彼女は厳しい司法試験に合格して大喜びした。
+eloquent|形|雄弁な,説得力のある|Her eloquent speech moved the skeptical audience to applaud.|彼女の雄弁な演説は懐疑的な聴衆を動かして拍手を引き出した。
+emaciated|形|やつれ果てた,極端に痩せた|Rescuers carefully fed the emaciated stray dog warm broth.|救助隊員たちはやつれ果てた野良犬に温かいスープを慎重に与えた。
+embezzle|動|横領する,着服する|An internal audit revealed he had embezzled company funds.|内部監査により彼が会社の資金を横領していたことが判明した。
+embolden|動|勇気づける,大胆にする|Strong early sales helped embolden the founder to expand abroad.|好調な初期売上が創業者に海外進出を決断する勇気を与えた。
+embroil|動|巻き込む,引きずり込む|The boundary error threatened to embroil two peaceful neighbors.|境界の誤りが平和な2つの隣国を紛争に巻き込む恐れがあった。
+enchant|動|魅了する,うっとりさせる|Colorful lanterns enchanted visitors wandering through the evening market.|色とりどりの提灯が夕暮れの市場を歩く訪問者を魅了した。
+endeavor|名|努力,試み|Restoring the historic canal proved a challenging multiyear endeavor.|歴史ある運河の修復は数年にわたる困難な努力となった。
+endow|動|寄付する,授ける|A wealthy graduate agreed to endow a new science scholarship.|裕福な卒業生が新しい科学奨学金に寄付することに同意した。
+enigma|名|謎,不可解なもの|The sudden disappearance of the ancient fleet remains an enigma.|古代艦隊の突然の消失は依然として謎のままである。
+enmity|名|敵意,反感|Decades of bitter enmity slowly faded after joint trade began.|数十年続いた激しい敵意は共同貿易の開始後にゆっくり薄れた。
+entangle|動|絡ませる,巻き込む|Loose fishing nets frequently entangle sea turtles near the shore.|流出した漁網が沿岸付近でウミガメをしばしば絡ませる。
+envious|形|羨ましい,嫉妬深い|He felt mildly envious of his colleague's flexible remote schedule.|彼は同僚の柔軟なリモート勤務を少し羨ましく感じた。
+ephemeral|形|はかない,短命の|Cherry blossoms are admired for their delicate, ephemeral spring beauty.|桜は春の繊細ではかない美しさで愛されている。
+epitome|名|典型,象徴|Her tireless research represents the very epitome of scientific dedication.|彼女のたゆまぬ研究は科学的献身のまさに典型を表している。
+escort|動|護衛する,付き添う|Staff members escorted the elderly guests safely to their seats.|職員が高齢の来賓たちに安全に座席まで付き添った。
+espionage|名|スパイ活動,諜報活動|The engineer faced criminal charges related to industrial espionage.|その技術者は産業スパイ活動に関連する刑事告発を受けた。
+estranged|形|疎遠になった,仲たがいした|Two estranged brothers reunited quietly at their grandfather's funeral.|疎遠になっていた2人の兄弟が祖父の葬儀で静かに再会した。
+eulogy|名|追悼の辞,賛辞|His daughter delivered a moving eulogy celebrating his kindness.|彼の娘は彼の優しさをたたえる感動的な追悼の辞を述べた。
+evacuate|動|避難させる,退去させる|Firefighters worked quickly to evacuate residents from the smoky building.|消防士たちは煙の充満した建物から住民を迅速に避難させた。
+exasperate|動|激怒させる,いらだたせる|Repeated software crashes began to exasperate the tired editorial staff.|度重なるソフトの不具合が疲れた編集スタッフをいらだたせ始めた。
+excursion|名|小旅行,遠足|The class took a sunny boat excursion along the bay.|そのクラスは晴れた日に湾沿いの船での小旅行へ出かけた。
+exhilarate|動|爽快にさせる,高揚させる|Cool mountain winds exhilarate cyclists climbing the scenic pass.|涼しい山の風が絶景の峠を登るサイクリストを爽快にさせる。
+exile|名|亡命,追放|The outspoken poet spent twenty years in political exile.|歯に衣着せぬ詩人は20年間を政治亡命の中で過ごした。
+exonerate|動|無罪を証明する,免罪する|New forensic testing finally helped exonerate the wrongly convicted man.|新しい法医学検査がついに誤審で有罪となった男性の無罪を証明した。
+expanse|名|広がり,広大な空間|A shimmering expanse of snow stretched toward the horizon.|きらめく雪の広がりが地平線に向かって伸びていた。
+extol|動|激賞する,絶賛する|Reviewers continued to extol the novel's vivid historical realism.|書評家たちはその小説の鮮やかな歴史的リアリズムを絶賛し続けた。
+extort|動|ゆすり取る,脅迫して奪う|Gang members attempted to extort protection money from shop owners.|暴力団員たちは店主たちからみかじめ料をゆすり取ろうとした。
+extradite|動|引き渡す,送還する|The court agreed to extradite the suspect to stand trial.|裁判所は裁判にかけるため容疑者を引き渡すことに同意した。
+exuberant|形|元気いっぱいの,熱狂的な|Exuberant fans cheered wildly after the dramatic overtime goal.|熱狂的なファンが劇的な延長戦ゴールの後に歓声を上げた。
+falter|動|よろめく,ひるむ|His voice began to falter while reading the emotional letter.|感情的な手紙を読んでいる間に彼の声は途切れ始めた。
+fanatic|名|熱狂者,狂信者|He is a baseball fanatic who attends every home game.|彼はホームゲームをすべて観戦する野球の熱狂者である。
+fathom|動|理解する,推し量る|Investors could hardly fathom the sudden drop in quarterly revenue.|投資家たちは四半期売上の急落をほとんど理解できなかった。
+feign|動|ふりをする,装う|She tried to feign calm despite feeling intensely nervous inside.|彼女は内心とても緊張していたが落ち着いたふりをしようとした。
+felony|名|重罪|Deliberately tampering with federal evidence constitutes a serious felony.|連邦の証拠を故意に改ざんすることは重大な重罪にあたる。
+ferocious|形|どう猛な,激しい|A ferocious winter storm knocked down power lines across town.|激しい冬の嵐が町じゅうの送電線を倒した。
+fervent|形|熱烈な,燃えるような|The coach made a fervent appeal for better player safety.|監督は選手の安全向上を求めて熱烈な訴えを行った。
+fester|動|悪化する,うむ|Unresolved workplace resentments tend to fester if ignored too long.|未解決の職場の不満は長く放置すると悪化しがちである。
+fiasco|名|大失敗,惨敗|The outdoor concert turned into a muddy logistical fiasco.|野外コンサートは泥だらけの運営上の大失敗に終わった。
+fickle|形|気まぐれな,移り気な|Spring weather in the mountains is notoriously fickle and unpredictable.|山の春の天気は気まぐれで予測しにくいことで有名である。
+fidelity|名|忠誠心,忠実さ|The recording captured the orchestra with remarkably high audio fidelity.|その録音は驚くほど高い忠実度でオーケストラを捉えていた。
+figment|名|作り話,虚構|The rumored treasure map was merely a figment of imagination.|噂の宝の地図は単なる想像の作り話にすぎなかった。
+finesse|名|巧妙さ,手際|Diplomats handled the sensitive border issue with remarkable finesse.|外交官たちは繊細な国境問題を驚くほどの巧妙さで処理した。
+fissure|名|割れ目,亀裂|Lava slowly emerged from a glowing fissure near the crater.|溶岩が火口付近の光る割れ目からゆっくりと現れた。
+flamboyant|形|派手な,華やかな|The designer was famous for his flamboyant autumn coat styles.|そのデザイナーは派手な秋のコートのデザインで有名だった。
+flatter|動|お世辞を言う,引き立てる|She never tried to flatter the boss for quick promotion.|彼女は早い昇進のために上司にお世辞を言うことはなかった。
+flinch|動|ひるむ,たじろぐ|He did not flinch even under intense questioning from reporters.|彼は記者からの厳しい質問にもひるまなかった。
+flock|動|群がる,殺到する|Tourists flock to the lakeside village every cool August.|観光客は涼しい8月になると毎年その湖畔の村に殺到する。
+flounder|動|もがく,悪戦苦闘する|Several inexperienced speakers began to flounder during the open debate.|経験の浅い数人の発表者が公開討論で悪戦苦闘し始めた。
+flout|動|公然と無視する,あざ笑う|The factory continued to flout clean water regulations for months.|その工場は何カ月も水質規制を公然と無視し続けた。
+foil|動|阻止する,くじく|Alert officers managed to foil the museum robbery before midnight.|警戒していた警官たちが真夜中前に美術館の強盗を阻止した。
+foreboding|名|不吉な予感|A quiet sense of foreboding settled over the darkened harbor.|静かな不吉な予感が暗くなった港を覆った。
+foresee|動|予見する,予測する|Few analysts could foresee such a rapid shift in demand.|これほど急激な需要の変化を予見できたアナリストはほとんどいなかった。
+forsake|動|見捨てる,放棄する|He refused to forsake his longtime hometown despite lucrative offers.|彼は有利な申し出にもかかわらず長年の故郷を見捨てることを拒んだ。
+fortitude|名|不屈の精神,忍耐力|She endured the grueling recovery with quiet dignity and fortitude.|彼女は過酷な回復期を静かな尊厳と不屈の精神で耐え抜いた。
+fray|名|小競り合い,争い|A fresh mediator entered the fray to stop further delays.|さらなる遅延を止めるため新たな調停者が争いに加わった。
+frenzy|名|熱狂,狂乱|Shoppers rushed into the mall in a holiday discount frenzy.|買い物客たちは年末セールの熱狂の中でモールに殺到した。
+frown|動|顔をしかめる|Teachers often frown upon noisy chatter during quiet study periods.|教師たちは静かな自習時間の騒がしいおしゃべりにしばしば顔をしかめる。
+fumble|動|手探りする,やり損なう|He fumbled nervously for his keys in the cold rain.|彼は冷たい雨の中で鍵を緊張しながら手探りで探した。
+furlough|名|一時帰休|The airline announced a brief furlough during the slow season.|その航空会社は閑散期に短い一時帰休を発表した。
+furtive|形|人目を忍ぶ,こそこそした|The thief cast a furtive glance toward the security camera.|泥棒は防犯カメラの方に人目を忍ぶ視線を向けた。
+garbled|形|不明瞭な,混乱した|Radio static reduced the pilot's landing request to garbled words.|無線の雑音がパイロットの着陸要請を不明瞭な言葉に変えた。
+gaunt|形|やつれた,げっそりした|After weeks of illness, he returned looking pale and gaunt.|数週間の病気を経て、彼は青白くやつれた様子で戻った。
+ghastly|形|恐ろしい,ぞっとする|Witnesses described the pileup on the icy bridge as ghastly.|目撃者たちは凍結した橋での多重衝突を恐ろしいと表現した。
+gimmick|名|仕掛け,目玉商法|Customers quickly ignored the flashy advertising gimmick after opening day.|客は開店初日の後に派手な広告の仕掛けをすぐに無視した。
+glare|動|にらみつける,まぶしく光る|Late afternoon sunlight glared brightly across the dry windshield.|夕方の西日が乾いたフロントガラスにまぶしく光った。
+glee|名|大喜び,歓喜|Children shouted with glee when the first snowflakes drifted down.|最初の雪片が舞い降りたとき子どもたちは大喜びで叫んだ。
+glimpse|名|ちらりと見ること,一瞥|Travelers caught a brief glimpse of the distant snowy peak.|旅行者たちは遠くの雪の峰をちらりと見た。
+gloat|動|いい気味だと思う,得意がる|A gracious winner never stoops to gloat over defeated opponents.|寛大な勝者は敗れた相手に得意がるようなことは決してしない。
+gloom|名|憂うつ,薄暗がり|Heavy autumn rain cast a quiet gloom over the park.|激しい秋雨が公園に静かな薄暗がりを落とした。
+gnaw|動|かじる,苦しめる|A quiet doubt continued to gnaw at his confidence.|静かな疑念が彼の自信を苦しめ続けた。
+gossip|名|うわさ話,ゴシップ|Office gossip spread rapidly before management confirmed the merger.|経営陣が合併を認める前に職場のうわさ話が急速に広まった。
+gregarious|形|社交的な,群れを好む|Her gregarious personality made her popular at every conference.|彼女の社交的な性格がどの会議でも彼女を人気者にした。
+grimace|動|顔をしかめる|He grimaced briefly after tasting the intensely sour lemon juice.|彼は非常に酸っぱいレモン汁を味わって一瞬顔をしかめた。
+groan|動|うめく,きしむ|The heavy wooden floorboards groaned under the moving piano.|重い木製の床板が動くピアノの下できしんだ。
+groggy|形|ふらふらした,ぼんやりした|He woke up feeling groggy after the long overnight flight.|彼は長い深夜便の後にぼんやりした気分で目を覚ました。
+grotesque|形|異様な,グロテスクな|Stone carvings depicted grotesque creatures guarding the old gate.|石の彫刻は古い門を守る異様な生き物を描いていた。
+grudge|名|恨み,遺恨|She refuses to hold a grudge over an honest mistake.|彼女は悪意のない過ちに対して恨みを抱くことを拒んでいる。
+grumble|動|ぶつぶつ言う,不平を漏らす|Commuters began to grumble when the express train stopped again.|急行列車が再び止まると通勤客たちは不平を漏らし始めた。
+guise|名|装い,見せかけ|The scam operated under the guise of a local charity.|その詐欺は地元の慈善団体の装いの下で運営されていた。
+gush|動|噴出する,わき出る|Fresh spring water began to gush from the cracked pipe.|割れたパイプから新鮮な湧き水が噴出し始めた。
+haggle|動|値を切る,言い争う|Tourists often haggle politely over handmade rugs at the bazaar.|観光客はバザールで手作りの絨毯について礼儀正しく値を切ることが多い。
+halt|動|止まる,停止する|Officials decided to halt construction until safety checks finished.|当局は安全点検が終わるまで工事を停止することを決めた。
+haphazard|形|でたらめな,無計画な|Their haphazard filing system made locating old receipts nearly impossible.|彼らの無計画な整理法では古い領収書を見つけることがほぼ不可能だった。
+harass|動|悩ます,嫌がらせをする|Strict workplace rules prohibit anyone from harassing junior staff.|厳格な職場規則が後輩職員に嫌がらせをすることを誰に対しても禁じている。
+haughty|形|横柄な,傲慢な|The haughty manager ignored practical feedback from front-line workers.|横柄な部長は現場の従業員からの実践的な意見を無視した。
+havoc|名|大混乱,大破壊|Strong coastal winds wreaked havoc on delicate greenhouse roofs.|強い海風が繊細な温室の屋根に大破壊をもたらした。
+haze|名|もや,かすみ|A thick summer haze obscured the distant harbor skyline.|濃い夏のもやが遠くの港の輪郭をかすませた。
+hectic|形|目の回るような,非常に忙しい|The catering team survived a hectic weekend of three weddings.|ケータリングチームは3件の結婚式が重なった非常に忙しい週末を乗り切った。
+heinous|形|極悪な,許しがたい|The judge condemned the heinous crime during the final sentencing.|裁判官は最終判決の中でその極悪な犯罪を非難した。
+heirloom|名|家宝,形見|The silver pocket watch was a cherished family heirloom.|その銀の懐中時計は大切にされてきた家宝だった。
+herald|動|先触れとなる,告げる|Early migrating birds herald the quiet arrival of warmer weather.|早く渡ってくる鳥たちが暖かな気候の静かな到来を告げる。
+heretic|名|異端者|The scholar was condemned as a heretic for challenging dogma.|その学者は教義に異議を唱えたため異端者として非難された。
+hideous|形|ひどく醜い,ぞっとする|A hideous screech echoed whenever the rusty gate swung open.|錆びた門が開くたびにぞっとするきしみ音が響いた。
+hoarse|形|かすれた,しゃがれた|The singer's voice sounded hoarse after three consecutive concerts.|その歌手の声は3日連続の公演後にかすれていた。
+hoax|名|デマ,いたずら|The viral photo of a sea monster proved a hoax.|SNSで拡散した海獣の写真はデマだと判明した。
+horde|名|大群,群衆|A horde of shoppers lined up outside before dawn.|買い物客の大群が夜明け前から外に列を作っていた。
+huddle|動|寄り集まる,丸くなる|Cold spectators huddled together beneath the stadium awning.|寒さに震える観客たちが競技場のひさしの下に寄り集まった。
+hunch|名|直感,予感|Following a sudden hunch, she checked the locked drawer.|突然の直感に従い、彼女は鍵のかかった引き出しを調べた。
+hurdle|名|障害,難関|Securing initial funding remained the biggest hurdle for startups.|初期資金の確保が新興企業にとって最大の難関であり続けた。
+hurl|動|力いっぱい投げる|Angry fans tried to hurl plastic bottles onto the pitch.|怒ったファンがプラスチックボトルをピッチに投げ込もうとした。
+hypocrite|名|偽善者|He called the politician a hypocrite for breaking past promises.|彼は過去の約束を破った政治家を偽善者と呼んだ。
+hysteria|名|ヒステリー,集団パニック|Sensational rumors quickly sparked unnecessary hysteria before the storm.|扇情的な噂が嵐の前に不必要な集団パニックを急速に引き起こした。
+kindle|動|火をつける,かき立てる|The touching documentary helped kindle public interest in marine life.|その感動的なドキュメンタリーは海洋生物への世間の関心をかき立てた。
+impetuous|形|衝動的な,性急な|Her impetuous decision to quit caused immediate financial stress.|彼女の衝動的な退職決断は即座に経済的負担をもたらした。
+knack|名|コツ,才能|She has a remarkable knack for explaining complex math simply.|彼女は複雑な数学をわかりやすく説明する素晴らしいコツを持っている。
+indict|動|起訴する|A grand jury voted to indict two executives for fraud.|大陪審は詐欺容疑で2人の役員を起訴すると評決した。
+infamous|形|悪名高い|The steep mountain curve is infamous for frequent winter accidents.|その急な山道カーブは冬期の事故が多発することで悪名高い。
+ingrate|名|恩知らず|She felt unappreciated, calling the careless borrower an ingrate.|彼女は感謝されないと感じ、不注意な借り手を恩知らずと呼んだ。
+inordinate|形|過度な,法外な|The simple permit required an inordinate amount of paperwork.|その単純な許可には過度な量の書類作業が必要だった。
+inquisitive|形|詮索好きな,知的好奇心の強い|Inquisitive children peppered the museum guide with endless questions.|知的好奇心の強い子どもたちが博物館の案内人に際限なく質問した。
+insolent|形|無礼な,生意気な|The coach benched the player for his insolent reply.|監督は選手の無礼な返答を理由にベンチに下げた。
+intrepid|形|恐れを知らない,勇敢な|Intrepid explorers crossed the frozen river despite biting winds.|勇敢な探検家たちは刺すような風の中、凍った川を渡った。
+irk|動|いらだたせる,困らせる|Constant phone alerts began to irk everyone in the library.|絶え間ない携帯の通知音が図書館の全員をいらだたせ始めた。
+irresolute|形|優柔不断な,煮え切らない|An irresolute buyer hesitated too long and lost the house.|優柔不断な買い手はためらいすぎてその家を逃した。
+jeer|動|やじる,あざける|Disappointed spectators began to jeer the referee's controversial call.|失望した観客たちは審判の物議を醸す判定をやじり始めた。
+jolt|名|衝撃,揺れ|A sudden jolt woke passengers as the train braked hard.|列車が急ブレーキをかけたときの突然の衝撃で乗客が目を覚ました。
+jovial|形|陽気な,上機嫌な|The jovial host welcomed every guest with warm laughter.|陽気な主催者はすべての来賓を温かい笑い声で迎えた。
+jubilant|形|歓喜に満ちた,大喜びの|Jubilant citizens waved flags along the sunny parade route.|歓喜に満ちた市民たちが晴れたパレード沿道で旗を振った。
+# eiken-2
+abandon|動|放棄する,捨てる|They had to abandon their plan because of heavy snow.|大雪のため、彼らは計画を放棄しなければならなかった。
+absence|名|欠席,不在|Her sudden absence surprised everyone in the meeting room.|彼女の突然の欠席は会議室の全員を驚かせた。
+acceptable|形|受け入れられる,許容できる|We agreed on a price that was acceptable to both sides.|私たちは双方にとって受け入れられる価格で合意した。
+addition|名|追加,加算|In addition to math, he teaches physics on Fridays.|数学に加えて、彼は金曜日に物理も教えている。
+admire|動|感心する,敬愛する|I really admire her patience with young children.|私は小さな子どもたちに対する彼女の忍耐力に本当に感心している。
+affection|名|愛情,好意|The old man showed deep affection for his grandchildren.|その老人は孫たちへの深い愛情を示した。
+allergic|形|アレルギーの,敏感な|My brother is allergic to peanuts and shellfish.|私の兄はピーナッツと甲殻類にアレルギーがある。
+ambitious|形|野心的な,意欲的な|The company set an ambitious goal for next year.|その会社は来年に向けて野心的な目標を立てた。
+annoy|動|いらだたせる,困らせる|Loud music late at night can easily annoy neighbors.|深夜の大きな音楽は近所の人を容易にいらだたせる。
+apology|名|謝罪,わび|He wrote a sincere apology for missing the deadline.|彼は締め切りに遅れたことについて心からの謝罪を書いた。
+arrival|名|到着,到来|We waited near the gate for our uncle's arrival.|私たちは叔父の到着をゲートの近くで待っていた。
+attempt|動|試みる,企てる|Several climbers will attempt the northern route this spring.|数人の登山家がこの春に北側のルートを試みる予定だ。
+bargain|名|掘り出し物,安い買い物|That winter coat was a real bargain at half price.|あの冬物コートは半額で本当の掘り出し物だった。
+behave|動|振る舞う,行儀よくする|The students promised to behave well during the trip.|生徒たちは旅行中にきちんと振る舞うと約束した。
+belief|名|信念,考え|She never changed her strong belief in equal education.|彼女は平等な教育への強い信念を決して変えなかった。
+betray|動|裏切る,漏らす|He felt terrible because he had betrayed his friend's trust.|彼は友人の信頼を裏切ってしまい、ひどく落ち込んだ。
+bilingual|形|二か国語を話す,二言語の|Our receptionist is bilingual in Japanese and Spanish.|私たちの受付係は日本語とスペイン語の二か国語を話す。
+blossom|動|開花する,花が咲く|Cherry trees usually blossom in early April around here.|このあたりでは桜はたいてい4月初めに開花する。
+brilliant|形|見事な,素晴らしい|She came up with a brilliant idea to save water.|彼女は節水するための見事なアイデアを思いついた。
+bury|動|埋める,葬る|The dog likes to bury small bones in the yard.|その犬は庭に小さな骨を埋めるのが好きだ。
+cheerful|形|陽気な,快活な|Her cheerful voice made the busy morning feel lighter.|彼女の陽気な声のおかげで、忙しい朝も気持ちが軽くなった。
+clue|名|手がかり,ヒント|Police found an important clue near the back door.|警察は裏口の近くで重要な手がかりを見つけた。
+commercial|形|商業の,営利的な|The street is lined with banks and commercial buildings.|その通りには銀行や商業ビルが並んでいる。
+communicate|動|意思疎通を図る,伝える|Simple gestures help travelers communicate across different languages.|簡単な身ぶりは旅行者が異なる言語で意思疎通を図るのに役立つ。
+complaint|名|苦情,不平|The store received a complaint about a broken box.|その店は壊れた箱についての苦情を受け取った。
+concentrate|動|集中する,専念する|I cannot concentrate on reading with the television on.|テレビがついていると読書に集中できない。
+conclusion|名|結論,結末|After long discussion, the team reached a clear conclusion.|長い議論の後、チームは明確な結論に達した。
+convenient|形|便利な,都合がよい|Living near the station is very convenient for commuters.|駅の近くに住むことは通勤者にとってとても便利だ。
+courageous|形|勇敢な,勇気のある|The courageous firefighter carried the child out safely.|その勇敢な消防士は子どもを安全に外へ運び出した。
+curiosity|名|好奇心,探究心|Natural curiosity often leads children to ask great questions.|生まれつきの好奇心がしばしば子どもに素晴らしい質問をさせる。
+deadline|名|締め切り,期限|Please finish your report before the Friday deadline.|金曜日の締め切り前に報告書を終えてください。
+debate|名|討論,議論|Students held a lively debate about school uniforms.|生徒たちは学校の制服について活発な討論を行った。
+defeat|動|打ち負かす,破る|Our soccer team managed to defeat the defending champions.|私たちのサッカーチームは前回王者をなんとか打ち負かした。
+delay|動|遅らせる,延期する|Heavy rain may delay the start of the outdoor concert.|大雨で屋外コンサートの開始が遅れるかもしれない。
+deliver|動|配達する,届ける|The local bakery can deliver fresh bread every morning.|地元のパン屋は毎朝焼きたてのパンを配達できる。
+departure|名|出発,退去|Passengers checked the screen for their departure gate.|乗客たちは出発ゲートを確認するため画面を見た。
+destination|名|目的地,行き先|We finally reached our destination just after dark.|私たちは暗くなった直後にようやく目的地に着いた。
+disappointment|名|失望,落胆|To everyone's disappointment, the festival was canceled.|みんなが失望したことに、その祭りは中止になった。
+dramatic|形|劇的な,目覚ましい|The village saw a dramatic change after the bridge opened.|橋が開通した後、その村は劇的な変化を遂げた。
+earn|動|稼ぐ,得る|He works on weekends to earn money for college.|彼は大学のお金を稼ぐために週末働いている。
+effective|形|効果的な,有効な|Regular breaks are an effective way to prevent fatigue.|定期的な休憩は疲労を防ぐ効果的な方法である。
+embarrass|動|恥ずかしい思いをさせる,当惑させる|Please do not embarrass your sister in front of guests.|お客さんの前で妹に恥ずかしい思いをさせないでください。
+encourage|動|励ます,促す|Good coaches always encourage players to keep trying.|優れた指導者はいつも選手に挑戦し続けるよう励ます。
+energetic|形|元気な,精力的な,活動的な|The energetic puppy ran around the park all afternoon.|その元気な子犬は午後ずっと公園を走り回った。
+equality|名|平等,対等|Many groups work hard to promote equality at work.|多くの団体が職場での平等を推進しようと懸命に働いている。
+error|名|誤り,間違い|A small error in the chart caused great confusion.|表の小さな誤りが大きな混乱を引き起こした。
+exact|形|正確な,まさにその|Could you give me the exact address of the hall?|その会場の正確な住所を教えていただけますか。
+exchange|動|交換する,両替する|Tourists can exchange foreign bills at the airport counter.|旅行者は空港の窓口で外国紙幣を両替できる。
+exploration|名|探検,調査|Deep-sea exploration requires strong and reliable equipment.|深海探検には頑丈で信頼できる装備が必要である。
+fare|名|運賃,料金|The bus fare went up by twenty yen this month.|今月からバスの運賃が20円上がった。
+fashionable|形|流行の,おしゃれな|That small cafe attracts many fashionable young people.|その小さなカフェは多くの流行に敏感な若者を引きつけている。
+feast|名|ごちそう,祝宴|Grandma cooked a wonderful feast for our family reunion.|祖母は家族の集まりのために素晴らしいごちそうを作ってくれた。
+flood|名|洪水,氾濫|The sudden flood covered the low roads near the river.|突然の洪水が川沿いの低い道路を覆った。
+forecast|名|予報,見通し|According to the weather forecast, tomorrow will be sunny.|天気予報によると、明日は晴れになるだろう。
+fortunate|形|幸運な,恵まれた|We were fortunate to find a quiet room downtown.|私たちは市街地で静かな部屋を見つけられて幸運だった。
+frighten|動|おびえさせる,怖がらせる|Sudden thunder tends to frighten small dogs at night.|突然の雷は夜に小型犬をおびえさせがちである。
+gather|動|集める,集まる|Volunteers gather every Sunday to clean the sandy beach.|ボランティアは毎週日曜日に砂浜を清掃するため集まる。
+generosity|名|寛大さ,気前のよさ|Everyone thanked him for his kindness and generosity.|皆が彼の親切さと寛大さに感謝した。
+glance|動|ちらりと見る,一瞥する|She stopped to glance at the clock on the wall.|彼女は壁の時計をちらりと見るために立ち止まった。
+graceful|形|優雅な,上品な|The skater moved across the ice in a graceful way.|そのスケート選手は氷の上を優雅に滑っていった。
+greet|動|あいさつする,出迎える|Shop staff warmly greet customers at the entrance.|店員は入り口で客に温かくあいさつする。
+guide|動|案内する,導く|A local teacher will guide our group through the museum.|地元の先生が私たちのグループを博物館の中へ案内してくれる。
+harmful|形|有害な,悪影響のある|Too much direct sunlight can be harmful to your skin.|強すぎる直射日光は肌に有害になりうる。
+harvest|名|収穫,取り入れ|Cool autumn days brought a rich apple harvest this year.|涼しい秋の日々が今年は豊かなリンゴの収穫をもたらした。
+helpful|形|役に立つ,親切な|The hotel clerk gave us several helpful travel tips.|ホテルの係員は役に立つ旅行の助言をいくつかくれた。
+hesitant|形|ためらう,煮え切らない|He seemed hesitant to share his honest opinion aloud.|彼は正直な意見を声に出して言うのをためらっているようだった。
+honesty|名|正直さ,誠実さ|Her honesty earned deep respect from all her classmates.|彼女の正直さはクラスメート全員からの深い尊敬を得た。
+horizon|名|水平線,地平線|We watched the orange sun sink below the horizon.|私たちはオレンジ色の太陽が水平線の下に沈むのを見た。
+humid|形|湿度の高い,蒸し暑い|August in this valley is usually very hot and humid.|この盆地の8月はたいていとても暑くて湿度が高い。
+ignore|動|無視する,見過ごす|You should not ignore warning signs along the trail.|登山道沿いの警告表示を無視してはいけない。
+imagination|名|想像力,空想|A good story sparks the imagination of young readers.|良い物語は若い読者の想像力をかき立てる。
+impatient|形|短気な,待ちきれない|The child grew impatient during the long bus ride.|その子どもは長いバス移動の間に待ちきれなくなった。
+impolite|形|無礼な,失礼な|It is considered impolite to interrupt someone who is speaking.|話している人の話をさえぎるのは無礼だと考えられる。
+impressive|形|印象的な,見事な|The bridge looked impressive under the bright night lights.|その橋は明るい夜の照明の下で印象的に見えた。
+improvement|名|改善,上達|Her coach noticed clear improvement in her morning swims.|コーチは彼女の朝の水泳に明らかな上達を認めた。
+include|動|含む,加える|Does the tour price include lunch and entrance tickets?|そのツアー料金には昼食と入場券が含まれていますか。
+independent|形|自立した,独立した|Moving away helped him become much more independent.|実家を離れたことで彼ははるかに自立できるようになった。
+injury|名|けが,負傷|A minor knee injury kept him off the field.|軽いひざのけがで彼は試合に出られなかった。
+jealous|形|嫉妬した,うらやましい|He felt slightly jealous of his friend's new bicycle.|彼は友人の新しい自転車に少し嫉妬を感じた。
+journalist|名|記者,ジャーナリスト|The journalist interviewed local farmers after the big storm.|その記者は大きな嵐の後に地元の農家を取材した。
+joyful|形|喜びにあふれた,喜ばしい,楽しそうな|A joyful crowd cheered as the parade passed by.|パレードが通り過ぎると、喜びにあふれた群衆が歓声を上げた。
+knit|動|編む,編み物をする|My aunt loves to knit warm socks for winter.|私の叔母は冬用の温かい靴下を編むのが大好きだ。
+knowledgeable|形|博識な,詳しい|Our tour guide is very knowledgeable about local birds.|私たちのツアーガイドは地元の野鳥にとても詳しい。
+landscape|名|風景,景色|Painters love the peaceful autumn landscape of the hills.|画家たちはその丘の穏やかな秋の風景を愛している。
+leak|動|漏れる,漏らす|Water began to leak slowly from the old pipe.|古いパイプから水がゆっくりと漏れ始めた。
+leather|名|革,皮革|This leather bag becomes softer with every year.|この革のカバンは年が経つほど柔らかくなる。
+limit|動|制限する,抑える|Doctors advise people to limit their daily salt intake.|医師は1日の塩分摂取量を制限するよう助言している。
+luggage|名|手荷物,旅行かばん|Please keep your luggage close to you on trains.|電車内では手荷物を身の近くに置いてください。
+management|名|管理,経営|Careful time management helps students prepare without stress.|丁寧な時間管理は生徒がストレスなく準備するのに役立つ。
+mansion|名|大邸宅,豪華な家|A quiet garden surrounded the old stone mansion.|静かな庭園がその古い石造りの大邸宅を囲んでいた。
+measure|動|測る,測定する|Use this wooden ruler to measure the wide shelf.|この木の定規を使ってその広い棚を測ってください。
+medication|名|薬,投薬|He must take his medication twice a day after meals.|彼は1日2回食後に薬を飲まなければならない。
+memorize|動|暗記する,覚える|Actors often memorize long lines before the first rehearsal.|俳優は最初の稽古の前に長いせりふを暗記することが多い。
+mineral|名|ミネラル,鉱物|Fresh vegetables provide vitamins and important mineral nutrients.|新鮮な野菜はビタミンと重要なミネラル栄養素を提供する。
+movement|名|動き,運動|The camera picked up slight movement near the fence.|カメラはフェンスの近くでわずかな動きをとらえた。
+mysterious|形|神秘的な,謎めいた|A mysterious sound echoed through the empty forest.|謎めいた音が人気のない森に響き渡った。
+narrow|形|狭い,細い|Our car barely fit through the narrow mountain lane.|私たちの車は狭い山道をぎりぎり通り抜けた。
+nonsense|名|無意味なこと,たわごと|Most people quickly dismissed the rumor as total nonsense.|ほとんどの人はそのうわさをまったくのたわごとだとすぐに退けた。
+nowadays|副|最近,近頃|Many shoppers nowadays compare prices online before buying.|最近、多くの買い物客は買う前にネットで価格を比較する。
+ordinary|形|普通の,平凡な|It looked like an ordinary morning until snow fell.|雪が降るまでは普通の朝のように見えた。
+organize|動|整理する,企画する|Volunteers helped organize the books by subject and author.|ボランティアが主題や著者別に本を整理するのを手伝った。
+outgoing|形|社交的な,外向的な|Her outgoing nature helps her make friends very easily.|彼女の社交的な性格はとても簡単に友達を作るのに役立っている。
+overnight|副|一晩で,夜通し|The thin ice melted almost overnight in warm wind.|薄い氷は暖かい風でほとんど一晩で溶けた。
+overweight|形|太り気味の,重量超過の|Walking daily helps prevent pets from becoming overweight.|毎日の散歩はペットが太り気味になるのを防ぐのに役立つ。
+peaceful|形|平和な,穏やかな|We spent a peaceful afternoon beside the quiet lake.|私たちは静かな湖のそばで穏やかな午後を過ごした。
+percentage|名|割合,百分率|A high percentage of residents commute by public bus.|高い割合の住民が路線バスで通勤している。
+personality|名|性格,人格|Despite different interests, the twins share a warm personality.|興味は違っても、その双子は温かい性格を共有している。
+pollution|名|汚染,公害|Electric buses can help reduce air pollution in cities.|電気バスは都市の大気汚染を減らすのに役立つ。
+practical|形|実用的な,現実的な|Her parents gave her very practical advice about saving.|両親は彼女に貯金についてとても実用的な助言をした。
+predict|動|予測する,予言する|Experts still struggle to predict exact earthquake times.|専門家は今も地震の正確な時刻を予測するのに苦労している。
+previous|形|前の,以前の|The train arrived earlier than on the previous day.|その電車は前の日よりも早く到着した。
+quarrel|名|口論,けんか|A minor quarrel started over who forgot the keys.|誰が鍵を忘れたかをめぐって小さな口論が始まった。
+rapid|形|急速な,素早い|The city experienced rapid growth over the last decade.|その都市は過去10年間で急速な成長を遂げた。
+receipt|名|領収書,レシート|Keep your receipt in case you need a refund.|返金が必要な場合に備えて領収書を取っておきなさい。
+recycle|動|再生利用する,リサイクルする|Residents are asked to recycle clean glass bottles separately.|住民はきれいなガラス瓶を分けて再生利用するよう求められている。
+reduce|動|減らす,下げる|Turning off unused lights can reduce monthly power bills.|使っていない電気を消すと毎月の電気代を減らせる。
+register|動|登録する,申し込む|Students must register online before the course begins.|生徒は講座が始まる前にオンラインで登録しなければならない。
+regular|形|定期的な,通常の|Regular exercise improves both physical strength and sleep quality.|定期的な運動は体力と睡眠の質の両方を高める。
+remind|動|思い出させる,念を押す|Please remind me to call the dentist after lunch.|昼食後に歯医者に電話するよう思い出させてください。
+reservation|名|予約,確保|We made a dinner reservation for six o'clock sharp.|私たちは6時ちょうどに夕食の予約をした。
+responsibility|名|責任,義務|Feeding the family dog is my younger sister's responsibility.|飼い犬にえさをやるのは妹の責任だ。
+scare|動|怖がらせる,おびえさせる|Sudden loud noises easily scare the young neighborhood cats.|突然の大きな音は近所の若い猫を簡単に怖がらせる。
+scenery|名|風景,景色|Train riders enjoyed amazing mountain scenery through the window.|電車の乗客は窓から素晴らしい山の風景を楽しんだ。
+scratch|動|ひっかく,かく|The cat tried to scratch the new wooden door.|猫は新しい木製のドアをひっかこうとした。
+secretary|名|秘書,書記|The secretary arranged three morning meetings for the manager.|秘書は部長のために午前の会議を3件手配した。
+selfish|形|利己的な,わがままな|It seemed selfish to keep all the prizes alone.|賞品を全部独り占めするのは利己的に思えた。
+separate|動|分ける,分離する|Please separate wet towels from dry clothes right away.|濡れたタオルを乾いた服からすぐに分けてください。
+standard|名|基準,水準|Every new toy must meet a strict safety standard.|新しいおもちゃはどれも厳しい安全基準を満たさなければならない。
+statement|名|声明,発言|The mayor released a short statement about the bridge.|市長はその橋について短い声明を発表した。
+talent|名|才能,資質|She showed a rare talent for painting at seven.|彼女は7歳で絵を描くまれな才能を示した。
+technical|形|技術的な,専門的な|The website closed briefly because of a technical problem.|そのウェブサイトは技術的な問題のため一時閉鎖された。
+theft|名|窃盗,盗み|New cameras helped reduce bicycle theft near the station.|新しいカメラのおかげで駅付近の自転車の窃盗が減った。
+thirst|名|喉の渇き,渇望|Cold water quickly relieved our thirst after the hike.|冷たい水がハイキング後の喉の渇きをすぐに癒やしてくれた。
+tidy|形|片付いた,整った|He likes to keep his small bedroom clean and tidy.|彼は自分の小さな寝室を清潔で片付いた状態に保つのが好きだ。
+tourism|名|観光業,観光|Summer festivals boost tourism in the small coastal town.|夏祭りはその小さな海辺の町の観光業を盛り上げる。
+tradition|名|伝統,慣習|Making rice cakes together is our favorite family tradition.|一緒にお餅をつくことは私たちの大好きな家族の伝統だ。
+transportation|名|交通手段,輸送|Reliable public transportation helps workers reach downtown easily.|信頼できる公共交通手段は労働者が中心部へ簡単に着くのに役立つ。
+unfair|形|不公平な,不当な|The players complained that the referee made an unfair call.|選手たちは審判が不公平な判定をしたと不満を述べた。
+unfortunate|形|不運な,残念な|It was unfortunate that rain ruined the school picnic.|雨で学校の遠足が台無しになったのは不運だった。
+unwilling|形|気が進まない,嫌がる|He was unwilling to lend his car to strangers.|彼は見知らぬ人に車を貸すことに気が進まなかった。
+urgent|形|緊急の,差し迫った|The clinic received an urgent call just before closing.|診療所は閉まる直前に緊急の電話を受けた。
+usage|名|使用量,用法|Smart meters help families track their daily electricity usage.|スマートメーターは家族が毎日の電気使用量を把握するのに役立つ。
+violent|形|激しい,暴力的な|A violent storm knocked down several old pine trees.|激しい嵐が何本かの古い松の木を倒した。
+vocabulary|名|語彙,単語力|Reading daily articles is a great way to build vocabulary.|毎日記事を読むことは語彙を増やす素晴らしい方法だ。
+voyage|名|航海,船旅|The long sea voyage lasted nearly three quiet weeks.|その長い穏やかな航海は3週間近く続いた。
+warehouse|名|倉庫,貯蔵庫|Extra chairs are stored in the large brick warehouse.|余分な椅子は大きなれんが造りの倉庫に保管されている。
+weapon|名|武器,凶器|The museum displayed an ancient bronze weapon under glass.|博物館は古代の青銅製の武器をガラスケースに展示していた。
+wealthy|形|裕福な,富んだ|A wealthy donor paid for the new town library.|裕福な寄付者が新しい町の図書館の費用を出した。
+youthful|形|若々しい,若い|He kept a youthful smile even after turning seventy.|彼は70歳になっても若々しい笑顔を保っていた。
+zone|名|区域,地帯|Drivers must slow down inside the school crossing zone.|運転手は通学路の横断区域内では減速しなければならない。
+# toefl
+absorption|名|吸収,摂取|Soil moisture depends on the rate of water absorption.|土壌の水分は水の吸収速度に左右される。
+accessibility|名|利用しやすさ,接近可能性|New ramps greatly improved the accessibility of the lecture hall.|新しいスロープは講義室の利用しやすさを大きく高めた。
+accumulation|名|蓄積,集積|Long-term dust accumulation can block light from reaching solar cells.|長期的なほこりの蓄積は太陽光パネルに届く光を遮ることがある。
+acoustic|形|音響の,聴覚の|Architects studied the hall's acoustic design before adding panels.|建築家たちはパネルを追加する前にホールの音響設計を調べた。
+adaptive|形|適応性の,適応的な|Migration is an adaptive behavior that helps birds survive winter.|渡りは鳥が冬を生き延びるのに役立つ適応的な行動である。
+aerial|形|空中の,航空の|Aerial photographs revealed ancient walls beneath the dry grass.|航空写真が乾いた草の下にある古代の城壁を明らかにした。
+affiliation|名|所属,提携|Researchers disclosed each institutional affiliation in the published paper.|研究者たちは発表された論文の中で各所属機関を開示した。
+alignment|名|整列,一致|The stone towers show careful alignment with the winter sunrise.|その石塔は冬至の日の出と正確に整列していることを示す。
+allusion|名|ほのめかし,言及|The poem contains a brief allusion to an earlier legend.|その詩には昔の伝説への短い言及が含まれている。
+alteration|名|変更,改変|Even a slight alteration in temperature can change crystal growth.|わずかな温度変化でも結晶の成長を変えることがある。
+analog|名|類似物,対応物|Historians see this reform as an early analog of modern law.|歴史家たちはこの改革を現代法の初期の類似物とみなしている。
+ancestral|形|先祖の,祖先の|Villagers returned each spring to clean their ancestral stone graves.|村人たちは毎年春、先祖の石墓を清めるために戻ってきた。
+applicable|形|適用可能な,該当する|These safety rules are applicable to every university chemistry lab.|これらの安全規則はすべての大学化学実験室に適用可能である。
+ascent|名|上昇,登ること|The balloon began a steady ascent above the quiet valley.|気球は静かな谷の上へ着実に上昇を始めた。
+attest|動|証明する,証言する|Old trade records attest to the port's early regional wealth.|古い貿易記録がその港のかつての地域的な繁栄を証明している。
+authoritative|形|権威のある,信頼できる|Students cited an authoritative survey published by the national museum.|生徒たちは国立博物館が発表した権威のある調査を引用した。
+authorization|名|許可,承認|Field teams must obtain written authorization before collecting fossils.|現地調査チームは化石を採集する前に書面での許可を得なければならない。
+barometer|名|気圧計,指標|Housing sales often serve as a barometer of economic health.|住宅販売はしばしば経済状態の指標として機能する。
+bedrock|名|基盤岩,基礎|Deep tunnels must cut directly through solid layers of bedrock.|深いトンネルは硬い基盤岩の層を直接切り抜かなければならない。
+behavioral|形|行動の,行動上の|The study tracks behavioral shifts caused by shorter winter days.|その研究は冬の短い日照が引き起こす行動上の変化を追跡している。
+beneficiary|名|受益者,恩恵を受ける人|Small coastal towns became the main beneficiaries of ferry expansion.|小さな沿岸の町々がフェリー拡張の主な受益者となった。
+biodegradable|形|生分解性の|Manufacturers tested biodegradable films made from corn starch.|製造業者はトウモロコシでんぷん由来の生分解性フィルムを試験した。
+bipartisan|形|超党派の,二党間の|The river cleanup bill passed with rare bipartisan support.|河川浄化法案は異例の超党派の支持を得て可決された。
+bloc|名|ブロック,陣営|Several neighboring nations formed a trade bloc to cut tariffs.|近隣の数か国が関税を下げるために貿易ブロックを形成した。
+buildup|名|蓄積,増加|A gradual buildup of salt can damage irrigated farmland.|塩分の緩やかな蓄積は灌漑された農地を傷めることがある。
+bypass|動|迂回する,回避する|New highways allow heavy trucks to bypass crowded town centers.|新しい高速道路は大型トラックが混雑した市街地を迂回することを可能にする。
+capability|名|能力,性能|Solar batteries have expanded our capability to store daytime energy.|太陽電池は日中のエネルギーを蓄える私たちの能力を広げた。
+capitalize|動|利用する,活かす|Local growers sought to capitalize on rising demand for berries.|地元の栽培者はベリー類の需要増加を利用しようとした。
+causal|形|因果の,原因となる|Researchers struggled to prove a direct causal link between factors.|研究者たちは要因間の直接的な因果のつながりを証明するのに苦労した。
+chronological|形|年代順の,時系列の|The archive arranges every letter in strict chronological order.|その資料館はすべての手紙を厳密な年代順に並べている。
+circumference|名|円周,周囲|Students measured the tree's circumference to estimate its rough age.|生徒たちは木の幹の周囲を測って大まかな樹齢を推定した。
+clarification|名|明確化,釈明|The instructor offered a brief clarification of the grading policy.|講師は成績評価方針について簡潔に補足説明をした。
+climatic|形|気候の,気候上の|Pollen grains preserve detailed clues about past climatic shifts.|花粉粒は過去の気候上の変化に関する詳細な手がかりを保存する。
+coexistence|名|共存,共生|The policy encourages peaceful coexistence between farms and wild deer.|その方針は農場と野生のシカとの平和的な共存を促している。
+commend|動|称賛する,推薦する|Reviewers chose to commend the team for clear data reporting.|査読者たちは明確なデータ報告についてそのチームを称賛することにした。
+comparative|形|比較の,相対的な|Her comparative analysis examined school systems in four countries.|彼女の比較分析は4か国の学校制度を調べた。
+competence|名|能力,適性|Practical tests help confirm each operator's basic technical competence.|実技試験は各操作員の基本的な技術的能力を確認するのに役立つ。
+compilation|名|編集,集成|The book is a careful compilation of early weather diaries.|その本は初期の天気日記を丁寧にまとめた集成である。
+comprehensible|形|理解できる,明瞭な|The lecture made complex physics ideas comprehensible to beginners.|その講義は複雑な物理学の考え方を初心者にも理解できるものにした。
+condemnation|名|非難,糾弾|The report sparked broad condemnation from environmental groups.|その報告書は環境団体からの幅広い非難を引き起こした。
+connotation|名|含み,言外の意味|That word carries a negative connotation in formal speeches.|その語は公式な演説では否定的な含みを持っている。
+conservationist|名|自然保護論者|Every conservationist supported creating a wider buffer around the marsh.|すべての自然保護論者が湿地の周囲により広い緩衝地帯を作ることを支持した。
+constellation|名|星座,集まり|Sailors used a bright winter constellation to guide night travel.|船乗りたちは夜間の航行を導くために明るい冬の星座を使った。
+containment|名|封じ込め,抑制|Rapid containment limited the spread of the invasive river weed.|迅速な封じ込めがその外来水草の広がりを抑えた。
+continuity|名|連続性,継続性|Written records maintained administrative continuity across three centuries.|文書記録が3世紀にわたって行政の連続性を維持した。
+decolonization|名|脱植民地化|Postwar decolonization reshaped political borders across several continents.|戦後の脱植民地化が複数の大陸の政治的国境を作り変えた。
+delegation|名|代表団,委任|A small trade delegation arrived in Tokyo for two days.|小さな貿易代表団が2日間の日程で東京に到着した。
+deliberation|名|審議,熟考|After long deliberation, the panel approved the revised guidelines.|長い審議の後、委員会は改訂された指針を承認した。
+deployment|名|配備,配置|Rapid deployment of sensors improved flood warning times downtown.|センサーの迅速な配備によって市街地の洪水警報の時間が改善された。
+deposition|名|堆積,供述録取|Slow sediment deposition formed a broad delta at the mouth.|土砂の緩やかな堆積が河口に広い三角州を作った。
+deprivation|名|欠乏,剥奪|Chronic sleep deprivation reduces focus during long afternoon lectures.|慢性的な睡眠の欠乏は午後の長い講義での集中力を低下させる。
+derivative|名|派生物,誘導体|The new plastic is a plant-based derivative of natural starch.|その新しいプラスチックは天然でんぷんから作られた植物由来の派生物だ。
+descriptive|形|記述的な,描写的な|The paper opens with a descriptive overview of the survey.|その論文は調査の記述的な概観から始まっている。
+deterioration|名|悪化,劣化|Salt spray sped up the deterioration of the coastal bridge.|潮風が沿岸の橋の劣化を早めた。
+developmental|形|発達の,開発上の|Early language play supports healthy developmental progress in children.|初期の言語遊びは子どもの健やかな発達を支える。
+differential|名|差,格差|A sharp temperature differential drives strong afternoon sea breezes.|大きな温度の差が午後の強い海風を生み出す。
+displacement|名|移動,立ち退き|Rising floodwater caused temporary displacement for hundreds of households.|洪水の水位上昇は数百世帯の一時的な立ち退きを引き起こした。
+disruption|名|混乱,中断|Heavy storms caused brief disruption to regional power supplies.|激しい嵐が地域の電力供給に一時的な混乱を引き起こした。
+divergent|形|異なる,分岐する|Geologists studied two divergent plates pulling apart beneath the ocean.|地質学者は海底で離れ合う2つのプレートを調べた。
+embodiment|名|具現,体現|The library became an embodiment of the city's public spirit.|その図書館は市の公共精神の具現となった。
+emigration|名|移出,国外移住|Rural emigration sharply reduced enrollment in small village schools.|地方からの移出が小さな村の学校の在籍者数を大きく減らした。
+environmentalist|名|環境保護論者|Each environmentalist urged officials to preserve the coastal wetlands.|すべての環境保護論者が当局に沿岸湿地を保全するよう訴えた。
+epicenter|名|震源地,中心地|The town lay only ten kilometers from the quake epicenter.|その町は地震の震源地からわずか10キロメートルしか離れていなかった。
+escalation|名|拡大,激化|Early talks prevented a further escalation of the trade dispute.|初期の協議が貿易紛争のさらなる拡大を防いだ。
+estimation|名|推定,見積もり|Our initial estimation placed the fossil age near two million years.|私たちの初期の推定では、その化石の年代は約200万年前だった。
+exclusion|名|排除,除外|The policy review ended the exclusion of part-time workers.|その方針見直しはパートタイム労働者の排除を終わらせた。
+explanatory|形|説明的な,解説の|The textbook adds explanatory notes beside every historical map.|その教科書はすべての歴史地図の横に説明的な注釈を付けている。
+extant|形|現存する,残っている|Only two extant copies of the early atlas remain today.|その初期の地図帳の現存する写本は今日わずか2冊しか残っていない。
+extraction|名|抽出,採取|Safe mineral extraction requires strict rules for wastewater care.|安全な鉱物の抽出には排水管理のための厳しい規則が必要だ。
+fabrication|名|製造,捏造|Modern bridge fabrication uses lighter steel beams than before.|現代の橋梁の製造は以前より軽い鋼梁を使う。
+feudal|形|封建的な,封建制の|Peasants owed crops and labor to local feudal lords.|農民は地元の封建的な領主に作物と労働を納めていた。
+flammable|形|可燃性の,燃えやすい|Keep flammable liquids far away from open laboratory flames.|可燃性の液体は実験室のむき出しの炎から遠く離して保管しなさい。
+foliage|名|葉,木の葉|Bright autumn foliage attracts thousands of hikers each October.|鮮やかな紅葉は毎年10月に何千人ものハイカーを引きつける。
+fusion|名|融合,核融合|The festival celebrates a lively fusion of folk and jazz.|その祭りは民謡とジャズの活気ある融合を祝っている。
+generalization|名|一般化,総括|Small samples make broad generalization risky in social research.|小さな標本は社会調査において広い一般化を危険なものにする。
+generalize|動|一般化する,普遍化する|Scientists avoid trying to generalize from a single observation.|科学者はたった1つの観察から一般化しようとすることを避ける。
+geographic|形|地理的な,地理学の|Geographic isolation often leads islands to develop unique birds.|地理的な孤立はしばしば島々に固有の鳥を発達させる。
+geopolitics|名|地政学|Energy pipelines remain central to modern regional geopolitics.|エネルギーパイプラインは現代の地域地政学において中心的なままだ。
+gradient|名|勾配,傾斜|A gentle river gradient allows boats to travel easily upstream.|緩やかな川の勾配は船が上流へ容易に進むことを可能にする。
+grassland|名|草原,草地|Wild grasses cover wide stretches of dry northern grassland.|野生の草が乾燥した北部の草原の広い範囲を覆っている。
+gravitational|形|重力の,引力の|Strong gravitational pull keeps moons locked in stable orbits.|強い重力の引力が衛星を安定した軌道に保っている。
+groundwater|名|地下水|Excessive pumping can quickly lower local groundwater levels.|過度な汲み上げは地域の地下水位を急速に下げることがある。
+habitual|形|習慣的な,いつもの|Habitual note-taking helps students recall key lecture concepts.|習慣的なメモ取りは生徒が講義の重要な概念を思い出すのに役立つ。
+hegemony|名|覇権,主導権|Historians debate how the empire maintained maritime hegemony.|歴史家たちはその帝国がいかにして海洋覇権を維持したかを議論している。
+heredity|名|遺伝|Both heredity and diet influence overall adult height.|遺伝と食事の両方が成人の身長全体に影響を与える。
+hierarchical|形|階層的な,階級制の|Many ancient armies used a strict hierarchical command structure.|多くの古代の軍隊は厳格な階層的な指揮構造を用いていた。
+homogeneity|名|均質性,同質性|Cultural homogeneity made early laws easier to enforce uniformly.|文化的な均質性は初期の法律を一律に施行しやすくした。
+humanism|名|人文主義,ヒューマニズム|Renaissance humanism renewed public interest in classical history.|ルネサンスの人文主義は古典歴史への市民の関心をよみがえらせた。
+hydroelectric|形|水力発電の|The river dam supplies hydroelectric power to three provinces.|その川のダムは3つの州に水力発電の電力を供給している。
+ideological|形|思想的な,イデオロギーの|Deep ideological divides slowed cooperation between the two parties.|深い思想的な隔たりが両党の協力を遅らせた。
+illusory|形|幻想的な,見せかけの|The rapid boom turned out to be brief and illusory.|その急速な好景気は短命で見せかけのものだと分かった。
+immutable|形|不変の,変更できない|Early scholars treated basic physical laws as immutable rules.|初期の学者たちは基本的な物理法則を不変の規則と扱っていた。
+impediment|名|障害,妨げ|Poor rail links remained a serious impediment to regional trade.|貧弱な鉄道網は地域貿易にとって深刻な障害であり続けた。
+impervious|形|通さない,影響を受けない|Thick clay soil is nearly impervious to heavy rainwater.|厚い粘土質の土壌は大雨の雨水をほとんど通さない。
+imperialism|名|帝国主義|The chapter examines nineteenth-century imperialism in East Asia.|その章は東アジアにおける19世紀の帝国主義を調べている。
+impractical|形|非現実的な,実用性のない|Solar planes remain impractical for carrying heavy winter cargo.|太陽光飛行機は重い冬の貨物を運ぶにはまだ非現実的だ。
+inaccessible|形|到達しにくい,近づけない|High snowdrifts left the mountain village inaccessible for days.|高い吹きだまりが何日もその山村を到達しにくい状態にした。
+inclusion|名|含めること,包摂|The inclusion of women's diaries enriched the local archive.|女性の日記を含めたことが地域の資料館を豊かにした。
+indisputable|形|反論の余地がない,明白な|New fossils provided indisputable proof of the ancient shoreline.|新しい化石は古代の海岸線の反論の余地がない証拠となった。
+industrialize|動|工業化する,産業化する|Port towns were often the first regions to industrialize.|港町はしばしば最初に工業化する地域であった。
+inexhaustible|形|無尽蔵の,尽きない|Sunlight acts as a nearly inexhaustible source of clean energy.|太陽光はクリーンエネルギーのほぼ無尽蔵の供給源として働く。
+infiltrate|動|浸透する,潜入する|Warm seawater can slowly infiltrate fragile coastal rock layers.|温かい海水はもろい沿岸の岩層にゆっくりと浸透することがある。
+initiation|名|開始,導入|The report tracks the initiation of new urban recycling laws.|その報告書は新しい都市リサイクル法の開始を追跡している。
+innovate|動|革新する,新機軸を出す|Small farms must continually innovate to cope with dry summers.|小さな農場は乾燥した夏に対処するため継続的に革新しなければならない。
+instantaneous|形|即座の,瞬時の|Modern fiber cables allow nearly instantaneous global message delivery.|現代の光ファイバーケーブルはほぼ即座の世界規模のメッセージ配信を可能にする。
+instrumental|形|重要な役割を果たす,手段となる|Public libraries were instrumental in spreading literacy nationwide.|公共図書館は全国に読み書きの能力を広めるのに重要な役割を果たした。
+intangible|形|無形の,触れることのできない|Folk songs form an important part of intangible cultural heritage.|民謡は無形の文化遺産の重要な一部をなしている。
+integration|名|統合,融合|Regional rail integration simplified travel between neighboring cities.|地域鉄道の統合が近隣都市間の移動を簡略化した。
+intrusion|名|侵入,押し入り|Rising seas cause saltwater intrusion into freshwater coastal wells.|海面上昇は沿岸の淡水井戸への塩水の侵入を引き起こす。
+irrefutable|形|論破できない,反駁できない|DNA tests offered irrefutable evidence in the old dispute.|DNA検査はその古い論争に論破できない証拠を示した。
+judiciary|名|司法権,司法府|An independent judiciary checks the power of elected leaders.|独立した司法府は選ばれた指導者の権力を抑制する。
+lateral|形|側面の,横方向の|Tree roots grow lateral branches to anchor the tall trunk.|木の根は高い幹を支えるために横方向の枝を伸ばす。
+legible|形|判読できる,読みやすい|Cold dry air kept the ink remarkably legible for centuries.|冷たく乾燥した空気が何世紀もの間インクを驚くほど判読できる状態に保った。
+legislature|名|議会,立法府|The state legislature approved new funding for clean transit.|州議会はクリーンな交通機関向けの新しい資金を承認した。
+levy|動|課す,徴収する|Cities sometimes levy extra fees on heavy commercial vehicles.|都市は大型の商用車に追加料金を課すことがある。
+liberalism|名|自由主義|Political liberalism gained wide support during the nineteenth century.|政治的自由主義は19世紀に幅広い支持を得た。
+longitude|名|経度|Early sailors needed accurate clocks to measure ocean longitude.|初期の船乗りたちは海の経度を測るために正確な時計を必要とした。
+malleable|形|柔軟な,加工しやすい|Gold is so malleable that workers can hammer it paper-thin.|金は非常に加工しやすいので職人は紙のように薄くたたける。
+mandate|名|権限,指令|The committee received a clear mandate to inspect water safety.|委員会は水の安全性を検査する明確な権限を受けた。
+manifestation|名|表れ,顕現|Public festivals serve as a lively manifestation of local identity.|市民祭りは地域のアイデンティティの活気ある表れとして機能する。
+maritime|形|海洋の,海事の|Maritime trade linked coastal kingdoms across the warm sea.|海洋貿易は暖かい海を越えて沿岸の王国同士を結んだ。
+mediation|名|調停,仲介|Neutral mediation helped both towns share the river fairly.|中立的な調停が両方の町が川を公正に分けるのを助けた。
+microbe|名|微生物|Every soil microbe helps break down fallen autumn leaves.|あらゆる土壌の微生物が落ちた秋の葉の分解を助ける。
+modernization|名|近代化|Rapid port modernization lowered shipping times across the bay.|急速な港湾の近代化が湾内の輸送時間を短縮した。
+monumental|形|記念碑的な,偉大な|Building the stone canal was a monumental public engineering task.|その石造運河の建設は記念碑的な公共工学事業であった。
+moratorium|名|一時停止,モラトリアム|The council declared a temporary moratorium on coastal mining.|議会は沿岸での採掘の一時停止を宣言した。
+negotiable|形|交渉可能な|Delivery schedules remain negotiable for large seasonal orders.|大規模な季節注文では納入日程は交渉可能なままである。
+neutrality|名|中立,中立性|Strict neutrality kept the small nation out of regional wars.|厳格な中立がその小国を地域戦争から遠ざけた。
+nitrogen|名|窒素|Nitrogen makes up nearly four-fifths of Earth's dry atmosphere.|窒素は地球の乾燥大気のほぼ5分の4を占める。
+nominate|動|指名する,推薦する|Faculty members can nominate one senior student for the award.|教員は1人の4年生をその賞に指名することができる。
+nominee|名|候補者,被指名者|Each nominee answered questions about future campus sustainability plans.|各候補者は将来のキャンパス持続可能性計画について質問に答えた。
+noteworthy|形|注目すべき,特筆すべき|One noteworthy trend is the steady return of wild otters.|注目すべき傾向の1つは野生のカワウソの着実な帰還である。
+nuance|名|ニュアンス,微妙な違い|Translators must capture every subtle nuance inside formal speeches.|翻訳者は公式な演説に含まれるあらゆる微妙な違いをとらえなければならない。
+numerical|形|数値の,数字の|The chart summarizes numerical trends across twenty survey years.|その図は20年の調査期間にわたる数値の傾向をまとめている。
+omission|名|省略,記載漏れ|One minor omission changed the meaning of the legal clause.|1つの小さな省略がその法的条項の意味を変えた。
+operational|形|稼働中の,運用上の|The new solar plant became fully operational early this spring.|その新しい太陽光発電所は今年の春早くに完全稼働を始めた。
+orbital|形|軌道の,軌道上の|Slight orbital shifts alter how much sunlight hits polar ice.|わずかな軌道の変化が極地の氷に届く太陽光の量を変える。
+organizational|形|組織の,組織的な|Clear roles solved most organizational delays inside the clinic.|明確な役割分担が診療所内のほとんどの組織的な遅れを解消した。
+palatable|形|口に合う,受け入れられる|Boiling the bitter roots made them more palatable to travelers.|苦い根をゆでると旅行者にとってより口に合うものになった。
+partisan|形|党派的な,偏った|Strong partisan conflict delayed approval of the annual highway budget.|強い党派的な対立が年間高速道路予算の承認を遅らせた。
+pathway|名|経路,道筋|Chemicals follow a specific pathway inside each living cell.|化学物質はそれぞれの生きた細胞内で特定の経路をたどる。
+permissible|形|許容される,許される|The lab lists permissible exposure levels on every wall chart.|その実験室はすべての壁の表に許容されるばく露水準を示している。
+phenomenal|形|驚異的な,著しい|Solar panels showed phenomenal cost drops over the past decade.|太陽光パネルは過去10年間で驚異的なコスト低下を示した。
+planetary|形|惑星の,地球規模の|Planetary science compares rock cores across distant inner worlds.|惑星科学は遠くの内惑星の岩石核を比較する。
+populace|名|民衆,住民|New canals improved drinking water for the entire urban populace.|新しい運河は都市の民衆全体の飲み水を改善した。
+portray|動|描く,描写する|Early maps often portray distant oceans as mysterious gaps.|初期の地図はしばしば遠い海を神秘的な空白として描いている。
+precedence|名|優先,優先順位|Public safety always takes precedence over strict festival schedules.|市民の安全は常に厳しい祭りの日程より優先される。
+preface|名|序文,前書き|The author explains her research method in a brief preface.|著者は短い序文の中で自分の研究方法を説明している。
+presumption|名|推定,推測|In court, the presumption of innocence protects every accused citizen.|法廷では無罪の推定がすべての起訴された市民を守る。
+pristine|形|手つかずの,清らかな|Strict rules preserve the pristine lake water inside the park.|厳しい規則が公園内の手つかずの湖水を守っている。
+procedural|形|手続き上の|A minor procedural delay pushed the hearing back two weeks.|小さな手続き上の遅れによって審理は2週間延期された。
+proclaim|動|宣言する,公表する|Officials gathered to proclaim the forest a protected reserve.|当局者たちはその森を保護区と宣言するために集まった。
+projection|名|予測,見通し|The latest population projection shows slower growth after 2040.|最新の人口予測は2040年以降のより緩やかな増加を示している。
+propagation|名|伝播,繁殖|Wind aids the rapid propagation of light winged tree seeds.|風は翼を持つ軽い樹木の種子の素早い繁殖を助ける。
+prospective|形|将来の,見込みのある|Prospective students toured the chemistry labs during open campus.|入学を希望する学生たちがオープンキャンパス中に化学実験室を見学した。
+quota|名|割り当て量,割当枠|Fisheries introduced a seasonal quota to protect young cod.|漁業当局は若いタラを守るために季節ごとの割り当て量を導入した。
+rationalize|動|合理化する,正当化する|People often rationalize risky choices after seeing lucky outcomes.|人々は幸運な結果を見た後に危険な選択を合理化しがちだ。
+rebound|動|回復する,反発する|Bird numbers began to rebound once wetland hunting ended.|湿地での狩猟が終わると鳥の数は回復し始めた。
+recollection|名|記憶,回想|Her vivid recollection helped historians locate the vanished village.|彼女の鮮やかな記憶が歴史家たちに消えた村を特定させるのに役立った。
+reconstruction|名|再建,復元|Careful reconstruction restored the wooden gate after the quake.|丁寧な再建によって地震の後に木製の門が復元された。
+recurrent|形|再発する,繰り返す|Recurrent droughts forced farmers to plant deeper-rooted grains.|繰り返す干ばつが農家に根の深い穀物を植えさせた。
+refine|動|洗練する,精製する|Teams tested prototypes repeatedly to refine the blade shape.|チームは刃の形状を洗練させるために試作品を何度も試験した。
+regression|名|回帰,後退|Economists applied simple regression to compare wages and training.|経済学者は賃金と研修を比較するために単回帰を用いた。
+regularity|名|規則性,周期性|Comets follow predictable orbital paths with remarkable regularity.|彗星は驚くほどの規則性で予測可能な軌道を進む。
+regulation|名|規制,規則|Clean air regulation pushed factories to install newer filters.|大気浄化規制が工場により新しいフィルターを設置させた。
+relativity|名|相対性,相対論|Modern GPS clocks account for slight effects of relativity.|現代のGPS時計は相対性理論のわずかな影響を考慮している。
+resemblance|名|類似,似ていること|The fossil bird bears a strong resemblance to modern cranes.|その化石の鳥は現代のツルによく似ている。
+residency|名|居住,研修期間|Medical graduates begin a demanding residency at teaching hospitals.|医学部の卒業生は教育病院で厳しい臨床研修を始める。
+restriction|名|制限,制約|A summer water restriction limited outdoor garden watering.|夏の水使用制限によって屋外の庭への水やりが制約された。
+retaliation|名|報復,仕返し|Higher tariffs often invite swift retaliation from trade partners.|高い関税はしばしば貿易相手国からの素早い報復を招く。
+revitalize|動|活性化する,再生する|New walking paths helped revitalize the quiet riverfront district.|新しい遊歩道が静かな川沿いの地区を活性化するのに役立った。
+safeguard|動|保護する,守る|Thick dikes safeguard low coastal farms during high tides.|厚い堤防が高潮の際に低い沿岸の農場を保護する。
+segregation|名|分離,隔離|The court ruled against racial segregation inside public schools.|裁判所は公立学校内での人種による分離を違法と判断した。
+semantic|形|意味の,意味論の|Dictionaries track semantic shifts in common words over centuries.|辞書は何世紀にもわたる一般的な語の意味の変化を追跡している。
+similarity|名|類似性,似ている点|Genetic similarity confirms close kinship between those two whales.|遺伝的な類似性はそれら2種のクジラの近い血縁を確認する。
+simulation|名|模擬実験,シミュレーション|The computer simulation tested how smoke moves through tunnels.|その模擬実験は煙がトンネル内をどう動くかを試験した。
+spatial|形|空間の,空間的な|Map reading helps children develop strong spatial awareness early.|地図を読むことは子どもが早い段階で強い空間的認識を育てるのに役立つ。
+stabilize|動|安定させる,安定する|Planting deep grasses helps stabilize loose sand dunes rapidly.|根の深い草を植えることは崩れやすい砂丘を素早く安定させるのに役立つ。
+statutory|形|法定の,法律上の|Companies must obey every statutory limit on factory noise.|企業は工場騒音に関するすべての法定の制限を守らなければならない。
+structural|形|構造上の,構造の|Engineers checked the bridge for hidden structural cracks today.|技術者たちは今日、橋に隠れた構造上のひびがないか点検した。
+substitution|名|置換,代替|Material substitution reduced the overall weight of the frame.|材料の置換によって骨組み全体の重量が減った。
+succession|名|連続,遷移|Ecological succession slowly replaces bare rock with dense forest.|生態学的遷移はむき出しの岩をゆっくりと密な森へと置き換える。
+tactical|形|戦術的な,巧みな|The captain made a smart tactical change at halftime.|主将はハーフタイムに賢明な戦術的な変更を行った。
+temperament|名|気質,性格|Calm temperament helps dogs train smoothly for rescue work.|落ち着いた気質は犬が救助活動の訓練を円滑に受けるのに役立つ。
+terminology|名|専門用語,用語体系|Clear terminology prevents confusion among doctors across different hospitals.|明確な専門用語は異なる病院の医師間の混乱を防ぐ。
+theorist|名|理論家|The theorist proposed a simpler link between heat and motion.|その理論家は熱と運動の間のより単純なつながりを提唱した。
+totality|名|全体,総体|No single document captures the totality of this complex history.|単一の文書でこの複雑な歴史の全体を捉えることはできない。
+transitional|形|過渡期の,移行の|Wetlands act as transitional zones between land and ocean.|湿地は陸と海の間の過渡期の区域として機能する。
+tribunal|名|法廷,裁判所|An international tribunal heard claims over the disputed border.|国際法廷が争われた国境に関する申し立てを審理した。
+unconventional|形|型破りな,従来の枠にとらわれない|The architect used unconventional bamboo frames for the pavilion.|その建築家は展示館に型破りな竹の骨組みを用いた。
+undisputed|形|争いの余地がない,明白な|The valley remains the undisputed center of local wine making.|その谷は地元のワイン造りの争いの余地がない中心であり続けている。
+uninterrupted|形|中断されない,途切れない|Backup batteries provide uninterrupted power during brief winter storms.|予備のバッテリーは短い冬の嵐の間も中断されない電力を供給する。
+unorthodox|形|非正統的な,異例の|His unorthodox teaching method improved participation in math class.|彼の非正統的な指導法は数学の授業での参加度を高めた。
+untenable|形|維持できない,擁護できない|New evidence rendered the old migration theory completely untenable.|新しい証拠が古い移住理論を完全に維持できないものにした。
+unwarranted|形|不当な,根拠のない|The reviewer criticized the claim as premature and unwarranted.|査読者はその主張を時期尚早で不当なものだと批判した。
+validation|名|検証,妥当性確認|Independent validation confirmed the accuracy of the climate chart.|独立した検証によって気候図の正確さが確認された。
+variability|名|変動性,ばらつき|High rainfall variability complicates annual crop planning for farmers.|降水量の高い変動性が農家の年間作付け計画を難しくする。
+vector|名|媒介生物,ベクトル|Warm wetlands can enlarge habitats for disease-carrying mosquito vectors.|暖かい湿地は病気を運ぶ蚊の媒介生物の生息地を広げることがある。
+veracity|名|真実性,正確さ|Editors verify the veracity of every quote before printing.|編集者は印刷する前にすべての引用の真実性を確かめる。
+verification|名|検証,確認|Careful verification prevents errors in published historical tables.|丁寧な検証は出版される歴史年表の誤りを防ぐ。
+# juken
+abolition|名|廃止,撤廃|The abolition of the old tax helped small local shops.|その古い税の廃止は地元の小さな店を助けた。
+accountable|形|説明責任のある,責任を負う|Public officials must remain accountable to the citizens they serve.|公務員は仕える市民に対して説明責任を負い続けなければならない。
+accuracy|名|正確さ,精度|Scientists checked the accuracy of the temperature readings twice.|科学者たちは温度測定値の正確さを2度確認した。
+adjustment|名|調整,修正|A minor adjustment to the schedule prevented any delay.|予定のわずかな調整によって遅れが防がれた。
+administration|名|行政,管理|The new city administration focused on improving public libraries.|新しい市行政は公共図書館の改善に注力した。
+adolescence|名|青年期,思春期|Habits formed during adolescence often continue into adult life.|青年期に形成された習慣は成人後の生活にも続くことが多い。
+adoption|名|採用,採択|The adoption of solar panels lowered the school's power costs.|太陽光パネルの採用によって学校の電気代が下がった。
+affect|動|影響を及ぼす,作用する|Changes in ocean temperature strongly affect coastal fish populations.|海水温の変化は沿岸の魚の個体数に強く影響を及ぼす。
+agency|名|機関,代理店|An independent agency tested the river water for safety.|独立した機関がその川の水の安全性を検査した。
+agricultural|形|農業の,農耕の|Advances in agricultural tools sharply raised annual grain harvests.|農業の道具の進歩が年間の穀物収穫量を大きく引き上げた。
+allowance|名|手当,許容量|The firm offers a monthly travel allowance for all staff.|その会社は全社員に毎月の通勤手当を支給している。
+amendment|名|改正,修正|The council passed an amendment to protect historic buildings.|議会は歴史的建造物を守るための改正案を可決した。
+bankruptcy|名|倒産,破産|Falling sales pushed the regional airline close to bankruptcy.|売上低下がその地方航空会社を倒産寸前まで追い込んだ。
+biography|名|伝記,経歴|Students read a short biography of the pioneering chemist.|生徒たちはその先駆的な化学者の短い伝記を読んだ。
+broadcast|動|放送する,放映する|The station will broadcast the final match live tonight.|その局は今夜、決勝戦を生放送する予定だ。
+brutal|形|残酷な,厳しい|Workers faced a brutal winter while building the mountain road.|作業員たちは山道を建設する間、厳しい冬に直面した。
+botanical|形|植物の,植物学の|We visited a quiet botanical garden near the river.|私たちは川の近くにある静かな植物園を訪れた。
+breadth|名|幅,広さ|The breadth of his historical knowledge impressed the judges.|彼の歴史知識の幅の広さは審査員たちを感心させた。
+bureau|名|局,機関|The weather bureau issued a warning for strong winds.|気象局は強風に対する警報を発表した。
+capitalism|名|資本主義|The essay examines how capitalism changed urban shopping districts.|その評論は資本主義が都市の商店街をどう変えたかを調べている。
+casualty|名|死傷者,犠牲者|Fortunately, there was not a single casualty in the fire.|幸運にも、その火事では死傷者が1人も出なかった。
+certificate|名|証明書,修了証|Each participant received a printed certificate after the workshop.|参加者はみな講習会の後に印刷された証明書を受け取った。
+circulation|名|循環,流通|Opening the windows improves air circulation inside the hall.|窓を開けると会場内の空気の循環が良くなる。
+citizenship|名|市民権,公民権|The course teaches the rights and duties of active citizenship.|その講座は主体的な市民としての権利と義務を教えている。
+civilian|名|民間人,一般市民|Peacekeepers helped every civilian leave the flooded town safely.|平和維持要員はすべての民間人が浸水した町から安全に出るのを助けた。
+clarity|名|明確さ,明快さ|Good diagrams add clarity to complex scientific explanations.|良い図は複雑な科学的説明に明確さを加える。
+collective|形|集団の,共同の|Reducing plastic waste requires collective effort from every neighborhood.|プラスチックごみを減らすには各地域の集団の努力が必要だ。
+commitment|名|献身,取り組み|Long-term commitment is necessary to restore damaged coastal wetlands.|傷んだ沿岸湿地の回復には長期的な献身が必要だ。
+commonwealth|名|連邦,国家|Several islands joined together to form a peaceful commonwealth.|いくつかの島がまとまって平和な連邦を形成した。
+compensation|名|補償,報酬|Delayed passengers received fair compensation for their extra hotel stay.|遅延した乗客は追加の宿泊費に対する公正な補償を受けた。
+confirmation|名|確認,確定|We are still waiting for official confirmation from the committee.|私たちはまだ委員会からの公式な確認を待っている。
+constitution|名|憲法,体質|A written constitution protects the basic rights of citizens.|成文憲法は市民の基本的人権を守っている。
+constructive|形|建設的な,有益な|Her constructive feedback helped the group refine its presentation.|彼女の建設的な意見はグループが発表を磨くのに役立った。
+decisive|形|決定的な,断固たる|Speed proved to be the decisive factor in the rescue.|迅速さがその救助における決定的な要因だと分かった。
+declaration|名|宣言,申告|Leaders signed a joint declaration on clean energy goals.|指導者たちはクリーンエネルギー目標に関する共同宣言に署名した。
+defendant|名|被告,被告人|The defendant firmly denied every charge during the trial.|被告は裁判の間、すべての容疑をきっぱりと否定した。
+definition|名|定義,意味|Writers should agree on a clear definition before debating.|議論の前に、執筆者たちは明確な定義について合意すべきだ。
+denial|名|否定,拒否|His quick denial failed to calm the worried reporters.|彼の素早い否定は心配した記者たちを落ち着かせられなかった。
+dependence|名|依存,頼ること|New trains reduced the town's dependence on private cars.|新しい電車は町の自家用車への依存を減らした。
+destruction|名|破壊,破滅|Careless logging led to the destruction of ancient forests.|不注意な伐採が原生林の破壊につながった。
+determination|名|決意,決断力|She finished the marathon through steady practice and determination.|彼女は地道な練習と決意によってマラソンを完走した。
+diplomatic|形|外交の,外交的な|Both nations opened diplomatic talks to ease border tension.|両国は国境の緊張を和らげるため外交協議を開始した。
+disability|名|障害,身体の不自由|Ramps make public buildings accessible to people with a disability.|スロープは障害のある人々にも公共建築を利用しやすくする。
+disadvantage|名|不利,欠点|Lack of reliable internet puts rural students at a disadvantage.|安定したネット環境の不足は地方の生徒を不利な立場に置く。
+economist|名|経済学者|The economist warned that housing prices may rise again.|その経済学者は住宅価格が再び上がるかもしれないと警告した。
+editorial|名|社説,論説|Today's morning editorial called for safer school walking routes.|今朝の社説はより安全な通学路を求めた。
+electoral|形|選挙の|The parliament discussed reforms to the national electoral system.|議会は国の選挙制度の改革について議論した。
+emigrate|動|移住する,国外へ出る|Many families chose to emigrate in search of work.|多くの家族が仕事を求めて移住することを選んだ。
+employment|名|雇用,就職|Tourism provides steady seasonal employment across the island.|観光業は島全体に安定した季節雇用をもたらしている。
+enforcement|名|施行,取り締まり|Strict enforcement of speed limits made the highway safer.|制限速度の厳格な取り締まりによって高速道路がより安全になった。
+environmental|形|環境の,環境に関する|Young volunteers joined the local environmental cleanup last weekend.|若いボランティアたちが先週末、地域の環境清掃に参加した。
+evaluation|名|評価,査定|Teachers use several projects for a fair yearly evaluation.|教師は公正な年間評価のために複数の課題を用いる。
+factual|形|事実に基づく,実際の|Good reporters rely on factual evidence rather than rumors.|優れた記者はうわさではなく事実に基づく証拠に頼る。
+federation|名|連邦,連合|The regional sports federation approved the new safety rules.|地域スポーツ連邦は新しい安全規則を承認した。
+flexibility|名|柔軟性,融通性|Flexible hours give workers greater flexibility for family care.|フレックスタイム制は労働者に家族のケアのためのより高い柔軟性を与える。
+forensic|形|法医学の,科学捜査の|Forensic experts analyzed tiny fibers found on the jacket.|科学捜査の専門家は上着に見つかった微細な繊維を分析した。
+formation|名|形成,編成|Wind and rain slowly shape every desert rock formation.|風と雨は砂漠のあらゆる岩層をゆっくりと形作る。
+functional|形|機能的な,実用的な|The renovated library is bright, quiet, and highly functional.|改装された図書館は明るく静かで、非常に機能的だ。
+gender|名|性別,ジェンダー|The report tracks pay differences across age and gender.|その報告書は年齢と性別による賃金差を追跡している。
+geographical|形|地理的な,地理学の|The map highlights key geographical features along the border.|その地図は国境沿いの主な地理的特徴を強調している。
+governmental|形|政府の,行政上の|Independent boards review major governmental spending each spring.|独立委員会は毎年春に政府の主な支出を審査する。
+guidance|名|指導,助言|With clear guidance, beginners quickly learn to use the lab.|明確な指導があれば、初心者はすぐに実験室の使い方を覚える。
+guardian|名|保護者,後見人|A legal guardian must sign the form for younger travelers.|年少の旅行者の場合は法的な保護者が用紙に署名しなければならない。
+harassment|名|嫌がらせ,ハラスメント|The school adopted strict rules against online harassment.|その学校はネット上の嫌がらせに対する厳しい規則を採用した。
+historian|名|歴史家|The historian studied old letters from nineteenth-century sailors.|その歴史家は19世紀の船員たちの古い手紙を調べた。
+hospitality|名|もてなし,厚遇|We deeply appreciated the warm hospitality of our hosts.|私たちはホストの温かいもてなしに深く感謝した。
+humanitarian|形|人道的な,博愛の|Aid workers delivered humanitarian supplies after the coastal quake.|支援員たちは沿岸地震の後に人道的な物資を届けた。
+humility|名|謙虚さ,慎み|True experts often speak with calm confidence and humility.|真の専門家はしばしば落ち着いた自信と謙虚さをもって話す。
+illiterate|形|読み書きのできない|New evening classes help illiterate adults learn basic reading.|新しい夜間講座は読み書きのできない大人が基礎的な読みを学ぶのを助けている。
+immigration|名|移住,出入国管理|Changing immigration rules sparked lively debate in parliament.|移住規則の変更が議会で活発な議論を引き起こした。
+import|動|輸入する,取り入れる|The island must import most of its winter fuel.|その島は冬の燃料の大半を輸入しなければならない。
+inaccurate|形|不正確な,誤った|An inaccurate map sent the hikers down the wrong path.|不正確な地図のせいで登山客は間違った道を進んでしまった。
+inadequate|形|不十分な,不適切な|The clinic closed because of inadequate heating during winter.|その診療所は冬の暖房が不十分だったため閉鎖された。
+incomplete|形|不完全な,未完成の|They rejected the application because two pages were incomplete.|2ページが不完全だったため、彼らは申請書を却下した。
+indifference|名|無関心,冷淡|Public indifference slowed efforts to clean the city canal.|市民の無関心が市内の運河を清掃する取り組みを遅らせた。
+industrial|形|産業の,工業の|Old industrial buildings along the dock became art studios.|波止場沿いの古い工業ビルがアートスタジオに生まれ変わった。
+inefficient|形|非効率な,能率の悪い|Replacing inefficient boilers saved the hospital money every month.|非効率なボイラーを交換したことで病院は毎月費用を節約できた。
+inheritance|名|相続,遺産|The sisters divided their grandmother's small inheritance equally.|姉妹は祖母の小さな遺産を平等に分けた。
+instruction|名|指示,指導|Follow each printed instruction carefully before turning the power on.|電源を入れる前に印刷された指示を一つずつ丁寧に守りなさい。
+invasion|名|侵略,侵入|The tiny harbor held off the sudden sea invasion.|その小さな港は突然の海からの侵略を防ぎきった。
+journalism|名|報道,ジャーナリズム|Local journalism plays a vital role in informed communities.|地域報道は情報に通じた地域社会において重要な役割を果たす。
+judicial|形|司法の,裁判の|Judicial independence helps guarantee fair treatment under the law.|司法の独立は法のもとでの公正な扱いを保証するのに役立つ。
+justification|名|正当な理由,弁明|He offered no clear justification for canceling the survey.|彼は調査を中止する明確な正当な理由を示さなかった。
+lawsuit|名|訴訟,裁判|The dispute ended in a costly lawsuit between partners.|その紛争は共同経営者間の費用のかかる訴訟に終わった。
+legal|形|法的な,合法の|Always seek legal advice before signing a long contract.|長い契約書に署名する前には必ず法的な助言を求めなさい。
+legislative|形|立法の,法律を作る|The legislative branch debates and passes new national laws.|立法府は新しい国の法律を議論し、可決する。
+liberty|名|自由,解放|Citizens gathered peacefully to defend their basic liberty.|市民は自分たちの基本的な自由を守るために平和的に集まった。
+logical|形|論理的な,筋の通った|Her essay presents a clear and logical argument throughout.|彼女の評論は全体を通して明確で論理的な主張を展開している。
+maintenance|名|維持,保守|Regular bridge maintenance prevents serious damage over time.|定期的な橋の維持作業は長い間の深刻な損傷を防ぐ。
+mankind|名|人類,人間|Space exploration expands the shared knowledge of all mankind.|宇宙探査は人類全体の共有知識を広げる。
+mathematical|形|数学的な,数学の|Economists rely on mathematical models to study trade flows.|経済学者は貿易の流れを調べるために数学的なモデルに頼る。
+merchandise|名|商品,売り物|The shop displays handmade merchandise near the front window.|その店は正面の窓の近くに手作りの商品を並べている。
+misfortune|名|不幸,不運|Despite early misfortune, the young baker opened her own shop.|初期の不幸にもかかわらず、その若いパン職人は自分の店を開いた。
+monument|名|記念碑,史跡|A tall stone monument marks the site of the old harbor.|高い石の記念碑がかつての港の場所を示している。
+municipal|形|市の,自治体の|The municipal government runs three swimming pools for residents.|市政は住民向けに3つのプールを運営している。
+nationality|名|国籍,国民性|The scholarship welcomes applicants regardless of age or nationality.|その奨学金は年齢や国籍に関係なく応募者を歓迎する。
+nationalism|名|国家主義,愛国心|Strong nationalism shaped European politics throughout the nineteenth century.|強い国家主義は19世紀を通じてヨーロッパの政治を形作った。
+negotiation|名|交渉,折衝|Careful negotiation helped both sides reach a peaceful agreement.|慎重な交渉が双方の平和的な合意に役立った。
+nonprofit|形|非営利の|She works for a nonprofit group that supports rural clinics.|彼女は地方の診療所を支援する非営利団体で働いている。
+nutritious|形|栄養のある,栄養価の高い|School kitchens try to serve warm, nutritious lunches daily.|学校の給食室は毎日、温かく栄養のある昼食を出そうとしている。
+obedience|名|服従,従順|Dogs learn basic obedience through calm practice and rewards.|犬は落ち着いた練習とごほうびを通して基本的な服従を学ぶ。
+offensive|形|攻撃的な,不快な|The editor removed several offensive lines from the draft.|編集者は下書きから不快な表現をいくつか削除した。
+opposition|名|反対,野党|The plan faced strong opposition from local fishing groups.|その計画は地元の漁業団体から強い反対に直面した。
+originality|名|独創性,新奇さ|Judges praised the students for the originality of their design.|審査員たちは生徒たちのデザインの独創性を称賛した。
+ownership|名|所有権,所持|Home ownership has become harder for many young workers.|多くの若い労働者にとって住宅の所有権を持つことは難しくなっている。
+parliamentary|形|議会の,議院内閣制の|The country held a general parliamentary election in October.|その国は10月に議会の総選挙を実施した。
+participation|名|参加,参画|Active participation helps every member learn from the workshop.|積極的な参加はすべてのメンバーが講習会から学ぶのに役立つ。
+partnership|名|協力関係,提携|The two universities formed a lasting research partnership.|その2つの大学は長期的な研究の協力関係を結んだ。
+patriotism|名|愛国心|The monument honors quiet service rather than loud patriotism.|その記念碑は声高な愛国心ではなく静かな奉仕をたたえている。
+penalty|名|罰則,罰金|Late tax filings usually carry a small financial penalty.|税の申告が遅れるとたいてい少額の罰金が科される。
+personnel|名|人員,職員|Medical personnel worked overnight to care for injured residents.|医療従事者が負傷した住民を治療するために徹夜で働いた。
+philosophical|形|哲学的な,冷静な|The lecture raised deep philosophical questions about human freedom.|その講義は人間の自由についての深い哲学的な問いを投げかけた。
+precision|名|正確さ,精密さ|Watchmakers need great patience and remarkable hand precision.|時計職人には大きな忍耐力と驚くべき手の正確さが必要だ。
+prevention|名|予防,防止|Disease prevention often costs far less than emergency care.|病気の予防はたいてい救急治療よりはるかに費用がかからない。
+probability|名|確率,可能性|The weather team estimated a high probability of snow.|気象チームは雪の確率が高いと見積もった。
+quotation|名|引用,引用句|She opened her essay with a brief quotation from history.|彼女は歴史からの短い引用で小論文を始めた。
+racial|形|人種の,人種間の|The city worked hard to reduce racial divides in housing.|その市は住宅における人種の分断を減らそうと努力した。
+realistic|形|現実的な,実現可能な|Setting realistic goals helps students avoid unnecessary stress.|現実的な目標を立てることは生徒が不要なストレスを避けるのに役立つ。
+recognition|名|認識,評価|Her clean water project won wide international recognition.|彼女の安全な水プロジェクトは幅広い国際的な評価を得た。
+recovery|名|回復,復旧|The forest showed rapid recovery five years after the fire.|その森は火事の5年後に急速な回復を見せた。
+rejection|名|拒否,却下|Despite an early rejection, the writer finished her novel.|最初の却下にもかかわらず、その作家は小説を書き終えた。
+removal|名|除去,撤去|Workers scheduled the removal of old signs for Monday.|作業員たちは古い標識の撤去を月曜日に予定した。
+republic|名|共和国|The small republic holds free elections every four years.|その小さな共和国は4年ごとに自由選挙を行っている。
+residential|形|住宅の,居住用の|Heavy trucks are banned from this quiet residential area.|大型トラックはこの静かな住宅地区への進入が禁止されている。
+resolution|名|決議,解決|The council passed a resolution supporting new bike lanes.|議会は新しい自転車レーンを支持する決議を可決した。
+scientific|形|科学的な,科学の|Clear charts make scientific findings easier to understand.|分かりやすい図は科学的な発見を理解しやすくする。
+separation|名|分離,別離|Waste separation helps cities recycle glass and paper efficiently.|ごみの分離は都市がガラスと紙を効率よく再生利用するのに役立つ。
+slavery|名|奴隷制,奴隷身分|Historians trace the long struggle to abolish slavery worldwide.|歴史家たちは世界で奴隷制を廃止するための長い闘いをたどる。
+socialism|名|社会主義|The chapter compares early socialism with modern welfare policies.|その章は初期の社会主義と現代の福祉政策を比較している。
+specialist|名|専門家|A soil specialist tested the farm before spring planting.|土壌の専門家が春の作付け前にその畑を調べた。
+starvation|名|飢餓,餓死|Emergency grain shipments prevented widespread starvation in the region.|緊急の穀物輸送がその地域での広範な飢餓を防いだ。
+storage|名|保管,貯蔵|Cold storage keeps fresh apples crisp through the winter.|冷蔵保管は冬の間も新鮮なリンゴをしゃきっとした状態に保つ。
+strategic|形|戦略的な,重要な|The harbor occupied a strategic position along the trade route.|その港は貿易路沿いの戦略的な位置を占めていた。
+taxation|名|課税,税制|Fair taxation helps fund public schools, roads, and hospitals.|公正な課税は公立学校や道路、病院の財源を支えるのに役立つ。
+testimony|名|証言,供述|The witness gave calm testimony before the district judge.|目撃者は地方裁判官の前で落ち着いた証言を行った。
+tolerance|名|寛容,耐性|Diverse cities depend on mutual respect and cultural tolerance.|多様な都市は相互の尊重と文化的な寛容に支えられている。
+tragic|形|悲劇的な,痛ましい|The village remembered the tragic loss of five fishermen.|その村は5人の漁師を失った悲劇的な出来事を記憶していた。
+transmission|名|伝達,感染|Clean water helps stop the transmission of serious illness.|清潔な水は深刻な病気の感染を食い止めるのに役立つ。
+unemployment|名|失業,失業率|New factories helped lower local unemployment within two years.|新しい工場が2年以内に地域の失業率を下げるのに役立った。
+unity|名|団結,統一|Shared goals created strong unity across the volunteer team.|共通の目標がボランティアチーム全体に強い団結を生んだ。
+unpredictable|形|予測できない,変わりやすい|Mountain weather can be sudden and wildly unpredictable.|山の天気は急変しやすく、きわめて予測できないことがある。
+unreliable|形|信頼できない,当てにならない|Old bus schedules became unreliable after the highway closed.|高速道路の閉鎖後、古いバスの時刻表は信頼できなくなった。
+unstable|形|不安定な,変わりやすい|Heavy rain made the steep dirt slope dangerously unstable.|大雨で急な土の斜面が危険なほど不安定になった。
+utility|名|公共事業,有用性|Monthly utility bills cover electricity, gas, and clean water.|毎月の公共料金には電気、ガス、水道が含まれる。
+vaccination|名|予防接種,ワクチン接種|Free vaccination clinics opened at schools across the city.|無料の予防接種会場が市内の学校に開設された。
+verdict|名|評決,判断|The jury returned a fair verdict after three hours.|陪審は3時間後に公正な評決を下した。
+violation|名|違反,侵害|Parking on the sidewalk is a clear traffic violation.|歩道に駐車するのは明らかな交通違反だ。
+vocational|形|職業の,実業の|He entered a vocational school to train as an electrician.|彼は電気技師として訓練するため職業学校に進学した。
+warfare|名|戦争,戦闘|New tools changed the nature of naval warfare completely.|新しい道具は海戦の性質を完全に変えた。
+wholesale|形|卸売りの,大量の|Local cafes buy fresh beans at lower wholesale prices.|地元のカフェはより安い卸売り価格で新鮮な豆を買っている。
