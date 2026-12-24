@@ -161,9 +161,11 @@
     function add(el,t,label){var b=document.createElement('button');b.type='button';b.className='say';b.setAttribute('aria-label',label);b.title=label;
       b.innerHTML='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4 9v6h4l5 4V5L8 9z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg>';
       b.onclick=function(){say(t)};el.appendChild(b)}
-    var h=root.querySelector('h1');if(h)add(h,w,w+' の発音を聞く');
+    var h=root.querySelector('h1');if(h&&w)add(h,w,w+' の発音を聞く');
     [].forEach.call(root.querySelectorAll('.ex .en'),function(p){add(p,p.textContent,'例文を聞く')});
   }
+
+  (function(){var g=document.querySelector('article.guide');if(g)voice(g)})();
 
   /* ---------- 最近調べた単語（この端末だけに保存） ---------- */
   function recent(){try{return JSON.parse(localStorage.getItem('eigo-recent'))||[]}catch(e){return []}}

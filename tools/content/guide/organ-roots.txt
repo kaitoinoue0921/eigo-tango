@@ -1,0 +1,33 @@
+title: 医学英語の語根一覧｜臓器はギリシャ語とラテン語の2通り
+desc: 心臓は cardi- と cor、腎臓は nephr- と ren-。臓器を表す医学英語の語根を、病名と形容詞の使い分けのパターンでまとめました。
+date: 2026-12-24
+lead: 臓器の英語が2種類あるのは、ギリシャ語とラテン語の両方から入ってきたためです。使い分けには傾向があり、知っていると暗記量が減ります。
+## 傾向：病名と手術はギリシャ語、形容詞はラテン語
+| 臓器 | ギリシャ語（病名・手術） | ラテン語（形容詞） |
+| 腎臓 kidney | nephr- → nephritis 腎炎 | ren- → renal 腎臓の |
+| 肺 lung | pneumon- → pneumonia 肺炎 | pulmon- → pulmonary 肺の |
+| 子宮 uterus | hyster- → hysterectomy 子宮摘出術 | uter- → uterine 子宮の |
+| 卵巣 ovary | oophor- → oophorectomy 卵巣摘出術 | ovari- → [[ovarian]] 卵巣の |
+| 皮膚 skin | dermat- → dermatitis 皮膚炎 | cut- → [[cutaneous]] 皮膚の |
+| 血管 vessel | angi- → angiography 血管造影 | vas- → [[vascular]] 血管の |
+| 乳房 breast | mast- → mastectomy 乳房切除術 | mamm- → mammary 乳房の |
+! 傾向であって規則ではありません。心臓の cardiac、肝臓の hepatic のように、形容詞もギリシャ語由来のものがあります。
+## 病名も形容詞も同じ語根のもの
+| 語根 | 臓器 | 例 |
+| cardi- | 心臓 | carditis 心炎、cardiac 心臓の |
+| hepat- | 肝臓 | hepatitis 肝炎、hepatic 肝臓の |
+| gastr- | 胃 | gastritis 胃炎、gastric 胃の |
+| enter- | 腸（おもに小腸） | enteritis 腸炎、enteric 腸の |
+| neur- | 神経 | neuritis 神経炎、neural 神経の |
+| crani- | 頭蓋 | [[craniotomy]] 開頭術、[[cranial]] 頭蓋の |
+## まぎらわしい語根
+| 組み合わせ | 違い |
+| nephr- と neur- | 腎臓と神経。nephropathy は腎症、neuropathy は神経障害 |
+| my- と myel- | 筋肉と、骨髄・脊髄。myositis は筋炎、myelitis は脊髄炎 |
+| cyst- と cyt- | 袋・膀胱と、細胞。cystitis は膀胱炎、cytology は細胞診 |
+| ureter- と urethr- | 尿管と尿道 |
+| ile- と ili- | 回腸（ileum）と腸骨（ilium） |
+## 確認問題
+? 「腎機能」は renal function と nephric function のどちらが普通？ | renal function。「腎臓の」という形容詞はラテン語の renal が普通です。
+? myelitis は筋肉の炎症？ | いいえ、脊髄（または骨髄）の炎症です。筋炎は myositis です。
+? hysterectomy を部品に分けると？ | hyster（子宮）＋ ectomy（切り取る）で、子宮摘出術です。
