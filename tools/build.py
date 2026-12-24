@@ -617,7 +617,7 @@ def build_site(words, form_of, n_big):
 <p>英単語や表現を入力するだけ。意味・発音・日本語訳つきの例文まで、1ページで確認できます。</p>
 <p class="small">「心不全」のような日本語や、「シャープ」のようなカタカナからも引けます。活用形（running など）は、もとの単語に案内します。</p>
 </section>
-<p class="small news"><b>NEW</b>　2026/12/24　語義を品詞ごとに分け、基本語の語義の誤りを直しました。語義に合う例文を増やし、日本語からの検索、つづり間違いの候補、音声の読み上げ、昼モードと夜モードの切り替えに対応しました。</p>
+<p class="small news"><b>NEW</b>　2026/12/24　語義を品詞ごとに分け、基本語の語義の誤りを直しました。語義に合う例文を増やし（英検・TOEFL・大学受験・医学英語は書き下ろしも追加）、日本語からの検索、つづり間違いの候補、音声の読み上げ、昼モードと夜モードの切り替えに対応しました。</p>
 <section id="recent" hidden><h2>最近調べた単語</h2><p class="chips"></p></section>
 {"".join(f'<h2>{esc(spec["title"])}</h2><p class="chips"><a class="all" href="list/{spec["key"]}.html">一覧（{len(ew)}語）</a> ' + " ".join(f'<a href="w/{w}.html">{w}</a>' for w in ew[:16]) + "</p>" for spec, ew in sorted(exam_pages, key=lambda t: t[0]["key"] != "igaku"))}
 <h2>カタカナ語から探す</h2>

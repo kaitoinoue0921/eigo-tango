@@ -5,7 +5,7 @@ SPACY = {"動詞": {"VERB", "AUX"}, "名詞": {"NOUN"}, "固有名詞": {"PROPN"
          "前置詞": {"ADP", "SCONJ", "PART"}, "接続詞": {"SCONJ", "CCONJ"}, "代名詞": {"PRON", "DET"}, "助動詞": {"AUX", "VERB"},
          "間投詞": {"INTJ"}, "冠詞": {"DET", "PRON"}, "不定詞": {"PART"}}
 STRICT = {"動詞", "名詞", "形容詞", "副詞"}       # 語義が1つだけなら、品詞だけで割り当ててよいもの
-BAD = re.compile(r"\b(sex\w*|fuck\w*|shit\w*|porn\w*|rape[ds]?|penis|vagina|bitch\w*|whore\w*|nigg\w*|suicide|dick|pussy|orgasm\w*|masturbat\w*|condoms?|nude|naked|jews?|nazis?|hitler)\b", re.I)
+BAD = re.compile(r"\b(sex\w*|fuck\w*|shit\w*|porn\w*|rape[ds]?|penis|vagina|bitch\w*|whore\w*|nigg\w*|suicide|dick|pussy|orgasm\w*|masturbat\w*|condoms?|nude|naked|jews?|nazis?|hitler|zero in)\b", re.I)
 NAME = re.compile(r"\b(Tom|Mary|John|Ken|Sami|Layla|Ziri|Yanni)\b")
 
 def load(path, need):
