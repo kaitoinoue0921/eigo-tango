@@ -154,10 +154,25 @@
     if(mq.addEventListener)mq.addEventListener('change',draw);draw();h.appendChild(b)})();
 
   /* ---------- 音声（端末の読み上げ機能） ---------- */
-  function say(t){var s=speechSynthesis,u=new SpeechSynthesisUtterance(t),v=s.getVoices().filter(function(x){return /^en[-_]US/i.test(x.lang)});
-    u.lang='en-US';u.rate=.9;if(v.length)u.voice=v.filter(function(x){return /Samantha|Google US|Aria|Jenny/.test(x.name)})[0]||v[0];s.cancel();s.speak(u)}
+  // Mac には Albert・Zarvox などの冗談用の声が英語として入っている。声の一覧が届く前に読ませると、それが選ばれてしまうので、
+  // 一覧を待ってから、自然な声だけを順に探す。
+  var GOOD=[/(premium|enhanced|natural|プレミアム|拡張)/i,/^Samantha/,/^(Ava|Allison|Susan|Zoe|Evan|Nathan|Joelle|Tom|Alex)\b/,/Google US English/,/Microsoft (Aria|Jenny|Guy|Zira|David|Mark)/,/^(Daniel|Karen|Moira|Tessa)/,/Google UK English/];
+  function pick(vs){
+    var en=vs.filter(function(v){return /^en[-_]/i.test(v.lang)}),us=en.filter(function(v){return /US/i.test(v.lang)});
+    for(var i=0;i<GOOD.length;i++){var f=function(v){return GOOD[i].test(v.name)},x=us.filter(f)[0]||en.filter(f)[0];if(x)return x}
+    return null;
+  }
+  function voices(cb){
+    var s=speechSynthesis,v=s.getVoices(),done=false;if(v.length)return cb(v);
+    function go(){if(done)return;done=true;cb(s.getVoices())}
+    if(s.addEventListener)s.addEventListener('voiceschanged',go,{once:true});setTimeout(go,1500);
+  }
+  function say(t){voices(function(vs){
+    var s=speechSynthesis,u=new SpeechSynthesisUtterance(t),v=pick(vs);u.lang=v?v.lang.replace('_','-'):'en-US';u.rate=.92;if(v)u.voice=v;
+    if(s.speaking||s.pending)s.cancel();s.speak(u);
+  })}
   function voice(root,w){
-    if(!('speechSynthesis' in window))return;
+    if(!('speechSynthesis' in window))return;speechSynthesis.getVoices();
     function add(el,t,label){var b=document.createElement('button');b.type='button';b.className='say';b.setAttribute('aria-label',label);b.title=label;
       b.innerHTML='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4 9v6h4l5 4V5L8 9z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg>';
       b.onclick=function(){say(t)};el.appendChild(b)}
