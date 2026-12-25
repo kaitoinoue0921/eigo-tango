@@ -1,0 +1,2956 @@
+{
+ "barter": {
+  "parts": [],
+  "story": "後期中英語から。古フランス語barater（取引する・欺く）に由来するが、その先の由来ははっきりしない。ケルト語系や俗ラテン語にさかのぼるという説がある→「物々交換（する）」。"
+ },
+ "automation": {
+  "parts": [
+   {
+    "p": "auto",
+    "m": "自動の"
+   },
+   {
+    "p": "mat",
+    "m": "考える・動く"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "1940年代にフォード社の幹部が、automaticなどに名詞語尾-ionを付けて作った語。ギリシャ語automatos「自分の意志で動く」にさかのぼる。人手を使わず自動で動く仕組みにすること→「自動化」。",
+  "note": "automatic（自動の）・automobile（自動車）のautoは「自動」。"
+ },
+ "comparatively": {
+  "parts": [
+   {
+    "p": "comparative",
+    "m": "比較の"
+   },
+   {
+    "p": "-ly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "comparative「比較的な」に副詞語尾-lyが付いた語。他のものと比べて見たときに→「比較的・相対的に」。",
+  "note": "compare（比べる）・comparison（比較）も同じ語根。"
+ },
+ "cyclical": {
+  "parts": [
+   {
+    "p": "cycl",
+    "m": "輪・周期"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "cyclic「周期的な」に形容詞語尾-alが付いた語。ギリシャ語kyklos「輪・円」に由来し、何度も巡り戻ること→「周期的な・循環の」。",
+  "note": "cycle（周期・自転車）・recycle（再利用する）のcyclも「輪」。"
+ },
+ "irrigate": {
+  "parts": [
+   {
+    "p": "ir(in)",
+    "m": "〜へ"
+   },
+   {
+    "p": "rig",
+    "m": "水を引く"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語irrigare「水を流し込む・潤す」の過去分詞から。乾いた農地に水路などで水を導く→「灌漑する」。",
+  "note": "irrigation（灌漑）も同じ語根。"
+ },
+ "tectonic": {
+  "parts": [
+   {
+    "p": "tecton",
+    "m": "建てる・大工"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語tekton「大工・建築者」に形容詞語尾-icが付いた語。もともとは建築や構造の意味から、地球の殻の構造を表す地学用語へ→「地殻構造の」。",
+  "note": "architect（建築家）のtectもギリシャ語tektonに由来。"
+ },
+ "metabolism": {
+  "parts": [
+   {
+    "p": "meta",
+    "m": "変化・超えて"
+   },
+   {
+    "p": "bol",
+    "m": "投げる"
+   },
+   {
+    "p": "-ism",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ギリシャ語metabole「変化」に-ismを付けた語。元はmetaballein「変える・移す」から。体内で物質が変わりエネルギーを生む働き→「代謝」。",
+  "note": "symbol（象徴）のbolも「投げる」。"
+ },
+ "excavation": {
+  "parts": [
+   {
+    "p": "ex",
+    "m": "外へ"
+   },
+   {
+    "p": "cav",
+    "m": "ほら穴"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語excavatio「くり抜くこと」から。ex「外へ」とcavus「空洞の」が結びつき、土を掘り出して中を調べる→「発掘」。",
+  "note": "cave（洞窟）・cavity（空洞）のcavも「くぼみ・空洞」。"
+ },
+ "plagiarism": {
+  "parts": [
+   {
+    "p": "plagiar",
+    "m": "盗用者"
+   },
+   {
+    "p": "-ism",
+    "m": "行為・主義の名詞語尾"
+   }
+  ],
+  "story": "plagiary「盗用者」に-ismを付けた語。元はラテン語plagiarius「誘拐犯・略奪者」で、詩人マルティアルが文章泥棒の意で使ったことから→「盗用・剽窃」。",
+  "note": "plagiarize（盗用する）も同じ語根。"
+ },
+ "covert": {
+  "parts": [
+   {
+    "p": "cover",
+    "m": "覆う"
+   },
+   {
+    "p": "-t",
+    "m": "過去分詞語尾"
+   }
+  ],
+  "story": "古フランス語covert「覆われた」（covrirの過去分詞）から。ラテン語cooperireにさかのぼる。人目から覆われて見えない→「隠れた・秘密の」。",
+  "note": "cover（覆う）・discover（発見する）と同じ語根。overtとは別語源。"
+ },
+ "commentary": {
+  "parts": [
+   {
+    "p": "comment",
+    "m": "注釈"
+   },
+   {
+    "p": "-ary",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "中期フランス語commentaireを経て、ラテン語commentarius「覚え書き・ノート」から。出来事や作品に対する覚え書き→「解説・論評」。",
+  "note": "comment（論評・コメント）も同じ語根。"
+ },
+ "chronicle": {
+  "parts": [],
+  "story": "ギリシャ語khronikos「時間に関する」からラテン語・古フランス語を経て入った語。出来事を時間の順に書き記すこと→「年代記・記録する」。",
+  "note": "chronic（慢性の）・chronology（年表）のchronも「時間」。"
+ },
+ "erupt": {
+  "parts": [
+   {
+    "p": "e",
+    "m": "外へ"
+   },
+   {
+    "p": "rupt",
+    "m": "壊す・破る"
+   }
+  ],
+  "story": "ラテン語erumpere「外へ突き破って出る」の過去分詞eruptusから。閉じ込められていたマグマや争いが一気に噴き出す→「噴火する・勃発する」。",
+  "note": "interrupt（中断する）・bankrupt（破産した）のruptも「壊す」。"
+ },
+ "reconstruct": {
+  "parts": [
+   {
+    "p": "re",
+    "m": "再び"
+   },
+   {
+    "p": "con",
+    "m": "ともに"
+   },
+   {
+    "p": "struct",
+    "m": "建てる"
+   }
+  ],
+  "story": "re-「再び」とconstruct「組み立てる」から。壊れたものや失われた過去の姿を資料から組み立て直す→「再構成する」。",
+  "note": "construct（建設する）・structure（構造）のstructも「建てる」。"
+ },
+ "soluble": {
+  "parts": [
+   {
+    "p": "solu",
+    "m": "緩める・解く"
+   },
+   {
+    "p": "-ble",
+    "m": "できる"
+   }
+  ],
+  "story": "後期ラテン語solubilis「解きほぐせる」から。元はラテン語solvere「緩める・溶かす」。液体に溶けることや問題が解けること→「溶ける・解決可能な」。",
+  "note": "solve（解く）・dissolve（溶かす）も同じラテン語solvere由来。"
+ },
+ "inorganic": {
+  "parts": [
+   {
+    "p": "in",
+    "m": "否定"
+   },
+   {
+    "p": "organ",
+    "m": "器官・生物"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "否定のin-とorganic「有機の」から。生き物や生命活動に由来しないもの→「無機の」。",
+  "note": "organ（器官）・organic（有機の）も同じ語根。"
+ },
+ "repertoire": {
+  "parts": [],
+  "story": "フランス語repertoireから。元は後期ラテン語repertorium「目録・一覧表」（reperire「見つけ出す」由来）。用意してすぐ出せる演目や技の一覧→「レパートリー・演目」。",
+  "note": "repertory（上演目録）も同じ語源。"
+ },
+ "statistically": {
+  "parts": [
+   {
+    "p": "statistic",
+    "m": "統計"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "statistical「統計の」に副詞語尾-lyが付いた語。statisticsは、国の状態を調べる学問を指したドイツ語Statistikから入り、ラテン語status「状態」にさかのぼる。数を集めて調べた結果で見ると→「統計的に」。",
+  "note": "state（状態・国家）・status（地位・状態）も同じラテン語statusから。"
+ },
+ "markedly": {
+  "parts": [
+   {
+    "p": "mark",
+    "m": "印を付ける"
+   },
+   {
+    "p": "-ed",
+    "m": "過去分詞語尾"
+   },
+   {
+    "p": "-ly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "marked「はっきり目立つ・顕著な」に副詞語尾-lyが付いた語。印を付けたように誰の目にも明らかなさま→「著しく・目立って」。",
+  "note": "mark（印）・remarkable（注目すべき）も同じmark。"
+ },
+ "terminate": {
+  "parts": [
+   {
+    "p": "termin",
+    "m": "境界・終わり"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語terminare「境界を定める・終わらせる」の過去分詞から。元はterminus「境界石・終点」。区切りを置いて終わりにする→「終わらせる・終結する」。",
+  "note": "terminal（終点）・determine（決定する）のterminも「境界」。"
+ },
+ "tariff": {
+  "parts": [],
+  "story": "イタリア語tariffa「計算表・関税表」から。元はアラビア語tarif「通知・説明」。品目ごとに示された税の表→「関税」。"
+ },
+ "figurative": {
+  "parts": [
+   {
+    "p": "figur",
+    "m": "形・姿"
+   },
+   {
+    "p": "-ative",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "中期フランス語figuratifから。ラテン語figura「形・姿・あや」に由来し、言葉の形を借りた表現や具体的な姿を表すことから→「比喩的な・具象的な」。",
+  "note": "figure（形・姿・数字）も同じ語根。"
+ },
+ "signify": {
+  "parts": [
+   {
+    "p": "sign",
+    "m": "印"
+   },
+   {
+    "p": "-ify",
+    "m": "〜にする"
+   }
+  ],
+  "story": "ラテン語significare「印によって示す」から古フランス語を経て入った語。記号や言葉が何かを指し示すこと→「意味する・示す」。",
+  "note": "sign（印）・signal（信号）・significant（重要な）も同じ語根。"
+ },
+ "notation": {
+  "parts": [
+   {
+    "p": "not",
+    "m": "印・記す"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語notatio「印を付けること」から。音や数・考えを決まった記号で表すやり方→「記譜法・表記法」。",
+  "note": "note（メモ・音符）・notate（記譜する）も同じラテン語nota「印・記号」由来。"
+ },
+ "forage": {
+  "parts": [],
+  "story": "古フランス語forage「飼い葉」から。元はフランク語fodar「まぐさ・飼料」。動物がエサや食べ物を求めて歩き回ること→「（食物を）あさる」。",
+  "note": "fodder（飼料）と同源。"
+ },
+ "enrollment": {
+  "parts": [
+   {
+    "p": "en",
+    "m": "中に"
+   },
+   {
+    "p": "roll",
+    "m": "巻物・名簿"
+   },
+   {
+    "p": "-ment",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "中期フランス語enrollementから。enroll「巻物（名簿）に書き入れる」に名詞語尾-mentが付いた語→「登録・在籍者数」。",
+  "note": "enroll（登録する）・roll（巻物・名簿）も同じ語根。"
+ },
+ "exponentially": {
+  "parts": [
+   {
+    "p": "ex",
+    "m": "外へ"
+   },
+   {
+    "p": "pon",
+    "m": "置く"
+   },
+   {
+    "p": "-ent",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ial",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "exponential「指数関数的な」に副詞語尾-lyが付いた語。指数のように回数を重ねるたび急激に増えていくさま→「指数関数的に・急激に」。",
+  "note": "exponent（指数）・component（構成要素）のponも「置く」。"
+ },
+ "genesis": {
+  "parts": [
+   {
+    "p": "gen",
+    "m": "生む"
+   },
+   {
+    "p": "-esis",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ギリシャ語genesis「始まり・生まれ・起源」からラテン語を経て入った語。物事が最初に生み出されること→「起源・発生」。",
+  "note": "gene（遺伝子）・generate（生み出す）のgenも「生む」。"
+ },
+ "relic": {
+  "parts": [
+   {
+    "p": "re",
+    "m": "後ろに"
+   },
+   {
+    "p": "lic(linqu)",
+    "m": "残す"
+   }
+  ],
+  "story": "ラテン語reliquiae「残されたもの」から古フランス語を経て入った語。過去から今にそのまま残っているもの→「遺物・名残」。",
+  "note": "relinquish（手放す）・derelict（見捨てられた）も同じ語根。"
+ },
+ "fertilize": {
+  "parts": [
+   {
+    "p": "fertil",
+    "m": "肥えた・実り豊かな"
+   },
+   {
+    "p": "-ize",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "フランス語fertiliserから。fertile「肥えた・妊娠しやすい」に動詞語尾-izeを付けた語。命や作物が育つようにする→「受精させる・肥料をやる」。",
+  "note": "fertile（肥沃な）・fertility（生殖力・肥沃さ）も同じ語根。"
+ },
+ "amphibian": {
+  "parts": [
+   {
+    "p": "amphi",
+    "m": "両方の"
+   },
+   {
+    "p": "bi",
+    "m": "生命"
+   },
+   {
+    "p": "-an",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ギリシャ語amphibios「両方の種類で生きる」からラテン語を経て入った語。水と陸の両方で暮らせる生き物→「両生類」。",
+  "note": "biology（生物学）・biography（伝記）のbi/bioも「生命」。"
+ },
+ "initiate": {
+  "parts": [
+   {
+    "p": "in",
+    "m": "中に"
+   },
+   {
+    "p": "it",
+    "m": "行く"
+   },
+   {
+    "p": "i",
+    "m": "つなぎ"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語initiare「始める」から。元はinitium「入り込み・始まり」（in「中に」とire「行く」由来）。新しい物事に踏み入れる→「開始する・始める」。",
+  "note": "initial（最初の）・exit（出口）のitも「行く」。"
+ },
+ "aggregate": {
+  "parts": [
+   {
+    "p": "ag(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "greg",
+    "m": "群れ"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞・名詞語尾"
+   }
+  ],
+  "story": "ラテン語aggregare「群れに寄せ集める」の過去分詞から。元はgrex「群れ」。ばらばらのものを一つに集めた全体→「総計・集合体・総計の」。",
+  "note": "congregate（集まる）・egregious（とんでもない）のgregも「群れ」。"
+ },
+ "intensify": {
+  "parts": [
+   {
+    "p": "intens",
+    "m": "張り詰めた"
+   },
+   {
+    "p": "-ify",
+    "m": "〜にする"
+   }
+  ],
+  "story": "intense「激しい・強烈な」に動詞語尾-ifyを付けた語。元はラテン語intendere「強く引き伸ばす」から→「強める・激化する」。",
+  "note": "intense（激しい）・tension（緊張）も同じ語根。"
+ },
+ "categorize": {
+  "parts": [
+   {
+    "p": "categor",
+    "m": "部門・種類"
+   },
+   {
+    "p": "-ize",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "category「区分・部門」に動詞語尾-izeを付けた語。元はギリシャ語kategoria「告発・範疇」から。特徴ごとにグループへ分ける→「分類する」。",
+  "note": "category（部門・分類）の動詞形。"
+ },
+ "guild": {
+  "parts": [],
+  "story": "古ノルド語gildi「支払い・仲間」から中英語を経て入った語。会費を出し合って支え合う職業上の集まり→「同業組合・ギルド」。",
+  "note": "yield（支払う・生む）と同源。"
+ },
+ "equate": {
+  "parts": [
+   {
+    "p": "equ",
+    "m": "等しい"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語aequare「等しくする・平らにする」の過去分詞から。二つのものを同じ水準や価値に置いて見る→「同一視する」。",
+  "note": "equal（等しい）・equation（方程式）のequも「等しい」。"
+ },
+ "sabbatical": {
+  "parts": [
+   {
+    "p": "sabbatic",
+    "m": "安息日の"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語sabbaticus「安息日の」（ギリシャ語sabbatikos由来）に-alが付いた語。7年ごとの休耕の教えから、大学教員が7年ごとに取る休暇へ→「研究休暇」。",
+  "note": "Sabbath（安息日）も同じ語根。"
+ },
+ "nourish": {
+  "parts": [],
+  "story": "古フランス語norrir（ラテン語nutrire「授乳する・育てる」由来）の語幹nouriss-から。栄養を与えて健やかに育てる→「栄養を与える・育む」。",
+  "note": "nutrition（栄養）・nurse（看護師）も同じラテン語nutrire由来。"
+ },
+ "allocate": {
+  "parts": [
+   {
+    "p": "al(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "loc",
+    "m": "場所"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語allocare「〜の場所に配置する」の過去分詞から。資源や予算をそれぞれの宛先に置く→「割り当てる」。",
+  "note": "locate（位置づける）・local（地域の）のlocも「場所」。"
+ },
+ "propel": {
+  "parts": [
+   {
+    "p": "pro",
+    "m": "前へ"
+   },
+   {
+    "p": "pel",
+    "m": "押す・駆り立てる"
+   }
+  ],
+  "story": "ラテン語propellere「前へ押し出す」から。力を使って物体や計画を前へ進める→「推進する・前進させる」。",
+  "note": "expel（追放する）・compel（強いる）のpelも「押す」。"
+ },
+ "evaporate": {
+  "parts": [
+   {
+    "p": "e",
+    "m": "外へ"
+   },
+   {
+    "p": "vapor",
+    "m": "蒸気"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語evaporare「蒸気となって外へ出る」の過去分詞から。液体が気体になって消えていく→「蒸発する」。",
+  "note": "vapor（蒸気）も同じ語根。"
+ },
+ "choreography": {
+  "parts": [
+   {
+    "p": "choreo",
+    "m": "踊り"
+   },
+   {
+    "p": "-graphy",
+    "m": "書くこと・記録"
+   }
+  ],
+  "story": "フランス語choregraphieから。ギリシャ語khoreia「踊り」と-graphia「書くこと」の結合。元は踊りの動きを記すことから→「振付」。",
+  "note": "chorus（合唱）・geography（地理学）と同じ語根要素。"
+ },
+ "transcript": {
+  "parts": [
+   {
+    "p": "tran(trans)",
+    "m": "越えて"
+   },
+   {
+    "p": "script",
+    "m": "書く"
+   }
+  ],
+  "story": "ラテン語transcribere「別の場所に書き写す」の過去分詞transcriptusから。原本から写し取った公的な記録→「成績証明書・記録」。",
+  "note": "script（台本）・manuscript（原稿）のscriptも「書く」。"
+ },
+ "treatise": {
+  "parts": [],
+  "story": "古フランス語traitis「論述・扱い」（traitier「扱う」由来）から中英語を経て入った語。ある主題を体系的に論じてまとめたもの→「論文・専門書」。",
+  "note": "treat（扱う）・treatment（扱い・治療）と同じ語根。"
+ },
+ "herbivore": {
+  "parts": [
+   {
+    "p": "herb",
+    "m": "草"
+   },
+   {
+    "p": "i",
+    "m": "つなぎ"
+   },
+   {
+    "p": "-vore",
+    "m": "食べるもの"
+   }
+  ],
+  "story": "フランス語herbivoreから。ラテン語herbivorus「草を食べる」（herba「草」とvorare「むさぼり食う」）に由来→「草食動物」。",
+  "note": "carnivore（肉食動物）・omnivore（雑食動物）のvoreも「食べる」。"
+ },
+ "quantitative": {
+  "parts": [
+   {
+    "p": "quantit",
+    "m": "量"
+   },
+   {
+    "p": "-ative",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "後期ラテン語quantitativusから。quantity「量」に形容詞語尾-ativeが付いた形。性質ではなく数や量で測れること→「量的な」。",
+  "note": "quantity（量）・quantify（数量化する）も同じ語根。"
+ },
+ "lineage": {
+  "parts": [
+   {
+    "p": "line",
+    "m": "線・系統"
+   },
+   {
+    "p": "-age",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "古フランス語linageから。元はラテン語linea「線」。先祖から子孫へと続く一筋の線→「系統・血統」。",
+  "note": "line（線）・align（並べる）も同じラテン語linea由来。"
+ },
+ "symbiosis": {
+  "parts": [
+   {
+    "p": "sym",
+    "m": "ともに"
+   },
+   {
+    "p": "bi",
+    "m": "生きる"
+   },
+   {
+    "p": "-osis",
+    "m": "状態の名詞語尾"
+   }
+  ],
+  "story": "ギリシャ語symbiosis「ともに生きること」から。異なる種類の生物が寄り添って生活する関係→「共生」。",
+  "note": "sympathy（同情）のsymは「ともに」、biologyのbiは「生命」。"
+ },
+ "theatrical": {
+  "parts": [
+   {
+    "p": "theatr",
+    "m": "劇場"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語theatricus「劇場の」に形容詞語尾-alが付いた語。舞台の芝居に関する、または大げさな様子→「演劇の・芝居がかった」。",
+  "note": "theatre（劇場）も同じ語根。"
+ },
+ "exponential": {
+  "parts": [
+   {
+    "p": "ex",
+    "m": "外へ"
+   },
+   {
+    "p": "pon",
+    "m": "置く"
+   },
+   {
+    "p": "-ent",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ial",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "exponent「指数」に形容詞語尾-ialが付いた語。元はラテン語exponere「外に置き出す」から。増え方が急激なさま→「指数関数的な」。",
+  "note": "exponent（指数）・component（構成要素）のponも「置く」。"
+ },
+ "subsidy": {
+  "parts": [
+   {
+    "p": "sub",
+    "m": "下に・後ろに"
+   },
+   {
+    "p": "sid",
+    "m": "座る"
+   },
+   {
+    "p": "-y",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語subsidium「予備隊・援助」（sub「下に・後ろに」とsidere「座る」）から古フランス語を経て入った語。背後で支える資金→「補助金」。",
+  "note": "reside（住む）・preside（司会する）のsidも「座る」。"
+ },
+ "realism": {
+  "parts": [
+   {
+    "p": "real",
+    "m": "現実の"
+   },
+   {
+    "p": "-ism",
+    "m": "主義・考え方"
+   }
+  ],
+  "story": "real「現実の」に名詞語尾-ismが付いた語。理想化せず現実をそのまま描いたり捉えたりする立場→「写実主義・現実主義」。",
+  "note": "real（本当の）・realistic（現実的な）も同じ語根。"
+ },
+ "embed": {
+  "parts": [
+   {
+    "p": "em(en)",
+    "m": "中に"
+   },
+   {
+    "p": "bed",
+    "m": "床・層"
+   }
+  ],
+  "story": "接頭辞em-「〜の中へ」とbed「寝床・地層」の組み合わせ。地層や物の中にしっかりはめ込む→「埋め込む」。",
+  "note": "embark（乗り出す）のem-も「中に」。"
+ },
+ "pollinate": {
+  "parts": [
+   {
+    "p": "pollin",
+    "m": "花粉"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語pollen「細かい粉・花粉」の語幹pollin-に動詞語尾-ateを付けた語。花粉を運んで受精させる→「受粉させる」。",
+  "note": "pollen（花粉）も同じ語根。"
+ },
+ "pigment": {
+  "parts": [
+   {
+    "p": "pig",
+    "m": "塗る・描く"
+   },
+   {
+    "p": "-ment",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語pigmentum「絵の具・顔料」から。元はpingere「描く・塗る」。色を付けるための物質→「顔料・色素」。",
+  "note": "paint（描く・塗料）・picture（絵）も同根。"
+ },
+ "courtship": {
+  "parts": [
+   {
+    "p": "court",
+    "m": "宮廷・ご機嫌を取る"
+   },
+   {
+    "p": "-ship",
+    "m": "状態・行為の名詞語尾"
+   }
+  ],
+  "story": "court「敬意を示し好意を得ようとする」に名詞語尾-shipを付けた語。動物の求愛行動や人の交際の申し込み→「求愛（行動）」。",
+  "note": "courtesy（礼儀正しさ）も同じcourtに由来。"
+ },
+ "abstraction": {
+  "parts": [
+   {
+    "p": "abs",
+    "m": "離れて"
+   },
+   {
+    "p": "tract",
+    "m": "引く"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "中期フランス語または中世ラテン語abstractio「引き離すこと」から。個別の事柄から本質だけを抜き出すこと→「抽象・抽象化」。",
+  "note": "abstract（抽象的な）・attract（引き寄せる）のtractも「引く」。"
+ },
+ "rebuttal": {
+  "parts": [
+   {
+    "p": "re",
+    "m": "後ろへ"
+   },
+   {
+    "p": "butt",
+    "m": "突く・打つ"
+   },
+   {
+    "p": "-al",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "rebut「反駁する」に名詞語尾-alが付いた語。元は古フランス語reboter「押し返す」。相手の主張を証拠で押し返すこと→「反駁・反証」。",
+  "note": "butt（頭で突く）も同じ語源。"
+ },
+ "enumerate": {
+  "parts": [
+   {
+    "p": "e",
+    "m": "外へ"
+   },
+   {
+    "p": "numer",
+    "m": "数える"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語enumerare「数え上げる」の過去分詞から。一つずつ外へ取り出して数える→「列挙する」。",
+  "note": "number（数）・numerous（多数の）のnumerも「数」。"
+ },
+ "alternatively": {
+  "parts": [
+   {
+    "p": "altern",
+    "m": "交互の"
+   },
+   {
+    "p": "-ative",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "alternative「代替の」に副詞語尾-lyが付いた語。元はラテン語alter「もう一方の」に由来。別の選択肢として→「あるいは・代わりに」。",
+  "note": "alternate（交互の）・alter（変える）も同じalter。"
+ },
+ "transcribe": {
+  "parts": [
+   {
+    "p": "tran(trans)",
+    "m": "越えて"
+   },
+   {
+    "p": "scribe",
+    "m": "書く"
+   }
+  ],
+  "story": "ラテン語transcribere「別の場所へ書き写す」から。元の文章や音声を別の形に書き起こす→「書き写す・文字起こしする」。",
+  "note": "describe（描写する）・prescribe（処方する）のscribeも「書く」。"
+ },
+ "inconclusive": {
+  "parts": [
+   {
+    "p": "in",
+    "m": "否定"
+   },
+   {
+    "p": "con",
+    "m": "完全に"
+   },
+   {
+    "p": "clus",
+    "m": "閉じる"
+   },
+   {
+    "p": "-ive",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "否定のin-とconclusive「決定的な」から。議論をぴったり閉じて結論を出すことができない→「結論の出ない」。",
+  "note": "conclude（結論づける）・exclude（除外する）のclus/cludも「閉じる」。"
+ },
+ "median": {
+  "parts": [
+   {
+    "p": "medi",
+    "m": "中央"
+   },
+   {
+    "p": "-an",
+    "m": "形容詞・名詞語尾"
+   }
+  ],
+  "story": "ラテン語medianus「真ん中にある」から中期フランス語を経て入った語。データを順に並べたとき真ん中に来る値→「中央値」。",
+  "note": "medium（中間・媒体）・middle（真ん中）と同根。"
+ },
+ "deviation": {
+  "parts": [
+   {
+    "p": "de",
+    "m": "離れて"
+   },
+   {
+    "p": "vi",
+    "m": "道"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "中世ラテン語deviatio「道から外れること」から中期フランス語を経て入った語。基準や平均値からのずれ→「逸脱・偏差」。",
+  "note": "deviate（逸脱する）・via（経由して）のviも「道」。"
+ },
+ "retention": {
+  "parts": [
+   {
+    "p": "re",
+    "m": "後ろに・再び"
+   },
+   {
+    "p": "tent",
+    "m": "保つ"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語retentio「引き留めておくこと」から。元はretinere「保ち続ける」。記憶や水分を失わずに保っておくこと→「保持・記憶保持」。",
+  "note": "retain（保つ）・contain（含む）のten/tentも「保つ」。"
+ },
+ "conclusive": {
+  "parts": [
+   {
+    "p": "con",
+    "m": "完全に"
+   },
+   {
+    "p": "clus",
+    "m": "閉じる"
+   },
+   {
+    "p": "-ive",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "後期ラテン語conclusivusから。元はラテン語concludere「完全に閉じる・結びつける」。疑問の余地を残さず決着をつける→「決定的な・確実な」。",
+  "note": "conclude（結論づける）・include（含む）のclus/cludも「閉じる」。"
+ },
+ "tributary": {
+  "parts": [
+   {
+    "p": "tribut",
+    "m": "貢ぎ物"
+   },
+   {
+    "p": "-ary",
+    "m": "形容詞・名詞語尾"
+   }
+  ],
+  "story": "ラテン語tributarius「貢ぎ物を納める」から。主となる大きな川に水を「納める」ように合流する川→「支流」。",
+  "note": "tribute（貢ぎ物）・contribute（貢献する）も同じ語根。"
+ },
+ "bibliography": {
+  "parts": [
+   {
+    "p": "biblio",
+    "m": "本"
+   },
+   {
+    "p": "-graphy",
+    "m": "書くこと"
+   }
+  ],
+  "story": "ギリシャ語bibliographia「本を書くこと」（biblion「本」とgrapho「書く」）から。後に研究で使った書物の一覧の意へ→「参考文献一覧」。",
+  "note": "Bible（聖書）・biography（伝記）と同じ語根要素。"
+ },
+ "artifact": {
+  "parts": [
+   {
+    "p": "arti",
+    "m": "技術・技"
+   },
+   {
+    "p": "fact",
+    "m": "作られたもの"
+   }
+  ],
+  "story": "ラテン語ars「技術・技」とfactum「作られたもの」（facere「作る」の過去分詞）から。人の手で作られた遺物→「人工遺物」。",
+  "note": "artificial（人工の）・factory（工場）のfactも「作る」。"
+ },
+ "heterogeneous": {
+  "parts": [
+   {
+    "p": "hetero",
+    "m": "異なる"
+   },
+   {
+    "p": "gen",
+    "m": "種類"
+   },
+   {
+    "p": "-eous",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語heterogenes「異なる種類の」（heteros「他の」とgenos「種類」）から中世ラテン語を経て入った語→「異質な・多様な」。",
+  "note": "homogeneous（均質な）は反対のhomo-「同じ」を使う。"
+ },
+ "allocation": {
+  "parts": [
+   {
+    "p": "al(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "loc",
+    "m": "場所"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "中世ラテン語allocatio「配置・割り当て」から中期フランス語を経て入った語。allocateの名詞形→「配分・割り当て」。",
+  "note": "allocate（割り当てる）・local（地域の）のlocも「場所」。"
+ },
+ "wetland": {
+  "parts": [
+   {
+    "p": "wet",
+    "m": "濡れた"
+   },
+   {
+    "p": "land",
+    "m": "土地"
+   }
+  ],
+  "story": "wet「湿った・濡れた」とland「土地」の複合語。水を含んで沼や湿原になっている土地→「湿地」。"
+ },
+ "interdependent": {
+  "parts": [
+   {
+    "p": "inter",
+    "m": "相互に"
+   },
+   {
+    "p": "de",
+    "m": "下に"
+   },
+   {
+    "p": "pend",
+    "m": "ぶら下がる"
+   },
+   {
+    "p": "-ent",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "inter-「互いに」とdependent「依存する」から。互いが相手に寄りかかって支え合っている状態→「相互依存の」。",
+  "note": "depend（頼る）・independent（独立した）のpendも「ぶら下がる」。"
+ },
+ "citation": {
+  "parts": [
+   {
+    "p": "cit",
+    "m": "呼ぶ"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語citatio「呼び出すこと」から古フランス語を経て入った語。元は法廷へ証人を呼ぶ意から、典拠や文献を呼び出す意へ→「引用・引用文献」。",
+  "note": "cite（引用する）・recite（暗唱する）も同じ語根。"
+ },
+ "disseminate": {
+  "parts": [
+   {
+    "p": "dis",
+    "m": "四方八方に"
+   },
+   {
+    "p": "semin",
+    "m": "種"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語disseminare「種を広くまく」の過去分詞から。種が風に散るように情報や知識を広める→「普及させる」。",
+  "note": "seminar（ゼミ）のseminも「種」。"
+ },
+ "regenerate": {
+  "parts": [
+   {
+    "p": "re",
+    "m": "再び"
+   },
+   {
+    "p": "gener",
+    "m": "生む・種"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語regenerare「再び生み出す」の過去分詞から。傷んだ組織や失われた森をもう一度生やす→「再生する」。",
+  "note": "generate（生み出す）・generation（世代）のgenerも「生む」。"
+ },
+ "hypothesize": {
+  "parts": [
+   {
+    "p": "hypo",
+    "m": "下に"
+   },
+   {
+    "p": "thes",
+    "m": "置く"
+   },
+   {
+    "p": "-ize",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "hypothesis「仮説」（ギリシャ語「下に置くこと・土台」）に動詞語尾-izeを付けた語。検証の前に仮の土台を置く→「仮説を立てる」。",
+  "note": "hypothesis（仮説）・thesis（論文）のthesも「置く」。"
+ },
+ "postulate": {
+  "parts": [
+   {
+    "p": "postul",
+    "m": "求める"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語postulare「要求する」の過去分詞から。論理学で証明なしに認めてほしい前提を出す意へ→「仮定する」。",
+  "note": "postulation（仮定・要請）も同じ語根。"
+ },
+ "deduce": {
+  "parts": [
+   {
+    "p": "de",
+    "m": "下に・から"
+   },
+   {
+    "p": "duc",
+    "m": "導く"
+   }
+  ],
+  "story": "ラテン語deducere「導き出す・引き出す」から。すでに知られている前提から筋道を立てて結論を導く→「演繹する・推定する」。",
+  "note": "conduct（導く・行う）・produce（生み出す）のducも「導く」。"
+ },
+ "extrapolate": {
+  "parts": [
+   {
+    "p": "extra",
+    "m": "外へ"
+   },
+   {
+    "p": "pol",
+    "m": "整える"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "extra-「外へ」とinterpolate「間に補う」（ラテン語interpolare由来）の語尾を組み合わせて19世紀に作られた語。既知の範囲の外を推し測る→「データから推定する・外挿する」。",
+  "note": "interpolate（補間する）と対になる語。"
+ },
+ "quantify": {
+  "parts": [
+   {
+    "p": "quant",
+    "m": "どれほどの量"
+   },
+   {
+    "p": "-ify",
+    "m": "〜にする"
+   }
+  ],
+  "story": "ラテン語quantus「どれほどの量か」に動詞語尾-ifyを付けた語。性質や程度を数値で表せるようにする→「数量化する」。",
+  "note": "quantity（量）・quantitative（量的な）も同じ語根。"
+ },
+ "correlate": {
+  "parts": [
+   {
+    "p": "cor(com)",
+    "m": "ともに"
+   },
+   {
+    "p": "re",
+    "m": "後ろに"
+   },
+   {
+    "p": "lat",
+    "m": "運ぶ"
+   }
+  ],
+  "story": "cor-「ともに」とrelate「関連づける」から。二つ以上のデータや事象が互いに結び付いて動く→「相関する」。",
+  "note": "relate（関連づける）・relation（関係）と同じ語根。"
+ },
+ "diverge": {
+  "parts": [
+   {
+    "p": "di(dis)",
+    "m": "離れて"
+   },
+   {
+    "p": "verg",
+    "m": "傾く・曲がる"
+   }
+  ],
+  "story": "近代ラテン語divergere「異なる方向へ曲がる」から。一つの点や幹から別々の方向へ分かれる→「分岐する」。",
+  "note": "converge（収束する）の対義語。"
+ },
+ "converge": {
+  "parts": [
+   {
+    "p": "con",
+    "m": "ともに"
+   },
+   {
+    "p": "verg",
+    "m": "傾く・曲がる"
+   }
+  ],
+  "story": "後期ラテン語convergere「ともに傾く」から。離れたところから同じ方向へ向かい合う→「収束する・一点に集まる」。",
+  "note": "diverge（分岐する）の対義語。"
+ },
+ "conceptualize": {
+  "parts": [
+   {
+    "p": "con",
+    "m": "ともに"
+   },
+   {
+    "p": "cept",
+    "m": "つかむ"
+   },
+   {
+    "p": "-ual",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ize",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "concept「概念」から作られたconceptualに-izeを付けた語。頭の中でばらばらの考えをひとまとまりの概念にする→「概念化する」。",
+  "note": "concept（概念）・accept（受け入れる）のceptも「つかむ」。"
+ },
+ "deviate": {
+  "parts": [
+   {
+    "p": "de",
+    "m": "離れて"
+   },
+   {
+    "p": "vi",
+    "m": "道"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "後期ラテン語deviare「道からそれる」（de「離れて」とvia「道」）の過去分詞から。基準や予定の道から外れる→「逸脱する」。",
+  "note": "deviation（逸脱・偏差）・obvious（明らかな）のviも「道」。"
+ },
+ "diffuse": {
+  "parts": [
+   {
+    "p": "dif(dis)",
+    "m": "四方に"
+   },
+   {
+    "p": "fus",
+    "m": "注ぐ"
+   }
+  ],
+  "story": "ラテン語diffundere「あちこちに注ぎ広げる」の過去分詞diffususから。物質や文化があらゆる方向へ広がる→「拡散する」。",
+  "note": "confuse（混乱させる）・infuse（注ぎ込む）のfusも「注ぐ」。"
+ },
+ "domesticate": {
+  "parts": [
+   {
+    "p": "domestic",
+    "m": "家の・家庭の"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語domesticus「家の」（domus「家」由来）に由来するdomesticに動詞語尾-ateを付けた語。野生のものを人の暮らしにならす→「家畜化・栽培化する」。",
+  "note": "domestic（国内の・家庭の）・dome（ドーム）も同じdom由来。"
+ },
+ "encode": {
+  "parts": [
+   {
+    "p": "en",
+    "m": "中に"
+   },
+   {
+    "p": "code",
+    "m": "符号・法典"
+   }
+  ],
+  "story": "接頭辞en-「〜の中に入れる」とcode「符号・規定」から。情報や記憶を特定の規則・符号に置き換えて収める→「符号化する」。",
+  "note": "decode（解読する）・code（コード）も同じ語根。"
+ },
+ "modulate": {
+  "parts": [
+   {
+    "p": "modul",
+    "m": "小さな尺度"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語modulari「測る・調子を整える」の過去分詞から。元はmodus「尺度」。声や信号の強弱を適度に調整する→「調整する・変調する」。",
+  "note": "modify（修正する）・moderate（適度な）も同じmod由来。"
+ },
+ "negate": {
+  "parts": [
+   {
+    "p": "neg",
+    "m": "否定する"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語negare「いいえと言う・否定する」の過去分詞から。主張や効果を打ち消して成り立たなくする→「否定する・無効にする」。",
+  "note": "negative（否定的な）・deny（否定する）も同じラテン語negare由来。"
+ },
+ "oscillate": {
+  "parts": [
+   {
+    "p": "oscill",
+    "m": "揺れる"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語oscillare「ぶらんこのように揺れる」の過去分詞から。行ったり来たりを繰り返す→「振動する・揺れ動く」。",
+  "note": "oscillation（振動）も同じ語根。"
+ },
+ "predate": {
+  "parts": [
+   {
+    "p": "pre",
+    "m": "前に"
+   },
+   {
+    "p": "date",
+    "m": "日付・時期"
+   }
+  ],
+  "story": "接頭辞pre-「〜より前に」とdate「日付を記す・時代にさかのぼる」から。比較対象より早い時期から存在する→「～より前に存在する」。",
+  "note": "prehistory（先史時代）・preview（下見）のpre-も「前」。"
+ },
+ "presuppose": {
+  "parts": [
+   {
+    "p": "pre",
+    "m": "前に"
+   },
+   {
+    "p": "suppose",
+    "m": "仮定する"
+   }
+  ],
+  "story": "接頭辞pre-「前もって」とsuppose「仮定する」から。議論を始める前から、正しいものとして土台に置いておく→「前提とする」。",
+  "note": "suppose（仮定する）も同じ語。"
+ },
+ "submerge": {
+  "parts": [
+   {
+    "p": "sub",
+    "m": "下に"
+   },
+   {
+    "p": "merg",
+    "m": "沈める"
+   }
+  ],
+  "story": "ラテン語submergere「水の下に沈める」から。水面の下にすっかり沈んで隠れる→「水没させる・沈める」。",
+  "note": "merge（合流する）・emerge（現れる）のmergも「沈む・潜る」。"
+ },
+ "synthesize": {
+  "parts": [
+   {
+    "p": "syn",
+    "m": "ともに"
+   },
+   {
+    "p": "thes",
+    "m": "置く"
+   },
+   {
+    "p": "-ize",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "synthesis「統合・合成」（ギリシャ語「ともに置くこと」）に動詞語尾-izeを付けた語。複数の要素を組み合わせて新しいものを作る→「合成する・統合する」。",
+  "note": "synthesis（統合・合成）・sympathy（同情）のsyn/symも「ともに」。"
+ },
+ "crystallize": {
+  "parts": [
+   {
+    "p": "crystal",
+    "m": "結晶"
+   },
+   {
+    "p": "-ize",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "crystal「結晶・水晶」（ギリシャ語krystallos「氷・水晶」由来）に動詞語尾-izeを付けた語。あいまいなものが結晶のように形を成す→「結晶化する・具体化する」。",
+  "note": "crystal（結晶）の動詞形。"
+ },
+ "decompose": {
+  "parts": [
+   {
+    "p": "de",
+    "m": "逆に・離して"
+   },
+   {
+    "p": "com",
+    "m": "ともに"
+   },
+   {
+    "p": "pose",
+    "m": "置く"
+   }
+  ],
+  "story": "「離す・逆にする」を表すde-とcompose「組み立てる」から。組み合わせたものを離して元の要素へ崩す→「分解する」。",
+  "note": "compose（構成する）・expose（さらす）も同じpose。"
+ },
+ "germinate": {
+  "parts": [
+   {
+    "p": "germin",
+    "m": "芽"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語germinare「芽を出す」から。元はgermen（芽・胚）。種子から芽が伸びて生長を始める→「発芽する」。",
+  "note": "germ（胚・病原菌）も同じラテン語germen由来。"
+ },
+ "invert": {
+  "parts": [
+   {
+    "p": "in",
+    "m": "中へ・反対に"
+   },
+   {
+    "p": "vert",
+    "m": "回す"
+   }
+  ],
+  "story": "ラテン語invertere「ひっくり返す」から。向きや順序をぐるりと裏側へ回す→「逆さにする・反転させる」。",
+  "note": "convert（変換する）・reverse（逆転させる）のvert/versも「回す」。"
+ },
+ "magnify": {
+  "parts": [
+   {
+    "p": "magn",
+    "m": "大きい"
+   },
+   {
+    "p": "-ify",
+    "m": "〜にする"
+   }
+  ],
+  "story": "ラテン語magnificare「大きくする・称える」から。元はmagnus（大きい）。サイズや影響を大きく見せる→「拡大する」。",
+  "note": "magnitude（大きさ）・magnificent（壮大な）のmagnも「大きい」。"
+ },
+ "metabolize": {
+  "parts": [
+   {
+    "p": "meta",
+    "m": "変化"
+   },
+   {
+    "p": "bol",
+    "m": "投げる"
+   },
+   {
+    "p": "-ize",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ギリシャ語metabole「変化」に動詞語尾-izeを付けた語。元はmeta-（越えて）とballein（投げる）。体内で物質を変化させて使う→「代謝する」。",
+  "note": "metabolism（代謝）も同じ語源。symbolのbolも「投げる」。"
+ },
+ "narrate": {
+  "parts": [
+   {
+    "p": "narr",
+    "m": "語る"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語narrare「話す・物語る」の過去分詞から。出来事の筋道や状況を順序立てて伝える→「物語る」。",
+  "note": "narrative（物語）・narrator（語り手）も同じnarr。"
+ },
+ "recur": {
+  "parts": [
+   {
+    "p": "re",
+    "m": "再び"
+   },
+   {
+    "p": "cur",
+    "m": "走る"
+   }
+  ],
+  "story": "ラテン語recurrere「走り戻る」から。一度終わったはずの病気や現象が再び戻ってくる→「再発する・繰り返し起こる」。",
+  "note": "occur（起こる）・current（流れ）のcur/currも「走る」。"
+ },
+ "solidify": {
+  "parts": [
+   {
+    "p": "solid",
+    "m": "固い"
+   },
+   {
+    "p": "-ify",
+    "m": "〜にする"
+   }
+  ],
+  "story": "ラテン語solidus「固い・中身の詰まった」に-ifyを付けた語。液体やあいまいな案をしっかりした形に変える→「固まる・固める」。",
+  "note": "solid（固体・固い）・consolidate（統合・強化する）も同じsolid。"
+ },
+ "standardize": {
+  "parts": [
+   {
+    "p": "standard",
+    "m": "基準"
+   },
+   {
+    "p": "-ize",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "名詞standard「基準・標準」に動詞語尾-izeを付けた語。ばらつきのある形や手順を同じ基準にそろえる→「標準化する」。",
+  "note": "standard（標準）から派生。"
+ },
+ "appraise": {
+  "parts": [
+   {
+    "p": "ap(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "praise(pretium)",
+    "m": "価格"
+   }
+  ],
+  "story": "古フランス語aprisier「値を付ける」から。元は後期ラテン語appretiare（pretium「価格」由来）。価値や能力を見積もる→「査定する・評価する」。",
+  "note": "price（価格）・appreciate（正当に評価する）も同じpretium系。"
+ },
+ "calibrate": {
+  "parts": [
+   {
+    "p": "calibr",
+    "m": "口径"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "フランス語calibre（銃の口径）由来のcaliberに-ateを付けた語。語源はアラビア語qalib「鋳型」説が有力。目盛りや基準を合わせる→「較正する・調整する」。",
+  "note": "caliber（口径・器量）・caliper（ノギス）も同じ語源。"
+ },
+ "dissect": {
+  "parts": [
+   {
+    "p": "dis",
+    "m": "離して"
+   },
+   {
+    "p": "sect",
+    "m": "切る"
+   }
+  ],
+  "story": "ラテン語dissecare「切り分ける」の過去分詞から。構造を調べるために切り開いて細かく分ける→「解剖する・詳細に分析する」。",
+  "note": "section（区分）・insect（昆虫）のsectも「切る」。"
+ },
+ "distill": {
+  "parts": [
+   {
+    "p": "di(de)",
+    "m": "下に"
+   },
+   {
+    "p": "still",
+    "m": "しずく"
+   }
+  ],
+  "story": "ラテン語destillare「一滴ずつ垂らす」から。元はstilla（しずく）。液体を気化させて濃い成分をしずくとして集める→「蒸留する・要点を抽出する」。",
+  "note": "instill（少しずつ染み込ませる）のstillも「しずく」。"
+ },
+ "engender": {
+  "parts": [
+   {
+    "p": "en(in)",
+    "m": "中に"
+   },
+   {
+    "p": "gender",
+    "m": "生む"
+   }
+  ],
+  "story": "古フランス語engendrer「生む」から。元はラテン語ingenerare（中に生じさせる）。新しい状況や感情を生み出す→「生じさせる・引き起こす」。",
+  "note": "generate（生み出す）・gene（遺伝子）も同じ「生む」の語根。"
+ },
+ "mutate": {
+  "parts": [
+   {
+    "p": "mut",
+    "m": "変える"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語mutare「変える」の過去分詞から。遺伝子や性質がそれまでと違う形に急に変わる→「突然変異する」。",
+  "note": "mutual（相互の）・commute（通勤する・交換する）のmutも「変える」。"
+ },
+ "predispose": {
+  "parts": [
+   {
+    "p": "pre",
+    "m": "前もって"
+   },
+   {
+    "p": "dis",
+    "m": "離して"
+   },
+   {
+    "p": "pose",
+    "m": "置く"
+   }
+  ],
+  "story": "pre-「前もって」とdispose「配置する・傾向づける」から。前もってある状態や方向へ傾きやすくする→「（～の）傾向を与える」。",
+  "note": "dispose（配置する）・compose（構成する）も同じpose。"
+ },
+ "subdivide": {
+  "parts": [
+   {
+    "p": "sub",
+    "m": "下に"
+   },
+   {
+    "p": "divide",
+    "m": "分ける"
+   }
+  ],
+  "story": "ラテン語subdividere「さらに細かく分ける」から。分けた部分をその下の細かい単位に再び切り分ける→「細分する・さらに分ける」。",
+  "note": "divide（分ける）・division（区分）も同じ語根。"
+ },
+ "supplant": {
+  "parts": [
+   {
+    "p": "sup(sub)",
+    "m": "下から"
+   },
+   {
+    "p": "plant",
+    "m": "足の裏"
+   }
+  ],
+  "story": "ラテン語supplantare「足の裏を引っかけ転ばせる」から。相手を倒してその座に収まる→「取って代わる」。"
+ },
+ "underlie": {
+  "parts": [
+   {
+    "p": "under",
+    "m": "下に"
+   },
+   {
+    "p": "lie",
+    "m": "横たわる"
+   }
+  ],
+  "story": "古英語underlicgan「下にある」から。表面の出来事や理論のすぐ下で土台として支えている→「根底にある」。",
+  "note": "underline（下線を引く）のunderも「下に」。"
+ },
+ "causation": {
+  "parts": [
+   {
+    "p": "caus",
+    "m": "原因"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語causa「原因・理由」に由来するcause系の名詞。ある事柄が別の事柄を引き起こす関係→「因果関係」。",
+  "note": "cause（原因）・causal（因果の）も同じcaus。"
+ },
+ "inference": {
+  "parts": [
+   {
+    "p": "in",
+    "m": "中へ"
+   },
+   {
+    "p": "fer",
+    "m": "運ぶ"
+   },
+   {
+    "p": "-ence",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語inferre「中へ運び込む・結論づける」から。集めた手がかりを頭の中へ運び合わせて結論を出す→「推論」。",
+  "note": "refer（言及する）・transfer（移す）のferも「運ぶ」。"
+ },
+ "deduction": {
+  "parts": [
+   {
+    "p": "de",
+    "m": "離して・下へ"
+   },
+   {
+    "p": "duct",
+    "m": "導く"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語deducere「引き出し導く」の過去分詞から。一般原理から個別の結論を引き出す・金額を差し引く→「演繹・推論・控除」。",
+  "note": "conduct（導く）・product（産物）のductも「導く」。"
+ },
+ "induction": {
+  "parts": [
+   {
+    "p": "in",
+    "m": "中へ"
+   },
+   {
+    "p": "duct",
+    "m": "導く"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語inducere「中へ導き入れる」の過去分詞から。個々の事例を積み上げて一般的な法則へ導く→「帰納・誘導」。",
+  "note": "deduction（演繹）・conduct（導く）のductも「導く」。"
+ },
+ "approximation": {
+  "parts": [
+   {
+    "p": "ap(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "proxim",
+    "m": "いちばん近い"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語approximare「すぐそばまで近づく」から。正確な値にほぼ近いところまで寄せた数値→「近似値・概算」。",
+  "note": "approximate（おおよその）・proximity（近さ）も同じproxim。"
+ },
+ "excerpt": {
+  "parts": [
+   {
+    "p": "ex",
+    "m": "外へ"
+   },
+   {
+    "p": "cerpt",
+    "m": "摘み取る"
+   }
+  ],
+  "story": "ラテン語excerpere「選び抜いて摘み取る」の過去分詞から。長い文章から必要な箇所だけ抜き出したもの→「抜粋」。"
+ },
+ "stratum": {
+  "parts": [
+   {
+    "p": "strat",
+    "m": "広げる"
+   },
+   {
+    "p": "-um",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語sternere「平らに広げる」の過去分詞由来の中性名詞stratum（広げたもの・層）。地面が平たく積み重なった層→「地層」。",
+  "note": "stratify（層状にする）・street（舗装された道）も同源。"
+ },
+ "magma": {
+  "parts": [],
+  "story": "ギリシャ語magma「こねた塊・濃い軟膏」から。元はmassein（こねる）。地下で溶けてどろどろに混ざった岩石→「マグマ」。"
+ },
+ "domestication": {
+  "parts": [
+   {
+    "p": "domestic",
+    "m": "家の"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語domus「家」由来のdomesticに動詞化と名詞化を重ねた語。野生の動植物を人間が飼って育てること→「家畜化・栽培化」。",
+  "note": "domestic（国内の・家庭の）・dominate（支配する）も同じdomus系。"
+ },
+ "microorganism": {
+  "parts": [
+   {
+    "p": "micro",
+    "m": "小さい"
+   },
+   {
+    "p": "organism",
+    "m": "有機体"
+   }
+  ],
+  "story": "ギリシャ語mikros（小さい）とorganism（生き物）の合成語。顕微鏡でないと見えないほど小さな生き物→「微生物」。",
+  "note": "microscope（顕微鏡）・microbe（微生物）のmicroも「小さい」。"
+ },
+ "topography": {
+  "parts": [
+   {
+    "p": "topo",
+    "m": "場所"
+   },
+   {
+    "p": "graphy",
+    "m": "書くこと"
+   }
+  ],
+  "story": "ギリシャ語topos「場所」とgraphein「書く・描く」から。土地の起伏や配置を描き出すこと→「地形・地形学」。",
+  "note": "topic（話題）・geography（地理学）と同じ語根。"
+ },
+ "aquifer": {
+  "parts": [
+   {
+    "p": "aqui",
+    "m": "水"
+   },
+   {
+    "p": "fer",
+    "m": "運ぶ"
+   }
+  ],
+  "story": "ラテン語aqua「水」とferre「運ぶ・含む」から作られた学術語。地下で水をたくわえて通す地層→「帯水層」。",
+  "note": "aquatic（水生の）・aquarium（水族館）のaquは「水」。"
+ },
+ "cognition": {
+  "parts": [
+   {
+    "p": "co(con)",
+    "m": "ともに"
+   },
+   {
+    "p": "gnit",
+    "m": "知る"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語cognoscere「よく知る・認識する」の過去分詞から。情報を捉えて理解し記憶する働き→「認知」。",
+  "note": "recognize（認識する）・ignore（無視する）も同じ「知る」の語根。"
+ },
+ "socialization": {
+  "parts": [
+   {
+    "p": "soci",
+    "m": "仲間"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ization",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語socius「仲間」由来のsocialから。社会の決まりや振る舞い方を身につけて一員になること→「社会化」。",
+  "note": "society（社会）・associate（結び付ける）も同じsoci。"
+ },
+ "kinship": {
+  "parts": [
+   {
+    "p": "kin",
+    "m": "親族"
+   },
+   {
+    "p": "-ship",
+    "m": "状態"
+   }
+  ],
+  "story": "古英語cynn「家族・血縁」に状態を表す-shipを付けた語。血のつながりや婚姻で結ばれた間柄→「親族関係」。",
+  "note": "kind（種類・親切な）も古英語cynnと同じ語根群。"
+ },
+ "cohort": {
+  "parts": [
+   {
+    "p": "co(com)",
+    "m": "ともに"
+   },
+   {
+    "p": "hort",
+    "m": "囲い地"
+   }
+  ],
+  "story": "ラテン語cohors「囲まれた集団・部隊」から。元はcom-とhortus（庭・囲い）系。同じ時期に生まれたり行動したりする集団→「同年齢集団・群」。",
+  "note": "court（裁判所・宮廷）も同じラテン語cohors由来。"
+ },
+ "pathogen": {
+  "parts": [
+   {
+    "p": "patho",
+    "m": "苦しみ・病気"
+   },
+   {
+    "p": "gen",
+    "m": "生み出すもの"
+   }
+  ],
+  "story": "ギリシャ語pathos「苦しみ・病気」とgen（生む）から。病気を引き起こす細菌やウイルスなどの原因→「病原体」。",
+  "note": "pathology（病理学）・sympathy（同情）のpathも「苦しみ・感情」。"
+ },
+ "motif": {
+  "parts": [],
+  "story": "フランス語motif（動機・図柄）から。元は後期ラテン語motivus（動かす）。作品の中で繰り返し現れる中心的な題材→「モチーフ・主題」。",
+  "note": "motive（動機）・motion（動き）と同じラテン語movere由来。"
+ },
+ "allegory": {
+  "parts": [
+   {
+    "p": "all",
+    "m": "他の"
+   },
+   {
+    "p": "egory",
+    "m": "公に語ること"
+   }
+  ],
+  "story": "ギリシャ語allegoria「別の意味で語ること」から。元はallos（別の）とagoreuein（広場で語る）。別の話になぞらえて教訓を伝える→「寓意・寓話」。"
+ },
+ "anthology": {
+  "parts": [
+   {
+    "p": "antho",
+    "m": "花"
+   },
+   {
+    "p": "logy",
+    "m": "集めること"
+   }
+  ],
+  "story": "ギリシャ語anthologia「花を集めること」から。元はanthos（花）とlegein（摘む・集める）。優れた詩や作品の花束→「選集・アンソロジー」。"
+ },
+ "taxonomy": {
+  "parts": [
+   {
+    "p": "taxo",
+    "m": "配列"
+   },
+   {
+    "p": "nomy",
+    "m": "法則"
+   }
+  ],
+  "story": "ギリシャ語taxis「配置・順序」とnomos「法則」から作られた学術語。生物や情報を決まりに沿って分ける学問→「分類学・分類体系」。",
+  "note": "syntax（構文）・economy（経済）のtax/nomと同じ語根。"
+ },
+ "chronology": {
+  "parts": [
+   {
+    "p": "chrono",
+    "m": "時間"
+   },
+   {
+    "p": "logy",
+    "m": "学問・記述"
+   }
+  ],
+  "story": "ギリシャ語khronos「時間」と-logia（記録・学問）から。出来事を時間の流れに沿って並べたもの→「年代順・年表」。",
+  "note": "chronic（慢性の）・synchronize（同期する）のchronも「時間」。"
+ },
+ "prehistory": {
+  "parts": [
+   {
+    "p": "pre",
+    "m": "前"
+   },
+   {
+    "p": "history",
+    "m": "歴史"
+   }
+  ],
+  "story": "接頭辞pre-（〜の前）とhistory（歴史）の合成語。文字による記録が始まる前の時代→「先史時代」。",
+  "note": "previous（前の）・predict（予言する）のpreも「前」。"
+ },
+ "uniformity": {
+  "parts": [
+   {
+    "p": "uni",
+    "m": "一つの"
+   },
+   {
+    "p": "form",
+    "m": "形"
+   },
+   {
+    "p": "-ity",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語unus「一つの」とforma「形」から。違いやむらがなくみな同じ形にそろっている性質→「均一性・画一性」。",
+  "note": "unit（単位）・unique（唯一の）のuniは「一つ」。"
+ },
+ "pollutant": {
+  "parts": [
+   {
+    "p": "pollut",
+    "m": "汚す"
+   },
+   {
+    "p": "-ant",
+    "m": "もの・人"
+   }
+  ],
+  "story": "ラテン語polluere「汚す・穢す」の過去分詞系に-antを付けた語。空気や水を汚す原因となる物質→「汚染物質」。",
+  "note": "pollute（汚染する）・pollution（汚染）も同じ語根。"
+ },
+ "toxin": {
+  "parts": [
+   {
+    "p": "tox",
+    "m": "弓・毒"
+   },
+   {
+    "p": "-in",
+    "m": "化学物質"
+   }
+  ],
+  "story": "ギリシャ語toxon「弓」に由来するtoxikon（矢毒）から。生体などが作り出す有毒な成分→「毒素」。",
+  "note": "toxic（有毒な）・antitoxin（抗毒素）も同じtox。"
+ },
+ "byproduct": {
+  "parts": [
+   {
+    "p": "by",
+    "m": "わきの・副次的な"
+   },
+   {
+    "p": "product",
+    "m": "産物"
+   }
+  ],
+  "story": "英語by（そば・脇の）とproduct（生産物）の合成語。本来の製品を作る過程で副次的に生まれるもの→「副産物」。",
+  "note": "bystander（傍観者）のbyも同じ「そばに」。"
+ },
+ "carnivore": {
+  "parts": [
+   {
+    "p": "carni",
+    "m": "肉"
+   },
+   {
+    "p": "vore",
+    "m": "食べるもの"
+   }
+  ],
+  "story": "ラテン語caro（肉）とvorare（むさぼり食う）から作られた語。主に他の動物の肉を食べる生き物→「肉食動物」。",
+  "note": "herbivore（草食動物）・devour（むさぼり食う）のvorも「食べる」。"
+ },
+ "omnivore": {
+  "parts": [
+   {
+    "p": "omni",
+    "m": "すべて"
+   },
+   {
+    "p": "vore",
+    "m": "食べるもの"
+   }
+  ],
+  "story": "ラテン語omnis「すべての」とvorare（むさぼり食う）から。植物も肉も種類を問わず食べる生き物→「雑食動物」。",
+  "note": "omnipotent（全能の）・carnivore（肉食動物）と同じ語根。"
+ },
+ "vertebrate": {
+  "parts": [
+   {
+    "p": "vertebr",
+    "m": "背骨"
+   },
+   {
+    "p": "-ate",
+    "m": "持つもの"
+   }
+  ],
+  "story": "ラテン語vertebra「背骨・関節」由来。元はvertere（回す・曲げる）。体の中に背骨を持つ生き物→「脊椎動物」。",
+  "note": "invert（逆さにする）・convert（変える）のvertと同じ「回す」由来。"
+ },
+ "invertebrate": {
+  "parts": [
+   {
+    "p": "in",
+    "m": "ない"
+   },
+   {
+    "p": "vertebrate",
+    "m": "脊椎動物"
+   }
+  ],
+  "story": "否定のin-とvertebrate（脊椎動物）の合成語。背骨を持たない昆虫や軟体動物などの生き物→「無脊椎動物」。",
+  "note": "vertebrate（脊椎動物）の対義語。"
+ },
+ "mimicry": {
+  "parts": [
+   {
+    "p": "mimic",
+    "m": "まねをする"
+   },
+   {
+    "p": "-ry",
+    "m": "状態・行為"
+   }
+  ],
+  "story": "ギリシャ語mimos「まね師・俳優」由来のmimicに-ryを付けた語。周囲や別種に姿や行動を似せること→「擬態・模倣」。",
+  "note": "mime（パントマイム）・mimic（まねする）も同じmimos由来。"
+ },
+ "spore": {
+  "parts": [],
+  "story": "ギリシャ語spora「種・種まき」から作られた生物学用語。親から飛び散って増える生殖細胞→「胞子」。",
+  "note": "sporadic（散発的な）も「まく」を表す同じギリシャ語の語根から。"
+ },
+ "porous": {
+  "parts": [
+   {
+    "p": "por",
+    "m": "通り道・穴"
+   },
+   {
+    "p": "-ous",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語porus（穴・通路）から。元はギリシャ語poros（通り道）。水や空気が通る小さな穴がたくさんある→「多孔質の・穴の多い」。",
+  "note": "pore（毛穴・小さな穴）・porosity（多孔性）も同じpor。"
+ },
+ "permeable": {
+  "parts": [
+   {
+    "p": "per",
+    "m": "通して"
+   },
+   {
+    "p": "me",
+    "m": "通る"
+   },
+   {
+    "p": "-able",
+    "m": "できる"
+   }
+  ],
+  "story": "ラテン語permeare「通り抜ける」に-ableを付けた語。液体や気体が中を通り抜けられる性質→「透過性の」。",
+  "note": "permeate（浸透する）も同じpermeare由来。"
+ },
+ "kinetic": {
+  "parts": [
+   {
+    "p": "kinet",
+    "m": "動く"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語kinein「動かす」から。物体の動きに関係する性質やエネルギー→「運動の」。",
+  "note": "cinema（映画）も同じギリシャ語kinein（動く）由来。"
+ },
+ "seismic": {
+  "parts": [
+   {
+    "p": "seism",
+    "m": "揺れ"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語seismos「揺れ・地震」から。元はseiein（揺さぶる）。地面の揺れに関する→「地震の」。",
+  "note": "seismology（地震学）も同じseismos由来。"
+ },
+ "symbiotic": {
+  "parts": [
+   {
+    "p": "sym(syn)",
+    "m": "ともに"
+   },
+   {
+    "p": "bio",
+    "m": "生きる"
+   },
+   {
+    "p": "-tic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語symbiosis「ともに生きること」から。異なる生物が互いに影響しながら一緒に暮らす→「共生の」。",
+  "note": "biology（生物学）・symphony（交響曲）のbio/symと同じ語根。"
+ },
+ "incremental": {
+  "parts": [
+   {
+    "p": "in",
+    "m": "中へ"
+   },
+   {
+    "p": "cre",
+    "m": "増える"
+   },
+   {
+    "p": "-ment",
+    "m": "名詞語尾"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語increscere「増え大きくなる」由来のincrementに-alを付けた語。少しずつ段階的に増えていく→「漸進的な・増分の」。",
+  "note": "increase（増える）・create（作る）も同じ「育つ・増やす」の語根。"
+ },
+ "sequential": {
+  "parts": [
+   {
+    "p": "sequ",
+    "m": "追う"
+   },
+   {
+    "p": "-ent",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ial",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語sequi「後に続く」由来のsequenceの形容詞形。一定の順番で次々に続く→「連続的な・順次の」。",
+  "note": "sequence（順序）・consequence（結果）のsequも「追う」。"
+ },
+ "qualitative": {
+  "parts": [
+   {
+    "p": "qualit",
+    "m": "性質"
+   },
+   {
+    "p": "-ative",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語qualis「どのような種類の」由来のqualityから。数値の量ではなく性質や特徴に関する→「質的な」。",
+  "note": "quality（質）・qualify（資格を与える）も同じqualis由来。"
+ },
+ "conceptual": {
+  "parts": [
+   {
+    "p": "con",
+    "m": "ともに"
+   },
+   {
+    "p": "cept",
+    "m": "捉える"
+   },
+   {
+    "p": "-ual",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語concipere「頭の中で捉える」由来のconceptから。具体的な物ではなく考えや枠組みに関する→「概念的な」。",
+  "note": "concept（概念）・accept（受け入れる）のceptも「取る・捉える」。"
+ },
+ "extrinsic": {
+  "parts": [
+   {
+    "p": "extrin",
+    "m": "外側から"
+   },
+   {
+    "p": "sic",
+    "m": "そばに"
+   }
+  ],
+  "story": "ラテン語extrinsecus「外側から」から。exter「外側の」とsecus「そばに」をもとにした語。物事本来の性質ではなく外から加わる→「外的な・外因的な」。",
+  "note": "external（外部の）も同じexterから。intrinsic（本質的な）は反対の「内側から」。"
+ },
+ "latent": {
+  "parts": [
+   {
+    "p": "lat",
+    "m": "隠れる"
+   },
+   {
+    "p": "-ent",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語latere「隠れている・潜む」の現在分詞から。外には見えないが内側にひそんでいる→「潜在的な・潜伏の」。"
+ },
+ "agrarian": {
+  "parts": [
+   {
+    "p": "agr",
+    "m": "畑・土地"
+   },
+   {
+    "p": "-arian",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語ager「畑・土地」から。農業や土地の所有・仕組みに関わる→「農業の・農地の」。",
+  "note": "agriculture（農業）のagriも同じラテン語ager由来。"
+ },
+ "nonverbal": {
+  "parts": [
+   {
+    "p": "non",
+    "m": "〜でない"
+   },
+   {
+    "p": "verb",
+    "m": "言葉"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "否定のnon-とラテン語verbum（言葉）由来のverbalから。話し言葉を使わず表情や身振りで伝える→「非言語の」。",
+  "note": "verbal（言葉の）・verb（動詞）も同じverbum由来。"
+ },
+ "socioeconomic": {
+  "parts": [
+   {
+    "p": "socio",
+    "m": "社会の"
+   },
+   {
+    "p": "economic",
+    "m": "経済の"
+   }
+  ],
+  "story": "ラテン語socius（仲間・社会）とeconomic（経済の）の合成語。社会の立場と経済状況の両方に関わる→「社会経済的な」。",
+  "note": "society（社会）・associate（結び付ける）のsociも「仲間」。"
+ },
+ "normative": {
+  "parts": [
+   {
+    "p": "norm",
+    "m": "基準"
+   },
+   {
+    "p": "-ative",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語norma「大工の定規・規範」から。こうあるべきだという基準や価値判断に基づく→「規範的な」。",
+  "note": "normal（正常な）・norm（規範）も同じnorma由来。"
+ },
+ "perceptual": {
+  "parts": [
+   {
+    "p": "per",
+    "m": "完全に"
+   },
+   {
+    "p": "cept",
+    "m": "捉える"
+   },
+   {
+    "p": "-ual",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語percipere「しっかり捉える」由来のperceptionから。感覚を通じて外界を捉える働きに関わる→「知覚の」。",
+  "note": "perceive（知覚する）・concept（概念）のceptも「取る・捉える」。"
+ },
+ "auditory": {
+  "parts": [
+   {
+    "p": "audit",
+    "m": "聞く"
+   },
+   {
+    "p": "-ory",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語audire「聞く」の過去分詞系から。耳で音を聞き取る働きや器官に関する→「聴覚の」。",
+  "note": "audience（聴衆）・audio（音声）も同じaudire由来。"
+ },
+ "tactile": {
+  "parts": [
+   {
+    "p": "tact",
+    "m": "触れる"
+   },
+   {
+    "p": "-ile",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語tangere「触れる」の過去分詞tactusから。手で触れた感覚や手触りに関わる→「触覚の」。",
+  "note": "contact（接触）・intact（傷のない）のtactも「触れる」。"
+ },
+ "physiological": {
+  "parts": [
+   {
+    "p": "physio",
+    "m": "自然・体"
+   },
+   {
+    "p": "log",
+    "m": "学問"
+   },
+   {
+    "p": "-ical",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語physis「自然・生体の性質」と-logia（学問）から。生き物の体の仕組みや働きに関する→「生理的な・生理学の」。",
+  "note": "physics（物理学）・physical（身体の）も同じphysis由来。"
+ },
+ "anatomical": {
+  "parts": [
+   {
+    "p": "ana",
+    "m": "上へ・分解して"
+   },
+   {
+    "p": "tom",
+    "m": "切る"
+   },
+   {
+    "p": "-ical",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語anatome「切り開いて調べること」から。元はana-（切り分けて）とtemnein（切る）。体の構造や部位に関する→「解剖学的な」。",
+  "note": "atom（原子）・dichotomy（二分法）のtomも「切る」。"
+ },
+ "hypothetically": {
+  "parts": [
+   {
+    "p": "hypo",
+    "m": "下に"
+   },
+   {
+    "p": "thet",
+    "m": "置く"
+   },
+   {
+    "p": "-ical",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "ギリシャ語hypothesis「下に置く前提」由来の形容詞に-lyを付けた語。ひとまずそうだと仮定すると→「仮に・仮説上」。",
+  "note": "hypothesis（仮説）・thesis（論文・命題）のthes/thetも「置く」。"
+ },
+ "empirically": {
+  "parts": [
+   {
+    "p": "em(en)",
+    "m": "中に"
+   },
+   {
+    "p": "pir",
+    "m": "試す"
+   },
+   {
+    "p": "-ical",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "ギリシャ語empeiria「経験・実験」由来。元はen-（中に）とpeira（試み）。理論だけでなく観察や実験に基づいて→「経験的に・実証的に」。",
+  "note": "experiment（実験）・experience（経験）も印欧祖語per（試す）系。"
+ },
+ "intrinsically": {
+  "parts": [
+   {
+    "p": "intrin",
+    "m": "内側に"
+   },
+   {
+    "p": "sic",
+    "m": "そばに"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "ラテン語intrinsecus「内側から」に由来するintrinsicに、副詞を作る-allyが付いた語。外から付いたものではなく、それ自体の性質として→「本質的に・本来」。",
+  "note": "intrinsic（本質的な）も同じ語。extrinsic（外的な）は反対の「外側から」。"
+ },
+ "implicitly": {
+  "parts": [
+   {
+    "p": "im(in)",
+    "m": "中に"
+   },
+   {
+    "p": "plic",
+    "m": "折る"
+   },
+   {
+    "p": "-it",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "ラテン語implicare「中に折り込む」の過去分詞由来。言葉で直接言わず意味を織り込む形で→「暗に・暗黙のうちに」。",
+  "note": "implicit（暗黙の）・explicit（明白な）のplicも「折る」。"
+ },
+ "ostensibly": {
+  "parts": [
+   {
+    "p": "os(ob)",
+    "m": "〜に対して"
+   },
+   {
+    "p": "tens",
+    "m": "伸ばす"
+   },
+   {
+    "p": "-ibly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "ラテン語ostendere「突き出して見せる」から。外に見える姿や理由だけを並べ立てて→「表向きは・見たところ」。",
+  "note": "extend（伸ばす）・tension（緊張）のtend/tensも「伸ばす」。"
+ },
+ "purportedly": {
+  "parts": [
+   {
+    "p": "pur(pro)",
+    "m": "前へ"
+   },
+   {
+    "p": "port",
+    "m": "運ぶ"
+   },
+   {
+    "p": "-ed",
+    "m": "過去分詞"
+   },
+   {
+    "p": "-ly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "古フランス語purporter「伝える・意味する」から。元はラテン語pro-（前へ）とportare（運ぶ）。真偽は別として主張によると→「伝えられるところでは」。",
+  "note": "report（報告する）・transport（運ぶ）のportも「運ぶ」。"
+ },
+ "concurrently": {
+  "parts": [
+   {
+    "p": "con",
+    "m": "ともに"
+   },
+   {
+    "p": "curr",
+    "m": "走る"
+   },
+   {
+    "p": "-ent",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "ラテン語concurrere「一緒に走る・重なる」の現在分詞由来の形容詞に-lyが付いた語。二つの出来事が同じ時間帯に並んで進む→「同時に・並行して」。",
+  "note": "current（流れ・現在の）・recur（再発する）のcur/currも「走る」。"
+ },
+ "continuum": {
+  "parts": [
+   {
+    "p": "con",
+    "m": "ともに"
+   },
+   {
+    "p": "tin",
+    "m": "保つ"
+   },
+   {
+    "p": "-uum",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語continuus「途切れなく続く」の中性形から。はっきり区切れずに滑らかにつながっている状態→「連続体・連続性」。",
+  "note": "continue（続ける）・contain（含む）のtin/tainも「保つ」。"
+ },
+ "dichotomy": {
+  "parts": [
+   {
+    "p": "dicho",
+    "m": "二つに"
+   },
+   {
+    "p": "tomy",
+    "m": "切ること"
+   }
+  ],
+  "story": "ギリシャ語dikhotomia「二つに切り分けること」から。元はdikha（二つに）とtemnein（切る）。物事を対立する二つに分ける考え方→「二分法・二項対立」。",
+  "note": "anatomy（解剖学）・atom（原子）のtomも「切る」。"
+ },
+ "interplay": {
+  "parts": [
+   {
+    "p": "inter",
+    "m": "間に"
+   },
+   {
+    "p": "play",
+    "m": "働く・動く"
+   }
+  ],
+  "story": "接頭辞inter-（相互に）とplay（作用・動き）の合成語。複数の要素が互いに働きかけ合って影響し合うこと→「相互作用・相互関係」。",
+  "note": "interact（相互作用する）・international（国際の）のinterも同じ。"
+ },
+ "determinant": {
+  "parts": [
+   {
+    "p": "de",
+    "m": "完全に"
+   },
+   {
+    "p": "termin",
+    "m": "境界"
+   },
+   {
+    "p": "-ant",
+    "m": "もの・人"
+   }
+  ],
+  "story": "ラテン語determinare「境界をはっきり決める」の現在分詞から。結果や性質を最終的に左右するもの→「決定要因」。",
+  "note": "determine（決める）・term（期間・用語）のterminも「境界」。"
+ },
+ "ramification": {
+  "parts": [
+   {
+    "p": "ram",
+    "m": "枝"
+   },
+   {
+    "p": "-ification",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語ramus「枝」に動詞化・名詞化を加えた語。木の枝のように広がって先へ伸びる結果や影響→「（予期せぬ）影響・波紋」。",
+  "note": "ramify（枝分かれする）も同じramus由来。"
+ },
+ "archetype": {
+  "parts": [
+   {
+    "p": "arche",
+    "m": "最初の"
+   },
+   {
+    "p": "type",
+    "m": "型"
+   }
+  ],
+  "story": "ギリシャ語arkhetypon「最初に作られた型」から。元はarkhe（始まり）とtypos（打刻・型）。後のすべての見本となる大元の形→「原型・典型」。",
+  "note": "type（型）・typical（典型的な）のtypeも同じtypos由来。"
+ },
+ "axiom": {
+  "parts": [],
+  "story": "ギリシャ語axioma「ふさわしいと認められた事柄」から。元はaxios（価値ある）。証明しなくても当然正しいとされる出発点→「公理・自明の理」。",
+  "note": "axiomatic（自明の）も同じaxioma由来。"
+ },
+ "counterargument": {
+  "parts": [
+   {
+    "p": "counter",
+    "m": "反対に"
+   },
+   {
+    "p": "argument",
+    "m": "主張"
+   }
+  ],
+  "story": "英語counter-（反対の）とargument（議論・主張）の合成語。相手の主張に反対するために述べる理由→「反論」。",
+  "note": "counteract（打ち消す）・counterpart（相手側）のcounterも同じ。"
+ },
+ "annotation": {
+  "parts": [
+   {
+    "p": "an(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "not",
+    "m": "記す"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語annotare「横に書き記す」の過去分詞から。文章の余白などに短い説明を書き添えること→「注釈」。",
+  "note": "note（メモ・注）・notation（表記法）のnotも「印・記す」。"
+ },
+ "synopsis": {
+  "parts": [
+   {
+    "p": "syn",
+    "m": "ともに"
+   },
+   {
+    "p": "opsis",
+    "m": "見ること"
+   }
+  ],
+  "story": "ギリシャ語synopsis「全体をまとめて見ること」から。長い作品や話の大筋をひと目でつかめるように短くまとめたもの→「概要・あらすじ」。",
+  "note": "optical（光学の）・optometry（検眼）のop/optも「見る」。"
+ },
+ "registrar": {
+  "parts": [
+   {
+    "p": "registr",
+    "m": "記録・登録"
+   },
+   {
+    "p": "-ar",
+    "m": "人"
+   }
+  ],
+  "story": "中世ラテン語registrarius「記録係」から。元はラテン語regerere「書き留める」（re-「後ろに」とgerere「運ぶ」）。大学で履修や成績の記録を扱う係→「学籍係」。",
+  "note": "register（登録する）・registry（登録所）も同じ語源。"
+ },
+ "suffrage": {
+  "parts": [],
+  "story": "古典ラテン語suffragium「投票・支持・選挙権」から。suffer（苦しむ）とは無関係。政治的な選挙に参加して投票する権利→「参政権・選挙権」。",
+  "note": "suffragist（参政権運動家）も同じ語源。"
+ },
+ "acculturation": {
+  "parts": [
+   {
+    "p": "ac(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "cultur",
+    "m": "文化・耕すこと"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語ad「〜へ」とculture「文化（元は耕すこと）」から作られた語。異なる文化が触れ合って互いの暮らしや習慣が変わること→「文化変容」。",
+  "note": "culture（文化）・agriculture（農業）のcultも「耕す」。"
+ },
+ "stratification": {
+  "parts": [
+   {
+    "p": "strat",
+    "m": "層"
+   },
+   {
+    "p": "-ification",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語stratum（平たく広げた層）から。地層のように社会や集団が上下や性質ごとの層に分かれていくこと→「階層化・成層」。",
+  "note": "stratum（地層）・stratify（層にする）も同じ語源。"
+ },
+ "mechanization": {
+  "parts": [
+   {
+    "p": "mechan",
+    "m": "機械"
+   },
+   {
+    "p": "-ization",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ギリシャ語mekhane「仕組み・道具」由来のmachineと同源のmechanizeから。手作業を機械に置き換えていくこと→「機械化」。",
+  "note": "machine（機械）・mechanic（整備士）も同じmekhane由来。"
+ },
+ "romanticism": {
+  "parts": [
+   {
+    "p": "romantic",
+    "m": "ロマン主義の"
+   },
+   {
+    "p": "-ism",
+    "m": "主義"
+   }
+  ],
+  "story": "形容詞romantic（空想的・ロマン派の）に主義を表す-ismを付けた語。理性より感情や個性を重んじる芸術・文学の動き→「ロマン主義」。",
+  "note": "romance（物語・ロマンス）も同じ語源。"
+ },
+ "modernism": {
+  "parts": [
+   {
+    "p": "modern",
+    "m": "現代の"
+   },
+   {
+    "p": "-ism",
+    "m": "主義"
+   }
+  ],
+  "story": "後期ラテン語modernus（現代の）由来のmodernに-ismを付けた語。古い伝統を打ち破って新しい表現を目指す動き→「モダニズム・近代主義」。",
+  "note": "modern（現代の）・modernize（近代化する）も同じ語源。"
+ },
+ "portrayal": {
+  "parts": [
+   {
+    "p": "portray",
+    "m": "描く"
+   },
+   {
+    "p": "-al",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "古フランス語portraire「前に引き出して描く」由来の動詞portrayに名詞語尾-alを付けた語。人や出来事の姿を表現すること→「描写・肖像」。",
+  "note": "portrait（肖像画）も同じ語源。"
+ },
+ "facet": {
+  "parts": [
+   {
+    "p": "fac",
+    "m": "面"
+   },
+   {
+    "p": "-et",
+    "m": "小さいもの"
+   }
+  ],
+  "story": "フランス語facette「小さな面」から。元はface（顔・面）の縮小形。宝石のカットされた一つの面のように物事を切り取る角度→「側面・一面」。",
+  "note": "face（顔・表面）と同じラテン語facies由来。"
+ }
+}
