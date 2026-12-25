@@ -155,8 +155,8 @@
 
   /* ---------- 音声（端末の読み上げ機能） ---------- */
   // Mac には Albert・Zarvox などの冗談用の声が英語として入っている。声の一覧が届く前に読ませると、それが選ばれてしまうので、
-  // 一覧を待ってから、自然な声だけを順に探す。
-  var GOOD=[/(premium|enhanced|natural|プレミアム|拡張)/i,/^Samantha/,/^(Ava|Allison|Susan|Zoe|Evan|Nathan|Joelle|Tom|Alex)\b/,/Google US English/,/Microsoft (Aria|Jenny|Guy|Zira|David|Mark)/,/^(Daniel|Karen|Moira|Tessa)/,/Google UK English/];
+  // 一覧を待ってから、自然な声だけを順に探す。Mac 標準の Samantha は片言に聞こえるので Google の声を先にし、通信できないときだけ端末の声で読み直す。
+  var GOOD=[/(premium|enhanced|natural|プレミアム|拡張)/i,/Google US English/,/^Samantha/,/^(Ava|Allison|Susan|Zoe|Evan|Nathan|Joelle|Tom|Alex)\b/,/Microsoft (Aria|Jenny|Guy|Zira|David|Mark)/,/^(Daniel|Karen|Moira|Tessa)/,/Google UK English/];
   function pick(vs){
     var en=vs.filter(function(v){return /^en[-_]/i.test(v.lang)}),us=en.filter(function(v){return /US/i.test(v.lang)});
     for(var i=0;i<GOOD.length;i++){var f=function(v){return GOOD[i].test(v.name)},x=us.filter(f)[0]||en.filter(f)[0];if(x)return x}
@@ -167,8 +167,10 @@
     function go(){if(done)return;done=true;cb(s.getVoices())}
     if(s.addEventListener)s.addEventListener('voiceschanged',go,{once:true});setTimeout(go,1500);
   }
-  function say(t){voices(function(vs){
+  function say(t,local){voices(function(vs){
+    if(local)vs=vs.filter(function(v){return v.localService});
     var s=speechSynthesis,u=new SpeechSynthesisUtterance(t),v=pick(vs);u.lang=v?v.lang.replace('_','-'):'en-US';u.rate=.92;if(v)u.voice=v;
+    if(v&&v.localService===false&&!local)u.onerror=function(e){if(/network|synthesis|unavailable/.test(e.error))say(t,true)};
     if(s.speaking||s.pending)s.cancel();s.speak(u);
   })}
   function voice(root,w){
