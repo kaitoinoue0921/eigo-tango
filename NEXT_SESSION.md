@@ -25,6 +25,10 @@
 - 12/25 語源の追加 その3（196語）: 英検準1級の最後の分を `tools/content/etym_ja_batch8.json` に足した（eligibility から conspicuously まで、累計3,291語）。元の750語のリストは全語埋まった。80ページが新しく sitemap に載った。依頼一式は Drive の `00_AI_Handoff/GEMINI_EIGO_GOGEN_B8_20261225/`。
   - Gemini の点検で12語、Claude の読み直しでさらに約10語を直した。原文（`etym_en.json`）が無い語が多かったので、Gemini に語源辞典を引かせた。
   - スクリプト一式と、Drive の読み取り結果を会話ログからファイルにする grab.py は `/private/tmp/claude-501/s/909345501647/scratchpad/`。fix.py は `eiken-p1.json` と `igaku.json` の両方の単語帳を直す（語が両方に入っていることがあるため）。次のリストでは mk.py と fix.py のリスト名を替える。
+- 12/25 語源の追加 その4（260語）: TOEFL の未記入456語のうち頻度の高い260語を `tools/content/etym_ja_batch9.json` に足した（classical から tundra まで、累計3,551語）。191ページが新しく sitemap に載った。依頼一式は Drive の `00_AI_Handoff/GEMINI_EIGO_GOGEN_B9_20261225/`。
+  - Gemini の点検で10語、Claude の読み直しで20語を直した（重なりあり）。点検役は epic と epilogue を同じ語根とした誤りを見落とした。
+  - スクリプト一式は同じ Drive フォルダの `scripts/` にも置いた（元は `/private/tmp/claude-501/s/284789429663/scratchpad/`）。次は中のセッション番号、batch9、grab.py の会話ログの場所、mk.py の語数（130ずつ→98ずつ）を替える。
+  - `diff -rq` は10分近くかかる。ファイルの大きさと中身を並列で比べると14秒で済む。
 - 以下は以前の記録。`tools/data/` の辞書・試験リスト・語源を使う説明は古い。
 
 ## 進捗
@@ -53,7 +57,7 @@
 - 語源は「分解できる語は parts、意味の移り変わりは → でつなぐ、由来不明は不明と書く」という既存の書き方を踏襲。
 
 ## 次のタスク
-- 語源の残り（次はここ）: TOEFL の未記入456語（batch9 から。1回260語くらいまで）。12/25に `exam_terms.txt` で足した試験語（英検準1級は約200語）にも語源が無く、この数には入っていない。
+- 語源の残り（次はここ）: TOEFL の残り196語（batch10、98語ずつ2本）。12/25に `exam_terms.txt` で足した試験語（英検準1級は約200語）にも語源が無く、この数には入っていない。
 - 例文の残り: 受験リスト以外で例文ゼロのページが約2,990。例文が1〜2個しかないページは約3,450。
 - アプリ版（sakutto-eiwa、`EXPORT_DB`）には書き下ろし例文をまだ入れていない。examplesテーブルの tid が必須かを確認してから対応。
 
