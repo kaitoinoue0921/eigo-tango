@@ -34,7 +34,7 @@ for k in (1, 2):
         if not 25 <= len(story) <= 170: er.append(f'長さ{len(story)}')
         if '→' not in story and 'はっきり' not in story: er.append('矢印なし')
         if '「' not in story: er.append('訳の「」なし')
-        if re.search(r'[*`#]|https?:|cite', parts + story + note): er.append('記号')
+        if re.search(r'[*`#]|https?:|\[cite', parts + story + note): er.append('記号')
         if note and not re.search('[A-Za-z]', note): er.append('補足に英語なし')
         if er: bad += 1; print(k, w, er, '|', story[:70])
         res[w] = {'parts': ps, 'story': story, **({'note': note} if note else {})}
