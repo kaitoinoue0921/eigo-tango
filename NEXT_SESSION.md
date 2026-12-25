@@ -32,6 +32,11 @@
 - 12/25 語源の追加 その5（196語）: TOEFL の元の788語の最後の分を `tools/content/etym_ja_batch10.json` に足した（barter から facet まで、累計3,747語）。70ページが新しく sitemap に載った。依頼一式とスクリプトは Drive の `00_AI_Handoff/GEMINI_EIGO_GOGEN_B10_20261225/`（`scripts/`）。
   - Gemini の点検で14語、Claude の読み直しで約25語を直した（重なりあり）。点検役は transcript の補足（describe の綴りは scrib）などを見落とした。
   - Gemini の画面は、開いて8秒ほど待つと Chat / Task の切り替えが出る。送る前に Task になっているかを画面で見る。
+- 12/25 語源の追加 その6（260語）: 12/25に足した試験語（大学受験・英検2級・準1級・TOEFL）の未記入586語のうち、頻度の高い260語を `tools/content/etym_ja_batch11.json` に足した（jealous から temperament まで、累計4,007語）。245ページが新しく sitemap に載った。依頼一式とスクリプトは Drive の `00_AI_Handoff/GEMINI_EIGO_GOGEN_B11_20261225/`（`scripts/`）。
+  - Gemini の点検で15語、Claude の読み直しで36語を直した（重なりあり）。点検役は desolate と isolate（語源は「島」）、recycle と circle を同じ語根とした誤りを見落とした。
+  - `mk.py` は単語帳から未記入語を拾う形に直した（`mk.py フォルダ名 件数`）。自分の直しは `mine.py` に分けた。`fix.py` は5つの単語帳すべてを直す（merge.py が単語帳で「衝突」と出すのは正常で、fix.py が作り直す）。`cmpdir.py` はビルド結果の差を調べる。
+  - 次に使うときは、scripts を新しい scratchpad に写し、セッション番号・batch11・grab.py の会話ログの場所・`mine.py` の中身・w.cjs の語を替える。output_2 の書き手が意味を（ ）で書いてきたので、「 」に直してから検査した。
+  - ビルドは1回約3分半かかる。変更前のビルドは Gemini の執筆中に裏で済ませておく。
 - 以下は以前の記録。`tools/data/` の辞書・試験リスト・語源を使う説明は古い。
 
 ## 進捗
@@ -60,7 +65,7 @@
 - 語源は「分解できる語は parts、意味の移り変わりは → でつなぐ、由来不明は不明と書く」という既存の書き方を踏襲。
 
 ## 次のタスク
-- 語源の残り（次はここ）: 12/25に `exam_terms.txt` と `igaku_terms.txt` で足した語。単語帳に載っていて語源が未記入の語は、重なりを除いて1202語（内訳: toefl 200、eiken-p1 195、juken 111、eiken-2 80、igaku 616）。1回260語を目安に、batch11 は頻度の高い順に進める。`mk.py` は `site_words.json` のリストから未記入語を拾うので、単語帳（`assets/deck/*.json`）から拾うように直す。
+- 語源の残り（次はここ）: 単語帳に載っていて語源が未記入の語は、重なりを除いて942語（内訳: juken 16、eiken-2 0、eiken-p1 136、toefl 174、igaku 616）。batch12 は試験語の残り326語のうち頻度の高い順に260語、batch13 で最後の分、その後に医学英語（igaku）へ進む。
 - 例文の残り: 受験リスト以外で例文ゼロのページが約2,990。例文が1〜2個しかないページは約3,450。
 - アプリ版（sakutto-eiwa、`EXPORT_DB`）には書き下ろし例文をまだ入れていない。examplesテーブルの tid が必須かを確認してから対応。
 
