@@ -16,6 +16,9 @@
 - 読み上げの声は `search.js` の `GOOD`。Macの冗談用の声を選ばないように、一覧が届くのを待って選ぶ。テストは `tools/test-voice.cjs`、`tools/test-tango.cjs`。
 - 12/25 単語の追加（約1,050語）: 医学348語を `igaku_terms.txt` に、英検準1級200・英検2級150・TOEFL200・大学受験150語を `tools/content/exam_terms.txt`（語|品詞|訳|英文|和訳。`# リストのkey` で区切る）に足した。語の選定・訳・例文・発音記号は Gemini が作り、別の Gemini が点検した。試験の級は公式の表ではなく目安。
 - ビルド用データ: `DATA_DIR` には cmudict.txt・tagged.jsonl・wn_tagged.jsonl が要る。macOS では `tag_tatoeba.py` の `n_process=2` が動かないので、分割して1プロセスずつ回す。作り直すと既存ページの例文が約1,000ページ変わるので、変更前コードと変更後コードを `PYTHONHASHSEED=0` で両方ビルドし、差の出たファイルだけ反映する。
+- 12/25 語源の追加（260語）: 英検準1級で未記入だった語を頻度順に260語、`tools/content/etym_ja_batch6.json` に足した（indigenous から archaic まで、累計2,835語）。Gemini が書き、別の Gemini が点検し、Claude が部品と補足を読み直した。例文が2つ以上ある188ページは noindex が外れて sitemap に載った。
+  - 手順: 依頼一式は Drive の `00_AI_Handoff/GEMINI_EIGO_GOGEN_20261225/`（INSTRUCTIONS、CHECK_INSTRUCTIONS）。words_*.txt と output_*.txt を `tools/check_etym.py` で検査して JSON にする。点検役の Gemini は補足（同じ語根の語）の誤りを見落とすので、補足は必ず自分で読む。
+  - 反映: 手元のデータで組み直すと例文などが変わるページがあるので、変更前と変更後の2回ビルドし、`git merge-file 今のファイル 変更前 変更後` で語源の分だけ当てる。
 - 以下は以前の記録。`tools/data/` の辞書・試験リスト・語源を使う説明は古い。
 
 ## 進捗
@@ -44,7 +47,7 @@
 - 語源は「分解できる語は parts、意味の移り変わりは → でつなぐ、由来不明は不明と書く」という既存の書き方を踏襲。
 
 ## 次のタスク
-- 語源の残り（次はここ）: 受験リスト語で未記入が1173語（英検準1級のみ716、TOEFLのみ457、うち一部はWiktionary原文なし）。次は英検準1級の716語を頻度順に260語ずつ（batch6〜）。全ページでは約12,700語が未記入。
+- 語源の残り（次はここ）: 英検準1級の残り456語を頻度順に260語（batch7）、その次に残り196語。続けて TOEFL の未記入（456語、準1級との重なりなし）。
 - 例文の残り: 受験リスト以外で例文ゼロのページが約2,990。例文が1〜2個しかないページは約3,450。
 - アプリ版（sakutto-eiwa、`EXPORT_DB`）には書き下ろし例文をまだ入れていない。examplesテーブルの tid が必須かを確認してから対応。
 
