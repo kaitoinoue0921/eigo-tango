@@ -1,0 +1,3847 @@
+{
+ "classical": {
+  "parts": [
+   {
+    "p": "class",
+    "m": "階級・一流"
+   },
+   {
+    "p": "-ical",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語classicus「第一級の」に由来するclassicに形容詞語尾-icalが付いた語。一流の規範的な作品を指した→「古典的な・古典派の」。",
+  "note": "classic（古典の）も同じclass。"
+ },
+ "agent": {
+  "parts": [
+   {
+    "p": "ag",
+    "m": "行う・駆り立てる"
+   },
+   {
+    "p": "-ent",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語agere「駆り立てる・行う」の現在分詞agensから。自ら動くもの、また人に代わって動く人→「作用因・代理人」。",
+  "note": "agency（機関）・agenda（議題）のagも同じ「行う」。"
+ },
+ "partially": {
+  "parts": [
+   {
+    "p": "part",
+    "m": "部分"
+   },
+   {
+    "p": "-ial",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "「部分の」を表すpartialに副詞語尾-lyが付いた語。全体ではなく一部にとどまる状態→「部分的に」。",
+  "note": "part（部分）・partial（部分的な）も同じpart。"
+ },
+ "typically": {
+  "parts": [
+   {
+    "p": "typ",
+    "m": "型・象徴"
+   },
+   {
+    "p": "-ical",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "ギリシャ語typos「打ってつけた印・型」に由来するtypicalに-lyが付いた語。その型らしい様子→「典型的には・通常」。",
+  "note": "type（型）・typical（典型的な）も同じtyp。"
+ },
+ "underestimate": {
+  "parts": [
+   {
+    "p": "under-",
+    "m": "下へ・不十分に"
+   },
+   {
+    "p": "estimate",
+    "m": "見積もる"
+   }
+  ],
+  "story": "「不足して」を表すunder-と「見積もる」のestimateの組み合わせ。実際より低く見積もる→「過小評価する」。",
+  "note": "overestimate（過大評価する）のestimateも同じ。"
+ },
+ "propaganda": {
+  "parts": [
+   {
+    "p": "propag",
+    "m": "広める"
+   },
+   {
+    "p": "-anda",
+    "m": "動形容詞語尾"
+   }
+  ],
+  "story": "ラテン語propagare「増やす・広める」に由来し、カトリックの布教機関名の略から。主義や情報を広めること→「宣伝・プロパガンダ」。",
+  "note": "propagate（広める・繁殖させる）も同じpropag。"
+ },
+ "initially": {
+  "parts": [
+   {
+    "p": "in-",
+    "m": "中へ"
+   },
+   {
+    "p": "it",
+    "m": "行く"
+   },
+   {
+    "p": "-ial",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "ラテン語inire「入る・始める」（initium「始まり」）由来のinitialに-lyが付いた語。物事の入り口で→「当初は・最初は」。",
+  "note": "initial（最初の）・initiate（始める）も同じinit。"
+ },
+ "pose": {
+  "parts": [],
+  "story": "古フランス語poser「置く」（ラテン語pausareにponere「置く」が影響）から。問いや問題を目の前に差し出す→「（問題を）提起する」。",
+  "note": "pause（休止）とはもとが同じ語。"
+ },
+ "exclusively": {
+  "parts": [
+   {
+    "p": "ex-",
+    "m": "外へ"
+   },
+   {
+    "p": "clus",
+    "m": "閉じる"
+   },
+   {
+    "p": "-ive",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "ラテン語excludere「外へ締め出す」由来のexclusiveに-lyが付いた語。他を入れずそれだけに限って→「もっぱら・独占的に」。",
+  "note": "exclude（除外する）・include（含む）のclud/clusも「閉じる」。"
+ },
+ "coral": {
+  "parts": [],
+  "story": "古フランス語coral、ラテン語corallium、ギリシャ語korallionから。それより前の由来ははっきりしないが、セム語から入ったという説がある。海底で枝のように育つもの→「サンゴ」。"
+ },
+ "productivity": {
+  "parts": [
+   {
+    "p": "pro-",
+    "m": "前へ"
+   },
+   {
+    "p": "duct",
+    "m": "導く"
+   },
+   {
+    "p": "-iv(ive)",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ity",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語producere「前へ引き出す・生み出す」由来のproductiveに-ityが付いた語。どれだけ生み出せるかの度合い→「生産性」。",
+  "note": "produce（生産する）・conduct（導く）のduc/ductも「導く」。"
+ },
+ "compound": {
+  "parts": [
+   {
+    "p": "com-",
+    "m": "一緒に"
+   },
+   {
+    "p": "pound(pon)",
+    "m": "置く"
+   }
+  ],
+  "story": "古フランス語経由でラテン語componere「一緒に置く」から。複数を組み合わせたもの、また混ざり合った状態→「化合物・複合の」。",
+  "note": "component（構成要素）のponも「置く」。"
+ },
+ "verify": {
+  "parts": [
+   {
+    "p": "ver",
+    "m": "真実の"
+   },
+   {
+    "p": "-ify",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "古フランス語経由で中世ラテン語verificare「真実にする」（verus「真の」とfacere「作る」）から。本当かどうかを確かめる→「検証する・確かめる」。",
+  "note": "verdict（評決）のverも同じ「真の」。"
+ },
+ "peninsula": {
+  "parts": [
+   {
+    "p": "pen(paene)",
+    "m": "ほとんど"
+   },
+   {
+    "p": "insula",
+    "m": "島"
+   }
+  ],
+  "story": "ラテン語paeninsula「ほとんど島」（paene「ほとんど」とinsula「島」）から。三方を海に囲まれた陸地→「半島」。",
+  "note": "insulate（隔離する）・isolate（孤立させる）もinsula「島」と同源。"
+ },
+ "solely": {
+  "parts": [
+   {
+    "p": "sole",
+    "m": "唯一の"
+   },
+   {
+    "p": "-ly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "ラテン語solus「たった一つの」由来のsoleに-lyが付いた語。他のものを交えずそれ一つだけで→「単に・もっぱら」。",
+  "note": "solo（独奏）・solitary（孤独な）のsolも同じ「一つ」。"
+ },
+ "contradict": {
+  "parts": [
+   {
+    "p": "contra-",
+    "m": "反対に"
+   },
+   {
+    "p": "dict",
+    "m": "言う"
+   }
+  ],
+  "story": "ラテン語contradicere「反対のことを言う」（contra-とdicere）の過去分詞形から。言い返す・食い違う→「矛盾する・反論する」。",
+  "note": "predict（予言する）・dictionary（辞書）のdictも「言う」。"
+ },
+ "volcanic": {
+  "parts": [
+   {
+    "p": "volcan",
+    "m": "火山"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "フランス語volcanique（volcan「火山」と-ique）またはvolcanoと-icから。ローマ神話の火の神に由来する火山に関わる→「火山の」。",
+  "note": "volcano（火山）も同じvolcan。"
+ },
+ "distribution": {
+  "parts": [
+   {
+    "p": "dis-",
+    "m": "離れて"
+   },
+   {
+    "p": "tribut",
+    "m": "割り当てる"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語distribuere「分けて割り当てる」（dis-とtribuere）から。各地や各人に広く行き渡らせること→「分布・分配」。",
+  "note": "contribute（貢献する）・attribute（帰する）のtributも同じ。"
+ },
+ "alliance": {
+  "parts": [
+   {
+    "p": "al(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "li",
+    "m": "結ぶ"
+   },
+   {
+    "p": "-ance",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "古フランス語aliance（ally「同盟する」と-ance）から。互いに結びつくこと、またその結びつき→「同盟・提携」。",
+  "note": "ally（同盟者）・rely（頼る）もラテン語ligare「結ぶ」と同源。"
+ },
+ "drastically": {
+  "parts": [
+   {
+    "p": "drast",
+    "m": "行動する"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ally",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "ギリシャ語drastikos「活動的な・効き目の強い」由来のdrasticに-allyが付いた語。思い切って大きく変える様子→「劇的に・徹底的に」。",
+  "note": "drama（劇）と同じギリシャ語dran「行う」が語源。"
+ },
+ "reef": {
+  "parts": [],
+  "story": "中英語rifを経て古ノルド語rif「あばら骨・岩礁」から。細長く突き出た岩の背が肋骨に似ていた→「礁・サンゴ礁」。",
+  "note": "rib（あばら骨）とはもとが同じ語。"
+ },
+ "altitude": {
+  "parts": [
+   {
+    "p": "alt",
+    "m": "高い"
+   },
+   {
+    "p": "-itude",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語altitudo「高さ」（altus「高い」と-tudo）から。海面など基準からの高さ→「高度・標高」。",
+  "note": "exalt（高める・称える）のaltも「高い」。"
+ },
+ "interpretation": {
+  "parts": [
+   {
+    "p": "interpret",
+    "m": "解釈する"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語interpretari「説明する・理解する」の名詞形interpretatioから。意味を解き明かすことや別の言語に移すこと→「解釈・通訳」。",
+  "note": "interpret（解釈する）も同じ。"
+ },
+ "accommodate": {
+  "parts": [
+   {
+    "p": "ac(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "com-",
+    "m": "ともに"
+   },
+   {
+    "p": "mod",
+    "m": "尺度"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語accommodare「適合させる」（ad-とcommodus「都合のよい」、modus「尺度」）から。条件に合わせる、部屋を用意する→「収容する・適応させる」。",
+  "note": "moderate（適度な）・modify（修正する）のmodも「尺度」。"
+ },
+ "fuse": {
+  "parts": [
+   {
+    "p": "fus",
+    "m": "溶かす・注ぐ"
+   },
+   {
+    "p": "-e",
+    "m": "語尾"
+   }
+  ],
+  "story": "fusion（ラテン語fundere「溶かす・注ぐ」の過去分詞fusus由来）からの逆成語。熱で溶かして一つに混ぜる→「融合する・溶解する」。",
+  "note": "fusion（融合）・diffuse（拡散する）のfusも同じ「注ぐ・溶かす」。"
+ },
+ "manuscript": {
+  "parts": [
+   {
+    "p": "manu",
+    "m": "手"
+   },
+   {
+    "p": "script",
+    "m": "書く"
+   }
+  ],
+  "story": "中世ラテン語manuscriptus（manu「手で」とscriptus「書かれた」）から。印刷以前の手書きの書物→「写本・原稿」。",
+  "note": "manual（手の・手引き）のmanu、describe・scriptのscriptも同じ。"
+ },
+ "proposition": {
+  "parts": [
+   {
+    "p": "pro-",
+    "m": "前へ"
+   },
+   {
+    "p": "posit",
+    "m": "置く"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語propositio「前に置くこと」（proponereの名詞形）から。議論や検討のために目の前に提示した考え→「命題・提案」。",
+  "note": "propose（提案する）・position（位置）のpositも「置く」。"
+ },
+ "distinction": {
+  "parts": [
+   {
+    "p": "di(dis)",
+    "m": "離れて"
+   },
+   {
+    "p": "stinct",
+    "m": "突いて印をつける"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語distinguere「印をつけて引き離す・見分ける」の名詞形distinctioから。他と明確に分けられること、また際立つこと→「区別・卓越」。",
+  "note": "distinct（明確な）・extinguish（消す）も同じ語源。"
+ },
+ "vegetation": {
+  "parts": [
+   {
+    "p": "veget",
+    "m": "生き生きさせる"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "中世ラテン語vegetatio「成長すること・生き生きさせること」（vegetare「育てる・活気づける」）から。成長するもの全体→「植生・草木」。",
+  "note": "vegetable（野菜）・vegetate（成長する）も同じveget。"
+ },
+ "pollen": {
+  "parts": [],
+  "story": "ラテン語pollen「細かい粉」を18世紀の学者リンネが花のおしべの粉に転用したことから。粉のように細かい粒子→「花粉」。"
+ },
+ "experimental": {
+  "parts": [
+   {
+    "p": "ex-",
+    "m": "外へ"
+   },
+   {
+    "p": "peri",
+    "m": "試す"
+   },
+   {
+    "p": "-ment",
+    "m": "名詞語尾"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語experiri「試す」由来のexperimentに-alが付いた語。実際に試して確かめることに関する→「実験の・実験的な」。",
+  "note": "experience（経験）・expert（専門家）もperi「試す」と同源。"
+ },
+ "atmospheric": {
+  "parts": [
+   {
+    "p": "atmo",
+    "m": "蒸気"
+   },
+   {
+    "p": "spher",
+    "m": "球"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語atmos「蒸気」とsphaira「球」からなるatmosphereに-icが付いた語。地球を包む気体の層に関する→「大気の」。",
+  "note": "atmosphere（大気）・hemisphere（半球）のspherも同じ。"
+ },
+ "humidity": {
+  "parts": [
+   {
+    "p": "humid",
+    "m": "湿った"
+   },
+   {
+    "p": "-ity",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "古フランス語経由でラテン語humiditas（umidus「湿った・ぬれた」）から。空気などがどれほど湿っているかの状態→「湿度」。",
+  "note": "humid（湿気のある）も同じhumid。"
+ },
+ "epic": {
+  "parts": [
+   {
+    "p": "ep",
+    "m": "言葉・物語"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語epos「言葉・物語」に由来するepikosから。英雄の物語をうたう長い詩、またそのように規模が大きい→「叙事詩・壮大な」。"
+ },
+ "sculpture": {
+  "parts": [
+   {
+    "p": "sculpt",
+    "m": "刻む"
+   },
+   {
+    "p": "-ure",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語sculptura「彫刻」（sculpere「切り出す・石に刻む」）から。石や木を削って形を作る芸術→「彫刻」。",
+  "note": "sculpt（彫刻する）・sculptor（彫刻家）も同じsculpt。"
+ },
+ "comprehension": {
+  "parts": [
+   {
+    "p": "com-",
+    "m": "一緒に"
+   },
+   {
+    "p": "prehens",
+    "m": "つかむ"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語comprehensio「一緒に把握すること」（com-とprehendere「つかむ」）から。心の中でしっかりと捉えること→「理解・理解力」。",
+  "note": "apprehend（逮捕する・理解する）・comprehend（理解する）も同じ。"
+ },
+ "morality": {
+  "parts": [
+   {
+    "p": "moral",
+    "m": "道徳の"
+   },
+   {
+    "p": "-ity",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語mos「習慣・作法」由来のmoralisに名詞語尾が付いたmoralitasから。社会で守るべきよい行いの基準→「道徳・道徳性」。",
+  "note": "moral（道徳的な）・morale（士気）も同じmos由来。"
+ },
+ "desertification": {
+  "parts": [
+   {
+    "p": "desert",
+    "m": "砂漠"
+   },
+   {
+    "p": "-ification",
+    "m": "〜化"
+   }
+  ],
+  "story": "desert「砂漠」に「〜にすること」を表す-ification（ラテン語facere「作る」由来）が付いた語。緑地が砂漠に変わる過程→「砂漠化」。",
+  "note": "desert（砂漠）・clarification（明確化）の-ificationも同じ。"
+ },
+ "frequency": {
+  "parts": [
+   {
+    "p": "frequen",
+    "m": "たびたびの"
+   },
+   {
+    "p": "-cy",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語frequentia（frequens「ひっきりなしに起こる・混み合う」）から。同じことが繰り返し起きる回数や割合→「頻度・周波数」。",
+  "note": "frequent（頻繁な）も同じ。"
+ },
+ "verse": {
+  "parts": [
+   {
+    "p": "vers",
+    "m": "回る"
+   },
+   {
+    "p": "-e",
+    "m": "語尾"
+   }
+  ],
+  "story": "ラテン語versus「列・詩の行」（vertere「向きを変える」から、畑の畝のように行末で折り返すこと）から→「韻文・詩の一節」。",
+  "note": "convert（変換する）・reverse（逆転させる）のversも同じ「向く・回る」。"
+ },
+ "protocol": {
+  "parts": [
+   {
+    "p": "proto-",
+    "m": "最初の"
+   },
+   {
+    "p": "col",
+    "m": "膠・貼り紙"
+   }
+  ],
+  "story": "ビザンツギリシャ語protokollon「写本に貼り付けた最初の紙」（protos「最初の」とkolla「膠」）から。記録や公文書の定まった形式→「手順・規約・議定書」。",
+  "note": "prototype（原型）のproto-も同じ「最初の」。"
+ },
+ "dramatically": {
+  "parts": [
+   {
+    "p": "dramat",
+    "m": "劇"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ally",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "「劇的な」を表すdramaticに副詞語尾-allyが付いた語。芝居の展開のように大きく急激に→「劇的に・大幅に」。",
+  "note": "drama（劇）・dramatic（劇的な）も同じ。"
+ },
+ "spectrum": {
+  "parts": [
+   {
+    "p": "spectr",
+    "m": "見えるもの"
+   },
+   {
+    "p": "-um",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語spectrum「現れ・姿・像」（specere「見る」）から。光が分かれて現れる色の帯、さらに幅広い分布→「スペクトル・範囲」。",
+  "note": "inspect（検査する）・spectacle（光景）もspec「見る」と同源。"
+ },
+ "texture": {
+  "parts": [
+   {
+    "p": "text",
+    "m": "織る"
+   },
+   {
+    "p": "-ure",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語textura「織り上げること・構造」（texere「織る」）から。織り目の様子から物の表面の感じへ→「質感・手触り」。",
+  "note": "text（本文）・textile（織物）もtex「織る」と同源。"
+ },
+ "celestial": {
+  "parts": [
+   {
+    "p": "celest",
+    "m": "天の"
+   },
+   {
+    "p": "-ial",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語caelum「天・空」由来のcaelestisに-ialが付いた語。空や宇宙、神の住む天に関する→「天体の・天の」。"
+ },
+ "representation": {
+  "parts": [
+   {
+    "p": "re-",
+    "m": "再び"
+   },
+   {
+    "p": "present",
+    "m": "示す"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語repraesentatio「再び目の前に示すこと」から。物事を描き出すこと、また誰かの代わりに立つこと→「表現・代表」。",
+  "note": "present（示す）・represent（代表する・表す）も同じ。"
+ },
+ "prehistoric": {
+  "parts": [
+   {
+    "p": "pre-",
+    "m": "前に"
+   },
+   {
+    "p": "histor",
+    "m": "歴史"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "「〜の前に」を表すpre-と「歴史の」のhistoricの組み合わせ。文字による歴史の記録が始まる前の時代→「先史時代の」。",
+  "note": "prefix（接頭辞）のpre-、history（歴史）も同じ。"
+ },
+ "rebellion": {
+  "parts": [
+   {
+    "p": "re-",
+    "m": "再び"
+   },
+   {
+    "p": "bell",
+    "m": "戦う"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語rebellio「再び戦いを起こすこと」（re-とbellum「戦争」）から。支配者に対して武器を取って逆らうこと→「反乱・反抗」。",
+  "note": "rebel（反乱者）・belligerent（好戦的な）のbellも「戦争」。"
+ },
+ "abolish": {
+  "parts": [],
+  "story": "ラテン語abolere「なくす・滅ぼす」に由来する古フランス語abolirから。ab-「離れて」と「育つ」を表す語根の組み合わせという説がある。古い仕組みをなくして終わらせる→「廃止する」。"
+ },
+ "basin": {
+  "parts": [],
+  "story": "中英語basyn、古フランス語bacinを経て俗ラテン語baccinum「広い鉢」から。くぼんで水が集まる地形を鉢になぞらえた→「盆地・流域」。"
+ },
+ "distinctive": {
+  "parts": [
+   {
+    "p": "di(dis)",
+    "m": "離れて"
+   },
+   {
+    "p": "stinct",
+    "m": "突いて印をつける"
+   },
+   {
+    "p": "-ive",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語distinguere「印をつけて引き離す・見分ける」の過去分詞distinctusに-iveが付いた語。他と見分けやすく際立っている→「特徴的な・独特の」。",
+  "note": "distinct（明白な）・distinction（区別）も同じ語源。"
+ },
+ "parasite": {
+  "parts": [
+   {
+    "p": "para-",
+    "m": "そばで"
+   },
+   {
+    "p": "sit",
+    "m": "食べ物"
+   },
+   {
+    "p": "-e",
+    "m": "語尾"
+   }
+  ],
+  "story": "ギリシャ語parasitos「他人の食卓のそばで食べる人」（para-「そばに」とsitos「食べ物」）から。他者に頼って生きる生物→「寄生生物・寄生虫」。",
+  "note": "parallel（平行な）のpara-も同じ「そば」。"
+ },
+ "govern": {
+  "parts": [],
+  "story": "古フランス語governer、ラテン語gubernareを経てギリシャ語kybernao「船の舵を取る・操縦する」から。国や組織を舵取りする→「統治する・支配する」。",
+  "note": "government（政府）・cybernetics（制御理論）も同じ語源。"
+ },
+ "terrain": {
+  "parts": [
+   {
+    "p": "terr",
+    "m": "土地"
+   },
+   {
+    "p": "-ain",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "フランス語terrain（ラテン語terra「土地・大地」由来のterrenum）から。その地域の地面の起伏や様子→「地形・地勢」。",
+  "note": "territory（領土）・terrestrial（地球の・陸上の）のterrも「大地」。"
+ },
+ "intensity": {
+  "parts": [
+   {
+    "p": "in-",
+    "m": "中へ"
+   },
+   {
+    "p": "tens",
+    "m": "張る"
+   },
+   {
+    "p": "-ity",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語intendere「ピンと張る」由来のintenseに名詞語尾-ityが付いた語。力が強く張っている度合い→「強度・激しさ」。",
+  "note": "intense（強烈な）・tension（緊張）のtensも「張る」。"
+ },
+ "collaborate": {
+  "parts": [
+   {
+    "p": "col(com)",
+    "m": "一緒に"
+   },
+   {
+    "p": "labor",
+    "m": "働く"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "後期ラテン語collaborare「一緒に働く」（com-とlaborare）から。同じ目的のために力を合わせて取り組む→「共同で行う」。",
+  "note": "labor（労働）・elaborate（精巧な）のlaborも「働く」。"
+ },
+ "mold": {
+  "parts": [],
+  "story": "中英語molde、古フランス語modle、ラテン語modulus「小さな尺度・型」から。物を流し込んで形を整える型→「形作る・型」。「カビ」のmoldは、つづりが同じになった別の語。",
+  "note": "model（模型）・module（構成単位）は「型」ともとが同じ語。"
+ },
+ "transformation": {
+  "parts": [
+   {
+    "p": "trans-",
+    "m": "越えて"
+   },
+   {
+    "p": "form",
+    "m": "形"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "教会ラテン語transformatio「形を変えて向こう側へ移すこと」（trans-とformare）から。別の姿に大きく変わること→「変容・変化」。",
+  "note": "transform（変形させる）・reform（改革する）のformも「形」。"
+ },
+ "monetary": {
+  "parts": [
+   {
+    "p": "monet",
+    "m": "貨幣・造幣所"
+   },
+   {
+    "p": "-ary",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語moneta「造幣所・貨幣」（ローマのユノ・モネタ神殿に造幣所があったことから）から。通貨や金融に関わる→「金融の・貨幣の」。",
+  "note": "money（お金）も同じラテン語moneta由来。"
+ },
+ "crust": {
+  "parts": [],
+  "story": "古フランス語crusteを経てラテン語crusta「硬い外側の覆い」から。地球表面の硬い層やパンなどの固い皮→「地殻・外皮」。"
+ },
+ "assemble": {
+  "parts": [
+   {
+    "p": "as(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "sembl",
+    "m": "同じ・一緒に"
+   },
+   {
+    "p": "-e",
+    "m": "語尾"
+   }
+  ],
+  "story": "古フランス語assembler（中世ラテン語assimulare「一緒に集める」、similis「似た」）から。部品や人を一か所に集める→「組み立てる・集める」。",
+  "note": "assimilate（同化する）・similar（似ている）も同じ語源。"
+ },
+ "monarchy": {
+  "parts": [
+   {
+    "p": "mon",
+    "m": "一つの"
+   },
+   {
+    "p": "-archy",
+    "m": "支配"
+   }
+  ],
+  "story": "ギリシャ語monarkhia（monos「唯一の」とarkhe「権力・支配」）から。たった一人の君主が国を治める仕組み→「君主制」。",
+  "note": "monopoly（独占）のmon、anarchy（無政府）の-archyも同じ。"
+ },
+ "diplomacy": {
+  "parts": [
+   {
+    "p": "diplom",
+    "m": "二つ折りの文書"
+   },
+   {
+    "p": "-acy",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "フランス語diplomatie（diplomatiqueからの逆成）から。元はラテン語diploma「信任状・公文書」で、国同士の交渉術→「外交」。",
+  "note": "diploma（卒業証書）・diplomat（外交官）も同じ。"
+ },
+ "ecological": {
+  "parts": [
+   {
+    "p": "eco",
+    "m": "家・環境"
+   },
+   {
+    "p": "log",
+    "m": "学問"
+   },
+   {
+    "p": "-ical",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語oikos「家」とlogos「言葉・学問」からなるecologyに-icalが付いた語。生物と環境のつながりに関わる→「生態の・生態学的な」。",
+  "note": "ecology（生態学）・economy（経済）のecoも同じ「家」。"
+ },
+ "theoretical": {
+  "parts": [
+   {
+    "p": "theor",
+    "m": "見る・観察する"
+   },
+   {
+    "p": "-etical",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語theoretikos「観照的な・考察に関する」に-alが付いた語。実践ではなく頭の中の理論に基づく→「理論的な」。",
+  "note": "theory（理論）・theater（劇場）も同じギリシャ語「見る」が語源。"
+ },
+ "orientation": {
+  "parts": [
+   {
+    "p": "orient",
+    "m": "東・方向"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "フランス語orientation（orient「東を向く・方向づける」と-ation）から。東の方角で位置を知ること→「方向づけ・志向」。",
+  "note": "orient（方向づける）・oriental（東洋の）も同じ。"
+ },
+ "fertilizer": {
+  "parts": [
+   {
+    "p": "fertil",
+    "m": "肥沃な"
+   },
+   {
+    "p": "-iz(ize)",
+    "m": "動詞語尾"
+   },
+   {
+    "p": "-er",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "「肥沃にする」のfertilizeに人・物を表す-erが付いた語。土地を豊かにして作物をよく育てるもの→「肥料」。",
+  "note": "fertile（肥沃な）・fertility（出生率・肥沃さ）も同じ。"
+ },
+ "withstand": {
+  "parts": [
+   {
+    "p": "with-",
+    "m": "反対して"
+   },
+   {
+    "p": "stand",
+    "m": "立つ"
+   }
+  ],
+  "story": "古英語wiþstandan「反対して立つ」（wiþ-「対して」とstandan「立つ」）から。強い力や圧力に負けずに立ち続ける→「耐える」。",
+  "note": "withdraw（撤退する）・withhold（差し控える）のwith-も「反対・後ろへ」。"
+ },
+ "algae": {
+  "parts": [],
+  "story": "ラテン語alga「海藻」の複数形から。それより前の由来ははっきりしない。水の中で光合成をして育つ生物をまとめて指すようになった→「藻類」。"
+ },
+ "monopoly": {
+  "parts": [
+   {
+    "p": "mono-",
+    "m": "一つの"
+   },
+   {
+    "p": "-poly",
+    "m": "売ること"
+   }
+  ],
+  "story": "ギリシャ語monopolion「独占的に売る権利」（monos「唯一の」とpoleo「売る」）から。一社や一者が市場を握ること→「独占」。",
+  "note": "monarchy（君主制）・monologue（独白）のmono-も同じ「一つ」。"
+ },
+ "restoration": {
+  "parts": [
+   {
+    "p": "re-",
+    "m": "再び"
+   },
+   {
+    "p": "stor",
+    "m": "立て直す"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "中英語restoracion（ラテン語restauratio「元通りに直すこと」）から。壊れたり失われたりしたものを元の状態に戻す→「修復・復元」。",
+  "note": "restore（復元する）も同じ。"
+ },
+ "independently": {
+  "parts": [
+   {
+    "p": "in-",
+    "m": "否定"
+   },
+   {
+    "p": "de-",
+    "m": "離れて"
+   },
+   {
+    "p": "pend",
+    "m": "ぶら下がる"
+   },
+   {
+    "p": "-ent",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "「依存しない」を表すindependentに-lyが付いた語。他のものにぶら下がらず独り立ちして→「独立して・単独で」。",
+  "note": "depend（依存する）・suspend（つるす）のpendも「ぶら下がる」。"
+ },
+ "adaptation": {
+  "parts": [
+   {
+    "p": "ad-",
+    "m": "〜へ"
+   },
+   {
+    "p": "apt",
+    "m": "適した"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語adaptare「ぴったり合わせる」（ad-とaptus「適した」）の名詞形adaptatioから。環境や条件に合わせて変わること→「適応」。",
+  "note": "adapt（適応する）・apt（適切な）のaptも同じ。"
+ },
+ "array": {
+  "parts": [],
+  "story": "古フランス語・アングロノルマン語arraier「整える・配置する」から。ゲルマン語起源の「準備・秩序」に遡り、きれいに並ぶこと→「配列・ずらり並んだもの」。"
+ },
+ "conquest": {
+  "parts": [
+   {
+    "p": "con-",
+    "m": "完全に"
+   },
+   {
+    "p": "quest",
+    "m": "求める・獲得する"
+   }
+  ],
+  "story": "古フランス語conqueste（ラテン語conquirere「探し求める・勝ち取る」由来）から。力を使って土地や相手を自分のものにすること→「征服・征服地」。",
+  "note": "acquire（獲得する）・request（要求する）も同じquer/quest由来。"
+ },
+ "complexity": {
+  "parts": [
+   {
+    "p": "com-",
+    "m": "一緒に"
+   },
+   {
+    "p": "plex",
+    "m": "編む・折る"
+   },
+   {
+    "p": "-ity",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語complexus「絡み合った」（com-とplectere「編む」）由来のcomplexに-ityが付いた語。要素が多く入り組んでいること→「複雑さ」。",
+  "note": "complex（複雑な）・perplex（困惑させる）のplexも「編む・折る」。"
+ },
+ "molecule": {
+  "parts": [
+   {
+    "p": "mole",
+    "m": "塊"
+   },
+   {
+    "p": "-cule",
+    "m": "縮小辞"
+   }
+  ],
+  "story": "新ラテン語molecula「小さな塊」（ラテン語moles「質量・塊」と縮小辞）から。物質の性質を保つごく小さな粒子→「分子」。",
+  "note": "mole（化学のモル）も同じラテン語moles由来。"
+ },
+ "entrepreneur": {
+  "parts": [
+   {
+    "p": "entre-",
+    "m": "間に"
+   },
+   {
+    "p": "pren",
+    "m": "つかむ"
+   },
+   {
+    "p": "-eur",
+    "m": "人"
+   }
+  ],
+  "story": "フランス語entrepreneur「仕事を引き受ける人」（entreprendre「企てる」と-eur）から。リスクを取って事業を起こす人→「起業家」。",
+  "note": "enterprise（企業・事業）も同じ語源。"
+ },
+ "corresponding": {
+  "parts": [
+   {
+    "p": "cor(com)",
+    "m": "一緒に"
+   },
+   {
+    "p": "re-",
+    "m": "戻って"
+   },
+   {
+    "p": "spond",
+    "m": "約束する"
+   },
+   {
+    "p": "-ing",
+    "m": "分詞"
+   }
+  ],
+  "story": "「呼応する・対応する」のcorrespondに-ingが付いた語。互いに答え合う関係にあること→「対応する」。",
+  "note": "respond（答える）・responsible（責任がある）のspondも「約束する」。"
+ },
+ "duplicate": {
+  "parts": [
+   {
+    "p": "du",
+    "m": "二つ"
+   },
+   {
+    "p": "plic",
+    "m": "折る"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞・形容詞語尾"
+   }
+  ],
+  "story": "ラテン語duplicare「二重に折る・二倍にする」（duplex「二重の」）の過去分詞duplicatusから。同じものをもう一つ作ること→「複製する・複製」。",
+  "note": "explicit（明確な）・complicated（複雑な）のplicも「折る」。"
+ },
+ "synthetic": {
+  "parts": [
+   {
+    "p": "syn-",
+    "m": "一緒に"
+   },
+   {
+    "p": "thet",
+    "m": "置く"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語synthetikos「組み立てられた・総合的な」（syn-とtithemi「置く」）から。要素を合わせて人工的に作った→「合成の・総合的な」。",
+  "note": "synthesis（統合）・hypothesis（仮説）のthes/thetも同じ「置く」。"
+ },
+ "preservation": {
+  "parts": [
+   {
+    "p": "pre-",
+    "m": "前もって"
+   },
+   {
+    "p": "serv",
+    "m": "守る"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "古フランス語経由で中世ラテン語preservatio（prae-とservare「保つ・守る」）から。傷んだり失われたりしないよう守ること→「保存・保護」。",
+  "note": "preserve（保存する）・conserve（保護する）のservも「保つ・守る」。"
+ },
+ "metropolitan": {
+  "parts": [
+   {
+    "p": "metro",
+    "m": "母・大都市"
+   },
+   {
+    "p": "polit",
+    "m": "市民・都市"
+   },
+   {
+    "p": "-an",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語meter「母」とpolis「都市」から「母都市（中心都市）の市民」を意味したmetropolitesに由来→「大都市の」。",
+  "note": "politics（政治）・policy（政策）のpolitも「都市」由来。"
+ },
+ "prototype": {
+  "parts": [
+   {
+    "p": "proto-",
+    "m": "最初の"
+   },
+   {
+    "p": "type",
+    "m": "型"
+   }
+  ],
+  "story": "ギリシャ語prototypos「最初の型」（protos「最初の」とtypos「打ってつけた型」）から。量産や完成の元になる試作→「原型・試作品」。",
+  "note": "protocol（手順）のproto-、typical（典型的な）のtypeも同じ。"
+ },
+ "fundamentally": {
+  "parts": [
+   {
+    "p": "fund",
+    "m": "底・土台"
+   },
+   {
+    "p": "-ament",
+    "m": "名詞語尾"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "ラテン語fundamentum「土台」（fundus「底」）由来のfundamentalに-lyが付いた語。一番下の土台のところから→「根本的に」。",
+  "note": "foundation（基礎）・profound（深い）も同じラテン語fundus由来。"
+ },
+ "retrieve": {
+  "parts": [
+   {
+    "p": "re-",
+    "m": "再び"
+   },
+   {
+    "p": "triev",
+    "m": "見つける"
+   }
+  ],
+  "story": "古フランス語retrover「再び見つける」（re-とtrover「見つける」）から。失ったものやしまっておいたものを探し出す→「取り出す」。"
+ },
+ "variable": {
+  "parts": [
+   {
+    "p": "vari",
+    "m": "変わる"
+   },
+   {
+    "p": "-able",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語variare「変える」（varius「さまざまな」）由来の古フランス語variableから。値や様子が一定せず変わりやすいこと→「変数・変わりやすい」。",
+  "note": "vary（変わる）・various（さまざまな）のvariも同じ。"
+ },
+ "chiefly": {
+  "parts": [
+   {
+    "p": "chief",
+    "m": "頭・主要な"
+   },
+   {
+    "p": "-ly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "古フランス語chef「頭」（ラテン語caput「頭」）由来のchiefに-lyが付いた語。頭のように最も中心として→「主に・主として」。",
+  "note": "chief（長・主な）・chapter（章）もラテン語caput「頭」由来。"
+ },
+ "dynasty": {
+  "parts": [
+   {
+    "p": "dynast",
+    "m": "権力者"
+   },
+   {
+    "p": "-y",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ギリシャ語dynasteia「権力・支配」（dynasthai「力がある」）から。同じ一族が代々権力を受け継いで治める時代や家系→「王朝」。",
+  "note": "dynamic（動的な）・dynamite（ダイナマイト）も同じ「力」由来。"
+ },
+ "accelerate": {
+  "parts": [
+   {
+    "p": "ac(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "celer",
+    "m": "速い"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語accelerare「速める・急がせる」（ad-とceler「速い」）から。物事のスピードや変化を速くすること→「加速する」。"
+ },
+ "speculation": {
+  "parts": [
+   {
+    "p": "specul",
+    "m": "見張る"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語speculari「見張る・観察する」（specere「見る」）の名詞形speculatioから。観察から先を思い巡らすこと→「推測・投機」。",
+  "note": "speculative（推測的な）・inspect（検査する）も同じ「見る」が語源。"
+ },
+ "methodical": {
+  "parts": [
+   {
+    "p": "met(meta)",
+    "m": "後に・沿って"
+   },
+   {
+    "p": "hod",
+    "m": "道"
+   },
+   {
+    "p": "-ical",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語methodos「探究の道」（meta-とhodos「道」）由来のmethodikosに-alが付いた語。決まった道筋どおりに進める→「系統だった・几帳面な」。",
+  "note": "method（方法）も同じ。"
+ },
+ "migratory": {
+  "parts": [
+   {
+    "p": "migr",
+    "m": "移る"
+   },
+   {
+    "p": "-atory",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語migrare「移り住む」に由来するmigratoriusから。季節や環境によって別の場所へ移っていく性質→「移動性の・渡りの」。",
+  "note": "migrate（移住する）・immigrate（入国する）のmigrも同じ。"
+ },
+ "syntax": {
+  "parts": [
+   {
+    "p": "syn-",
+    "m": "一緒に"
+   },
+   {
+    "p": "tax",
+    "m": "並べる"
+   }
+  ],
+  "story": "ギリシャ語syntaxis「一緒に並べること」（syn-とtassein「配置する」）から。語をどのように並べて文を作るかの決まり→「統語・構文」。",
+  "note": "taxonomy（分類学）のtaxも「配置・配列」。"
+ },
+ "arid": {
+  "parts": [],
+  "story": "ラテン語aridus「乾ききった・干上がった」（arere「乾いている」）から。雨がほとんど降らず草木が育ちにくい状態→「乾燥した」。",
+  "note": "ardent（熱烈な）とは同じ「燃える・乾く」の語族。"
+ },
+ "reconcile": {
+  "parts": [
+   {
+    "p": "re-",
+    "m": "再び"
+   },
+   {
+    "p": "concil",
+    "m": "呼び集める"
+   },
+   {
+    "p": "-e",
+    "m": "語尾"
+   }
+  ],
+  "story": "ラテン語reconciliare「再び呼び集める・和解させる」（re-とconciliare）から。対立した意見や関係をうまくつなぎ直す→「調和させる・両立させる」。",
+  "note": "council（評議会）も同じ語源。"
+ },
+ "prose": {
+  "parts": [],
+  "story": "ラテン語prosa oratio「まっすぐな語り」（pro-「前へ」とversus「向いた」、詩のように行末で折り返さない文）から→「散文」。",
+  "note": "verse（韻文）も同じラテン語versus「向いた」から。"
+ },
+ "surplus": {
+  "parts": [
+   {
+    "p": "sur-",
+    "m": "上に・越えて"
+   },
+   {
+    "p": "plus",
+    "m": "より多い"
+   }
+  ],
+  "story": "中フランス語surplus（sur-「上に」とplus「より多い」）から。必要な分を超えて上に余った分→「余剰・黒字」。",
+  "note": "plus（加えて）・plural（複数の）のplusも同じ。"
+ },
+ "diversify": {
+  "parts": [
+   {
+    "p": "di(dis)",
+    "m": "離れて"
+   },
+   {
+    "p": "vers",
+    "m": "向く"
+   },
+   {
+    "p": "-ify",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "中フランス語diversifier（diverse「多様な」と-ify）から。一つの方向だけでなく、さまざまな方向に広げること→「多様化する」。",
+  "note": "diverse（多様な）・diversity（多様性）も同じ。"
+ },
+ "pottery": {
+  "parts": [
+   {
+    "p": "pot",
+    "m": "壺"
+   },
+   {
+    "p": "-ery",
+    "m": "場所・集合名詞語尾"
+   }
+  ],
+  "story": "古フランス語poterie（potier「陶工」、pot「壺」）から。粘土を焼いて作った器やその総称→「陶器」。",
+  "note": "pot（鍋・壺）・potter（陶工）も同じ。"
+ },
+ "protagonist": {
+  "parts": [
+   {
+    "p": "prot",
+    "m": "最初の"
+   },
+   {
+    "p": "agon",
+    "m": "競技・闘い"
+   },
+   {
+    "p": "-ist",
+    "m": "人"
+   }
+  ],
+  "story": "ギリシャ語protagonistes「最初の俳優・主役」（protos「最初の」とagonistes「競技者・俳優」）から。物語を引っ張る中心人物→「主人公・主唱者」。",
+  "note": "antagonist（敵役）・agony（苦悩）のagonも同じ。"
+ },
+ "nectar": {
+  "parts": [],
+  "story": "ギリシャ語nektar「神々の飲み物」（死を越えるものという意味の印欧語根に由来する説）から。花から採れる甘い汁を指すようになった→「花の蜜」。"
+ },
+ "fungus": {
+  "parts": [],
+  "story": "ラテン語fungus「キノコ」から。キノコやカビ、酵母などを含む生物の一群を指す→「菌類」。",
+  "note": "fungiはラテン語由来の複数形。"
+ },
+ "facade": {
+  "parts": [
+   {
+    "p": "fac",
+    "m": "顔"
+   },
+   {
+    "p": "-ade",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "イタリア語facciata（faccia「顔」、ラテン語facies「顔・見た目」）を経たフランス語facadeから。建物の正面の顔、また表面的な姿→「建物の正面・見せかけ」。",
+  "note": "face（顔）・surface（表面）も同じラテン語facies由来。"
+ },
+ "inevitably": {
+  "parts": [
+   {
+    "p": "in-",
+    "m": "否定"
+   },
+   {
+    "p": "e(ex)",
+    "m": "外へ"
+   },
+   {
+    "p": "vit",
+    "m": "避ける"
+   },
+   {
+    "p": "-ab(able)",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "ラテン語evitare「避ける」（ex-とvitare）に否定のin-を付けたinevitableに-lyが付いた語。避けようがなく必ず→「必然的に」。",
+  "note": "inevitable（避けられない）も同じ。"
+ },
+ "norm": {
+  "parts": [],
+  "story": "ラテン語norma「大工の直角定規・規則・手本」から。ものごとを測る基準となる定規のような決まり→「規範・標準」。",
+  "note": "normal（通常の）・abnormal（異常な）のnormも同じ。"
+ },
+ "contradictory": {
+  "parts": [
+   {
+    "p": "contra-",
+    "m": "反対に"
+   },
+   {
+    "p": "dict",
+    "m": "言う"
+   },
+   {
+    "p": "-ory",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "後期ラテン語contradictorius（contradicere「反対のことを言う」）から。互いに打ち消し合って両立しない→「矛盾した」。",
+  "note": "contradict（矛盾する）・predict（予言する）のdictも同じ。"
+ },
+ "millennium": {
+  "parts": [
+   {
+    "p": "mill",
+    "m": "千"
+   },
+   {
+    "p": "enn",
+    "m": "年"
+   },
+   {
+    "p": "-ium",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "後期ラテン語millennium（mille「千」とannus「年」と-ium）から。1000年という長い区切り→「千年紀」。",
+  "note": "annual（毎年の）・anniversary（記念日）のann/ennも「年」。"
+ },
+ "duration": {
+  "parts": [
+   {
+    "p": "dur",
+    "m": "硬い・続く"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "中世ラテン語duratio（durare「続く・耐える」、durus「硬い」）から。ある状態が途切れずに続く長さ→「持続期間」。",
+  "note": "endure（耐える）・durable（丈夫な）のdurも同じ。"
+ },
+ "orient": {
+  "parts": [],
+  "story": "ラテン語oriens「東・日の出」（oriri「昇る」）から。太陽の昇る東の方角を向いて自分の位置を知ること→「方向づける・適応させる」。",
+  "note": "origin（起源）も同じラテン語oriri「昇る・生じる」が語源。"
+ },
+ "camouflage": {
+  "parts": [],
+  "story": "フランス語camoufler「変装する」（イタリア語camuffare由来）から。さらに前の由来ははっきりしない。姿を周囲に溶け込ませて隠すこと→「擬態・迷彩・偽装」。"
+ },
+ "dissertation": {
+  "parts": [
+   {
+    "p": "dis-",
+    "m": "離れて"
+   },
+   {
+    "p": "sert",
+    "m": "並べる・論じる"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語dissertatio（dissertare「詳しく論じる」）から。一つの主題を深く調べてまとめ上げた長い文章→「博士論文・学位論文」。",
+  "note": "assert（主張する）・insert（挿入する）もser「並べる・つなぐ」と同源。"
+ },
+ "flora": {
+  "parts": [],
+  "story": "ラテン語Flora「花の女神」（flos「花」）から。ある地域や時代に育つ植物全体を指す用語になった→「植物相」。",
+  "note": "flower（花）・flourish（繁栄する）も同じflos「花」由来。"
+ },
+ "fertility": {
+  "parts": [
+   {
+    "p": "fertil",
+    "m": "肥沃な"
+   },
+   {
+    "p": "-ity",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語fertilitas（fertilis「実り豊かな」、ferre「運ぶ・産む」）から。土地の生産力や子を生む力の度合い→「出生率・肥沃さ」。",
+  "note": "fertile（肥沃な）・infer（推測する）のferも「運ぶ」。"
+ },
+ "disrupt": {
+  "parts": [
+   {
+    "p": "dis-",
+    "m": "離れて"
+   },
+   {
+    "p": "rupt",
+    "m": "壊す"
+   }
+  ],
+  "story": "ラテン語disrumpere「引き裂いて壊す」（dis-とrumpere「壊す」）の過去分詞disruptusから。流れや秩序を断ち切る→「混乱させる・崩壊させる」。",
+  "note": "erupt（噴火する）・interrupt（妨げる）のruptも「壊す」。"
+ },
+ "antiquity": {
+  "parts": [
+   {
+    "p": "antiqu",
+    "m": "古い"
+   },
+   {
+    "p": "-ity",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語antiquitas（antiquus「古い」、ante「前に」）から。はるか昔の時代や、その時代に作られた物→「古代・古さ・古美術」。",
+  "note": "antique（骨董の）も同じラテン語antiquus由来。"
+ },
+ "ubiquitous": {
+  "parts": [
+   {
+    "p": "ubiquit(ubique)",
+    "m": "どこにでも"
+   },
+   {
+    "p": "-ous",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "中世ラテン語ubiquitas（ラテン語ubique「どこにでも」）に-ousが付いた語。場所を問わずあちこちに存在する→「至る所にある」。"
+ },
+ "probable": {
+  "parts": [
+   {
+    "p": "prob",
+    "m": "試す・証明する"
+   },
+   {
+    "p": "-able",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語probabilis「証明し得る・もっともらしい」（probare「試す・調べる」）から。事実として起こりそうな→「ありそうな・起こりそうな」。",
+  "note": "prove（証明する）・probe（探る）も同じprob由来。"
+ },
+ "invalid": {
+  "parts": [
+   {
+    "p": "in-",
+    "m": "否定"
+   },
+   {
+    "p": "valid",
+    "m": "強い・有効な"
+   }
+  ],
+  "story": "否定の接頭辞in-とラテン語valere「強い・価値がある」由来のvalidの組み合わせ。効力や根拠がない→「無効な・根拠のない」。",
+  "note": "valid（有効な）・value（価値）のvalも「強い・価値がある」。"
+ },
+ "apprentice": {
+  "parts": [
+   {
+    "p": "ap(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "prent(prehend)",
+    "m": "つかむ"
+   },
+   {
+    "p": "-ice",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "古フランス語aprentis（aprendre「学ぶ」、ラテン語apprehendere「つかみ取る」）から。技術を身につけるため親方の下で学ぶ人→「見習い・徒弟」。",
+  "note": "comprehend（理解する）・apprehend（逮捕する）も同じprehend由来。"
+ },
+ "hypothetical": {
+  "parts": [
+   {
+    "p": "hypo-",
+    "m": "下に"
+   },
+   {
+    "p": "thet",
+    "m": "置く"
+   },
+   {
+    "p": "-ical",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語hypothetikos（hypothesis「土台として下に置かれたもの、すなわち仮説」）から。事実ではなく仮の前提として置かれた→「仮説の・仮定の」。",
+  "note": "hypothesis（仮説）・synthetic（合成の）のthetも「置く」。"
+ },
+ "reptile": {
+  "parts": [
+   {
+    "p": "rept",
+    "m": "這う"
+   },
+   {
+    "p": "-ile",
+    "m": "形容詞・名詞語尾"
+   }
+  ],
+  "story": "後期ラテン語reptile（ラテン語repere「這う」由来のreptilisの中性形）から。地面を這って進む動物→「爬虫類」。"
+ },
+ "swarm": {
+  "parts": [],
+  "story": "古英語swearm「群れ・ざわめき」（印欧語根swer-「ブンブンうなる」）から。虫などが羽音を立てて集まる様子→「群れ・群がる」。"
+ },
+ "complement": {
+  "parts": [
+   {
+    "p": "com-",
+    "m": "完全に"
+   },
+   {
+    "p": "ple",
+    "m": "満たす"
+   },
+   {
+    "p": "-ment",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語complementum「満たして完成させるもの」（complere「満たす」）から。足りない部分を埋めて完全にする→「補完する・補完物」。",
+  "note": "complete（完全な）・deplete（使い尽くす）のpleも「満たす」。"
+ },
+ "proficiency": {
+  "parts": [
+   {
+    "p": "pro-",
+    "m": "前へ"
+   },
+   {
+    "p": "fic",
+    "m": "行う"
+   },
+   {
+    "p": "-iency",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語proficiens（proficere「前進する・上達する」の現在分詞）に-encyが付いた語。技量が十分に進んだ状態→「熟達・技能」。",
+  "note": "proficient（熟達した）・efficient（効率的な）のficも「作る・行う」。"
+ },
+ "census": {
+  "parts": [],
+  "story": "ラテン語census（censere「評価する・数える」）から。税金をかけるためローマで市民や財産を調べた制度→「国勢調査」。",
+  "note": "censor（検閲官）も同じラテン語censere由来。"
+ },
+ "urbanization": {
+  "parts": [
+   {
+    "p": "urban",
+    "m": "都市の"
+   },
+   {
+    "p": "-iz(ize)",
+    "m": "動詞語尾"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語urbs「都市」由来のurbanに動詞語尾-izeと名詞語尾-ationが付いた語。農村から都市へと人が集まり広がる変化→「都市化」。",
+  "note": "urban（都市の）・suburb（郊外）のurbも「都市」。"
+ },
+ "folklore": {
+  "parts": [
+   {
+    "p": "folk",
+    "m": "民衆"
+   },
+   {
+    "p": "lore",
+    "m": "知識・教え"
+   }
+  ],
+  "story": "1846年にイギリスの作家トムズが作った語（folk「人々」とlore「教え・伝承」）。人々の間で口伝えに残る物語や風習→「民間伝承」。",
+  "note": "folk（人々）も同じ。"
+ },
+ "scarcity": {
+  "parts": [
+   {
+    "p": "scarc",
+    "m": "乏しい"
+   },
+   {
+    "p": "-ity",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "古北フランス語escarsete（scarce「乏しい」と-ity）から。必要な量に対してほとんどなく手に入りにくい状態→「不足・希少性」。",
+  "note": "scarce（乏しい）も同じ。"
+ },
+ "immunity": {
+  "parts": [
+   {
+    "p": "im(in)",
+    "m": "否定"
+   },
+   {
+    "p": "mun",
+    "m": "義務・負担"
+   },
+   {
+    "p": "-ity",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語immunitas（in-とmunus「義務・税金」）から。税や義務の免除を指したが、後に病気にかからないことにも広がった→「免疫・免除」。",
+  "note": "immune（免疫のある）も同じ。"
+ },
+ "diaspora": {
+  "parts": [
+   {
+    "p": "dia",
+    "m": "あちこちに"
+   },
+   {
+    "p": "spor",
+    "m": "まく"
+   },
+   {
+    "p": "-a",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ギリシャ語diaspora「散らばり」から。diaspeiro（あちこちに種をまく）に由来し、民族が各地に散ること→「離散民・ディアスポラ」。",
+  "note": "spore（胞子）も同じspor「まく」が由来。"
+ },
+ "theoretically": {
+  "parts": [
+   {
+    "p": "theor",
+    "m": "見る・考察する"
+   },
+   {
+    "p": "-etic",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "英語theoretical＋-lyから。ギリシャ語theoria（観察・考察）に由来し、実際の応用ではなく理論のうえでは→「理論上は」。",
+  "note": "theory（理論）・theater（劇場）も同じ語根「見る」。"
+ },
+ "variation": {
+  "parts": [
+   {
+    "p": "vari",
+    "m": "変える"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語variatio「変化・多様性」から。vary（変える）に名詞語尾が付き、基準からの違いや揺れ→「変異・変動」。",
+  "note": "vary（変わる）・various（さまざまな）も同じvari。"
+ },
+ "temperate": {
+  "parts": [
+   {
+    "p": "temper",
+    "m": "ほどよく調整する"
+   },
+   {
+    "p": "-ate",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語temperatus「ほどよく混ぜられ、節度を保った」から。厳しすぎず適度な気候や性質→「温帯の・穏やかな」。",
+  "note": "temper（気性・和らげる）・temperature（温度）も同じtemper。"
+ },
+ "textile": {
+  "parts": [
+   {
+    "p": "text",
+    "m": "織る"
+   },
+   {
+    "p": "-ile",
+    "m": "形容詞・名詞語尾"
+   }
+  ],
+  "story": "ラテン語textilis「織られた」の名詞用法textileから。動詞texo（織る）に由来し、糸を織って作った物→「織物・繊維」。",
+  "note": "text（本文）・texture（織り目）も同じtext「織る」。"
+ },
+ "velocity": {
+  "parts": [
+   {
+    "p": "veloc",
+    "m": "速い"
+   },
+   {
+    "p": "-ity",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "中期フランス語vélocitéを通じ、ラテン語velocitas「速さ」から。velox（速い）に由来し、移動の速さを表す→「速度」。"
+ },
+ "breakthrough": {
+  "parts": [
+   {
+    "p": "break",
+    "m": "壊す・破る"
+   },
+   {
+    "p": "through",
+    "m": "突き抜けて"
+   }
+  ],
+  "story": "英語break（破る）＋through（突き抜けて）から。壁を突き破って前に出るイメージ→「大発見・突破口」。"
+ },
+ "inscription": {
+  "parts": [
+   {
+    "p": "in",
+    "m": "〜の中に"
+   },
+   {
+    "p": "script",
+    "m": "書く"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語inscriptio「書き記したもの」から。in-（中に・上に）＋scribere（書く）で、石や金属に彫り込んだ文字→「碑文・刻印」。",
+  "note": "describe・prescribe・manuscriptのscrib/scriptも「書く」。"
+ },
+ "momentum": {
+  "parts": [
+   {
+    "p": "mo",
+    "m": "動かす"
+   },
+   {
+    "p": "-mentum",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語momentum「動きの力・はずみ」から。movere（動かす）に由来し、動き続ける力や強まり→「勢い・運動量」。",
+  "note": "moment（瞬間）・movement（動き）も同じ語根から。"
+ },
+ "intermediate": {
+  "parts": [
+   {
+    "p": "inter",
+    "m": "〜の間に"
+   },
+   {
+    "p": "medi",
+    "m": "真ん中の"
+   },
+   {
+    "p": "-ate",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "中世ラテン語intermediatus「間にある」から。inter-（間に）＋medius（中央）で、両端の真ん中に位置する→「中間の・中級の」。",
+  "note": "medium（媒体・中間）・medieval（中世の）も同じmedi。"
+ },
+ "symbolic": {
+  "parts": [
+   {
+    "p": "symbol",
+    "m": "象徴"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語symbolikos「しるしに関わる」に由来し、ラテン語・フランス語を経た語。何かを代表して示す性質→「象徴的な」。",
+  "note": "symbol（象徴）・symbolize（象徴する）も同じ語根。"
+ },
+ "industrialization": {
+  "parts": [
+   {
+    "p": "industri",
+    "m": "勤勉・産業"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ization",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "フランス語industrialisationから。industrial（産業の・工業の）に名詞化の語尾が付き、農業中心から工業中心へ変わること→「工業化」。",
+  "note": "industry（産業）・industrial（工業の）も同じ語根。"
+ },
+ "simultaneous": {
+  "parts": [
+   {
+    "p": "simul",
+    "m": "同時に"
+   },
+   {
+    "p": "-taneous",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "中世ラテン語simultaneus「同じ時の」から。ラテン語simul（ともに・同時に）に由来し、同じ瞬間に起きる→「同時の」。",
+  "note": "similar（似た）もラテン語simulと同じ語根に由来する。"
+ },
+ "evolutionary": {
+  "parts": [
+   {
+    "p": "e",
+    "m": "外へ"
+   },
+   {
+    "p": "volut",
+    "m": "巻く・転がす"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   },
+   {
+    "p": "-ary",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "英語evolution＋-aryから。ラテン語evolvere（巻きを解いて広げる）に由来し、生物などが段階的に変わることにまつわる→「進化の」。",
+  "note": "evolve（進化する）・revolve（回る）のvolv/volutは「巻く・転がす」。"
+ },
+ "precipitation": {
+  "parts": [
+   {
+    "p": "pre(prae)",
+    "m": "先に・前に"
+   },
+   {
+    "p": "cipit",
+    "m": "頭"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語praecipitatio「真っ逆さまに落ちること」から。caput（頭）に由来し、空や溶液から急に落ちる現象→「降水（量）・沈殿」。",
+  "note": "precipitate（沈殿させる・引き起こす）・capital（首都・主要な）も同じ語根「頭」。"
+ },
+ "thermal": {
+  "parts": [
+   {
+    "p": "therm",
+    "m": "熱"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "フランス語thermalを通じ、ギリシャ語therme「熱」から。印欧祖語gwher-（温める）に由来し、熱や温度に関わる→「熱の・温度の」。",
+  "note": "thermometer（温度計）・thermostat（温度調節器）も同じtherm。"
+ },
+ "cluster": {
+  "parts": [],
+  "story": "古英語cluster・clyster「房・束」から。ゲルマン祖語「塊にする・固まる」に由来し、同じ所に集まったまとまり→「群れ・集団・房」。",
+  "note": "clot（凝血塊）も同じ印欧祖語の語根に由来する可能性がある。"
+ },
+ "mantle": {
+  "parts": [],
+  "story": "古英語mæntel「袖なしの外套」と、後に加わった古フランス語系mantelから。ともにラテン語mantellum（覆い・外套）に由来し、表層を包む層→「マントル・覆い」。",
+  "note": "mantel（暖炉の上の飾り棚）はもともと「覆い」と同じ語源。"
+ },
+ "archive": {
+  "parts": [
+   {
+    "p": "arch",
+    "m": "役職・統治"
+   },
+   {
+    "p": "-ive",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ギリシャ語arkheion「役人の庁舎・公文書保管所」に由来し、ラテン語・フランス語を経た語。歴史的記録を保管する場所や文書→「古文書・記録保管所」。",
+  "note": "archaic（古風な）やmonarch（君主）のarchも「最初・統治」。"
+ },
+ "comparable": {
+  "parts": [
+   {
+    "p": "com",
+    "m": "ともに"
+   },
+   {
+    "p": "par",
+    "m": "等しい"
+   },
+   {
+    "p": "-able",
+    "m": "〜できる"
+   }
+  ],
+  "story": "古フランス語を通じ、ラテン語comparabilis「並べ比べられる」から。compare（比べる）に由来し、同程度に並べて評価できる→「比較できる・匹敵する」。",
+  "note": "compare（比較する）・parity（同等）も同じpar「等しい」。"
+ },
+ "manifest": {
+  "parts": [],
+  "story": "ラテン語manifestus「手で触れるほどはっきりした」から。manus（手）に由来するが、後半部分の由来ははっきりしない。覆いがなく誰の目にも明らかなこと→「明らかにする・現れる」。",
+  "note": "manual（手の）・manuscript（写本）のmanも「手」。"
+ },
+ "livelihood": {
+  "parts": [
+   {
+    "p": "live(lif)",
+    "m": "命"
+   },
+   {
+    "p": "li(lad)",
+    "m": "道・歩み"
+   },
+   {
+    "p": "-hood",
+    "m": "状態語尾"
+   }
+  ],
+  "story": "古英語liflad「人生の道・暮らしぶり」から。後にlivelyや-hoodの影響で形が変わり、暮らしていく手段→「生計・暮らし」。",
+  "note": "life（生命）・lode（鉱脈・導くもの）も同じ語源。"
+ },
+ "microscopic": {
+  "parts": [
+   {
+    "p": "micro",
+    "m": "小さい"
+   },
+   {
+    "p": "scop",
+    "m": "見る"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "英語microscope＋-icから。ギリシャ語のmikros（小さい）とskopein（見る）を組み合わせ、顕微鏡でしか見えないほど小さい→「微小な・顕微鏡の」。",
+  "note": "telescope（望遠鏡）・microscope（顕微鏡）のscopも「見る」。"
+ },
+ "unfold": {
+  "parts": [
+   {
+    "p": "un",
+    "m": "〜を解く・反対"
+   },
+   {
+    "p": "fold",
+    "m": "折る"
+   }
+  ],
+  "story": "古英語unfealdan「広げ開く」から。un-（反対の動作）＋fold（折る）で、畳んでいたものを開く→「展開する・明らかになる」。",
+  "note": "fold（折る）・twofold（2倍の）も同じfold。"
+ },
+ "aquatic": {
+  "parts": [
+   {
+    "p": "aqu",
+    "m": "水"
+   },
+   {
+    "p": "-atic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "中期フランス語aquatiqueを通じ、ラテン語aquaticus「水に関する」から。aqua（水）に由来し、水中で生きている性質→「水生の」。",
+  "note": "aquarium（水族館）・aqueduct（水道橋）も同じaqu「水」。"
+ },
+ "speculative": {
+  "parts": [
+   {
+    "p": "specul",
+    "m": "見張る・観察する"
+   },
+   {
+    "p": "-ative",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "古フランス語speculatifや後期ラテン語speculativusから。ラテン語speculari（見張る・調べる）に由来し、確かめずに頭の中で推し量る→「推測的な・投機的な」。",
+  "note": "spectacle（光景）・inspect（検査する）のspecも「見る」。"
+ },
+ "fauna": {
+  "parts": [],
+  "story": "新ラテン語faunaから。ローマ神話の野山や牧人の女神Fauna（Faunusの妹）の名を借り、ある地域の動物全体を指す語→「動物相」。"
+ },
+ "irrigation": {
+  "parts": [
+   {
+    "p": "ir(in)",
+    "m": "〜の中へ"
+   },
+   {
+    "p": "rig",
+    "m": "水を引く"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "中期フランス語irrigationを通じ、ラテン語irrigatio「水を注ぐこと」から。in-（中へ）＋rigare（水を引く）で、農地に水を引く仕組み→「灌漑」。"
+ },
+ "interval": {
+  "parts": [
+   {
+    "p": "inter",
+    "m": "〜の間に"
+   },
+   {
+    "p": "val",
+    "m": "柵・壁"
+   }
+  ],
+  "story": "古フランス語を通じ、ラテン語intervallum「二つの柵や壁の間の空間」から。inter-（間）＋vallum（柵）で、時間や空間のすき間→「間隔・合間」。",
+  "note": "wall（壁）もラテン語vallumと関係が深い（借用）。"
+ },
+ "playwright": {
+  "parts": [
+   {
+    "p": "play",
+    "m": "劇"
+   },
+   {
+    "p": "wright",
+    "m": "作る人・職人"
+   }
+  ],
+  "story": "英語play（劇）＋wright（作り手・職人）から。大工や職人のように芝居を組み立てて書く人→「劇作家」。",
+  "note": "wheelwright（車大工）・shipwright（船大工）のwrightも「職人」。"
+ },
+ "implementation": {
+  "parts": [
+   {
+    "p": "im(in)",
+    "m": "〜の中に"
+   },
+   {
+    "p": "ple",
+    "m": "満たす"
+   },
+   {
+    "p": "-ment",
+    "m": "名詞語尾"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "英語implement＋-ationから。後期ラテン語implementum「満たすこと」に由来し、計画を形にして現実に行うこと→「実施・実行」。",
+  "note": "complete（完成した）・supply（供給する）のple/plyも「満たす」。"
+ },
+ "apparatus": {
+  "parts": [
+   {
+    "p": "ap(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "par",
+    "m": "整える・準備する"
+   },
+   {
+    "p": "-atus",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語apparatus「道具・備え・準備」から。ad-（へ）＋parare（整える）に由来し、目的のためにそろえた一式→「装置・機構」。",
+  "note": "prepare（準備する）・apparel（衣服）も同じpar「整える」。"
+ },
+ "assertion": {
+  "parts": [
+   {
+    "p": "as(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "sert",
+    "m": "つなぐ・並べる"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語assertio「言い切ること・主張」から。assert（主張する）に名詞語尾が付き、自分の考えを強く述べること→「主張・断言」。",
+  "note": "assert（断言する）・insert（差し込む）のsertも「つなぐ・入れる」。"
+ },
+ "molecular": {
+  "parts": [
+   {
+    "p": "mole",
+    "m": "塊"
+   },
+   {
+    "p": "-cul",
+    "m": "小さい"
+   },
+   {
+    "p": "-ar",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "英語molecule＋-arから。ラテン語moles（塊）に小さいことを示す接尾辞が付いた「分子」に由来する→「分子の」。",
+  "note": "molecule（分子）・mole（物質量の単位モル）も同じ語根。"
+ },
+ "civic": {
+  "parts": [
+   {
+    "p": "civ",
+    "m": "市民"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語civicus「都市や市民に関する」から。civis（市民）に由来し、市民生活や地域社会に関わる性質→「市民の・都市の」。",
+  "note": "civil（市民の）・city（都市）・citizen（市民）も同じciv。"
+ },
+ "align": {
+  "parts": [
+   {
+    "p": "a(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "lign",
+    "m": "線"
+   }
+  ],
+  "story": "古フランス語alignierを通じ、ラテン語linea（線・亜麻糸）に由来。線に沿って真っすぐに並べることから→「一致させる・整列させる」。",
+  "note": "line（線）・linear（直線の）・linen（亜麻布）も同じ語根。"
+ },
+ "sustainability": {
+  "parts": [
+   {
+    "p": "sus(sub)",
+    "m": "下から"
+   },
+   {
+    "p": "tain",
+    "m": "保つ"
+   },
+   {
+    "p": "-abil",
+    "m": "できる"
+   },
+   {
+    "p": "-ity",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "英語sustain（支える・保つ）に接尾辞が付いた語。ラテン語sustinere（下から持ちこたえる）に由来し、長く続けられる力→「持続可能性」。",
+  "note": "contain（含む）・maintain（維持する）のtainも「保つ」。"
+ },
+ "preceding": {
+  "parts": [
+   {
+    "p": "pre",
+    "m": "前に"
+   },
+   {
+    "p": "ced",
+    "m": "行く"
+   },
+   {
+    "p": "-ing",
+    "m": "現在分詞語尾"
+   }
+  ],
+  "story": "中英語precedenの現在分詞から。ラテン語praecedere（前に行く）に由来し、時間や順序がすぐ前にある→「前の・先行する」。",
+  "note": "precede（先立つ）・proceed（進む）のced/ceedも「行く」。"
+ },
+ "static": {
+  "parts": [
+   {
+    "p": "stat",
+    "m": "立つ"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "新ラテン語staticusを通じ、ギリシャ語statikos「立たせる・静止させる」から。histemi（立たせる）に由来し、動かず変わらない様子→「静的な・変化しない」。",
+  "note": "status（状態）・station（駅）・statue（像）も印欧祖語「立つ」から。"
+ },
+ "validate": {
+  "parts": [
+   {
+    "p": "valid",
+    "m": "強い・有効な"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "中世ラテン語validatus「有効にした」から。ラテン語validus（強い・効力のある）に由来し、根拠や正しさを確かめて認める→「妥当性を確認する」。",
+  "note": "valid（有効な）・value（価値）も同じ語根「強い」。"
+ },
+ "linear": {
+  "parts": [
+   {
+    "p": "line",
+    "m": "線"
+   },
+   {
+    "p": "-ar",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語linearis「線の・直線状の」から。linea（線）に形容詞語尾が付き、まっすぐ伸びる形や比例関係を表す→「直線的な・線形の」。",
+  "note": "line（線）・lineal（直系の）も同じline。"
+ },
+ "subordinate": {
+  "parts": [
+   {
+    "p": "sub",
+    "m": "下に"
+   },
+   {
+    "p": "ordin",
+    "m": "並べる・順序"
+   },
+   {
+    "p": "-ate",
+    "m": "形容詞・動詞語尾"
+   }
+  ],
+  "story": "中世ラテン語subordinatus「下に位置づけた」から。sub-（下に）＋ordinare（整列させる）で、下位に置く・従わせる→「従属させる・下位の」。",
+  "note": "order（順序）・coordinate（調整する）のordinも「順序」。"
+ },
+ "homogeneous": {
+  "parts": [
+   {
+    "p": "homo",
+    "m": "同じ"
+   },
+   {
+    "p": "gen",
+    "m": "種類"
+   },
+   {
+    "p": "-eous",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "中世ラテン語homogeneusを通じ、ギリシャ語homogenes「同じ種族・種類の」から。homos（同じ）＋genos（種類）で、全体が同じ性質→「均質な」。",
+  "note": "gene（遺伝子）・generate（生み出す）のgenも「生む・種」。"
+ },
+ "successor": {
+  "parts": [
+   {
+    "p": "suc(sub)",
+    "m": "下に・後に"
+   },
+   {
+    "p": "cess",
+    "m": "行く"
+   },
+   {
+    "p": "-or",
+    "m": "人の語尾"
+   }
+  ],
+  "story": "アングロノルマン語を通じ、ラテン語successor「後に続く人」から。sub-（後に）＋cedere（行く）で、役目や地位を引き継ぐ者→「後継者・後継」。",
+  "note": "succeed（継ぐ・成功する）・success（成功）も同じ語根。"
+ },
+ "wavelength": {
+  "parts": [
+   {
+    "p": "wave",
+    "m": "波"
+   },
+   {
+    "p": "length",
+    "m": "長さ"
+   }
+  ],
+  "story": "英語wave（波）＋length（長さ）から。光や音の波の山から次の山までの距離→「波長」。"
+ },
+ "hibernate": {
+  "parts": [
+   {
+    "p": "hibern",
+    "m": "冬の"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語hibernatus「冬を越した」から。hibernus（冬の）に動詞語尾が付き、動物が冬の間眠って過ごす→「冬眠する」。"
+ },
+ "terrestrial": {
+  "parts": [
+   {
+    "p": "terr",
+    "m": "大地・陸"
+   },
+   {
+    "p": "-estri",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語terrestris「大地の・陸の」に-alが付いた語。terra（土・大地）に由来し、海や空に対して陸・地球に関わる→「陸上の・地球の」。",
+  "note": "terrain（地形）・territory（領土）も同じterr「大地」。"
+ },
+ "sanitation": {
+  "parts": [
+   {
+    "p": "san",
+    "m": "健康な"
+   },
+   {
+    "p": "-it",
+    "m": "状態"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "英語sanitary＋-ationから。ラテン語sanitas（健康）に由来し、病気を防ぐために水や環境を清潔に保つこと→「公衆衛生・下水設備」。",
+  "note": "sane（正気の）・insane（狂気の）も同じsan「健全な」。"
+ },
+ "revolve": {
+  "parts": [
+   {
+    "p": "re",
+    "m": "戻る・繰り返し"
+   },
+   {
+    "p": "volve",
+    "m": "転がす"
+   }
+  ],
+  "story": "古フランス語を通じ、ラテン語revolvere「巻き戻す・転がし返す」から。re-（再び）＋volvere（転がす）で、中心の周りを巡る→「回転する・巡る」。",
+  "note": "involve（巻き込む）・evolve（進化する）のvolvも「転がす」。"
+ },
+ "combustion": {
+  "parts": [
+   {
+    "p": "com",
+    "m": "強意"
+   },
+   {
+    "p": "bust",
+    "m": "焼く"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "古フランス語を通じ、ラテン語combustio「燃やすこと」から。com-（すっかり）とurere（焼く）に由来し、-bur-の形はamburere「周りを焼く」の区切り違いから生まれた。物が激しく燃える反応→「燃焼」。"
+ },
+ "plateau": {
+  "parts": [],
+  "story": "フランス語plateau（平らな板状の土地）から。plat（平らな）に小さい物を表す接尾辞が付いた語で、高い所の平地や伸び悩む時期→「高原・停滞期」。",
+  "note": "plate（皿）・platter（大皿）も同じ語源。"
+ },
+ "thereafter": {
+  "parts": [
+   {
+    "p": "there",
+    "m": "そこ"
+   },
+   {
+    "p": "after",
+    "m": "〜の後に"
+   }
+  ],
+  "story": "古英語þæræfter「その後に」から。there（そこ・それ）＋after（後）で、ある時点より後の時間→「その後・それ以降」。",
+  "note": "thereby（それによって）・therefore（それゆえ）と同じ構成。"
+ },
+ "geological": {
+  "parts": [
+   {
+    "p": "geo",
+    "m": "地球"
+   },
+   {
+    "p": "log",
+    "m": "学問"
+   },
+   {
+    "p": "-ical",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ルネサンス期ラテン語geologia（地質学）に-icalが付いた語。ギリシャ語ge（地球）＋logos（論・学問）から→「地質学の」。",
+  "note": "geography（地理学）・geometry（幾何学）のgeoも「地球・土地」。"
+ },
+ "tidal": {
+  "parts": [
+   {
+    "p": "tid",
+    "m": "潮"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "英語tide（潮）＋-alから。tideは古英語tid（時・季節）に由来し、周期的に満ち引きする海の動きに関わる→「潮の・干満の」。",
+  "note": "time（時間）も古英語tidと同じ印欧祖語に由来する。"
+ },
+ "consistency": {
+  "parts": [
+   {
+    "p": "con",
+    "m": "ともに"
+   },
+   {
+    "p": "sist",
+    "m": "立つ"
+   },
+   {
+    "p": "-ency",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "英語consistent＋-cyから。ラテン語consistere（しっかり立つ・矛盾しない）に由来し、言動や状態がぶれないこと・濃さの度合い→「一貫性・濃度」。",
+  "note": "consist（成り立つ）・resist（抵抗する）のsistも「立つ」。"
+ },
+ "theorem": {
+  "parts": [
+   {
+    "p": "theor",
+    "m": "観察する"
+   },
+   {
+    "p": "-em",
+    "m": "結果の名詞語尾"
+   }
+  ],
+  "story": "ギリシャ語theorema「調べるべき命題・見出したもの」から。theoria（観察・考察）に由来し、証明によって導く数学の主張→「定理」。",
+  "note": "theory（理論）・theater（劇場）も同じ語根「見る」。"
+ },
+ "parasitic": {
+  "parts": [
+   {
+    "p": "para",
+    "m": "そばで"
+   },
+   {
+    "p": "sit",
+    "m": "食べ物"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "英語parasite＋-icから。ギリシャ語parasitos（他人の食卓のそばで食べる者）に由来し、他の生物に頼って生きる性質→「寄生の」。"
+ },
+ "optimal": {
+  "parts": [
+   {
+    "p": "optim",
+    "m": "最良の"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語optimus「最も良い」に英語の形容詞語尾-alが付いた語。ある条件のもとでいちばん望ましい状態→「最適な」。",
+  "note": "optimism（楽観主義）・optimize（最適化する）も同じoptim。"
+ },
+ "validity": {
+  "parts": [
+   {
+    "p": "valid",
+    "m": "強い・有効な"
+   },
+   {
+    "p": "-ity",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "中期フランス語validitéを通じ、後期ラテン語validitas「効力・強さ」から。validus（強い・有効な）に由来し、結論や測定の確かさ→「妥当性」。",
+  "note": "valid（有効な）・validate（検証する）も同じ語根。"
+ },
+ "symbolize": {
+  "parts": [
+   {
+    "p": "symbol",
+    "m": "象徴"
+   },
+   {
+    "p": "-ize",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "中期フランス語symboliserから。ギリシャ語symbolon（割符・しるし）に由来するsymbolに動詞語尾が付き、別の意味を表す→「象徴する」。",
+  "note": "symbol（象徴）・symbolic（象徴的な）も同じ語根。"
+ },
+ "differentiate": {
+  "parts": [
+   {
+    "p": "dif(dis)",
+    "m": "離れて"
+   },
+   {
+    "p": "fer",
+    "m": "運ぶ"
+   },
+   {
+    "p": "-ent",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-iate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "新ラテン語differentiatus「違いを付けた」から。dis-（別々に）＋ferre（運ぶ）に由来し、違いを見分ける・役割分担して育つ→「区別する・分化する」。",
+  "note": "differ（異なる）・transfer（移す）のferも「運ぶ」。"
+ },
+ "coexist": {
+  "parts": [
+   {
+    "p": "co",
+    "m": "ともに"
+   },
+   {
+    "p": "ex",
+    "m": "外に"
+   },
+   {
+    "p": "ist",
+    "m": "立つ"
+   }
+  ],
+  "story": "英語co-（ともに）＋exist（存在する）から。ラテン語existere（外に立ち現れる）に由来し、同じ場や時代に並んで生きること→「共存する」。",
+  "note": "cooperate（協力する）・coworker（同僚）のco-も「ともに」。"
+ },
+ "trajectory": {
+  "parts": [
+   {
+    "p": "tra(trans)",
+    "m": "越えて"
+   },
+   {
+    "p": "ject",
+    "m": "投げる"
+   },
+   {
+    "p": "-ory",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "新ラテン語trajectoria「向こうへ投げる線」から。trans-（横切って）＋jacere（投げる）で、投げた物が描く道筋→「軌道・軌跡・推移」。",
+  "note": "project（投影する）・reject（拒否する）のjectも「投げる」。"
+ },
+ "nomadic": {
+  "parts": [
+   {
+    "p": "nomad",
+    "m": "放浪する牧人"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語nomadikos「遊牧民の」から。nomos（牧草地）に由来し、草を求めて移動しながら暮らす様子→「遊牧の・放浪の」。",
+  "note": "nomad（遊牧民）は同じ語根。"
+ },
+ "systematic": {
+  "parts": [
+   {
+    "p": "sy(syn)",
+    "m": "ともに"
+   },
+   {
+    "p": "stem",
+    "m": "立てる"
+   },
+   {
+    "p": "-atic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "コイネーギリシャ語systematikos「体系を成した」から。syn-（一緒に）＋histemi（立てる）に由来し、筋道立てて整理された→「体系的な」。",
+  "note": "system（体系）は同じ語根。"
+ },
+ "omit": {
+  "parts": [
+   {
+    "p": "o(ob)",
+    "m": "〜へ・脇へ"
+   },
+   {
+    "p": "mit",
+    "m": "送る・放す"
+   }
+  ],
+  "story": "ラテン語omittere「手放す・見過ごす」から。ob-＋mittere（送る）に由来し、取り入れずに外すこと→「省く・省略する」。",
+  "note": "emit（放出する）・submit（提出する）のmitも「送る」。"
+ },
+ "configuration": {
+  "parts": [
+   {
+    "p": "con",
+    "m": "ともに"
+   },
+   {
+    "p": "figur",
+    "m": "形づくる"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "中期フランス語を通じ、ラテン語configuratio「全体の形」から。con-（ともに）＋figurare（形づくる）で、部品の並び方や組み方→「配置・構成」。",
+  "note": "figure（形・図）・configure（設定する）も同じfigur。"
+ },
+ "artisan": {
+  "parts": [
+   {
+    "p": "art",
+    "m": "技術・技"
+   },
+   {
+    "p": "-isan",
+    "m": "人の語尾"
+   }
+  ],
+  "story": "中期フランス語artisanを通じ、俗ラテン語artitianusから。ラテン語ars（技術・芸術）に由来し、熟練した手仕事をする人→「職人」。",
+  "note": "art（芸術・技術）・artificial（人工の）も同じart。"
+ },
+ "reliability": {
+  "parts": [
+   {
+    "p": "re",
+    "m": "再び"
+   },
+   {
+    "p": "li(lig)",
+    "m": "結ぶ"
+   },
+   {
+    "p": "-abil",
+    "m": "できる"
+   },
+   {
+    "p": "-ity",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "英語reliable＋-ityから。rely（頼る）の語源はラテン語religare（固く結ぶ）で、結果が安定していて当てにできる度合い→「信頼性」。",
+  "note": "rely（頼る）・reliable（信頼できる）も同じ語根。"
+ },
+ "governance": {
+  "parts": [
+   {
+    "p": "govern",
+    "m": "操縦する・治める"
+   },
+   {
+    "p": "-ance",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "古フランス語governanceから。ラテン語gubernare（船のかじを取る・治める）に由来し、組織や国を治め動かす仕組み→「統治・管理」。",
+  "note": "govern（統治する）・government（政府）も同じ語根。"
+ },
+ "definitive": {
+  "parts": [
+   {
+    "p": "de",
+    "m": "完全に"
+   },
+   {
+    "p": "fin",
+    "m": "終わり・境界"
+   },
+   {
+    "p": "-itive",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "中期フランス語définitifから。ラテン語definire（境界を決める）に由来し、これ以上動かない最終の結論となる→「決定的な・最終的な」。",
+  "note": "define（定義する）・final（最終の）のfinも「境界・終わり」。"
+ },
+ "albeit": {
+  "parts": [
+   {
+    "p": "al",
+    "m": "すべて・まったく"
+   },
+   {
+    "p": "be",
+    "m": "である"
+   },
+   {
+    "p": "it",
+    "m": "それ"
+   }
+  ],
+  "story": "中英語の表現al be it（たとえそれがあるとしても）が1語に縮まったもの。譲歩の言い回しから→「〜ではあるが」。"
+ },
+ "canopy": {
+  "parts": [],
+  "story": "中英語を通じ、ギリシャ語konopeion「蚊帳」に由来。ラテン語conopeumを経て、上を覆う天蓋や森の上層を覆う枝葉を指すようになった→「林冠・天蓋」。",
+  "note": "canapé（カナッペ）も同じ語源から。"
+ },
+ "satire": {
+  "parts": [],
+  "story": "古フランス語を通じ、ラテン語satira（satura「いろいろな料理を盛った皿」）から。後にギリシャ語satyros（サテュロス）と混同されたが、本来は社会を皮肉る寄せ集めの詩→「風刺」。",
+  "note": "saturate（飽和させる）もラテン語satur「満ちた」と同じ語根。"
+ },
+ "statistical": {
+  "parts": [
+   {
+    "p": "stat",
+    "m": "国家・状態"
+   },
+   {
+    "p": "-istic",
+    "m": "学問・名詞語尾"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "英語statistic＋-alから。ドイツ語Statistik（もともと国家の状態を調べる学問）に由来し、数値データを集めて分析することに関わる→「統計の」。",
+  "note": "state（国家・状態）・status（地位）も同じ語根。"
+ },
+ "conjecture": {
+  "parts": [
+   {
+    "p": "con",
+    "m": "ともに"
+   },
+   {
+    "p": "ject",
+    "m": "投げる"
+   },
+   {
+    "p": "-ure",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "古フランス語を通じ、ラテン語coniectura「推測」から。con-（一緒に）＋jacere（投げる）で、手がかりを投げ合わせて推し量る→「推測・憶測」。",
+  "note": "project（投影する）・reject（拒否する）のjectも「投げる」。"
+ },
+ "critique": {
+  "parts": [
+   {
+    "p": "crit",
+    "m": "見分ける・判断する"
+   },
+   {
+    "p": "-ique",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "フランス語critiqueをそのまま取り入れた語。新ラテン語criticaを通じ、ギリシャ語krinein（見分ける・判断する）に由来→「批評・批判（する）」。",
+  "note": "critic（批評家）・criterion（基準）も同じ語根。"
+ },
+ "emergence": {
+  "parts": [
+   {
+    "p": "e(ex)",
+    "m": "外へ"
+   },
+   {
+    "p": "merg",
+    "m": "沈める"
+   },
+   {
+    "p": "-ence",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "フランス語émergenceから。ラテン語emergere（水中から浮かび上がる）に由来し、隠れていたものが姿を現すこと→「出現・発生」。",
+  "note": "emerge（現れる）・merge（融合する）・emergency（緊急事態）も同じmerg。"
+ },
+ "classification": {
+  "parts": [
+   {
+    "p": "class",
+    "m": "階級・組"
+   },
+   {
+    "p": "-ific",
+    "m": "作る"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "フランス語classificationから。ラテン語classis（階級・集団）に由来し、性質ごとにグループ分けすること→「分類」。",
+  "note": "class（階級・分類）・classify（分類する）も同じ語根。"
+ },
+ "relocate": {
+  "parts": [
+   {
+    "p": "re",
+    "m": "再び"
+   },
+   {
+    "p": "loc",
+    "m": "場所"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "英語re-（再び）＋locate（位置づける）から。ラテン語locus（場所）に由来し、別の場所へ移す・移り住む→「移転させる・移住する」。",
+  "note": "local（地元の）・locate（見つける・配置する）も同じloc「場所」。"
+ },
+ "patron": {
+  "parts": [
+   {
+    "p": "patr",
+    "m": "父"
+   },
+   {
+    "p": "-on",
+    "m": "人の語尾"
+   }
+  ],
+  "story": "古フランス語を通じ、ラテン語patronus「保護者」から。pater（父）に由来し、芸術家や店を支えてくれる人→「後援者・顧客」。",
+  "note": "paternal（父方の）・pattern（型）も同じ語根。"
+ },
+ "sensory": {
+  "parts": [
+   {
+    "p": "sens",
+    "m": "感じる"
+   },
+   {
+    "p": "-ory",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "英語sense（感覚）＋-oryから。ラテン語sensus（知覚・感覚）に由来し、視覚や聴覚などの働きに関わる→「感覚の」。",
+  "note": "sense（感覚）・sensitive（敏感な）も同じsens。"
+ },
+ "sediment": {
+  "parts": [
+   {
+    "p": "sed",
+    "m": "座る・沈む"
+   },
+   {
+    "p": "-iment",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "中期フランス語sédimentを通じ、ラテン語sedimentum「底に沈んだもの」から。sedere（座る）に由来し、水や風の働きで積もった粒→「堆積物」。",
+  "note": "sedentary（座りがちな）・session（会議）も同じsed「座る」。"
+ },
+ "membrane": {
+  "parts": [
+   {
+    "p": "membr",
+    "m": "手足・器官"
+   },
+   {
+    "p": "-ane",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語membrana「体の一部を覆う薄い皮」から。membrum（手足・器官）に由来し、生物の組織や細胞を包む薄い仕切り→「膜」。",
+  "note": "member（一員・もともとは体の器官）も同じmembr。"
+ },
+ "statute": {
+  "parts": [],
+  "story": "古フランス語を通じ、後期ラテン語statutum「定められた法」から。statuere（据える・定める）の過去分詞に由来し、議会などが定めたルール→「制定法・法令」。",
+  "note": "status（地位）・institute（設立する・制度）も同じ語根「立てる」。"
+ },
+ "estuary": {
+  "parts": [
+   {
+    "p": "estu(aestu)",
+    "m": "潮"
+   },
+   {
+    "p": "-ary",
+    "m": "場所の語尾"
+   }
+  ],
+  "story": "ラテン語aestuarium「潮の満ち引きがある入り江・河口」から。aestus（潮・うねり）に由来し、川と海の水が混ざる場所→「河口域・入り江」。"
+ },
+ "mural": {
+  "parts": [
+   {
+    "p": "mur",
+    "m": "壁"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞・名詞語尾"
+   }
+  ],
+  "story": "フランス語muralを通じ、ラテン語muralis「壁の」から。murus（壁）に由来し、壁面に直接描かれた絵→「壁画」。"
+ },
+ "plankton": {
+  "parts": [
+   {
+    "p": "plank",
+    "m": "漂う"
+   },
+   {
+    "p": "-ton",
+    "m": "もの"
+   }
+  ],
+  "story": "ドイツ語Planktonから。動物学者ヘンゼンがギリシャ語planktos（漂う者）をもとに作った語で、水中を漂う小さな生物の総称→「プランクトン」。"
+ },
+ "craftsmanship": {
+  "parts": [
+   {
+    "p": "craftsman",
+    "m": "職人"
+   },
+   {
+    "p": "-ship",
+    "m": "状態・技能の語尾"
+   }
+  ],
+  "story": "英語craftsman（職人）＋-ship（技能・性質）から。熟練した人が磨き上げた手仕事の腕前→「職人技」。",
+  "note": "craft（工芸・技術）・friendship（友情）の-shipも同じ接尾辞。"
+ },
+ "reclaim": {
+  "parts": [
+   {
+    "p": "re",
+    "m": "再び"
+   },
+   {
+    "p": "claim",
+    "m": "叫ぶ・求める"
+   }
+  ],
+  "story": "アングロノルマン語を通じ、ラテン語reclamare（声を出して呼び戻す）から。re-（再び）＋clamare（叫ぶ）で、荒れ地や海を使い戻す・奪い返す→「埋め立てる・取り戻す」。",
+  "note": "claim（主張する）・exclaim（叫ぶ）のclaimも「叫ぶ」。"
+ },
+ "frontier": {
+  "parts": [
+   {
+    "p": "front",
+    "m": "前面・額"
+   },
+   {
+    "p": "-ier",
+    "m": "場所の語尾"
+   }
+  ],
+  "story": "古フランス語fronter（前線・国境）から。front（前）に由来し、勢力や未開地の境目にある最前線→「辺境・最前線・開拓地」。",
+  "note": "front（前面）・confront（直面する）も同じfront。"
+ },
+ "collide": {
+  "parts": [
+   {
+    "p": "col(con)",
+    "m": "ともに"
+   },
+   {
+    "p": "lide(laed)",
+    "m": "打つ"
+   }
+  ],
+  "story": "ラテン語collidere「激しく打ち合わせる」から。con-（一緒に）＋laedere（打つ・傷つける）で、物同士がぶつかり合う→「衝突する」。",
+  "note": "collision（衝突）も同じ語根。"
+ },
+ "merge": {
+  "parts": [],
+  "story": "ラテン語mergere「沈める・浸す」から。液体の中に溶け込ませるように一つに合わさること→「合併する・融合する」。",
+  "note": "emerge（現れる）・submerge（沈める）も同じmerg。"
+ },
+ "liberate": {
+  "parts": [
+   {
+    "p": "liber",
+    "m": "自由な"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語liberatus「自由にした」から。liber（自由な・縛られていない）に動詞語尾が付き、束縛から解き放つ→「解放する・放出する」。",
+  "note": "liberty（自由）・liberal（自由な）も同じliber。"
+ },
+ "proportional": {
+  "parts": [
+   {
+    "p": "pro",
+    "m": "前に・応じて"
+   },
+   {
+    "p": "port",
+    "m": "分け前"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語proportio「比較関係・釣り合い」から。pro-（応じて）＋portio（分け前）で、全体に占める割合が釣り合っている→「比例した」。",
+  "note": "proportion（割合）・portion（分け前）も同じ語根。"
+ },
+ "visualize": {
+  "parts": [
+   {
+    "p": "vis",
+    "m": "見る"
+   },
+   {
+    "p": "-ual",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ize",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "英語visual（視覚の）＋-ize（〜化する）から。ラテン語videre（見る）に由来し、目に見える形やイメージにする→「視覚化する・思い描く」。",
+  "note": "vision（視力）・visible（見える）のvisも「見る」。"
+ },
+ "indirectly": {
+  "parts": [
+   {
+    "p": "in",
+    "m": "〜でない"
+   },
+   {
+    "p": "di",
+    "m": "離れて"
+   },
+   {
+    "p": "rect",
+    "m": "まっすぐな"
+   },
+   {
+    "p": "-ly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "英語indirect＋-lyから。ラテン語directus（まっすぐな）を否定し、回り道をして・直接ではなく→「間接的に」。",
+  "note": "direct（直接の）・direction（方向）のrectも「まっすぐ」。"
+ },
+ "ornament": {
+  "parts": [
+   {
+    "p": "orn",
+    "m": "整える・飾る"
+   },
+   {
+    "p": "-ament",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "古フランス語を通じ、ラテン語ornamentum「装備・飾り」から。ornare（整える・飾る）に由来し、見た目を美しく彩る物→「装飾品・装飾」。",
+  "note": "adorn（飾る）も同じラテン語ornareに由来する。"
+ },
+ "symmetry": {
+  "parts": [
+   {
+    "p": "sym",
+    "m": "ともに"
+   },
+   {
+    "p": "metr",
+    "m": "測る"
+   },
+   {
+    "p": "-y",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語を通じ、ギリシャ語symmetria「釣り合い」から。syn-（一緒に）＋metron（尺度）で、左右や各部が均整にそろう形→「対称・均整」。",
+  "note": "meter（メートル・計器）・geometry（幾何学）のmetrも「測る」。"
+ },
+ "periodically": {
+  "parts": [
+   {
+    "p": "peri",
+    "m": "周りを"
+   },
+   {
+    "p": "od",
+    "m": "道"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "英語period（周期・期間）に接尾辞が付いた語。ギリシャ語periodos（一回りする道）に由来し、決まった間隔で繰り返す→「定期的に・周期的に」。",
+  "note": "period（期間・周期）・method（方法・同じくhodos「道」）も同じ語根。"
+ },
+ "overlap": {
+  "parts": [
+   {
+    "p": "over",
+    "m": "上に"
+   },
+   {
+    "p": "lap",
+    "m": "折る・包む"
+   }
+  ],
+  "story": "英語over-（覆って）＋lap（折り返す）から。一部が別の上にかぶさる状態→「重なる・重複」。"
+ },
+ "neural": {
+  "parts": [
+   {
+    "p": "neur",
+    "m": "神経"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語neuron「筋・神経」に形容詞語尾-alを付けた語。脳や神経の仕組みに関わる→「神経の」。",
+  "note": "neuron（神経細胞）・neurology（神経学）も同じneur。"
+ },
+ "radiate": {
+  "parts": [
+   {
+    "p": "radi",
+    "m": "光線・車輪のスポーク"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語radiatus「光を放った」から。radius（車輪のスポーク・光線）に由来し、中心から四方八方に広がる→「放射する・放射状に広がる」。",
+  "note": "radius（半径）・radio（無線・ラジオ）も同じradi。"
+ },
+ "photosynthesis": {
+  "parts": [
+   {
+    "p": "photo",
+    "m": "光"
+   },
+   {
+    "p": "syn",
+    "m": "ともに"
+   },
+   {
+    "p": "thes",
+    "m": "置く"
+   },
+   {
+    "p": "-is",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "英語photo-（光）＋synthesis（合成）から。ギリシャ語で「光を使って組み合わせること」を表し、植物が光で養分を作る働き→「光合成」。",
+  "note": "photograph（写真）・synthesis（合成）と同じ語根。"
+ },
+ "analogy": {
+  "parts": [
+   {
+    "p": "ana",
+    "m": "〜に沿って・再び"
+   },
+   {
+    "p": "log",
+    "m": "言葉・計算"
+   },
+   {
+    "p": "-y",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語を通じ、ギリシャ語analogia「比例・釣り合い」から。ana-（応じて）＋logos（比率・理性）で、似た仕組みを比べること→「類推・類似」。",
+  "note": "logic（論理）・dialogue（対話）のlogも「言葉・理性」。"
+ },
+ "complementary": {
+  "parts": [
+   {
+    "p": "com",
+    "m": "強意"
+   },
+   {
+    "p": "ple",
+    "m": "満たす"
+   },
+   {
+    "p": "-ment",
+    "m": "名詞語尾"
+   },
+   {
+    "p": "-ary",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "英語complement（補完物）＋-aryから。ラテン語complere（完全に満たす）に由来し、足りない部分を互いに補い合う→「補完的な」。",
+  "note": "complete（完全な）・complimentary（無料の・褒める）も同じ語根。"
+ },
+ "epoch": {
+  "parts": [
+   {
+    "p": "ep(epi)",
+    "m": "〜の上に"
+   },
+   {
+    "p": "och",
+    "m": "保つ・止める"
+   }
+  ],
+  "story": "ギリシャ語epokhe「停止点・星が止まって見える位置」から。epi-（上に）＋ekhein（抑える・保つ）に由来し、歴史の区切りとなる転換点→「時代・新紀元」。"
+ },
+ "cultivation": {
+  "parts": [
+   {
+    "p": "cult",
+    "m": "耕す"
+   },
+   {
+    "p": "-iv",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "中世ラテン語cultivatusに名詞語尾が付いた語（または中期フランス語から）。ラテン語colere（耕す）に由来し、土を整えて作物を育てること→「栽培・耕作」。",
+  "note": "culture（文化・もともとは耕作）・agriculture（農業）も同じ語根。"
+ },
+ "outweigh": {
+  "parts": [
+   {
+    "p": "out",
+    "m": "超えて"
+   },
+   {
+    "p": "weigh",
+    "m": "重さがある"
+   }
+  ],
+  "story": "英語out-（上回る）＋weigh（重さを量る）から。はかりにかけたときに一方より重い→「上回る」。",
+  "note": "weight（重さ）も同じ語根。"
+ },
+ "collectively": {
+  "parts": [
+   {
+    "p": "col(con)",
+    "m": "ともに"
+   },
+   {
+    "p": "lect",
+    "m": "集める"
+   },
+   {
+    "p": "-ive",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "英語collective＋-lyから。ラテン語colligere（一つに集める）に由来し、個人ごとではなく全体として一緒に→「集合的に・まとめて」。",
+  "note": "collect（集める）・select（選ぶ）のlectも「集める・選ぶ」。"
+ },
+ "mutation": {
+  "parts": [
+   {
+    "p": "mut",
+    "m": "変える"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "古フランス語を通じ、ラテン語mutatio「変化」から。mutare（変える）に由来し、遺伝子の配列が急に変わること→「突然変異」。",
+  "note": "mutate（変異する）・mutual（相互の）も同じmut「変える・交わす」。"
+ },
+ "syllabus": {
+  "parts": [],
+  "story": "中世ラテン語syllabus「一覧表」から。1470年代のキケロ書簡集の印刷でギリシャ語sittyba（羊皮紙の札・目次）の誤記が生まれ、syllambano（まとめる）の影響で形が定着→「講義要項・シラバス」。"
+ },
+ "improvisation": {
+  "parts": [
+   {
+    "p": "im(in)",
+    "m": "〜でない"
+   },
+   {
+    "p": "pro",
+    "m": "先に"
+   },
+   {
+    "p": "vis",
+    "m": "見る"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "フランス語improvisationから。improvise（即興で作る）はラテン語「前もって見ていない」に由来し、台本なしでその場で演じること→「即興」。",
+  "note": "provide（備える）・vision（視覚）のvisも「見る」。"
+ },
+ "cellular": {
+  "parts": [
+   {
+    "p": "cell",
+    "m": "小部屋"
+   },
+   {
+    "p": "-ul",
+    "m": "小さい"
+   },
+   {
+    "p": "-ar",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "新ラテン語cellularis「小部屋の・細胞の」から。cellula（小さな部屋）に由来し、生物の体の最小単位に関する→「細胞の」。",
+  "note": "cell（細胞・独房）は同じ語根。"
+ },
+ "henceforth": {
+  "parts": [
+   {
+    "p": "hence",
+    "m": "ここから"
+   },
+   {
+    "p": "forth",
+    "m": "前へ"
+   }
+  ],
+  "story": "古英語heonan forþ「ここから先へ」が中英語で変化した語。hence（ここ・今から）＋forth（前方へ）で、これより先の時間→「今後は・これ以降」。",
+  "note": "forthcoming（今度の）・hence（それゆえ）も同じ構成要素。"
+ },
+ "methodology": {
+  "parts": [
+   {
+    "p": "met(meta)",
+    "m": "〜に沿って"
+   },
+   {
+    "p": "hod",
+    "m": "道"
+   },
+   {
+    "p": "-ology",
+    "m": "学問"
+   }
+  ],
+  "story": "フランス語méthodologieから。ギリシャ語methodos（道筋・方法）＋-logia（論・学問）に由来し、研究や作業の進め方の体系→「方法論」。",
+  "note": "method（方法）・period（周期・同じくhodos「道」）も同じ語根。"
+ },
+ "nomad": {
+  "parts": [
+   {
+    "p": "nom",
+    "m": "牧草地"
+   },
+   {
+    "p": "-ad",
+    "m": "人の語尾"
+   }
+  ],
+  "story": "ギリシャ語nomas「牧草地を求めてさまよう人」から。nomos（牧草地）に由来し、決まった住居を持たず移動生活をする人→「遊牧民」。",
+  "note": "nomadic（遊牧の）は同じ語根。"
+ },
+ "latitude": {
+  "parts": [
+   {
+    "p": "lat",
+    "m": "広い"
+   },
+   {
+    "p": "-itude",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "古フランス語を通じ、ラテン語latitudo「幅・広さ」から。latus（広い）に由来し、地図の南北の広がりや許された幅→「緯度・自由」。"
+ },
+ "mythical": {
+  "parts": [
+   {
+    "p": "myth",
+    "m": "神話"
+   },
+   {
+    "p": "-ical",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語mythicus（神話の）に-alが付いた語。ギリシャ語mythos（物語・伝説）に由来し、現実ではなく言い伝えの世界の→「神話の・架空の」。",
+  "note": "myth（神話）・mythology（神話学）も同じ語根。"
+ },
+ "progressively": {
+  "parts": [
+   {
+    "p": "pro",
+    "m": "前へ"
+   },
+   {
+    "p": "gress",
+    "m": "歩む"
+   },
+   {
+    "p": "-ive",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "英語progressive＋-lyから。ラテン語progredi（前へ歩み進む）に由来し、段階を踏んで少しずつ進む様子→「次第に・累進的に」。",
+  "note": "progress（進歩）・congress（会議）のgressも「歩む」。"
+ },
+ "ascend": {
+  "parts": [
+   {
+    "p": "a(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "scend",
+    "m": "登る"
+   }
+  ],
+  "story": "古フランス語を通じ、ラテン語ascendere「上へ登る」から。ad-（へ）＋scandere（よじ登る）で、高い位置へ向かって上がる→「上昇する・登る」。",
+  "note": "descend（降りる）・scan（精査する・もと「登る」）も同じ語根。"
+ },
+ "coordinate": {
+  "parts": [
+   {
+    "p": "co",
+    "m": "ともに"
+   },
+   {
+    "p": "ordin",
+    "m": "並べる・順序"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "中世ラテン語coordinatus「一緒に並べた」から。co-（ともに）＋ordinare（整列させる）で、複数をうまくかみ合わせる→「調整する・協調させる」。",
+  "note": "order（順序）・subordinate（下位の）のordinも「順序」。"
+ },
+ "larva": {
+  "parts": [],
+  "story": "ラテン語larva「幽霊・霊魂・仮面」から。成虫の姿が隠れている「仮面をかぶった姿」に見立てられ、生物学で変態前の段階を指すようになった→「幼虫」。"
+ },
+ "analytical": {
+  "parts": [
+   {
+    "p": "ana",
+    "m": "上へ・分解して"
+   },
+   {
+    "p": "lyt",
+    "m": "解く"
+   },
+   {
+    "p": "-ical",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語analytikos（analyein「解きほぐす」から）に形容詞語尾-alが付いた語。絡まったものを解くように、要素に分けて調べる→「分析的な」。",
+  "note": "analysis（分析）・analyze（分析する）も同じ語根。"
+ },
+ "glacial": {
+  "parts": [
+   {
+    "p": "glaci",
+    "m": "氷"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "フランス語glacialを通じ、ラテン語glacialis「氷の」から。glacies（氷）に由来し、氷河がごくゆっくりとしか進まないことから→「氷河の・極めて遅い」。",
+  "note": "glacier（氷河）も同じglaci「氷」。"
+ },
+ "expel": {
+  "parts": [
+   {
+    "p": "ex",
+    "m": "外へ"
+   },
+   {
+    "p": "pel",
+    "m": "追う・押す"
+   }
+  ],
+  "story": "ラテン語expellere「外へ追い出す」から。ex-（外へ）＋pellere（押す・追う）で、場や組織から強制的に出す→「追放する・排出する」。",
+  "note": "compel（強いる）・repel（撃退する）のpelも「押す・追う」。"
+ },
+ "exhaustive": {
+  "parts": [
+   {
+    "p": "ex",
+    "m": "外へ"
+   },
+   {
+    "p": "haust",
+    "m": "くみ出す"
+   },
+   {
+    "p": "-ive",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "中世ラテン語exhaustivusから。exhaust（使い尽くす・くみ出す）に形容詞語尾が付き、一つ残らず最後まで調べる様子→「網羅的な・徹底的な」。",
+  "note": "exhaust（使い果たす・排気）も同じ語根。"
+ },
+ "prolong": {
+  "parts": [
+   {
+    "p": "pro",
+    "m": "前へ"
+   },
+   {
+    "p": "long",
+    "m": "長い"
+   }
+  ],
+  "story": "ラテン語prolongare（先へ延ばす）や古フランス語から。pro-（前に）＋longus（長い）で、期間や状態を長く続ける→「延長する・長引かせる」。",
+  "note": "long（長い）・purloin（くすねる）も同じ語源。"
+ },
+ "aristocracy": {
+  "parts": [
+   {
+    "p": "aristo",
+    "m": "最良の"
+   },
+   {
+    "p": "cracy",
+    "m": "支配"
+   }
+  ],
+  "story": "ギリシャ語aristokratia「最も優れた者による支配」から。aristos（最良の・高貴な）＋kratos（権力・支配）に由来→「貴族階級・貴族政治」。",
+  "note": "democracy（民主主義）・bureaucracy（官僚制）の-cracyも「支配」。"
+ },
+ "tundra": {
+  "parts": [],
+  "story": "キルディン・サーミ語tūndre「木の生えない高地」がロシア語túndraを経て英語に入った語。極地の寒冷で樹木が育たない平原→「ツンドラ」。"
+ }
+}
