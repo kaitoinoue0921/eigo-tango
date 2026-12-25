@@ -22,6 +22,9 @@
 - 12/25 語源の追加 その2（260語）: 英検準1級の続きを頻度順に `tools/content/etym_ja_batch7.json` に足した（admittedly から adversely まで、累計3,095語）。145ページが新しく sitemap に載った。依頼一式は Drive の `00_AI_Handoff/GEMINI_EIGO_GOGEN_B7_20261225/`。
   - Gemini の点検で9語、Claude の読み直しで15語ほど直した。点検役は river と rivalry を同じ語根とした誤りなどを見落としたので、補足を自分で読む手順は続ける。
   - 反映に使ったスクリプト（mk.py 語の抽出、mkcheck.py、apply.py、merge.py、fix.py、run.sh）は `/private/tmp/claude-501/s/929150980278/scratchpad/`、ビルド用データは `/private/tmp/claude-501/s/528812391632/scratchpad/tag/`。再起動で消えることがある。run.sh は bash で動かす。
+- 12/25 語源の追加 その3（196語）: 英検準1級の最後の分を `tools/content/etym_ja_batch8.json` に足した（eligibility から conspicuously まで、累計3,291語）。元の750語のリストは全語埋まった。80ページが新しく sitemap に載った。依頼一式は Drive の `00_AI_Handoff/GEMINI_EIGO_GOGEN_B8_20261225/`。
+  - Gemini の点検で12語、Claude の読み直しでさらに約10語を直した。原文（`etym_en.json`）が無い語が多かったので、Gemini に語源辞典を引かせた。
+  - スクリプト一式と、Drive の読み取り結果を会話ログからファイルにする grab.py は `/private/tmp/claude-501/s/909345501647/scratchpad/`。fix.py は `eiken-p1.json` と `igaku.json` の両方の単語帳を直す（語が両方に入っていることがあるため）。次のリストでは mk.py と fix.py のリスト名を替える。
 - 以下は以前の記録。`tools/data/` の辞書・試験リスト・語源を使う説明は古い。
 
 ## 進捗
@@ -50,7 +53,7 @@
 - 語源は「分解できる語は parts、意味の移り変わりは → でつなぐ、由来不明は不明と書く」という既存の書き方を踏襲。
 
 ## 次のタスク
-- 語源の残り（次はここ）: 英検準1級の残り196語（batch8）。続けて TOEFL の未記入（456語、準1級との重なりなし）。12/25に `exam_terms.txt` で足した試験語（英検準1級は約200語）にも語源が無く、この数には入っていない。
+- 語源の残り（次はここ）: TOEFL の未記入456語（batch9 から。1回260語くらいまで）。12/25に `exam_terms.txt` で足した試験語（英検準1級は約200語）にも語源が無く、この数には入っていない。
 - 例文の残り: 受験リスト以外で例文ゼロのページが約2,990。例文が1〜2個しかないページは約3,450。
 - アプリ版（sakutto-eiwa、`EXPORT_DB`）には書き下ろし例文をまだ入れていない。examplesテーブルの tid が必須かを確認してから対応。
 

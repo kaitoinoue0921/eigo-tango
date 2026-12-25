@@ -1,0 +1,2893 @@
+{
+ "eligibility": {
+  "parts": [
+   {
+    "p": "e(ex)",
+    "m": "外へ"
+   },
+   {
+    "p": "lig(leg)",
+    "m": "選ぶ"
+   },
+   {
+    "p": "-ibil",
+    "m": "できる"
+   },
+   {
+    "p": "-ity",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語eligere「選び出す」に由来するeligibleの名詞形。選ばれるのにふさわしい状態→「資格・適格性」。",
+  "note": "elect・eligible・selectのlig/lectも「選ぶ」。"
+ },
+ "bystander": {
+  "parts": [
+   {
+    "p": "by-",
+    "m": "そばに"
+   },
+   {
+    "p": "stander",
+    "m": "立つ人"
+   }
+  ],
+  "story": "by-「そばに」とstander「立つ人」の複合語。出来事のそばでただ立って見ている人→「傍観者」。",
+  "note": "passerby（通行人）も同じby-。"
+ },
+ "entice": {
+  "parts": [
+   {
+    "p": "en(in)",
+    "m": "中に"
+   },
+   {
+    "p": "tice",
+    "m": "火をつける"
+   }
+  ],
+  "story": "古フランス語enticier「かき立てる」から（俗ラテン語「火をつける」に由来）。心に火をつけて引き込む→「誘惑する・誘い込む」。"
+ },
+ "formulate": {
+  "parts": [
+   {
+    "p": "formul",
+    "m": "型・定式"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語formula「小さい形・定式」に動詞語尾-ateが付いた語。決まった形に整えて示す→「策定する・明確に述べる」。",
+  "note": "form・formal・formulaのformも「形」。"
+ },
+ "compel": {
+  "parts": [
+   {
+    "p": "com-",
+    "m": "ともに・強く"
+   },
+   {
+    "p": "pel",
+    "m": "駆り立てる"
+   }
+  ],
+  "story": "ラテン語compellere「駆り立てて集める」から。後ろから強く押して動かざるを得なくする→「強いる」。",
+  "note": "expel・repel・impelのpelも「押す・駆り立てる」。"
+ },
+ "interrogate": {
+  "parts": [
+   {
+    "p": "inter-",
+    "m": "間に"
+   },
+   {
+    "p": "rog",
+    "m": "尋ねる"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語interrogare「間に割り込んで尋ねる」から。相手に次々と質問を突きつけて調べる→「尋問する・問いただす」。",
+  "note": "arrogant（横柄な）のrogも同じ語根。"
+ },
+ "precarious": {
+  "parts": [
+   {
+    "p": "prec",
+    "m": "祈り"
+   },
+   {
+    "p": "-arious",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語precarius「懇願して得た」から。他人の情けや祈り頼みの危うい状態→「不安定な・危うい」。",
+  "note": "prayer（祈り）もラテン語prexに由来。"
+ },
+ "deterrent": {
+  "parts": [
+   {
+    "p": "de-",
+    "m": "離して"
+   },
+   {
+    "p": "terr",
+    "m": "怖がらせる"
+   },
+   {
+    "p": "-ent",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語deterrere「怖がらせて思いとどまらせる」の現在分詞から。恐れさせて悪い行動を止めさせるもの→「抑止力・妨げ」。",
+  "note": "terror・terrible・deterのterrも「恐れる」。"
+ },
+ "outnumber": {
+  "parts": [
+   {
+    "p": "out-",
+    "m": "上回って"
+   },
+   {
+    "p": "number",
+    "m": "数える"
+   }
+  ],
+  "story": "out-「〜を超えて」とnumber「数える」の複合語。数で相手を上回る→「数で上回る」。",
+  "note": "outgrow・outperformも同じout-。"
+ },
+ "inhabitant": {
+  "parts": [
+   {
+    "p": "in-",
+    "m": "中に"
+   },
+   {
+    "p": "habit",
+    "m": "住む"
+   },
+   {
+    "p": "-ant",
+    "m": "人"
+   }
+  ],
+  "story": "ラテン語inhabitare「中に住む」の現在分詞から（原義は「持ち続ける」）。ある場所にずっと住んでいる人・生き物→「住民・生息動物」。",
+  "note": "habit・inhabit・habitatのhabitも「持つ・住む」。"
+ },
+ "inertia": {
+  "parts": [
+   {
+    "p": "in-",
+    "m": "ない"
+   },
+   {
+    "p": "ert(art)",
+    "m": "技術・力"
+   },
+   {
+    "p": "-ia",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語inertia「技術や活動力がないこと」から（in-とars「技術」の合成）。動こうとしない性質→「惰性・無気力・慣性」。",
+  "note": "art・inertのart/ertも「技術・技能」。"
+ },
+ "rectify": {
+  "parts": [
+   {
+    "p": "rect",
+    "m": "まっすぐな"
+   },
+   {
+    "p": "-ify",
+    "m": "〜にする"
+   }
+  ],
+  "story": "中世ラテン語rectificare「まっすぐにする」から（rectus「まっすぐな」に由来）。曲がったものや誤りを正す→「是正する・修正する」。",
+  "note": "correct・direct・erectのrectも「まっすぐな」。"
+ },
+ "predominant": {
+  "parts": [
+   {
+    "p": "pre-",
+    "m": "前に"
+   },
+   {
+    "p": "domin",
+    "m": "支配する"
+   },
+   {
+    "p": "-ant",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "中世ラテン語praedominans「先に立って支配する」から。他より前に出て強い影響力を持つ→「優勢な・主な」。",
+  "note": "dominate・dominant・domainのdominも「支配・主」。"
+ },
+ "altruistic": {
+  "parts": [
+   {
+    "p": "altru",
+    "m": "他人"
+   },
+   {
+    "p": "-ist",
+    "m": "人"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "altruist「利他主義者」に形容詞語尾-icが付いた語。ラテン語alter「他方の・他人」に由来し、自分より他人を思いやる→「利他的な」。",
+  "note": "alter・alternativeのalterも「他の」。"
+ },
+ "implicit": {
+  "parts": [
+   {
+    "p": "im(in)",
+    "m": "中に"
+   },
+   {
+    "p": "plic",
+    "m": "折る"
+   },
+   {
+    "p": "-it",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語implicare「中に折り込む・巻き込む」の過去分詞から。言葉の中に織り込まれて直接は出ていない→「暗黙の・潜在的な」。",
+  "note": "explicit・complicate・implicateのplicも「折る」。"
+ },
+ "elude": {
+  "parts": [
+   {
+    "p": "e(ex)",
+    "m": "外へ"
+   },
+   {
+    "p": "lude",
+    "m": "遊ぶ・からかう"
+   }
+  ],
+  "story": "ラテン語eludere「からかって避ける」から。遊びのように身をかわして外へ逃げる→「逃れる・理解できない」。",
+  "note": "delude・illusion・preludeのlud/lusも「遊ぶ」。"
+ },
+ "curtail": {
+  "parts": [
+   {
+    "p": "curt",
+    "m": "短い"
+   },
+   {
+    "p": "-ail",
+    "m": "語尾"
+   }
+  ],
+  "story": "古フランス語courtault「短くされた」の変形（ラテン語curtus「短い」に由来）。動物や物の端を切って短くする→「削減する・短縮する」。",
+  "note": "curt（そっけない）も同じcurt。"
+ },
+ "indictment": {
+  "parts": [
+   {
+    "p": "in-",
+    "m": "〜に"
+   },
+   {
+    "p": "dict",
+    "m": "言う"
+   },
+   {
+    "p": "-ment",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "古フランス語enditement「告発」をラテン語風に綴り直した語（原義は「言い渡すこと」）。罪を公に言い立てる→「起訴・告発」。",
+  "note": "dictate・predict・verdictのdictも「言う」。"
+ },
+ "conducive": {
+  "parts": [
+   {
+    "p": "con-",
+    "m": "ともに"
+   },
+   {
+    "p": "duc",
+    "m": "導く"
+   },
+   {
+    "p": "-ive",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語conducere「一緒に導く・役に立つ」に由来するconduceの形容詞形。望ましい方向へ導く→「助けになる」。",
+  "note": "conduct・produce・reduceのducも「導く」。"
+ },
+ "compulsion": {
+  "parts": [
+   {
+    "p": "com-",
+    "m": "ともに"
+   },
+   {
+    "p": "puls",
+    "m": "押す"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語compellere「駆り立てる」の過去分詞系から。外からの強制力や内からの衝動で強く押されること→「強制・衝動」。",
+  "note": "compel・impulse・repulsionのpulsも「押す」。"
+ },
+ "complacency": {
+  "parts": [
+   {
+    "p": "com-",
+    "m": "完全に"
+   },
+   {
+    "p": "plac",
+    "m": "喜ばせる"
+   },
+   {
+    "p": "-ency",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "後期ラテン語complacentia「とても気に入っていること」から。現状にすっかり満足しきってしまう状態→「自己満足・油断」。",
+  "note": "please・pleasant・placateのplacも「喜ばせる」。"
+ },
+ "rationale": {
+  "parts": [
+   {
+    "p": "ration",
+    "m": "計算・理性"
+   },
+   {
+    "p": "-ale",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "後期ラテン語rationale「理性的なもの」から（ratio「計算・理由」に由来）。行動や判断を支える筋道の通った土台→「論理的根拠・理由」。",
+  "note": "ratio・rational・reasonも同じ語根。"
+ },
+ "legitimacy": {
+  "parts": [
+   {
+    "p": "legitim",
+    "m": "法にかなった"
+   },
+   {
+    "p": "-acy",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "legitimate「正当な」に名詞語尾-acyが付いた語。ラテン語lex「法」に由来し、法や道理にかなっている状態→「正当性・合法性」。",
+  "note": "legal・legislationのlegも「法」。"
+ },
+ "stringent": {
+  "parts": [
+   {
+    "p": "string",
+    "m": "引き締める"
+   },
+   {
+    "p": "-ent",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語stringere「固く引き締める」の現在分詞から。緩みを許さずぴんと締めつける→「厳しい・厳格な」。",
+  "note": "strict・restrict・constrainも同じ語根。"
+ },
+ "persecute": {
+  "parts": [
+   {
+    "p": "per-",
+    "m": "徹底して"
+   },
+   {
+    "p": "secute",
+    "m": "追う"
+   }
+  ],
+  "story": "ラテン語persequi「最後まで追い回す」の過去分詞系から。標的にしてしつこく追い詰める→「迫害する・しつこく悩ます」。",
+  "note": "prosecute・pursue・sequelのsec/seqも「追う」。"
+ },
+ "displace": {
+  "parts": [
+   {
+    "p": "dis-",
+    "m": "離して"
+   },
+   {
+    "p": "place",
+    "m": "置く"
+   }
+  ],
+  "story": "中期フランス語desplacer「元の場所から移す」から。元の位置から追い出して別のものに置き換える→「取って代わる・追い出す」。",
+  "note": "replace・misplaceのplaceも「置く」。"
+ },
+ "redundancy": {
+  "parts": [
+   {
+    "p": "red(re)",
+    "m": "再び"
+   },
+   {
+    "p": "und",
+    "m": "波"
+   },
+   {
+    "p": "-ancy",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "redundant「余分な」に-cyが付いた語（ラテン語redundare「波があふれ出る」に由来）。必要以上に重なり余ること→「余剰・余剰人員の解雇」。",
+  "note": "abundant・inundateのundも「波」。"
+ },
+ "inhibit": {
+  "parts": [
+   {
+    "p": "in-",
+    "m": "中に"
+   },
+   {
+    "p": "hibit",
+    "m": "保つ・抑える"
+   }
+  ],
+  "story": "ラテン語inhibere「中にとどめておく・引き止める」の過去分詞から。動きや働きを内側に抑え込む→「抑制する・妨げる」。",
+  "note": "prohibit・exhibit・habitのhibitも「保つ」。"
+ },
+ "litigation": {
+  "parts": [
+   {
+    "p": "litig",
+    "m": "争う"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語litigare「法廷で争う」に由来するlitigateの名詞形（原義は「訴訟を進める」）。裁判で白黒をつける手続き→「訴訟」。",
+  "note": "litigate・litigantのlitigも同じ「争う」。"
+ },
+ "intrinsic": {
+  "parts": [
+   {
+    "p": "intrin(inter)",
+    "m": "内側に"
+   },
+   {
+    "p": "sic(secus)",
+    "m": "そばに"
+   }
+  ],
+  "story": "ラテン語intrinsecus「内側に」から（inter「内」とsecus「そばに」の合成）。外付けではなく物の内側に最初からある→「本質的な・固有の」。",
+  "note": "internal・interiorのintr/interも「内」。"
+ },
+ "erode": {
+  "parts": [
+   {
+    "p": "e(ex)",
+    "m": "外へ"
+   },
+   {
+    "p": "rode",
+    "m": "かじる"
+   }
+  ],
+  "story": "ラテン語erodere「かじり取る」から。水や風が岩や土を少しずつ削り取るように損なっていく→「浸食する・徐々に損なう」。",
+  "note": "corrode・rodentのrodも「かじる」。"
+ },
+ "intermittent": {
+  "parts": [
+   {
+    "p": "inter-",
+    "m": "間に"
+   },
+   {
+    "p": "mitt",
+    "m": "送る"
+   },
+   {
+    "p": "-ent",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語intermittere「間を置いて途切れさせる」の現在分詞から。続いたり止まったりを繰り返す→「断続的な」。",
+  "note": "transmit・emit・omitのmitも「送る」。"
+ },
+ "contentious": {
+  "parts": [
+   {
+    "p": "con-",
+    "m": "ともに"
+   },
+   {
+    "p": "tent",
+    "m": "伸ばす・争う"
+   },
+   {
+    "p": "-ious",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語contentiosus「争い好きな」から（contendere「力いっぱい争う」に由来）。意見がぶつかりやすい→「議論を呼ぶ・論争好きな」。",
+  "note": "contend・contention・tensionのtent/tensも「伸ばす」。"
+ },
+ "detain": {
+  "parts": [
+   {
+    "p": "de-",
+    "m": "下に・離して"
+   },
+   {
+    "p": "tain",
+    "m": "保つ"
+   }
+  ],
+  "story": "古フランス語detenir「引き止めておく」から（ラテン語detinereに由来）。自由を奪ってその場にとどめる→「拘留する・引き留める」。",
+  "note": "contain・retain・maintainのtainも「保つ」。"
+ },
+ "supremacy": {
+  "parts": [
+   {
+    "p": "suprem",
+    "m": "最高"
+   },
+   {
+    "p": "-acy",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "supreme「最高の」に名詞語尾-acyが付いた語。ラテン語supremus「いちばん上の」に由来し、頂点に立つ状態→「優位・支配権」。",
+  "note": "supreme・superのsuperも「上」。"
+ },
+ "amplify": {
+  "parts": [
+   {
+    "p": "ampl",
+    "m": "広い・豊かな"
+   },
+   {
+    "p": "-ify",
+    "m": "〜にする"
+   }
+  ],
+  "story": "ラテン語amplificare「広く大きくする」から（amplus「十分な」に由来）。音や規模・説明を大きく広げる→「増幅する・詳しく述べる」。",
+  "note": "ample（十分な）も同じampl。"
+ },
+ "hinge": {
+  "parts": [],
+  "story": "中英語henge「ちょうつがい」から。hang「つるす」と同じ語源群。扉がちょうつがいに支えられて動くように、結果が何かにかかって決まる→「左右される」。",
+  "note": "hang（つるす）も同じ語源群。"
+ },
+ "prosecute": {
+  "parts": [
+   {
+    "p": "pro-",
+    "m": "前へ"
+   },
+   {
+    "p": "secute",
+    "m": "追う"
+   }
+  ],
+  "story": "ラテン語prosequi「前に進んで追う」の過去分詞から。法廷で最後まで追い詰めて責任を問う、また計画をやり通す→「起訴する・遂行する」。",
+  "note": "persecute・pursue・sequelのsec/seqも「追う」。"
+ },
+ "amend": {
+  "parts": [
+   {
+    "p": "a(ex)",
+    "m": "外へ"
+   },
+   {
+    "p": "mend",
+    "m": "欠点"
+   }
+  ],
+  "story": "古フランス語amender「良くする」から（ラテン語emendare「欠点を取り除く」に由来）。条文の誤りや不備を直す→「修正する」。",
+  "note": "emend・mendも同じ「欠点を直す」。"
+ },
+ "augment": {
+  "parts": [
+   {
+    "p": "aug",
+    "m": "増やす"
+   },
+   {
+    "p": "-ment",
+    "m": "語尾"
+   }
+  ],
+  "story": "後期ラテン語augmentare「増大させる」から（augere「増やす」に由来）。量や能力・収入をさらに付け足して大きくする→「増大させる」。",
+  "note": "author・auction・augustも同じ語根。"
+ },
+ "bolster": {
+  "parts": [],
+  "story": "古英語bolster「膨らませた長枕」から。元は「膨らむ」を意味する印欧祖語に由来し、枕のように下から支える→「強化する」。"
+ },
+ "circumvent": {
+  "parts": [
+   {
+    "p": "circum-",
+    "m": "周りに"
+   },
+   {
+    "p": "vent",
+    "m": "来る"
+   }
+  ],
+  "story": "ラテン語circumvenire「ぐるりと回り込んで取り囲む」の過去分詞から。正面からぶつからず回り道をして避ける→「回避する」。",
+  "note": "circumstance・prevent・eventのventも「来る」。"
+ },
+ "coerce": {
+  "parts": [
+   {
+    "p": "co(con)",
+    "m": "ともに"
+   },
+   {
+    "p": "erc",
+    "m": "囲い込む"
+   }
+  ],
+  "story": "ラテン語coercere「取り囲んで抑え込む」から（arcere「閉じ込める・寄せ付けない」に由来）。逃げ道をふさいで無理に従わせる→「強制する」。",
+  "note": "exercise（運動・行使する）も同じarcereから。"
+ },
+ "convene": {
+  "parts": [
+   {
+    "p": "con-",
+    "m": "ともに"
+   },
+   {
+    "p": "vene",
+    "m": "来る"
+   }
+  ],
+  "story": "ラテン語convenire「一緒に集まる」から。人々や会議を一か所に呼び集める→「招集する」。",
+  "note": "convention・intervene・revenueのvenも「来る」。"
+ },
+ "deplete": {
+  "parts": [
+   {
+    "p": "de-",
+    "m": "下に・反対に"
+   },
+   {
+    "p": "plete",
+    "m": "満たす"
+   }
+  ],
+  "story": "ラテン語deplere「空にする」の過去分詞から。満たされていた中身を抜いて使い切る→「枯渇させる」。",
+  "note": "complete・repleteのpletも「満たす」。"
+ },
+ "dwindle": {
+  "parts": [
+   {
+    "p": "dwind(dwine)",
+    "m": "衰える"
+   },
+   {
+    "p": "-le",
+    "m": "反復語尾"
+   }
+  ],
+  "story": "古英語dwinan「次第に衰える・やせ細る」に由来するdwineに、繰り返しの-leが付いた語。少しずつ勢いや量が縮む→「次第に減る」。"
+ },
+ "enact": {
+  "parts": [
+   {
+    "p": "en-",
+    "m": "〜にする"
+   },
+   {
+    "p": "act",
+    "m": "行動・法"
+   }
+  ],
+  "story": "en-「〜の状態にする」とact「行い・法令」の合成。議会の案を実行可能な法律として成立させる→「制定する」。",
+  "note": "act・active・actionのactも「行う」。"
+ },
+ "fabricate": {
+  "parts": [
+   {
+    "p": "fabric",
+    "m": "作る"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語fabricare「工作して作る」から（faber「職人」に由来）。部品から作り上げる、また話を作り上げる→「捏造する・製造する」。",
+  "note": "fabric（織物・構造）も同じfabric。"
+ },
+ "impair": {
+  "parts": [
+   {
+    "p": "im(in)",
+    "m": "〜にする"
+   },
+   {
+    "p": "pair(peior)",
+    "m": "より悪い"
+   }
+  ],
+  "story": "古フランス語empeirer「悪化させる」から（ラテン語peior「より悪い」に由来）。本来あった機能や状態を悪くする→「損なう」。",
+  "note": "pejorative（軽蔑的な）も同じ語根。"
+ },
+ "instigate": {
+  "parts": [
+   {
+    "p": "in-",
+    "m": "中に"
+   },
+   {
+    "p": "stig",
+    "m": "刺す"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語instigare「突き動かして駆り立てる」から。針で突いて行動を起こさせる→「扇動する・開始させる」。",
+  "note": "stick（突き刺す）も同じ印欧祖語の語根から。"
+ },
+ "mediate": {
+  "parts": [
+   {
+    "p": "medi",
+    "m": "真ん中"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "後期ラテン語mediare「真ん中に立つ」から（medius「中央の」に由来）。対立する双方の間に立って調整する→「仲裁する・媒介する」。",
+  "note": "medium・intermediate・medievalのmediも「中間」。"
+ },
+ "necessitate": {
+  "parts": [
+   {
+    "p": "necess",
+    "m": "避けられない"
+   },
+   {
+    "p": "-it",
+    "m": "語幹"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "中世ラテン語necessitare「やむを得ないものにする」から。ある結果を生むために欠かせない条件として要求する→「必要とする・余儀なくさせる」。",
+  "note": "necessary・necessityも同じ語根。"
+ },
+ "neutralize": {
+  "parts": [
+   {
+    "p": "neutr",
+    "m": "どちらでもない"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ize",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "neutral「中立の」に動詞語尾-izeが付いた語（ラテン語neuter「どちらでもない」に由来）。力を打ち消し合わせて効き目をなくす→「無効にする・中和する」。",
+  "note": "neutral・neuterのneutrも同じ語根。"
+ },
+ "obstruct": {
+  "parts": [
+   {
+    "p": "ob-",
+    "m": "向かって"
+   },
+   {
+    "p": "struct",
+    "m": "築く・積む"
+   }
+  ],
+  "story": "ラテン語obstruere「前に積み上げてふさぐ」の過去分詞から。進路の前に壁のように積んで止める→「妨害する」。",
+  "note": "construct・destruct・structureのstructも「築く」。"
+ },
+ "offset": {
+  "parts": [
+   {
+    "p": "off-",
+    "m": "離して"
+   },
+   {
+    "p": "set",
+    "m": "置く"
+   }
+  ],
+  "story": "off-「外して・釣り合わせて」とset「置く」の複合語。帳簿の反対側に置いてプラスとマイナスを打ち消し合う→「相殺する・埋め合わせる」。",
+  "note": "setback・upset・onsetも同じset。"
+ },
+ "plummet": {
+  "parts": [
+   {
+    "p": "plum",
+    "m": "鉛"
+   },
+   {
+    "p": "-met",
+    "m": "小さいもの"
+   }
+  ],
+  "story": "古フランス語plomet「測量用の小さな鉛のおもり」から（ラテン語plumbum「鉛」に由来）。鉛のおもりがまっすぐ落ちるように急降下する→「急落する」。",
+  "note": "plumb・plumber（配管工）のplumbも「鉛」。"
+ },
+ "precipitate": {
+  "parts": [
+   {
+    "p": "pre-",
+    "m": "先に"
+   },
+   {
+    "p": "cipit",
+    "m": "頭"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語praecipitare「頭から真っ逆さまに落とす」から（caput「頭」に由来）。物事が一気に動き出す・急かす→「引き起こす・早める」。",
+  "note": "capital・captainのcapit/capも「頭」。"
+ },
+ "preclude": {
+  "parts": [
+   {
+    "p": "pre-",
+    "m": "前もって"
+   },
+   {
+    "p": "clude",
+    "m": "閉じる"
+   }
+  ],
+  "story": "ラテン語praecludere「前もって閉め出す」から。あらかじめドアを閉じて起こる余地をなくす→「妨げる・不可能にする」。",
+  "note": "include・exclude・concludeのcludも「閉じる」。"
+ },
+ "proliferate": {
+  "parts": [
+   {
+    "p": "proli",
+    "m": "子孫"
+   },
+   {
+    "p": "fer",
+    "m": "運ぶ・生む"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語proles「子孫」とferre「運ぶ・生む」の合成語から。次々と子を生むように増え広がる→「急増する・拡散する」。",
+  "note": "transfer・refer・inferのferも「運ぶ」。"
+ },
+ "ratify": {
+  "parts": [
+   {
+    "p": "rat",
+    "m": "定まった"
+   },
+   {
+    "p": "-ify",
+    "m": "〜にする"
+   }
+  ],
+  "story": "中世ラテン語ratificare「確定したものと承認する」から（ratus「計算済みの・有効な」に由来）。条約に正式なお墨付きを与える→「批准する」。",
+  "note": "rate・ratio・reasonも同じ語根。"
+ },
+ "relinquish": {
+  "parts": [
+   {
+    "p": "re-",
+    "m": "後ろに"
+   },
+   {
+    "p": "linqu",
+    "m": "残す"
+   },
+   {
+    "p": "-ish",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語relinquere「後ろに残して去る」から。持っていた権利や地位をそこに置いて手放す→「放棄する・手放す」。",
+  "note": "delinquent（非行の）のlinquも同じ「残す」。"
+ },
+ "replenish": {
+  "parts": [
+   {
+    "p": "re-",
+    "m": "再び"
+   },
+   {
+    "p": "plen",
+    "m": "満ちた"
+   },
+   {
+    "p": "-ish",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "古フランス語replenir「再び満たす」から（ラテン語plenus「満ちた」に由来）。減った分をもう一回満杯にする→「補充する・再び満たす」。",
+  "note": "plenty・complete・depleteのplen/pletも「満たす」。"
+ },
+ "repress": {
+  "parts": [
+   {
+    "p": "re-",
+    "m": "後ろに・抑えて"
+   },
+   {
+    "p": "press",
+    "m": "押す"
+   }
+  ],
+  "story": "ラテン語reprimere「押し戻す・押さえつける」の過去分詞から。外に出ようとする動きや感情を押し込める→「抑圧する・感情を抑える」。",
+  "note": "suppress・oppress・expressのpressも「押す」。"
+ },
+ "revamp": {
+  "parts": [
+   {
+    "p": "re-",
+    "m": "再び"
+   },
+   {
+    "p": "vamp",
+    "m": "靴の甲革"
+   }
+  ],
+  "story": "re-「再び」とvamp「靴の甲を新しく張り替える」の複合語。傷んだ部分を張り替えて新しく見せる→「改良する・刷新する」。",
+  "note": "vamp（修繕する）も同じvamp。"
+ },
+ "revoke": {
+  "parts": [
+   {
+    "p": "re-",
+    "m": "戻す"
+   },
+   {
+    "p": "voke",
+    "m": "呼ぶ"
+   }
+  ],
+  "story": "ラテン語revocare「呼び戻す」から。一度出した許可や免許を撤回して戻す→「取り消す」。",
+  "note": "evoke・invoke・provokeのvokも「呼ぶ」。"
+ },
+ "scrutinize": {
+  "parts": [
+   {
+    "p": "scrutin",
+    "m": "精密な調査"
+   },
+   {
+    "p": "-ize",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "scrutiny「精密検査」に動詞語尾-izeが付いた語。ラテン語scrutari（ぼろ切れの中から探し出す、との説がある）に由来し、隅々まで調べる→「精査する・綿密に調べる」。",
+  "note": "scrutiny・inscrutableも同じ語根。"
+ },
+ "segregate": {
+  "parts": [
+   {
+    "p": "se-",
+    "m": "離して"
+   },
+   {
+    "p": "greg",
+    "m": "群れ"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語segregare「群れから引き離す」から（grex「家畜の群れ」に由来）。特定の人や物を全体から分ける→「分離する・隔離する」。",
+  "note": "aggregate・congregateのgregも「群れ」。"
+ },
+ "solicit": {
+  "parts": [
+   {
+    "p": "soli",
+    "m": "全体を"
+   },
+   {
+    "p": "cit",
+    "m": "動かす"
+   }
+  ],
+  "story": "ラテン語sollicitare「全体を揺り動かす・気をもませる」から（sollus「全体」とcitus「動かされた」の合成）。相手を動かして助けや寄付を働きかける→「求める・懇願する」。",
+  "note": "solicitous・unsolicitedも同じ語根。"
+ },
+ "stagnate": {
+  "parts": [
+   {
+    "p": "stagn",
+    "m": "沼・よどみ"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語stagnare「水たまりになって流れが止まる」から（stagnum「沼」に由来）。流れずにとどまって動かなくなる→「停滞する」。",
+  "note": "stagnant・stagnationも同じ語根。"
+ },
+ "stipulate": {
+  "parts": [
+   {
+    "p": "stipul",
+    "m": "契約"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語stipulari「約束・条件を取り決める」から（わらの茎を割って契約した慣習に由来するとの説もある）。契約の中で条件をはっきり定める→「規定する」。",
+  "note": "stipulationも同じstipul。"
+ },
+ "streamline": {
+  "parts": [
+   {
+    "p": "stream",
+    "m": "流れ"
+   },
+   {
+    "p": "line",
+    "m": "線"
+   }
+  ],
+  "story": "stream「流れ」とline「線」の複合語。空気や水の抵抗を減らす流線型にする→「合理化する・効率化する」。",
+  "note": "mainline・sidelineも同じline。"
+ },
+ "substantiate": {
+  "parts": [
+   {
+    "p": "sub-",
+    "m": "下に"
+   },
+   {
+    "p": "stant",
+    "m": "立つ"
+   },
+   {
+    "p": "-i",
+    "m": "接続"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "substance「実体・根拠」に由来する語（ラテン語substantia「下に立つもの」）。主張の下に確かな裏付けを置く→「立証する・裏付ける」。",
+  "note": "substance・constant・distantのstantも「立つ」。"
+ },
+ "supersede": {
+  "parts": [
+   {
+    "p": "super-",
+    "m": "上に"
+   },
+   {
+    "p": "sede",
+    "m": "座る"
+   }
+  ],
+  "story": "ラテン語supersedere「上に座る・差し控える」から。前のものの代わりに新しいものが席に着く→「取って代わる」。",
+  "note": "preside・reside・sessionのsid/sed/sessも「座る」。"
+ },
+ "underscore": {
+  "parts": [
+   {
+    "p": "under-",
+    "m": "下に"
+   },
+   {
+    "p": "score",
+    "m": "線を引く"
+   }
+  ],
+  "story": "under-「下に」とscore「刻み目・線を引く」の複合語。文字の下に線を引いて目立たせる→「強調する・下線を引く」。",
+  "note": "underlineも同じ発想の複合語。"
+ },
+ "vindicate": {
+  "parts": [
+   {
+    "p": "vindic",
+    "m": "擁護する"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語vindicare「主張する・守り救う」から（vindex「擁護者」に由来）。濡れ衣や疑いを晴らして正しさを証明する→「正当性を証明する」。",
+  "note": "revenge・avenge（復讐する）も同じvindicareから。"
+ },
+ "aggravate": {
+  "parts": [
+   {
+    "p": "ag(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "grav",
+    "m": "重い"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語aggravare「さらに重くする」から（gravis「重い」に由来）。悪い状況や負担をいっそう重くする→「悪化させる・苛立たせる」。",
+  "note": "grave・gravity・griefのgravも「重い」。"
+ },
+ "alienate": {
+  "parts": [
+   {
+    "p": "alien",
+    "m": "よその"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語alienare「他人のものにする・遠ざける」から（alius「別の」に由来）。親しかった人との関係を切り離す→「疎外する・遠ざける」。",
+  "note": "alien・aliasのaliも「別の・他」。"
+ },
+ "allege": {
+  "parts": [],
+  "story": "アングロ・ノルマン語alegierから（ラテン語allegare「証拠として持ち出す」とexlitigareの混同に由来する説が有力）。はっきり証明する前に強く言い張る→「主張する」。",
+  "note": "allegation（申し立て）も同じ語根。"
+ },
+ "amass": {
+  "parts": [
+   {
+    "p": "a(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "mass",
+    "m": "かたまり"
+   }
+  ],
+  "story": "フランス語amasser「ひとまとめに積み上げる」から（ラテン語massa「かたまり」に由来）。富や情報を大量に集め積む→「蓄える・集める」。",
+  "note": "mass・massiveのmassも「かたまり」。"
+ },
+ "appall": {
+  "parts": [
+   {
+    "p": "ap(ad)",
+    "m": "〜に"
+   },
+   {
+    "p": "pall",
+    "m": "青ざめる"
+   }
+  ],
+  "story": "古フランス語apalir「青ざめる・青ざめさせる」から（ラテン語pallere「青ざめる」に由来）。衝撃で人の顔から血の気を引かせる→「ぞっとさせる・愕然とさせる」。",
+  "note": "pale（青白い）も同じ語根。"
+ },
+ "apprehend": {
+  "parts": [
+   {
+    "p": "ap(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "prehend",
+    "m": "つかむ"
+   }
+  ],
+  "story": "ラテン語apprehendere「しっかりつかまえる」から。体をつかまえれば逮捕、考えをつかめば理解→「逮捕する・理解する」。",
+  "note": "comprehend・reprehendのprehendも「つかむ」。"
+ },
+ "baffle": {
+  "parts": [],
+  "story": "由来ははっきりしない。古フランス語befer「だます・あざける」やスコットランド方言に関連するという説がある。相手をうまくかわして戸惑わせる→「困惑させる・当惑させる」。"
+ },
+ "conspire": {
+  "parts": [
+   {
+    "p": "con-",
+    "m": "ともに"
+   },
+   {
+    "p": "spire",
+    "m": "息をする"
+   }
+  ],
+  "story": "ラテン語conspirare「一緒に息を合わせる」から。こっそり息を合わせて悪事や計画を進める→「共謀する・重なって作用する」。",
+  "note": "inspire・respire・expireのspirも「息をする」。"
+ },
+ "contrive": {
+  "parts": [
+   {
+    "p": "con-",
+    "m": "ともに"
+   },
+   {
+    "p": "trive(trover)",
+    "m": "見つける"
+   }
+  ],
+  "story": "古フランス語controver「工夫して見つけ出す」の変形。知恵を絞ってなんとか計画や方法をひねり出す→「企てる・なんとか〜する」。",
+  "note": "retrieve（取り戻す）も古フランス語troverに由来。"
+ },
+ "culminate": {
+  "parts": [
+   {
+    "p": "culmin",
+    "m": "頂上"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "中世ラテン語culminare「頂点に立たせる」から（ラテン語culmen「頂上・屋根の棟」に由来）。流れや努力が最高点・結末に至る→「頂点に達する」。",
+  "note": "culminationも同じculmin。"
+ },
+ "dampen": {
+  "parts": [
+   {
+    "p": "damp",
+    "m": "湿った・元気のない"
+   },
+   {
+    "p": "-en",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "damp「気勢がそがれた・少し湿った」に動詞語尾-enが付いた語。熱意や勢いを鈍らせ、また軽く湿らせる→「弱める・湿らせる」。",
+  "note": "weaken・shortenも同じ-en。"
+ },
+ "debunk": {
+  "parts": [
+   {
+    "p": "de-",
+    "m": "取り除く"
+   },
+   {
+    "p": "bunk",
+    "m": "でたらめ"
+   }
+  ],
+  "story": "de-「取り除く」とbunk「でたらめ・大げさな話」（米国のBuncombe郡に由来）の合成。作り話や迷信の皮をはいで真実を見せる→「誤りを暴く」。",
+  "note": "bunk・bunkumも同じbunk。"
+ },
+ "denote": {
+  "parts": [
+   {
+    "p": "de-",
+    "m": "下に・完全に"
+   },
+   {
+    "p": "note",
+    "m": "記す"
+   }
+  ],
+  "story": "ラテン語denotare「はっきり印を付けて表す」から。記号や言葉で対象を指し示す→「示す・意味する」。",
+  "note": "note・connoteのnotも「印・記す」。"
+ },
+ "dilute": {
+  "parts": [
+   {
+    "p": "di(dis)",
+    "m": "離して"
+   },
+   {
+    "p": "lute",
+    "m": "洗う"
+   }
+  ],
+  "story": "ラテン語diluere「洗い流して薄める」の過去分詞から。水を加えて濃さや強さを弱くする→「薄める・弱める」。",
+  "note": "deluge（大洪水）も同じ語根。"
+ },
+ "dissipate": {
+  "parts": [
+   {
+    "p": "dis-",
+    "m": "四方に"
+   },
+   {
+    "p": "sip",
+    "m": "投げる"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語dissipare「あちこちに投げ散らす」から。霧や不安が散って消える、また金や時間を無駄に散らす→「消散する・浪費する」。",
+  "note": "dissipationも同じ語根。"
+ },
+ "encroach": {
+  "parts": [
+   {
+    "p": "en-",
+    "m": "中に"
+   },
+   {
+    "p": "croach(croc)",
+    "m": "かぎ爪"
+   }
+  ],
+  "story": "古フランス語encrochier「かぎで引っかけて奪う」から（ゲルマン語由来のcroc「かぎ」）。じわじわと他人の領域に入り込む→「侵害する・侵入する」。",
+  "note": "crook（曲がった物・かぎ）も同じ語源。"
+ },
+ "ensue": {
+  "parts": [
+   {
+    "p": "en(in)",
+    "m": "中に"
+   },
+   {
+    "p": "sue",
+    "m": "追う"
+   }
+  ],
+  "story": "古フランス語ensivre「後に続いて起こる」から（ラテン語insequi「追い従う」に由来）。出来事のすぐ後に結果として現れる→「続いて起こる・結果として生じる」。",
+  "note": "pursue・sue・sequelのsu/seqも「追う」。"
+ },
+ "envisage": {
+  "parts": [
+   {
+    "p": "en-",
+    "m": "中に"
+   },
+   {
+    "p": "vis",
+    "m": "見る"
+   },
+   {
+    "p": "-age",
+    "m": "名詞系語尾"
+   }
+  ],
+  "story": "フランス語envisager「顔を真正面に見る」から（visage「顔」に由来）。心の中で未来の姿を思い浮かべる→「心に描く・想定する」。",
+  "note": "vision・visible・visitのvisも「見る」。"
+ },
+ "excavate": {
+  "parts": [
+   {
+    "p": "ex-",
+    "m": "外へ"
+   },
+   {
+    "p": "cav",
+    "m": "くぼみ"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語excavare「くり抜いてくぼみを作る」から（cavus「空洞の」に由来）。土を掘り起こして中から取り出す→「発掘する・掘る」。",
+  "note": "cave・cavity・concaveのcavも「空洞」。"
+ },
+ "exemplify": {
+  "parts": [
+   {
+    "p": "exempl",
+    "m": "手本"
+   },
+   {
+    "p": "-ify",
+    "m": "〜にする"
+   }
+  ],
+  "story": "中世ラテン語exemplificare「例を挙げて示す」から（ラテン語exemplum「見本」に由来）。具体的な実例として性質を体現する→「例示する・典型となる」。",
+  "note": "example・exemplaryも同じ語根。"
+ },
+ "expedite": {
+  "parts": [
+   {
+    "p": "ex-",
+    "m": "外へ"
+   },
+   {
+    "p": "ped",
+    "m": "足"
+   },
+   {
+    "p": "-ite",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語expedire「足かせを外して自由にする」の過去分詞から。邪魔を取り除いて物事が速く進むようにする→「促進する・迅速に処理する」。",
+  "note": "impede・pedal・pedestrianのpedも「足」。"
+ },
+ "fortify": {
+  "parts": [
+   {
+    "p": "fort",
+    "m": "強い"
+   },
+   {
+    "p": "-ify",
+    "m": "〜にする"
+   }
+  ],
+  "story": "後期ラテン語fortificare「強くする」から（fortis「強い」に由来）。城や体・栄養を補強して頑丈にする→「強化する・要塞化する」。",
+  "note": "fort・effort・comfortのfortも「強い」。"
+ },
+ "galvanize": {
+  "parts": [
+   {
+    "p": "galvan",
+    "m": "ガルヴァーニ"
+   },
+   {
+    "p": "-ize",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "イタリアの科学者ルイジ・ガルヴァーニの名に由来するフランス語galvaniserから。電気刺激で動かすように、人や組織に勢いをつける、また金属をめっきする→「奮起させる・亜鉛めっき」。",
+  "note": "galvanic（電気的な）も同じ人名由来。"
+ },
+ "garner": {
+  "parts": [],
+  "story": "古フランス語gernier「穀物倉」から。元はラテン語granarium（穀物貯蔵庫）。穀物を倉に蓄える→「集める・獲得する」。",
+  "note": "grain（穀物）・granary（穀物倉）も同じ「穀物」の語根。"
+ },
+ "incur": {
+  "parts": [
+   {
+    "p": "in",
+    "m": "〜の中へ"
+   },
+   {
+    "p": "cur",
+    "m": "走る"
+   }
+  ],
+  "story": "ラテン語incurrere「〜に走り込む・ぶつかる」から。不都合な事態へ飛び込む→「招く」「損失・費用を負う」。",
+  "note": "occur・recur・currentのcur/currも「走る」。"
+ },
+ "infringe": {
+  "parts": [
+   {
+    "p": "in",
+    "m": "〜に対して"
+   },
+   {
+    "p": "fringe(frangere)",
+    "m": "壊す"
+   }
+  ],
+  "story": "ラテン語infringere「打ち壊す・弱める」から。法やルールを打ち壊して踏み越える→「侵害する」。",
+  "note": "fraction・fragile・fragmentのfrac/fragも「壊す」。"
+ },
+ "insulate": {
+  "parts": [
+   {
+    "p": "insul",
+    "m": "島"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語insula「島」から。周囲から切り離して島のようにする→電気や熱を通さない→「絶縁する・隔離する」。",
+  "note": "isolate・peninsulaも同じ「島」の語根。"
+ },
+ "intercept": {
+  "parts": [
+   {
+    "p": "inter",
+    "m": "間に"
+   },
+   {
+    "p": "cept",
+    "m": "取る"
+   }
+  ],
+  "story": "ラテン語intercipere「間で奪い取る」から。届く途中で割り込んで受け止める→「傍受する・途中で奪う」。",
+  "note": "accept・concept・exceptのceptも「取る」。"
+ },
+ "inundate": {
+  "parts": [
+   {
+    "p": "in",
+    "m": "〜の中へ"
+   },
+   {
+    "p": "und",
+    "m": "波"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語inundare「あふれさせる」から。波のように水が流れ込む→人も依頼も押し寄せる→「殺到させる・氾濫させる」。",
+  "note": "abundant・redundantのundも「波・あふれる」。"
+ },
+ "nullify": {
+  "parts": [
+   {
+    "p": "null",
+    "m": "無の"
+   },
+   {
+    "p": "-ify",
+    "m": "〜にする"
+   }
+  ],
+  "story": "後期ラテン語nullificare「無にする」から。効力をゼロにして取り払う→「無効にする・取り消す」。",
+  "note": "null（無効な）・annul（取り消す）も同じnull。"
+ },
+ "oust": {
+  "parts": [],
+  "story": "古フランス語oster「取り除く」から。元はラテン語obstare（邪魔をする）。英語のoutとは無関係。地位から追い払う→「追い出す・失脚させる」。",
+  "note": "obstacle（障害）も同じobstareの流れ。"
+ },
+ "patronize": {
+  "parts": [
+   {
+    "p": "patron",
+    "m": "保護者"
+   },
+   {
+    "p": "-ize",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語patronus「保護者・後援者」から。保護者として世話をする→「ひいきにする」。上から目線で接する→「見下す」。",
+  "note": "patron（後援者）・patriot（愛国者）も同じpater（父）由来。"
+ },
+ "permeate": {
+  "parts": [
+   {
+    "p": "per",
+    "m": "通して"
+   },
+   {
+    "p": "me",
+    "m": "行く・通る"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語permeare「通り抜ける」から。液体や匂いが中まで通り抜ける→「浸透する・行き渡る」。"
+ },
+ "preside": {
+  "parts": [
+   {
+    "p": "pre",
+    "m": "前に"
+   },
+   {
+    "p": "side(sedere)",
+    "m": "座る"
+   }
+  ],
+  "story": "ラテン語praesidere「前の席に座って守る」から。会議の上座に座って取り仕切る→「司会する・統括する」。",
+  "note": "president・reside・subsideのsidも「座る」。"
+ },
+ "rebuke": {
+  "parts": [
+   {
+    "p": "re",
+    "m": "後ろへ"
+   },
+   {
+    "p": "buke",
+    "m": "打つ"
+   }
+  ],
+  "story": "アングロ・ノルマン語rebuker「打ち返す・はねつける」から（古フランス語buchier「打つ・切る」に由来）。言葉で厳しく打ち返す→「叱責する・非難」。"
+ },
+ "recede": {
+  "parts": [
+   {
+    "p": "re",
+    "m": "後ろへ"
+   },
+   {
+    "p": "cede",
+    "m": "行く・退く"
+   }
+  ],
+  "story": "ラテン語recedere「後ろへ退く」から。潮や記憶、距離が引いていく→「後退する・遠のく」。",
+  "note": "precede・exceed・proceedのced/ceedも「行く」。"
+ },
+ "rehabilitate": {
+  "parts": [
+   {
+    "p": "re",
+    "m": "再び"
+   },
+   {
+    "p": "habil",
+    "m": "適した・能力"
+   },
+   {
+    "p": "-itate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "中世ラテン語rehabilitare「再び資格を与える」から。元の状態や社会生活へ戻す→「更生させる・復興させる」。",
+  "note": "able・abilityも同じラテン語habilis（扱いやすい・適した）由来。"
+ },
+ "reiterate": {
+  "parts": [
+   {
+    "p": "re",
+    "m": "再び"
+   },
+   {
+    "p": "iter",
+    "m": "繰り返し"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語reiterare「もう一度繰り返す」から。大事な点を何度も重ねて伝える→「繰り返す・重ねて言う」。",
+  "note": "iterate（反復する）も同じiter。"
+ },
+ "rejuvenate": {
+  "parts": [
+   {
+    "p": "re",
+    "m": "再び"
+   },
+   {
+    "p": "juven",
+    "m": "若い"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語juvenis「若い」にre-を付けた語。再び若々しい状態へ戻す→「若返らせる・活性化する」。",
+  "note": "juvenile（少年の）・juniorも同じ「若い」の語根。"
+ },
+ "relegate": {
+  "parts": [
+   {
+    "p": "re",
+    "m": "後ろへ"
+   },
+   {
+    "p": "leg",
+    "m": "送る・遣わす"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語relegare「遠ざける・追放する」から。中心から低い立場や遠くへ送る→「格下げする・追いやる」。",
+  "note": "delegate（派遣する・代表）のlegも同じ「遣わす」。"
+ },
+ "repeal": {
+  "parts": [
+   {
+    "p": "re",
+    "m": "元へ"
+   },
+   {
+    "p": "peal(appeal)",
+    "m": "呼ぶ"
+   }
+  ],
+  "story": "古フランス語rapeler「呼び戻す・取り消す」から（re-「元へ」とapeler「呼ぶ」の合成）。一度出した法律を呼び戻して取り消す→「廃止する」。",
+  "note": "appeal（訴える）も同じ古フランス語apelerから。"
+ },
+ "saturate": {
+  "parts": [
+   {
+    "p": "satur",
+    "m": "満たされた"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語saturare「たっぷり満たす」から。これ以上入らないほど満たす→「飽和させる・浸す」。",
+  "note": "satisfy（満足させる）のsatも同じ「十分な」。"
+ },
+ "skew": {
+  "parts": [],
+  "story": "古北フランス語eskiuer「避ける・横にそれる」から。斜めに逸れる→公平さを欠いた方向にずらす→「歪める・偏らせる」。",
+  "note": "eschew（避ける）・shy（恥ずかしがり屋の）と同源。"
+ },
+ "smuggle": {
+  "parts": [],
+  "story": "低地ドイツ語またはオランダ語由来で、こっそり運ぶ意味から。関税や法の目を盗んで運ぶ→「密輸する・こっそり持ち込む」。"
+ },
+ "subsidize": {
+  "parts": [
+   {
+    "p": "sub",
+    "m": "下に"
+   },
+   {
+    "p": "sid",
+    "m": "座る"
+   },
+   {
+    "p": "-ize",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語subsidium「予備隊・援助」から。後ろに控えて支える→資金を出して支える→「補助金を出す」。",
+  "note": "subsidy（補助金）・reside（住む）のsidも「座る」。"
+ },
+ "surmount": {
+  "parts": [
+   {
+    "p": "sur",
+    "m": "上に"
+   },
+   {
+    "p": "mount",
+    "m": "登る"
+   }
+  ],
+  "story": "古フランス語surmonter「上へ乗り越える」から。壁や山を越えて上に立つ→「克服する・乗り越える」。",
+  "note": "mount（登る・山）・amount（合計になる）も同じmount。"
+ },
+ "tamper": {
+  "parts": [],
+  "story": "元はtemper（混ぜて調整する）の異形という説が有力。仕事などで混ぜていじる→勝手な目的で手を加える→「不正に手を加える」。",
+  "note": "temper（鍛える・和らげる）と同源。"
+ },
+ "tarnish": {
+  "parts": [],
+  "story": "由来ははっきりしない。古フランス語ternir「曇らせる・くすませる」に由来するという説がある。金属がくすむ→信用を傷つける→「汚す」。"
+ },
+ "unveil": {
+  "parts": [
+   {
+    "p": "un",
+    "m": "〜を外す"
+   },
+   {
+    "p": "veil",
+    "m": "覆い"
+   }
+  ],
+  "story": "英語のun-と古フランス語由来のveil（覆い・ベール）から。覆いを取って姿を現す→「公表する・除幕する」。",
+  "note": "reveal（明らかにする）も同じラテン語velum（覆い）由来。"
+ },
+ "waive": {
+  "parts": [],
+  "story": "アングロ・ノルマン語wayver「見捨てる・放棄する」から。権利を主張せずに手放す→「放棄する・免除する」。",
+  "note": "waif（捨て子・漂流物）と同源。"
+ },
+ "wane": {
+  "parts": [],
+  "story": "古英語wanian「減る・欠ける」から。勢いや光が少しずつ減っていく→「衰える・欠ける」。",
+  "note": "want（不足・欲しい）も同じ「欠ける」の語根。"
+ },
+ "affiliate": {
+  "parts": [
+   {
+    "p": "af(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "fili",
+    "m": "息子"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "中世ラテン語affiliare「養子にする」から。子会社や仲間として組み入れる→「提携する・系列会社」。",
+  "note": "filial（子の）も同じラテン語filius（息子）由来。"
+ },
+ "condense": {
+  "parts": [
+   {
+    "p": "con",
+    "m": "ともに・完全に"
+   },
+   {
+    "p": "dense",
+    "m": "濃い・密な"
+   }
+  ],
+  "story": "ラテン語condensare「ぎっしり詰める」から。隙間をなくして濃くする→長い文を短くまとめる→「凝縮する・要約する」。",
+  "note": "dense（密な）・density（密度）も同じdense。"
+ },
+ "counteract": {
+  "parts": [
+   {
+    "p": "counter",
+    "m": "反対に"
+   },
+   {
+    "p": "act",
+    "m": "働く・行う"
+   }
+  ],
+  "story": "英語のcounter-とactの組み合わせ。相手の作用に対して逆向きに働く→「打ち消す・中和する」。",
+  "note": "counter（反撃する）・react（反応する）も同じ語根。"
+ },
+ "encapsulate": {
+  "parts": [
+   {
+    "p": "en",
+    "m": "中に"
+   },
+   {
+    "p": "capsul",
+    "m": "小箱"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語capsula「小さな箱」から。小箱や殻にぎゅっと収める→要点を短くまとめる→「要約する・包み込む」。",
+  "note": "capsule（カプセル）も同じcapsula。"
+ },
+ "forgo": {
+  "parts": [
+   {
+    "p": "for",
+    "m": "離れて・なしに"
+   },
+   {
+    "p": "go",
+    "m": "行く"
+   }
+  ],
+  "story": "古英語forgan「〜なしで行く・通り過ぎる」から。手に入れられるものを取らずに通り過ぎる→「控える・なしで済ます」。",
+  "note": "forbid（禁じる）・forget（忘れる）のfor-も同じ否定・離脱。"
+ },
+ "implicate": {
+  "parts": [
+   {
+    "p": "im(in)",
+    "m": "中に"
+   },
+   {
+    "p": "plic",
+    "m": "折る・絡める"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語implicare「折り込む・絡ませる」から。事件や問題の中に絡め込む→「関与させる・巻き込む」。",
+  "note": "complicate（複雑にする）・implicit（暗黙の）も同じplic。"
+ },
+ "ingest": {
+  "parts": [
+   {
+    "p": "in",
+    "m": "中に"
+   },
+   {
+    "p": "gest",
+    "m": "運ぶ"
+   }
+  ],
+  "story": "ラテン語ingerere「中へ運び入れる」から。食べ物などを体の中に取り入れる→「摂取する・取り込む」。",
+  "note": "digest（消化する）・suggest（提案する）のgestも「運ぶ」。"
+ },
+ "obligate": {
+  "parts": [
+   {
+    "p": "ob",
+    "m": "〜に対して"
+   },
+   {
+    "p": "lig",
+    "m": "結ぶ"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語obligare「縛り付ける」から。約束や法で責任に結び付ける→「義務付ける」。",
+  "note": "obligation（義務）・ligament（靱帯）のligも「結ぶ」。"
+ },
+ "perpetrate": {
+  "parts": [
+   {
+    "p": "per",
+    "m": "完全に"
+   },
+   {
+    "p": "petr",
+    "m": "成し遂げる"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語perpetrare「最後まで成し遂げる」から。主に悪事や犯罪をやり遂げる→「犯す」「犯罪を実行する」。"
+ },
+ "refurbish": {
+  "parts": [
+   {
+    "p": "re",
+    "m": "再び"
+   },
+   {
+    "p": "furbish",
+    "m": "磨く"
+   }
+  ],
+  "story": "古フランス語refourbir「再び磨き上げる」に倣った語。古くなったものを磨いて整える→「改装する・一新する」。"
+ },
+ "stagger": {
+  "parts": [],
+  "story": "古ノルド語stakraに近く、オランダ語やデンマーク語とも同源。ふらついて足元が定まらない→衝撃でよろめく→時間をずらす→「よろめく・仰天させる・ずらす」。"
+ },
+ "subvert": {
+  "parts": [
+   {
+    "p": "sub",
+    "m": "下から"
+   },
+   {
+    "p": "vert",
+    "m": "回す・覆す"
+   }
+  ],
+  "story": "ラテン語subvertere「下からひっくり返す」から。体制や秩序を根底から倒す→「覆す・転覆させる」。",
+  "note": "convert・invert・reverseのvert/versも「回す・変える」。"
+ },
+ "unearth": {
+  "parts": [
+   {
+    "p": "un",
+    "m": "反対に・外へ"
+   },
+   {
+    "p": "earth",
+    "m": "土"
+   }
+  ],
+  "story": "英語のun-とearth（土・地面）から。土の中から外へ掘り出す→隠れた事実を見つける→「発掘する・明るみに出す」。",
+  "note": "earth（地球・土）・earthy（土っぽい）と同じ。"
+ },
+ "uproot": {
+  "parts": [
+   {
+    "p": "up",
+    "m": "上へ"
+   },
+   {
+    "p": "root",
+    "m": "根"
+   }
+  ],
+  "story": "英語のup（引き上げる）とroot（根）から。根ごと引き抜く→住み慣れた土地から引き離す→「根こそぎにする・故郷を離れさせる」。",
+  "note": "root（根）と同じ。"
+ },
+ "affluence": {
+  "parts": [
+   {
+    "p": "af(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "flu",
+    "m": "流れる"
+   },
+   {
+    "p": "-ence",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語affluentia「流れ込むこと・豊富さ」から。富がどんどん流れ込んでくる状態→「豊かさ・裕福」。",
+  "note": "fluid（流体）・fluent（流暢な）のfluも「流れる」。"
+ },
+ "amenity": {
+  "parts": [
+   {
+    "p": "amen",
+    "m": "心地よい"
+   },
+   {
+    "p": "-ity",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語amoenus「快い・楽しい」から。語源のさらに先は不明。心地よさをもたらすもの→「快適設備・生活の便宜」。"
+ },
+ "arbitration": {
+  "parts": [
+   {
+    "p": "arbitr",
+    "m": "審判"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語arbitrari「審判する・判断する」から。中立の第三者が間に入って裁く→「仲裁・調停」。",
+  "note": "arbitrary（恣意的な）・arbiter（仲裁者）も同じ語根。"
+ },
+ "coherence": {
+  "parts": [
+   {
+    "p": "co",
+    "m": "ともに"
+   },
+   {
+    "p": "her",
+    "m": "くっつく"
+   },
+   {
+    "p": "-ence",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語cohaerentia「結びついていること」から。考えや文どうしがしっかりつながる→「一貫性・筋が通ること」。",
+  "note": "adhere（付着する）・cohesive（結束した）のher/hesも「くっつく」。"
+ },
+ "cohesion": {
+  "parts": [
+   {
+    "p": "co",
+    "m": "ともに"
+   },
+   {
+    "p": "hes",
+    "m": "くっつく"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語cohaesio「結合・付着」から。分子や人がバラバラにならず結びつく力→「結束・まとまり」。",
+  "note": "coherence（一貫性）・adhesive（接着剤）も同じ語根。"
+ },
+ "constituent": {
+  "parts": [
+   {
+    "p": "con",
+    "m": "ともに"
+   },
+   {
+    "p": "stitu",
+    "m": "立てる・置く"
+   },
+   {
+    "p": "-ent",
+    "m": "名詞・形容詞語尾"
+   }
+  ],
+  "story": "ラテン語constituere「一緒に並べて構成する」から。全体を作る部品や、議員を選ぶ人→「構成要素・有権者」。",
+  "note": "constitute（構成する）・institute（機関）のstituも「立てる」。"
+ },
+ "constraint": {
+  "parts": [
+   {
+    "p": "con",
+    "m": "ともに"
+   },
+   {
+    "p": "strain",
+    "m": "締める"
+   },
+   {
+    "p": "-t",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語constringere「ぎゅっと締め付ける」から。動きや選択を縛って制限する→「制約・拘束」。",
+  "note": "restrict（制限する）・strict（厳しい）と同系統の「締める」語根。"
+ },
+ "discrepancy": {
+  "parts": [
+   {
+    "p": "dis",
+    "m": "離れて"
+   },
+   {
+    "p": "crep",
+    "m": "鳴る・きしむ"
+   },
+   {
+    "p": "-ancy",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語discrepare「音が調和しない・食い違う」から。二つの報告や数値のつじつまが合わない→「食い違い・不一致」。"
+ },
+ "drawback": {
+  "parts": [
+   {
+    "p": "draw",
+    "m": "引く"
+   },
+   {
+    "p": "back",
+    "m": "後ろへ"
+   }
+  ],
+  "story": "英語のdrawとbackから。前へ進もうとするものを後ろに引き戻す要因→「欠点・不利な点」。",
+  "note": "withdraw（撤回する）と同じdraw。"
+ },
+ "embargo": {
+  "parts": [],
+  "story": "スペイン語embargar「差し押さえる・阻む」から。元は俗ラテン語imbarricare（かんぬきで閉じる）。貿易や港を塞ぐ→「禁輸・通商停止」。",
+  "note": "bar（棒・障壁）・barrier（障壁）と同じ「棒・柵」の語根。"
+ },
+ "feasibility": {
+  "parts": [
+   {
+    "p": "feas",
+    "m": "できる"
+   },
+   {
+    "p": "-ibil",
+    "m": "〜できる"
+   },
+   {
+    "p": "-ity",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "アングロ・ノルマン語fesable「実行できる」から。元はラテン語facere（作る・行う）。実際にやれるかどうか→「実現可能性」。",
+  "note": "feasible（実現可能な）・fact・factorも同じfac/feas（行う）。"
+ },
+ "fluctuation": {
+  "parts": [
+   {
+    "p": "fluctu",
+    "m": "波立つ"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語fluctuare「波のように揺れ動く」から。価格や温度が上下に揺れる→「変動」。",
+  "note": "flux（流動・絶え間ない変化）と同じ「流れる・波」の語根。"
+ },
+ "grievance": {
+  "parts": [
+   {
+    "p": "griev",
+    "m": "重く苦しめる"
+   },
+   {
+    "p": "-ance",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "古フランス語grievance「苦しみ・不平」から。元はラテン語gravis（重い）。重荷に感じる扱いや被害→「不満・苦情」。",
+  "note": "grief（悲しみ）・grave（重大な）・gravity（重力）も同じgravis。"
+ },
+ "impetus": {
+  "parts": [
+   {
+    "p": "im(in)",
+    "m": "〜へ"
+   },
+   {
+    "p": "pet",
+    "m": "突進する・求める"
+   },
+   {
+    "p": "-us",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語impetus「突進・勢い」から。前へ突き進む勢いや刺激→「推進力・弾み」。",
+  "note": "compete（競う）・repeat（繰り返す）のpetも「求める・向かう」。"
+ },
+ "parameter": {
+  "parts": [
+   {
+    "p": "para",
+    "m": "横に"
+   },
+   {
+    "p": "meter",
+    "m": "測るもの"
+   }
+  ],
+  "story": "ギリシャ語para-（そばに）とmetron（尺度）から作った学術語。基準となる測定値→「範囲・条件・変数」。",
+  "note": "meter（計器）・symmetry（対称）のmeter/metrも「測る」。"
+ },
+ "periphery": {
+  "parts": [
+   {
+    "p": "peri",
+    "m": "周りに"
+   },
+   {
+    "p": "pher",
+    "m": "運ぶ"
+   },
+   {
+    "p": "-y",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ギリシャ語periphereia「円周・外周」から。中心の周りを巡る外側の線→中心から外れた場所→「周辺・周縁」。",
+  "note": "perimeter（周囲の長さ）のperi-も同じ「周り」。"
+ },
+ "pitfall": {
+  "parts": [
+   {
+    "p": "pit",
+    "m": "穴"
+   },
+   {
+    "p": "fall",
+    "m": "落ちる・わな"
+   }
+  ],
+  "story": "中英語pitfalle「動物の落とし穴わな」から。地面に隠した穴にはまる→うっかり陥る危険→「落とし穴・隠れた危険」。",
+  "note": "pit（穴）・fall（落ちる）の複合語。"
+ },
+ "repercussion": {
+  "parts": [
+   {
+    "p": "re",
+    "m": "後ろへ"
+   },
+   {
+    "p": "per",
+    "m": "通して"
+   },
+   {
+    "p": "cuss",
+    "m": "打つ"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語repercussio「跳ね返り・反響」から。打った衝撃が跳ね返ってくる→出来事のあとに広がる→「影響・反響」。",
+  "note": "percussion（打楽器）・concussion（脳震盪）のcussも「打つ」。"
+ },
+ "upheaval": {
+  "parts": [
+   {
+    "p": "up",
+    "m": "上へ"
+   },
+   {
+    "p": "heav",
+    "m": "持ち上げる"
+   },
+   {
+    "p": "-al",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "英語のupとheave（重く持ち上げる）から。地面が下から突き上がるように動く→社会や状況の大きな揺れ→「大変動・激変」。",
+  "note": "heave（持ち上げる）・heavy（重い）も同じ語根。"
+ },
+ "windfall": {
+  "parts": [
+   {
+    "p": "wind",
+    "m": "風"
+   },
+   {
+    "p": "fall",
+    "m": "落ちるもの"
+   }
+  ],
+  "story": "英語のwindとfallから。風で木から落ちてきた果実や枝→労せず手に入る恵み→「思わぬ収入・棚ぼた」。",
+  "note": "wind（風）・fall（落ちる）の複合語。"
+ },
+ "attrition": {
+  "parts": [
+   {
+    "p": "at(ad)",
+    "m": "〜に対して"
+   },
+   {
+    "p": "trit",
+    "m": "こする"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語attritio「こすり減らすこと」から。摩擦で削れるように人員や勢いが少しずつ減る→「減少・消耗」。",
+  "note": "trite（ありふれた）・detriment（損害）のtritも「こする」。"
+ },
+ "catalyst": {
+  "parts": [
+   {
+    "p": "cata",
+    "m": "下へ・完全に"
+   },
+   {
+    "p": "lys",
+    "m": "緩める・解く"
+   },
+   {
+    "p": "-t",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ギリシャ語katalysis「分解・溶解」から作った語。自らは変わらず反応を早める物質→変化を促すもの→「触媒・きっかけ」。",
+  "note": "analysis（分析）・dialysis（透析）のlysも「解く」。"
+ },
+ "credential": {
+  "parts": [
+   {
+    "p": "cred",
+    "m": "信じる"
+   },
+   {
+    "p": "-ential",
+    "m": "名詞・形容詞語尾"
+   }
+  ],
+  "story": "中世ラテン語credentia「信頼・信任」から。相手を信用してよいと証明する書類→「資格・資格証明書」。",
+  "note": "credit（信用）・credible（信頼できる）のcredも「信じる」。"
+ },
+ "hallmark": {
+  "parts": [
+   {
+    "p": "hall",
+    "m": "建物・組合"
+   },
+   {
+    "p": "mark",
+    "m": "印"
+   }
+  ],
+  "story": "ロンドンの金銀細工師会館Goldsmiths Hallで純度保証の刻印を押したことから。確かな品質の印→「特徴・品質証明」。",
+  "note": "hall（会館）・mark（印）の複合語。"
+ },
+ "loophole": {
+  "parts": [
+   {
+    "p": "loop",
+    "m": "のぞき穴・狭い穴"
+   },
+   {
+    "p": "hole",
+    "m": "穴"
+   }
+  ],
+  "story": "中世オランダ語lupen（じっと見る）に近い語とholeの組み合わせ。城壁の狭い隙間→法や規則の抜け道→「抜け穴」。",
+  "note": "hole（穴）と同じ。"
+ },
+ "precursor": {
+  "parts": [
+   {
+    "p": "pre",
+    "m": "前に"
+   },
+   {
+    "p": "curs",
+    "m": "走る"
+   },
+   {
+    "p": "-or",
+    "m": "人・もの"
+   }
+  ],
+  "story": "ラテン語praecursor「先を走る人」から。本隊より前に走って知らせる存在→「前兆・先駆け」。",
+  "note": "occur・current・courseのcur/cursも「走る」。"
+ },
+ "pretense": {
+  "parts": [
+   {
+    "p": "pre",
+    "m": "前に"
+   },
+   {
+    "p": "tens",
+    "m": "伸ばす"
+   },
+   {
+    "p": "-e",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語praetendere「前に差し出す・言い訳にする」から。本心を隠して別の姿を見せる→「見せかけ・ふり」。",
+  "note": "pretend（ふりをする）・tension（緊張）のtend/tensも「伸ばす」。"
+ },
+ "ambivalent": {
+  "parts": [
+   {
+    "p": "ambi",
+    "m": "両方の"
+   },
+   {
+    "p": "val",
+    "m": "力・価値"
+   },
+   {
+    "p": "-ent",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ドイツ語Ambivalenz（ラテン語ambi-とvalereから造語）由来。相反する二つの価値が同時に働く→「相反する感情を持つ」。",
+  "note": "ambiguous（曖昧な）のambi-も「両方」、value（価値）のvalも「力」。"
+ },
+ "analogous": {
+  "parts": [
+   {
+    "p": "ana",
+    "m": "上に・従って"
+   },
+   {
+    "p": "log",
+    "m": "比・言葉"
+   },
+   {
+    "p": "-ous",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語analogos「比例した・対応した」から。構造や働きが似通っている→「類似した」。",
+  "note": "analogy（類推）・logic（論理）のlogも「言葉・比」。"
+ },
+ "astute": {
+  "parts": [],
+  "story": "ラテン語astutus「抜け目のない・賢い」から。それより前の由来ははっきりしない。鋭く状況を見抜く→「抜け目ない・鋭い」。"
+ },
+ "audacious": {
+  "parts": [
+   {
+    "p": "aud",
+    "m": "あえてする"
+   },
+   {
+    "p": "-acious",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語audacia「大胆さ・厚かましさ」から。危険を恐れずに踏み込む→「大胆な・図々しい」。",
+  "note": "audacity（大胆さ）も同じaudere（あえてする）。"
+ },
+ "brittle": {
+  "parts": [
+   {
+    "p": "britt",
+    "m": "砕く"
+   },
+   {
+    "p": "-le",
+    "m": "〜しやすい"
+   }
+  ],
+  "story": "古英語bryttan「砕く・壊す」から。衝撃を加えるとすぐに砕けやすい→「もろい・壊れやすい」。"
+ },
+ "cohesive": {
+  "parts": [
+   {
+    "p": "co",
+    "m": "ともに"
+   },
+   {
+    "p": "hes",
+    "m": "くっつく"
+   },
+   {
+    "p": "-ive",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語cohaesus（結合した）から。部分どうしが離れずしっかり結びつく→「結束した・まとまりのある」。",
+  "note": "cohesion（結束）・adhesive（接着剤）のhesも「くっつく」。"
+ },
+ "disparate": {
+  "parts": [
+   {
+    "p": "dis",
+    "m": "離れて"
+   },
+   {
+    "p": "par",
+    "m": "整える・置く"
+   },
+   {
+    "p": "-ate",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語disparare「切り離す」から。後にdispar（不均等な）の意味に影響を受けた（両者は別語根）。互いに異質で比べられない→「異種の・全く異なる」。"
+ },
+ "flagrant": {
+  "parts": [
+   {
+    "p": "flagr",
+    "m": "燃える"
+   },
+   {
+    "p": "-ant",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語flagrare「燃え上がる・輝く」から。炎のように隠せないほど目立つ悪事→「目に余る・甚だしい」。",
+  "note": "flame（炎）と同じ「輝く・燃える」の印欧語根に由来。"
+ },
+ "inadvertent": {
+  "parts": [
+   {
+    "p": "in",
+    "m": "〜でない"
+   },
+   {
+    "p": "ad",
+    "m": "〜へ"
+   },
+   {
+    "p": "vert",
+    "m": "向ける"
+   },
+   {
+    "p": "-ent",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語advertere「注意を向ける」に否定のin-を付けた語。注意が向いていない→「不注意の・うっかりした」。",
+  "note": "advert（注意を向ける）・convert（変える）のvertも「向ける」。"
+ },
+ "incidental": {
+  "parts": [
+   {
+    "p": "in",
+    "m": "中に"
+   },
+   {
+    "p": "cid",
+    "m": "落ちる"
+   },
+   {
+    "p": "-ental",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語incidere「偶然降りかかる」から。本筋の横にたまたま落ちてくる→「付随的な・偶然の」。",
+  "note": "accident（事故）・incident（出来事）のcidも「落ちる」。"
+ },
+ "judicious": {
+  "parts": [
+   {
+    "p": "judic",
+    "m": "判断"
+   },
+   {
+    "p": "-ious",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語judicium「判断・分別」から。しっかり見極めて決断できる→「賢明な・思慮深い」。",
+  "note": "judge（判断する）・judicial（司法の）も同じjudic。"
+ },
+ "marginal": {
+  "parts": [
+   {
+    "p": "margin",
+    "m": "縁・余白"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語margo「縁・境界」から。中心ではなく端に追いやられた→取るに足りない→「わずかな・周辺的な」。",
+  "note": "margin（余白・差）も同じmargo。"
+ },
+ "menial": {
+  "parts": [],
+  "story": "アングロ・ノルマン語meinee「家来・召使いの一団」から。元はラテン語mansionata（家の人々）。召使いの仕事のような→「単調な・卑しい」。",
+  "note": "mansion（大邸宅）・remain（残る）と同じmanere（留まる）の流れ。"
+ },
+ "negligible": {
+  "parts": [
+   {
+    "p": "neg",
+    "m": "〜でない"
+   },
+   {
+    "p": "lig",
+    "m": "選ぶ・拾う"
+   },
+   {
+    "p": "-ible",
+    "m": "〜できる"
+   }
+  ],
+  "story": "ラテン語neglegere「拾わずに無視する」から。放っておいても問題ないほど小さい→「無視できるほどの」。",
+  "note": "neglect（無視する）・negligence（怠慢）も同じ語根。"
+ },
+ "overt": {
+  "parts": [],
+  "story": "古フランス語overt「開かれた」から。元はラテン語apertus（開いた）。外から隠さず開かれている→「公然の・明白な」。",
+  "note": "aperture（開口部）と同じapertus由来。"
+ },
+ "rudimentary": {
+  "parts": [
+   {
+    "p": "rud",
+    "m": "粗い・未加工"
+   },
+   {
+    "p": "-iment",
+    "m": "名詞語尾"
+   },
+   {
+    "p": "-ary",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語rudis「粗削りの・未発達の」から。まだ形が整っていない最初の段階→「初歩的な・基本の」。",
+  "note": "rude（粗野な）・rudiment（基礎）も同じrudis。"
+ },
+ "sparse": {
+  "parts": [
+   {
+    "p": "spars",
+    "m": "まき散らす"
+   },
+   {
+    "p": "-e",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語sparsus「まき散らされた」から。あちこちに離れて存在する→密度が低い→「まばらな・乏しい」。",
+  "note": "disperse（散らす）も同じラテン語spargereから。"
+ },
+ "sporadic": {
+  "parts": [
+   {
+    "p": "sporad",
+    "m": "散らばった"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語sporadikos「まき散らされた」から。種をまいたようにあちこちに時々現れる→「散発的な・時々の」。",
+  "note": "spore（胞子）・diaspora（離散）も同じ語根。"
+ },
+ "anecdotal": {
+  "parts": [
+   {
+    "p": "an",
+    "m": "〜でない"
+   },
+   {
+    "p": "ec",
+    "m": "外へ"
+   },
+   {
+    "p": "dot",
+    "m": "与えた"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語anekdotos「未公開の・公表されていない話」から。個人的な面白い話止まりで統計的裏付けがない→「逸話的な・裏付けの乏しい」。",
+  "note": "anecdote（逸話）の派生語。"
+ },
+ "concurrent": {
+  "parts": [
+   {
+    "p": "con",
+    "m": "ともに"
+   },
+   {
+    "p": "curr",
+    "m": "走る"
+   },
+   {
+    "p": "-ent",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語concurrere「一緒に走る・出会う」から。二つ以上のことが同じ時間に走る→「同時の・並行する」。",
+  "note": "current（流れ）・occur（起こる）のcur/currも「走る」。"
+ },
+ "expedient": {
+  "parts": [
+   {
+    "p": "ex",
+    "m": "外へ"
+   },
+   {
+    "p": "ped",
+    "m": "足"
+   },
+   {
+    "p": "-ient",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語expedire「足かせを外して身軽にする・進める」から。目的にかなって手っ取り早い→「好都合な・便法」。",
+  "note": "pedal（ペダル）・impede（妨げる）のpedも「足」。"
+ },
+ "holistic": {
+  "parts": [
+   {
+    "p": "hol",
+    "m": "全体"
+   },
+   {
+    "p": "-istic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語holos「全体の・完全な」から。部分ではなく全体を一つのまとまりとして見る→「全体論的な・包括的な」。",
+  "note": "catholic（普遍的な）・holocaustも同じholos由来。"
+ },
+ "philanthropic": {
+  "parts": [
+   {
+    "p": "phil",
+    "m": "愛する"
+   },
+   {
+    "p": "anthrop",
+    "m": "人間"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語philanthropos「人間を愛する」から。人類全体の幸福を願って助ける→「慈善の・博愛の」。",
+  "note": "philosophy（哲学）のphilも「愛」、anthropology（人類学）のanthropも「人」。"
+ },
+ "receptive": {
+  "parts": [
+   {
+    "p": "re",
+    "m": "後ろへ・再び"
+   },
+   {
+    "p": "cept",
+    "m": "取る"
+   },
+   {
+    "p": "-ive",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語recipere「受け取る」から。新しい考えや意見を受け止めやすい→「受容的な・受け入れる」。",
+  "note": "receive・accept・conceptのcept/ceivも「取る」。"
+ },
+ "succinct": {
+  "parts": [
+   {
+    "p": "suc(sub)",
+    "m": "下から"
+   },
+   {
+    "p": "cinct",
+    "m": "締める・巻く"
+   }
+  ],
+  "story": "ラテン語succinctus「帯できりっとたくし上げた」から。余分な衣を締めて動きやすくした→言葉の無駄を省いた→「簡潔な」。",
+  "note": "precinct（区画・管轄）のcinctも同じ「囲む・締める」。"
+ },
+ "unilateral": {
+  "parts": [
+   {
+    "p": "uni",
+    "m": "一つの"
+   },
+   {
+    "p": "later",
+    "m": "側面"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語uni-（一）とlatus（側）から。片方の側だけで決める・行う→「一方的な・単独の」。",
+  "note": "bilateral（二国間の）・lateral（側面の）も同じlater。"
+ },
+ "conceivably": {
+  "parts": [
+   {
+    "p": "con",
+    "m": "ともに"
+   },
+   {
+    "p": "ceiv",
+    "m": "取る"
+   },
+   {
+    "p": "-ably",
+    "m": "〜し得るように"
+   }
+  ],
+  "story": "ラテン語concipere「頭の中に取り込む・思い描く」から。頭で考えられる範囲で→「考えられる限り・もしかすると」。",
+  "note": "conceive（思いつく）・receive（受け取る）のceivも「取る」。"
+ },
+ "conversely": {
+  "parts": [
+   {
+    "p": "con",
+    "m": "ともに・完全に"
+   },
+   {
+    "p": "vers",
+    "m": "回す"
+   },
+   {
+    "p": "-ely",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "ラテン語convertere「ひっくり返す・向きを変える」から。向きを逆に入れ替えて→「逆に・反対に」。",
+  "note": "convert（変える）・reverse（逆にする）のversも「回す・変える」。"
+ },
+ "conspicuously": {
+  "parts": [
+   {
+    "p": "con",
+    "m": "ともに・完全に"
+   },
+   {
+    "p": "spic",
+    "m": "見る"
+   },
+   {
+    "p": "-uous",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ly",
+    "m": "副詞語尾"
+   }
+  ],
+  "story": "ラテン語conspicere「じっと見る・はっきり見える」から。誰の目にも留まるほど→「目立って・著しく」。",
+  "note": "inspect（検査する）・aspect（側面）のspec/spicも「見る」。"
+ }
+}
