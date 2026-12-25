@@ -1,0 +1,3771 @@
+{
+ "fusion": {
+  "parts": [
+   {
+    "p": "fus",
+    "m": "注ぐ・溶かす"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語fūsiō（fundere「注ぐ・溶かす」の過去分詞fususから）に由来。別々のものが溶け合って一つになる→「融合・核融合」。",
+  "note": "confuse（混ぜ合わせる）・refund（払い戻す）も同じ語根fund/fus。"
+ },
+ "geographical": {
+  "parts": [
+   {
+    "p": "geo",
+    "m": "地球・土地"
+   },
+   {
+    "p": "graph",
+    "m": "書く・描く"
+   },
+   {
+    "p": "-ical",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語に由来する後期ラテン語geōgraphicusに-alが付いた形。「土地を描くこと（地理学）」から→「地理的な・地理学の」。",
+  "note": "geography（地理）・biography（伝記）のgraphも同じ「書く」。"
+ },
+ "absorption": {
+  "parts": [
+   {
+    "p": "ab",
+    "m": "〜から・離れて"
+   },
+   {
+    "p": "sorpt",
+    "m": "吸い込む"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語absorptiō「吸い込むこと」（absorbere「吸収する」）から。液体や知識をぐっと吸い込む→「吸収・摂取」。",
+  "note": "absorb（吸収する）と同じ語根sorb/sorpt。"
+ },
+ "terminology": {
+  "parts": [
+   {
+    "p": "termin",
+    "m": "境界・用語"
+   },
+   {
+    "p": "-o-",
+    "m": "つなぎ音"
+   },
+   {
+    "p": "-logy",
+    "m": "学問・言葉"
+   }
+  ],
+  "story": "中世ラテン語terminus「用語」にギリシャ語由来の-logia「学問・研究」を組み合わせた形。分野ごとの言葉をまとめたもの→「専門用語・用語体系」。",
+  "note": "biology（生物学）・psychology（心理学）の-logyも「学問」。"
+ },
+ "defiant": {
+  "parts": [
+   {
+    "p": "de(des)",
+    "m": "否定・分離"
+   },
+   {
+    "p": "fi",
+    "m": "信頼・誓い"
+   },
+   {
+    "p": "-ant",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "古フランス語défier「忠誠を破棄する・挑む」（ラテン語fidere「信頼する」由来）の現在分詞から。従うのを拒んで立ち向かう→「反抗的な・挑戦的な」。",
+  "note": "confide（打ち明ける）・fidelity（忠誠心）も同じ語根fid「信頼」。"
+ },
+ "circumference": {
+  "parts": [
+   {
+    "p": "circum",
+    "m": "周囲"
+   },
+   {
+    "p": "fer",
+    "m": "運ぶ"
+   },
+   {
+    "p": "-ence",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語circumferentia（circum「周りに」とferre「運ぶ」）から。ぐるりと周囲を回って囲む線→「円周・周囲」。",
+  "note": "transfer（移す）・refer（言及する）のferも「運ぶ」。"
+ },
+ "unconventional": {
+  "parts": [
+   {
+    "p": "un-",
+    "m": "否定"
+   },
+   {
+    "p": "con",
+    "m": "共に"
+   },
+   {
+    "p": "vent",
+    "m": "来る"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "un-「〜でない」とconventional「従来の・慣習的な」から。みんなが集まって決めた型に当てはまらない→「型破りな・従来の枠にとらわれない」。",
+  "note": "convention（慣習・大会）・invent（発明する）も同じvent「来る」。"
+ },
+ "operational": {
+  "parts": [
+   {
+    "p": "operat",
+    "m": "働く・動かす"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "operation「運用・稼働」（ラテン語operari「働く」）に-alが付いた形。機械や計画が実際に動いている状態→「稼働中の・運用上の」。",
+  "note": "operate（操作する）・cooperate（協力する）も同じ語根oper「働く」。"
+ },
+ "applicable": {
+  "parts": [
+   {
+    "p": "ap(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "plic",
+    "m": "折る・重ねる"
+   },
+   {
+    "p": "-able",
+    "m": "可能"
+   }
+  ],
+  "story": "中世ラテン語applicabilis（applicare「〜に当てはめる」）から。ぴたりと折り重ねて合わせられる→「適用可能な・該当する」。",
+  "note": "apply（適用する）・duplicate（複製する）も同じplic「折る」。"
+ },
+ "foil": {
+  "parts": [],
+  "story": "動詞の「阻止する」は古フランス語foler「踏みつける」（俗ラテン語fullare「布を踏み洗いする」）に由来。跡を踏んで台無しにする→「阻止する・くじく」。"
+ },
+ "inquisitive": {
+  "parts": [
+   {
+    "p": "in",
+    "m": "中へ"
+   },
+   {
+    "p": "quisit",
+    "m": "求める・尋ねる"
+   },
+   {
+    "p": "-ive",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "後期ラテン語inquisitivus（inquirere「調べ上げる・尋ねる」）から。中まで踏み込んで次々尋ねたがる→「詮索好きな・知的好奇心の強い」。",
+  "note": "inquire（尋ねる）・question（質問）も同じ語根quir/quisit「求める」。"
+ },
+ "taxation": {
+  "parts": [
+   {
+    "p": "tax",
+    "m": "見積もる・課税する"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語taxātio「評価・査定」から古フランス語を経て英語へ。価値を査定して税金を課す仕組み→「課税・税制」。",
+  "note": "tax（税金）と同じ語根。"
+ },
+ "insolent": {
+  "parts": [
+   {
+    "p": "in",
+    "m": "否定"
+   },
+   {
+    "p": "sol",
+    "m": "慣れる"
+   },
+   {
+    "p": "-ent",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語īnsolēns（in-「〜でない」とsolēre「慣れている」）から。常軌を逸して傲慢な→「無礼な・生意気な」。"
+ },
+ "stabilize": {
+  "parts": [
+   {
+    "p": "stabil",
+    "m": "安定した"
+   },
+   {
+    "p": "-ize",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "stable「安定した」（ラテン語stabilis）に-izeが付いた形。ぐらつかない状態にする・なる→「安定させる・安定する」。",
+  "note": "stable（安定した）・establish（確立する）も同じ語根sta「立つ」。"
+ },
+ "evaluation": {
+  "parts": [
+   {
+    "p": "e(ex)",
+    "m": "外へ"
+   },
+   {
+    "p": "valu",
+    "m": "価値"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "フランス語évaluation（evaluate「評価する」と-ion）から。隠れた価値を引き出して見極める→「評価・査定」。",
+  "note": "value（価値）・valuable（貴重な）も同じ語根val「価値がある・強い」。"
+ },
+ "governmental": {
+  "parts": [
+   {
+    "p": "govern",
+    "m": "治める"
+   },
+   {
+    "p": "-ment",
+    "m": "名詞語尾"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "government「政府・統治」に-alが付いた形。国や組織をかじ取りして治めることに関わる→「政府の・行政上の」。",
+  "note": "govern（統治する）・governor（知事）も同じ語根。"
+ },
+ "hegemony": {
+  "parts": [
+   {
+    "p": "hegemon",
+    "m": "指導者・支配者"
+   },
+   {
+    "p": "-y",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "古代ギリシャ語hēgemonía「指導権・主導権」（hēgemṓn「導く者」）から。他国や集団を導いて支配する力→「覇権・主導権」。"
+ },
+ "adolescence": {
+  "parts": [
+   {
+    "p": "ad",
+    "m": "〜へ"
+   },
+   {
+    "p": "olesc",
+    "m": "成長する"
+   },
+   {
+    "p": "-ence",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語adolēscentia（adolēscēns「成長しつつある若者」）から。大人へと育っていく時期→「青年期・思春期」。",
+  "note": "adolescent（青年）・adult（大人）も同じ語根al/ol「養う・育つ」。"
+ },
+ "grumble": {
+  "parts": [],
+  "story": "中期フランス語grommeler（中世オランダ語grommelen「うなる・ぶつぶつ言う」由来）からとされる。低い声で不満を鳴らす→「ぶつぶつ言う・不平を漏らす」。"
+ },
+ "comparative": {
+  "parts": [
+   {
+    "p": "com",
+    "m": "共に"
+   },
+   {
+    "p": "par",
+    "m": "等しい"
+   },
+   {
+    "p": "-ative",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語comparātīvus（comparāre「比べる」）から。二つを並べて同じかどうか見る→「比較の・相対的な」。",
+  "note": "compare（比べる）・comparable（比較できる）も同じ語根par「等しい」。"
+ },
+ "defuse": {
+  "parts": [
+   {
+    "p": "de",
+    "m": "取り除く"
+   },
+   {
+    "p": "fuse",
+    "m": "導火線"
+   }
+  ],
+  "story": "de-「取り除く」とfuse「導火線」から。爆弾の導火線を外す→比喩で緊張を解く→「鎮静化する・危機を回避する」。"
+ },
+ "ferocious": {
+  "parts": [
+   {
+    "p": "feroc",
+    "m": "荒々しい"
+   },
+   {
+    "p": "-ious",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語ferōx「野生の・荒々しい・激しい」に-ousが付いた形。猛獣のように手加減がない→「どう猛な・激しい」。",
+  "note": "fierce（激しい・猛烈な）も同じくラテン語ferus/ferōxに由来。"
+ },
+ "amendment": {
+  "parts": [
+   {
+    "p": "a(em)",
+    "m": "外へ"
+   },
+   {
+    "p": "mend",
+    "m": "欠点"
+   },
+   {
+    "p": "-ment",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語emendare「欠点を取り除く」に由来するフランス語amendement（amend「修正する」）から。直して良くする→「改正・修正」。",
+  "note": "amend（修正する）と同じ語根。"
+ },
+ "nonprofit": {
+  "parts": [
+   {
+    "p": "non-",
+    "m": "否定"
+   },
+   {
+    "p": "profit",
+    "m": "利益"
+   }
+  ],
+  "story": "non-「〜でない」とprofit「利益」から。儲けを出すことを目的としない→「非営利の」。",
+  "note": "profit（利益）・profitable（儲かる）も同じ語根。"
+ },
+ "buildup": {
+  "parts": [
+   {
+    "p": "build",
+    "m": "築く"
+   },
+   {
+    "p": "up",
+    "m": "上へ・十分に"
+   }
+  ],
+  "story": "句動詞build up「積み上げる・築き上げる」の名詞化。少しずつ上へと積もっていく→「蓄積・増加」。",
+  "note": "build（建てる）と同じ語。"
+ },
+ "feudal": {
+  "parts": [
+   {
+    "p": "feud",
+    "m": "封土・領地"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "中世ラテン語feodalis（feodum「封土」、ゲルマン語由来で元は「家畜・財産」）から。領地を介した主従関係に関わる→「封建的な・封建制の」。",
+  "note": "fee（料金）も元は同じゲルマン語fehu「家畜・財産」。"
+ },
+ "inaccessible": {
+  "parts": [
+   {
+    "p": "in",
+    "m": "否定"
+   },
+   {
+    "p": "ac(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "cess",
+    "m": "行く"
+   },
+   {
+    "p": "-ible",
+    "m": "可能"
+   }
+  ],
+  "story": "後期ラテン語inaccessibilis（in-「〜でない」とaccessible「近づける」）から。そこへ歩いて行けない→「到達しにくい・近づけない」。",
+  "note": "access（接近）・process（過程）のcessも「行く」。"
+ },
+ "maritime": {
+  "parts": [
+   {
+    "p": "mar",
+    "m": "海"
+   },
+   {
+    "p": "-itime",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語maritimus「海の・海辺の」（mare「海」）から中世フランス語を経て英語へ。→「海洋の・海事の」。",
+  "note": "marine（海の）・submarine（潜水艦）も同じ語根mar「海」。"
+ },
+ "integration": {
+  "parts": [
+   {
+    "p": "integr",
+    "m": "完全な・損なわれていない"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語integratio（integrare「完全にする」）から。バラバラの部分を一つにまとめ完全にする→「統合・融合」。",
+  "note": "integrate（統合する）・integrity（誠実さ・完全性）も同じ語根。"
+ },
+ "dejected": {
+  "parts": [
+   {
+    "p": "de",
+    "m": "下へ"
+   },
+   {
+    "p": "ject",
+    "m": "投げる"
+   },
+   {
+    "p": "-ed",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "deject「意気消沈させる」（ラテン語deicere「下へ投げ落とす」）の過去分詞。心が下に落とされた→「落胆した・気落ちした」。",
+  "note": "reject（拒絶する）・project（投影する）のjectも「投げる」。"
+ },
+ "coexistence": {
+  "parts": [
+   {
+    "p": "co",
+    "m": "共に"
+   },
+   {
+    "p": "exist",
+    "m": "存在する"
+   },
+   {
+    "p": "-ence",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "co-「共に」とexistence「存在」から。互いに排除せず同じ場所に在り続けること→「共存・共生」。",
+  "note": "exist（存在する）・existence（存在）が元の語。"
+ },
+ "groan": {
+  "parts": [],
+  "story": "古英語grānian「うめく・嘆く・つぶやく」（ゲルマン祖語grainōną「ほえる・泣く」）から。苦しさで低い声を漏らす→「うめく・きしむ」。"
+ },
+ "brisk": {
+  "parts": [],
+  "story": "由来ははっきりしない。16世紀のスコットランド語bruiskに現れ、フランス語brusque「無愛想な・鋭い」の変形やケルト語との関連という説がある。活発な様子から→「きびきびした・活発な」。"
+ },
+ "vocational": {
+  "parts": [
+   {
+    "p": "voc",
+    "m": "呼ぶ"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "vocation「天職・職業」（ラテン語vocare「呼ぶ」）に-alが付いた形。神に呼ばれて就く仕事という意味が広がり→「職業の・実業の」。",
+  "note": "vocal（声の）・advocate（擁護する）も同じ語根voc「呼ぶ・声」。"
+ },
+ "deprivation": {
+  "parts": [
+   {
+    "p": "de",
+    "m": "離れて"
+   },
+   {
+    "p": "priv",
+    "m": "奪う"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "中世ラテン語dēprīvātiō（deprive「奪う」と-ation）から。必要なものを離して取り上げる状態→「欠乏・剥奪」。",
+  "note": "deprive（奪う）・private（私的な）も同じ語根priv「離す・個別の」。"
+ },
+ "vector": {
+  "parts": [
+   {
+    "p": "vect",
+    "m": "運ぶ"
+   },
+   {
+    "p": "-or",
+    "m": "〜するもの"
+   }
+  ],
+  "story": "ラテン語vector「運ぶもの」（vehere「運ぶ」と-tor）から。病原体を運ぶもの、数学で向きと大きさを持つ量→「媒介生物・ベクトル」。",
+  "note": "vehicle（乗り物）も同じ語根veh/vect「運ぶ」。"
+ },
+ "inclusion": {
+  "parts": [
+   {
+    "p": "in",
+    "m": "中へ"
+   },
+   {
+    "p": "clus",
+    "m": "閉じる"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語inclūsiō（includere「閉じ込める・含める」、in-とclaudere「閉じる」）から。枠の中へ入れること→「含めること・包摂」。",
+  "note": "include（含む）・exclude（排除する）も同じ語根clud/clus「閉じる」。"
+ },
+ "ghastly": {
+  "parts": [
+   {
+    "p": "ghast",
+    "m": "おびえさせる"
+   },
+   {
+    "p": "-ly",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "中英語gastly（古英語gǣstan「苦しめる・脅かす」）がghostly「幽霊のような」と混ざりghのつづりに。→「恐ろしい・ぞっとする」。",
+  "note": "aghast（ぎょっとした）も同じ古英語gǣstan由来。"
+ },
+ "connoisseur": {
+  "parts": [
+   {
+    "p": "connoiss",
+    "m": "知る"
+   },
+   {
+    "p": "-eur",
+    "m": "〜する人"
+   }
+  ],
+  "story": "フランス語connoisseur（現代のconnaisseur、動詞connaître「知る」由来）から。芸術や味を深く見分ける人→「目利き・鑑定家」。",
+  "note": "recognize（認識する）・cognition（認知）も同じ印欧語根「知る」。"
+ },
+ "expanse": {
+  "parts": [
+   {
+    "p": "ex",
+    "m": "外へ"
+   },
+   {
+    "p": "panse",
+    "m": "広げる"
+   }
+  ],
+  "story": "ラテン語expansum（expandere「外へ広げる」の過去分詞）から。四方へ大きく広がっているもの→「広がり・広大な空間」。",
+  "note": "expand（拡大する）・expansion（膨張）も同じ語根pand/pans「広げる」。"
+ },
+ "enigma": {
+  "parts": [],
+  "story": "古代ギリシャ語aínigma「謎めいた言葉・謎」からラテン語aenigmaを経て英語へ。すぐには意味が読めないもの→「謎・不可解なもの」。"
+ },
+ "authoritative": {
+  "parts": [
+   {
+    "p": "authorit",
+    "m": "権威"
+   },
+   {
+    "p": "-ative",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "authority「権威」（ラテン語auctoritas）に-ativeが付いた形。確かな裏づけと信頼性を備えた→「権威のある・信頼できる」。",
+  "note": "author（著者）・authority（当局・権威）も同じ語根aug「増やす」。"
+ },
+ "frown": {
+  "parts": [],
+  "story": "由来ははっきりしない。中英語frounenからで、古フランス語froncer「しわを寄せる」（フランク語由来）や北ゲルマン語との関連という説がある。→「顔をしかめる」。"
+ },
+ "disgruntled": {
+  "parts": [
+   {
+    "p": "dis",
+    "m": "強意"
+   },
+   {
+    "p": "gruntl",
+    "m": "うなる・ぶつぶつ言う"
+   },
+   {
+    "p": "-ed",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "disgruntle「不機嫌にさせる」（dis-とgruntの反復形gruntle「低くうなる」）の過去分詞から。→「不満を抱いた・機嫌を損ねた」。",
+  "note": "grunt（ブーブーうなる）と同じ語。"
+ },
+ "segregation": {
+  "parts": [
+   {
+    "p": "se",
+    "m": "離れて"
+   },
+   {
+    "p": "greg",
+    "m": "群れ"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語segregatio（segregare「群れから切り離す」、se-とgrex「群れ」）から。→「分離・隔離」。",
+  "note": "congregate（集まる）・aggregate（集める）のgregも「群れ」。"
+ },
+ "calamity": {
+  "parts": [],
+  "story": "ラテン語calamitās「損失・災難・災害」から中世フランス語calamitéを経て英語へ。大きな損害をもたらす出来事→「大災害・惨事」。"
+ },
+ "judicial": {
+  "parts": [
+   {
+    "p": "judic",
+    "m": "判断・裁判"
+   },
+   {
+    "p": "-ial",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語iūdiciālis（iūdicium「裁判・判断」）から。法に基づいて判断を下すことに関わる→「司法の・裁判の」。",
+  "note": "judge（裁判官）・judgment（判断）も同じ語根judic「裁く」。"
+ },
+ "instrumental": {
+  "parts": [
+   {
+    "p": "instrument",
+    "m": "道具・楽器"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "中世ラテン語īnstrūmentālis（instrument「道具・手段」）から。目標を達成する手助けとなる→「重要な役割を果たす・手段となる」。",
+  "note": "instrument（道具・楽器）と同じ語。"
+ },
+ "adjustment": {
+  "parts": [
+   {
+    "p": "ad",
+    "m": "〜へ"
+   },
+   {
+    "p": "just",
+    "m": "正しい・ぴったり"
+   },
+   {
+    "p": "-ment",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "フランス語ajustement（adjust「合わせる・整える」）から。ずれを直してぴったり合わせる→「調整・修正」。",
+  "note": "adjust（調整する）と同じ語。"
+ },
+ "factual": {
+  "parts": [
+   {
+    "p": "fact",
+    "m": "事実"
+   },
+   {
+    "p": "-ual",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "fact「事実」（ラテン語factum「行われたこと」）にactualにならって-ualを付けた形。→「事実に基づく・実際の」。",
+  "note": "fact（事実）・factor（要因）も同じ語根fac/fact「作る・行う」。"
+ },
+ "impediment": {
+  "parts": [
+   {
+    "p": "im",
+    "m": "中に・〜へ"
+   },
+   {
+    "p": "ped",
+    "m": "足"
+   },
+   {
+    "p": "-iment",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語impedimentum（impedire「足かせをかける」、in-とpes「足」）から。進む足を引っかけるもの→「障害・妨げ」。",
+  "note": "pedal（ペダル）・pedestrian（歩行者）のpedも「足」。"
+ },
+ "brawl": {
+  "parts": [],
+  "story": "由来ははっきりしない。中英語braulen「叫ぶ・言い争う」からで、オランダ語brallen「自慢する」やフランス語brailler「騒ぐ」との関連という説がある。→「乱闘・大げんか」。"
+ },
+ "casualty": {
+  "parts": [
+   {
+    "p": "casual",
+    "m": "偶然の"
+   },
+   {
+    "p": "-ty",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語cāsuālis（cadere「落ちる・起こる」由来のcāsus「出来事」）から。不慮の出来事、特に人命の損失→「死傷者・犠牲者」。",
+  "note": "casual（偶然の）・case（事例）も同じ語根cad/cas「落ちる」。"
+ },
+ "delegation": {
+  "parts": [
+   {
+    "p": "de",
+    "m": "離れて・下へ"
+   },
+   {
+    "p": "leg",
+    "m": "送る・選ぶ"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語dēlēgātiō（dēlēgare「派遣する・任せる」）から。仕事を任されて送り出された人々→「代表団・委任」。",
+  "note": "delegate（代表・委任する）・legacy（遺産）のlegも「送る・任せる」。"
+ },
+ "impractical": {
+  "parts": [
+   {
+    "p": "im",
+    "m": "否定"
+   },
+   {
+    "p": "practical",
+    "m": "実用的な"
+   }
+  ],
+  "story": "im-「〜でない」とpractical「実用的な」から。現実の場では使いにくい→「非現実的な・実用性のない」。",
+  "note": "practice（実践）・practical（実用的な）も同じ語根。"
+ },
+ "neutrality": {
+  "parts": [
+   {
+    "p": "ne",
+    "m": "否定"
+   },
+   {
+    "p": "utr",
+    "m": "どちらか"
+   },
+   {
+    "p": "-ality",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "中世ラテン語neutralitas（neuter「どちらでもない」）から中世フランス語を経て英語へ。→「中立・中立性」。",
+  "note": "neutral（中立の）と同じ語根。"
+ },
+ "editorial": {
+  "parts": [
+   {
+    "p": "edit",
+    "m": "編集する"
+   },
+   {
+    "p": "-or",
+    "m": "人"
+   },
+   {
+    "p": "-ial",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "editor「編集者」（ラテン語edere「世に出す」）に-ialが付いた形。編集長や新聞社の見解を示す記事→「社説・論説」。",
+  "note": "edit（編集する）・edition（版）も同じ語根。"
+ },
+ "alignment": {
+  "parts": [
+   {
+    "p": "a(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "lign",
+    "m": "線"
+   },
+   {
+    "p": "-ment",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "フランス語alignement（align「一列に並べる」、ligne「線」）から。線に沿ってまっすぐそろうこと→「整列・一致」。",
+  "note": "line（線）・align（並べる）も同じ語根。"
+ },
+ "fiasco": {
+  "parts": [],
+  "story": "イタリア語fiasco「瓶・フラスコ」から。演劇界の隠語far fiasco「瓶を作る、すなわち大失敗する」がフランス語を経て広がった。起源の細かい事情は不明。→「大失敗・惨敗」。",
+  "note": "flask（フラスコ）も元は同じゲルマン語flaskǭ「瓶」。"
+ },
+ "preface": {
+  "parts": [
+   {
+    "p": "pre",
+    "m": "前"
+   },
+   {
+    "p": "face",
+    "m": "話す"
+   }
+  ],
+  "story": "ラテン語praefātiō（prae-「前もって」とfor「話す」）から古フランス語を経て英語へ。本編の前に語ることば→「序文・前書き」。",
+  "note": "fable（寓話）・fame（名声）も同じ印欧語根「話す」。"
+ },
+ "fathom": {
+  "parts": [],
+  "story": "古英語fæþm「広げた両腕・約6フィートの長さ」から。水深を測る単位として使われ、奥深さまで測り知る→「理解する・推し量る」。"
+ },
+ "monumental": {
+  "parts": [
+   {
+    "p": "monu",
+    "m": "思い出させる"
+   },
+   {
+    "p": "-ment",
+    "m": "名詞語尾"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "後期ラテン語monumentālis（monumentum「記念碑」、monere「警告する・思い出させる」）から。記念碑のように大きく記憶に残る→「記念碑的な・偉大な」。",
+  "note": "monument（記念碑）・monitor（監視する）も同じ語根mon「思い出させる」。"
+ },
+ "numerical": {
+  "parts": [
+   {
+    "p": "numer",
+    "m": "数"
+   },
+   {
+    "p": "-ical",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "numeric「数の」（ラテン語numerus「数」）に-alが付いた形。数を扱うことに関わる→「数値の・数字の」。",
+  "note": "number（数）・numerous（多数の）も同じ語根numer「数」。"
+ },
+ "geographic": {
+  "parts": [
+   {
+    "p": "geo",
+    "m": "地球・土地"
+   },
+   {
+    "p": "graph",
+    "m": "書く・描く"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語geōgraphicus（ギリシャ語由来）から。土地を描き記す学問に関わる→「地理的な・地理学の」。",
+  "note": "geography（地理）・photograph（写真）のgraphも「描く」。"
+ },
+ "banal": {
+  "parts": [
+   {
+    "p": "ban",
+    "m": "命令・布告"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "フランス語banal（元は封建領主の命令で住民全員が共同利用した設備）から。誰でも使うありふれたもの→「ありふれた・陳腐な」。",
+  "note": "ban（禁止する）・abandon（見捨てる）も同じゲルマン語bannaną「命じる」。"
+ },
+ "behavioral": {
+  "parts": [
+   {
+    "p": "behavior",
+    "m": "行動"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "behavior「行動・振る舞い」に-alが付いた形。人や動物の振る舞い方に関わる→「行動の・行動上の」。",
+  "note": "behave（振る舞う）と同じ語。"
+ },
+ "accessibility": {
+  "parts": [
+   {
+    "p": "ac(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "cess",
+    "m": "行く"
+   },
+   {
+    "p": "-ibility",
+    "m": "可能性の名詞語尾"
+   }
+  ],
+  "story": "accessible「近づける・利用できる」に-ityが付いた形（後期ラテン語accessibilitasにならう）。→「利用しやすさ・接近可能性」。",
+  "note": "access（接近）・process（過程）のcessも「行く」。"
+ },
+ "flamboyant": {
+  "parts": [
+   {
+    "p": "flamb",
+    "m": "炎"
+   },
+   {
+    "p": "-oyant",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "フランス語flamboyant（flamboyer「炎のように揺らめく」、flambe「炎」）から。炎のように派手で目を引く→「派手な・華やかな」。",
+  "note": "flame（炎）・inflammable（可燃性の）も同じラテン語flamma「炎」。"
+ },
+ "adaptive": {
+  "parts": [
+   {
+    "p": "ad",
+    "m": "〜へ"
+   },
+   {
+    "p": "apt",
+    "m": "合う"
+   },
+   {
+    "p": "-ive",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "adapt「適応する」（ラテン語adaptare「ぴったり合わせる」）に-iveが付いた形。状況にうまく合わせて変われる→「適応性の・適応的な」。",
+  "note": "adapt（適応させる）・apt（適切な）も同じ語根apt「合う」。"
+ },
+ "differential": {
+  "parts": [
+   {
+    "p": "dif(dis)",
+    "m": "離れて"
+   },
+   {
+    "p": "fer",
+    "m": "運ぶ"
+   },
+   {
+    "p": "-ent",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ial",
+    "m": "名詞・形容詞語尾"
+   }
+  ],
+  "story": "ラテン語differentiālis（differentia「違い」、differre「別々の方へ運ぶ」）から。二つの間に生じる違い→「差・格差」。",
+  "note": "differ（異なる）・different（違う）も同じ語根fer「運ぶ」。"
+ },
+ "bloc": {
+  "parts": [],
+  "story": "フランス語bloc「かたまり・集団」（フランク語由来で元は「丸太・梁」）から。同じ利害で固まったグループ→「ブロック・陣営」。",
+  "note": "block（かたまり・区画）も同じ語源。"
+ },
+ "dismal": {
+  "parts": [
+   {
+    "p": "dis",
+    "m": "日"
+   },
+   {
+    "p": "mal",
+    "m": "悪い"
+   }
+  ],
+  "story": "中世ラテン語diēs malī「不吉な日」が古フランス語li dis malsを経て英語へ。縁起の悪い暗さ→「陰気な・惨めな」。",
+  "note": "malaria（マラリア）・malfunction（誤作動）のmalも「悪い」。"
+ },
+ "epitome": {
+  "parts": [
+   {
+    "p": "epi",
+    "m": "上に"
+   },
+   {
+    "p": "tom",
+    "m": "切る"
+   },
+   {
+    "p": "-e",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "古代ギリシャ語epitomḗ「要約・抜粋」（epitémnō「表面を切って短くする」）から。本質だけを凝縮したもの→「典型・象徴」。",
+  "note": "anatomy（解剖）・atom（原子）のtomも「切る」。"
+ },
+ "heirloom": {
+  "parts": [
+   {
+    "p": "heir",
+    "m": "相続人"
+   },
+   {
+    "p": "loom",
+    "m": "道具"
+   }
+  ],
+  "story": "中英語heirlome「相続人に受け継がれる道具」から。代々家に伝えてきた品→「家宝・形見」。",
+  "note": "heir（相続人）・inherit（相続する）も同じ語根。"
+ },
+ "counterfeit": {
+  "parts": [
+   {
+    "p": "counter",
+    "m": "反対に"
+   },
+   {
+    "p": "feit",
+    "m": "作る"
+   }
+  ],
+  "story": "古フランス語contrefait（ラテン語contra-「反対に」とfacere「作る」）から。本物に対抗して模して作る→「偽造の・にせの」。",
+  "note": "factory（工場）・benefit（利益）のfac/fitも「作る」。"
+ },
+ "capability": {
+  "parts": [
+   {
+    "p": "cap",
+    "m": "つかむ"
+   },
+   {
+    "p": "-ability",
+    "m": "能力・可能"
+   }
+  ],
+  "story": "capable「有能な」（ラテン語capabilis「受け止められる」）に-ityが付いた形。物事をつかんでこなせる力→「能力・性能」。",
+  "note": "capable（有能な）・capture（捕らえる）も同じ語根cap「つかむ」。"
+ },
+ "extraction": {
+  "parts": [
+   {
+    "p": "ex",
+    "m": "外へ"
+   },
+   {
+    "p": "tract",
+    "m": "引く"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "中世ラテン語extractio（extrahere「外へ引き出す」）から。中から必要な成分や資源を取り出す→「抽出・採取」。",
+  "note": "extract（抽出する）・attract（引きつける）のtractも「引く」。"
+ },
+ "authorization": {
+  "parts": [
+   {
+    "p": "author",
+    "m": "著者・権威"
+   },
+   {
+    "p": "-iz(ize)",
+    "m": "動詞語尾"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "authorize「権限を与える」に-ationが付いた形。正式にやってよいと認めること→「許可・承認」。",
+  "note": "authorize（許可する）・authority（権威）も同じ語根。"
+ },
+ "flinch": {
+  "parts": [],
+  "story": "古フランス語flenchir「曲げる・そらす」（フランク語由来で「曲げる・ねじる」）から。怖さや驚きで体を引く→「ひるむ・たじろぐ」。"
+ },
+ "bypass": {
+  "parts": [
+   {
+    "p": "by-",
+    "m": "そばに・迂回して"
+   },
+   {
+    "p": "pass",
+    "m": "通る"
+   }
+  ],
+  "story": "中英語bypassen（by-「そばを」とpass「通る」）から。中心を通らずわき道を進む→「迂回する・回避する」。",
+  "note": "pass（通る）・passage（通路）も同じ語根。"
+ },
+ "fidelity": {
+  "parts": [
+   {
+    "p": "fid",
+    "m": "信頼・誠実"
+   },
+   {
+    "p": "-elity",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語fidēlitās（fidēlis「忠実な」、fidēs「信頼・信義」）から古フランス語を経て英語へ。→「忠誠心・忠実さ」。",
+  "note": "confide（信頼して打ち明ける）・confident（確信した）も同じ語根fid。"
+ },
+ "eulogy": {
+  "parts": [
+   {
+    "p": "eu",
+    "m": "良い"
+   },
+   {
+    "p": "log",
+    "m": "言葉"
+   },
+   {
+    "p": "-y",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ギリシャ語eulogía「称賛・良い言葉」（ラテン語eulogiumと混同されて定着）から。故人や功績をたたえる話→「追悼の辞・賛辞」。",
+  "note": "logic（論理）・dialogue（対話）のlogも「言葉・理」。"
+ },
+ "annihilate": {
+  "parts": [
+   {
+    "p": "an(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "nihil",
+    "m": "無"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語annihilare「無に帰する」（ad-「〜へ」とnihil「何もない」）から。跡形もなく消し去る→「全滅させる・壊滅させる」。",
+  "note": "nil（ゼロ・無）も同じラテン語nihilに由来。"
+ },
+ "heinous": {
+  "parts": [],
+  "story": "古フランス語haïr「憎む」（フランク語hattjan「憎む」）由来のアングロノルマン語hainousから。強い憎しみを買うほどひどい→「極悪な・許しがたい」。",
+  "note": "hate（憎む）も同じゲルマン語根由来。"
+ },
+ "mandate": {
+  "parts": [
+   {
+    "p": "man",
+    "m": "手"
+   },
+   {
+    "p": "date",
+    "m": "置く"
+   }
+  ],
+  "story": "ラテン語mandātum（mandare「手に委ねる・命じる」、manus「手」と-dere「置く」）から。手渡された任務や命令→「権限・指令」。",
+  "note": "manual（手の・手動の）・command（命令する）も同じ語根man「手」。"
+ },
+ "negotiable": {
+  "parts": [
+   {
+    "p": "negoti",
+    "m": "取引する"
+   },
+   {
+    "p": "-able",
+    "m": "可能"
+   }
+  ],
+  "story": "negotiate「交渉する」（ラテン語negotiari「商売する」）に-ableが付いた形。話し合って条件を動かせる→「交渉可能な」。",
+  "note": "negotiate（交渉する）と同じ語根。"
+ },
+ "permissible": {
+  "parts": [
+   {
+    "p": "per",
+    "m": "通して"
+   },
+   {
+    "p": "miss",
+    "m": "送る"
+   },
+   {
+    "p": "-ible",
+    "m": "可能"
+   }
+  ],
+  "story": "中世ラテン語permissibilis（permittere「通り抜けさせる・許す」）から。通して問題ないと認められる→「許容される・許される」。",
+  "note": "permit（許可する）・mission（任務）のmit/missも「送る」。"
+ },
+ "residency": {
+  "parts": [
+   {
+    "p": "re",
+    "m": "再び・後ろに"
+   },
+   {
+    "p": "sid",
+    "m": "座る"
+   },
+   {
+    "p": "-ency",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "reside「住む」（ラテン語residere「座り続ける」）またはresidentに-cyが付いた形。その場にとどまって暮らすこと→「居住・研修期間」。",
+  "note": "reside（住む）・president（大統領）のsidも「座る」。"
+ },
+ "allusion": {
+  "parts": [
+   {
+    "p": "al(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "lus",
+    "m": "遊ぶ"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語allūsiō（alludere「からかう・ほのめかす」、ad-とludere「遊ぶ」）から。言葉で軽く触れて指す→「ほのめかし・言及」。",
+  "note": "allude（ほのめかす）・illusion（錯覚）のlud/lusも「遊ぶ」。"
+ },
+ "wholesale": {
+  "parts": [
+   {
+    "p": "whole",
+    "m": "全体の"
+   },
+   {
+    "p": "sale",
+    "m": "販売"
+   }
+  ],
+  "story": "whole「まるごと・全体の」とsale「販売」から。商品を小分けせず一括で売る→「卸売りの・大量の」。",
+  "note": "wholesome（健全な）のwholeも同じ語。"
+ },
+ "reconstruction": {
+  "parts": [
+   {
+    "p": "re",
+    "m": "再び"
+   },
+   {
+    "p": "con",
+    "m": "共に"
+   },
+   {
+    "p": "struct",
+    "m": "積む"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "re-「再び」とconstruction「建設」から。壊れたものをもう一度積み上げ直す→「再建・復元」。",
+  "note": "construct（建設する）・structure（構造）のstructも「積む」。"
+ },
+ "barricade": {
+  "parts": [],
+  "story": "フランス語barricade（樽などで作った遮断壁の意）から英語へ。道をふさいで敵の侵入を防ぐ壁→「バリケード・遮断壁」。"
+ },
+ "proclaim": {
+  "parts": [
+   {
+    "p": "pro",
+    "m": "前へ"
+   },
+   {
+    "p": "claim",
+    "m": "叫ぶ"
+   }
+  ],
+  "story": "ラテン語prōclāmāre（pro-「前へ」とclamare「叫ぶ」）から古フランス語を経て英語へ。人前で声高に知らせる→「宣言する・公表する」。",
+  "note": "claim（主張する）・exclaim（叫ぶ）のclam/claimも「叫ぶ」。"
+ },
+ "derivative": {
+  "parts": [
+   {
+    "p": "de",
+    "m": "離れて"
+   },
+   {
+    "p": "riv",
+    "m": "小川"
+   },
+   {
+    "p": "-ative",
+    "m": "形容詞・名詞語尾"
+   }
+  ],
+  "story": "ラテン語dērīvātus（derivare「本流から水を引き出す」、rivus「小川」）から。元の流れから分かれて出たもの→「派生物・誘導体」。",
+  "note": "derive（引き出す）も同じ。rival（競争相手）も、もとはラテン語rivus「小川」から。"
+ },
+ "populace": {
+  "parts": [],
+  "story": "ラテン語populus「人々」に由来するイタリア語popolaccio（軽蔑の接尾辞付き）からフランス語を経て英語へ。→「民衆・住民」。",
+  "note": "population（人口）・popular（人気の）も同じ語根popul「人々」。"
+ },
+ "abolition": {
+  "parts": [
+   {
+    "p": "abol",
+    "m": "取り除く"
+   },
+   {
+    "p": "-ition",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語abolitiō（abolere「廃する・滅ぼす」）から中世フランス語を経て英語へ。制度や習慣を完全に終わらせる→「廃止・撤廃」。",
+  "note": "abolish（廃止する）と同じ語根。"
+ },
+ "continuity": {
+  "parts": [
+   {
+    "p": "con",
+    "m": "共に"
+   },
+   {
+    "p": "tinu",
+    "m": "保つ"
+   },
+   {
+    "p": "-ity",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語continuitas（continuus「途切れない」、continere「一緒に保ち続ける」）から。→「連続性・継続性」。",
+  "note": "continue（続ける）・contain（含む）も同じ語根tin/ten「保つ」。"
+ },
+ "pathway": {
+  "parts": [
+   {
+    "p": "path",
+    "m": "小道"
+   },
+   {
+    "p": "way",
+    "m": "道"
+   }
+  ],
+  "story": "中英語pathwei（path「小道」とway「道」）から。人や物、信号などがたどって進む道→「経路・道筋」。"
+ },
+ "feign": {
+  "parts": [],
+  "story": "古フランス語feindre「装う」（ラテン語fingere「形作る・作り上げる」）から。実際にはない姿を作り上げる→「ふりをする・装う」。",
+  "note": "fiction（小説・作り話）・figure（姿・図）も同じ語根fing/fig「形作る」。"
+ },
+ "environmentalist": {
+  "parts": [
+   {
+    "p": "environment",
+    "m": "環境"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ist",
+    "m": "人"
+   }
+  ],
+  "story": "environmental「環境の」に-ist「主義者・専門家」が付いた形。自然や生活環境を守ろうと活動する人→「環境保護論者」。",
+  "note": "environment（環境）と同じ語。"
+ },
+ "felony": {
+  "parts": [
+   {
+    "p": "felon",
+    "m": "重罪人"
+   },
+   {
+    "p": "-y",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "中英語felonie（古フランス語「悪事・不道徳な行為」）から。もともとは裏切りや重悪を指す語→「重罪」。",
+  "note": "felon（重罪犯）と同じ語。"
+ },
+ "organizational": {
+  "parts": [
+   {
+    "p": "organization",
+    "m": "組織"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "organization「組織・編成」に-alが付いた形。物事や人々をまとめて機能させる仕組みに関わる→「組織の・組織的な」。",
+  "note": "organize（組織する）・organ（器官）も同じ語根。"
+ },
+ "disruption": {
+  "parts": [
+   {
+    "p": "dis",
+    "m": "離れて・バラバラに"
+   },
+   {
+    "p": "rupt",
+    "m": "壊れる・破る"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語disruptio（disrumpere「引き裂く・破壊する」）から。流れや秩序が途中でぶち切れる→「混乱・中断」。",
+  "note": "disrupt（混乱させる）・interrupt（中断させる）のruptも「破る」。"
+ },
+ "industrialize": {
+  "parts": [
+   {
+    "p": "industri",
+    "m": "勤勉・産業"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ize",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "フランス語industrialiser（industrial「産業の」と-ize）から。農業中心の社会を工業中心へ変える→「工業化する・産業化する」。",
+  "note": "industry（産業）・industrial（工業の）も同じ語根。"
+ },
+ "containment": {
+  "parts": [
+   {
+    "p": "con",
+    "m": "共に"
+   },
+   {
+    "p": "tain",
+    "m": "保つ"
+   },
+   {
+    "p": "-ment",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "contain「閉じ込める・含む」（ラテン語continere）に-mentが付いた形。危険や影響が広がらないよう枠内に抑える→「封じ込め・抑制」。",
+  "note": "contain（含む）・maintain（維持する）のtainも「保つ」。"
+ },
+ "fester": {
+  "parts": [],
+  "story": "古フランス語festre「膿瘍・ただれ」（ラテン語fistula「管・瘻管」）から。傷が膿んでじくじく広がる様子→「悪化する・うむ」。",
+  "note": "fistula（瘻管）も同じラテン語から。"
+ },
+ "competence": {
+  "parts": [
+   {
+    "p": "com",
+    "m": "共に"
+   },
+   {
+    "p": "pet",
+    "m": "求める"
+   },
+   {
+    "p": "-ence",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "後期ラテン語competentia（competere「共に求める・ふさわしい」）から中世フランス語を経て英語へ。→「能力・適性」。",
+  "note": "compete（競争する）・competent（有能な）も同じ語根pet「求める」。"
+ },
+ "alteration": {
+  "parts": [
+   {
+    "p": "alter",
+    "m": "別の"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "中世ラテン語alterātiō（alterare「変える」、alter「他の・別の」）から古フランス語を経て英語へ。→「変更・改変」。",
+  "note": "alter（変える）・alternative（代替の）も同じ語根alter「別の」。"
+ },
+ "glee": {
+  "parts": [],
+  "story": "古英語glēo「喜び・楽しみ・音楽」（ゲルマン祖語glīwą「喜び・陽気さ」）から。弾むような明るい気持ち→「大喜び・歓喜」。"
+ },
+ "commonwealth": {
+  "parts": [
+   {
+    "p": "common",
+    "m": "共通の"
+   },
+   {
+    "p": "wealth",
+    "m": "福祉・豊かさ"
+   }
+  ],
+  "story": "common「共通の・公共の」とwealth「幸福・福祉（weal）」から。みんなの福祉を共に築く共同体→「連邦・国家」。",
+  "note": "wealthy（裕福な）のwealthも同じ語。"
+ },
+ "manifestation": {
+  "parts": [
+   {
+    "p": "mani",
+    "m": "手"
+   },
+   {
+    "p": "fest",
+    "m": "つかむ・打つ"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "後期ラテン語manifestātiō（manifestare「明らかにする」、manifestus「手に取れるほど明らかな」）から。→「表れ・顕現」。",
+  "note": "manifest（明らかな）・manual（手の）も同じ語根man「手」。"
+ },
+ "chasm": {
+  "parts": [],
+  "story": "古代ギリシャ語khásma「深淵・裂け目」からラテン語chasmaを経て英語へ。大地が大きく口を開けたような割れ目→「深い裂け目・溝」。"
+ },
+ "uninterrupted": {
+  "parts": [
+   {
+    "p": "un-",
+    "m": "否定"
+   },
+   {
+    "p": "inter",
+    "m": "間に"
+   },
+   {
+    "p": "rupt",
+    "m": "破る"
+   },
+   {
+    "p": "-ed",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "un-「〜でない」とinterrupted「中断された」から。途中で割って入られて破られない→「中断されない・途切れない」。",
+  "note": "interrupt（中断する）・disrupt（乱す）のruptも「破る」。"
+ },
+ "embodiment": {
+  "parts": [
+   {
+    "p": "em",
+    "m": "中へ"
+   },
+   {
+    "p": "bodi",
+    "m": "体"
+   },
+   {
+    "p": "-ment",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "embody「体現する・具体化する」（em-とbody「体」）に-mentが付いた形。抽象的な考えが体を持って現れた姿→「具現・体現」。",
+  "note": "embody（体現する）・body（体）と同じ語。"
+ },
+ "liberalism": {
+  "parts": [
+   {
+    "p": "liber",
+    "m": "自由な"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   },
+   {
+    "p": "-ism",
+    "m": "主義"
+   }
+  ],
+  "story": "フランス語libéralisme（liberal「自由な」と-ism）から1819年ごろ英語へ。個人の自由を重んじる思想→「自由主義」。",
+  "note": "liberal（自由な）・liberty（自由）も同じラテン語liber「自由な」。"
+ },
+ "emaciated": {
+  "parts": [
+   {
+    "p": "e(ex)",
+    "m": "外へ"
+   },
+   {
+    "p": "maci",
+    "m": "痩せ"
+   },
+   {
+    "p": "-ated",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語ēmaciātus（ēmaciāre「痩せ衰えさせる」、ex-とmacer「痩せた」）から。肉がすっかり落ちて骨ばった→「やつれ果てた・極端に痩せた」。"
+ },
+ "barometer": {
+  "parts": [
+   {
+    "p": "baro",
+    "m": "重さ・圧力"
+   },
+   {
+    "p": "-meter",
+    "m": "計器"
+   }
+  ],
+  "story": "ギリシャ語由来のbaro-「圧力」と-meter「測るもの」から。1665年にボイルが名付けた。空気の重さを測り変化を読む→「気圧計・指標」。",
+  "note": "thermometer（温度計）・speedometer（速度計）の-meterも「計器」。"
+ },
+ "attest": {
+  "parts": [
+   {
+    "p": "at(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "test",
+    "m": "証人"
+   }
+  ],
+  "story": "ラテン語attestor（ad-「〜へ」とtestis「証人」）から中世フランス語を経て英語へ。証人として本当だと保証する→「証明する・証言する」。",
+  "note": "testify（証言する）・testimony（証言）も同じ語根test「証人」。"
+ },
+ "exuberant": {
+  "parts": [
+   {
+    "p": "ex",
+    "m": "外へ"
+   },
+   {
+    "p": "uber",
+    "m": "乳房・豊かさ"
+   },
+   {
+    "p": "-ant",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語exūberāns（ex-とuber「豊か・乳房」、元は乳があふれるほど出る様子）から。→「元気いっぱいの・熱狂的な」。"
+ },
+ "impervious": {
+  "parts": [
+   {
+    "p": "im",
+    "m": "否定"
+   },
+   {
+    "p": "per",
+    "m": "通して"
+   },
+   {
+    "p": "vi",
+    "m": "道"
+   },
+   {
+    "p": "-ous",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語impervius（in-「〜でない」とper-「通して」とvia「道」）から。通り道がなく中へ染み通らない→「通さない・影響を受けない」。",
+  "note": "via（〜経由で）・previous（以前の）のviも「道」。"
+ },
+ "forsake": {
+  "parts": [
+   {
+    "p": "for-",
+    "m": "完全に・否定"
+   },
+   {
+    "p": "sake",
+    "m": "争う・非難する"
+   }
+  ],
+  "story": "古英語forsacan「反対する・放棄する」（for-とsacan「争う」）から。結びつきを絶って手放す→「見捨てる・放棄する」。"
+ },
+ "veracity": {
+  "parts": [
+   {
+    "p": "ver",
+    "m": "真実の"
+   },
+   {
+    "p": "-acity",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "中世ラテン語vērācitās（vērāx「真実を語る」、vērus「真の」）から古フランス語を経て英語へ。→「真実性・正確さ」。",
+  "note": "verify（検証する）・very（非常に、元は「本当に」）も同じ語根ver「真」。"
+ },
+ "clarification": {
+  "parts": [
+   {
+    "p": "clar",
+    "m": "明るい・明瞭な"
+   },
+   {
+    "p": "-ific",
+    "m": "〜にする"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語clārificātiō（clārus「明瞭な」）から中世フランス語を経て英語へ。あいまいな点をはっきり照らし出す→「明確化・釈明」。",
+  "note": "clarify（明確にする）・clear（明瞭な）も同じ語根clar「明るい」。"
+ },
+ "portray": {
+  "parts": [
+   {
+    "p": "por(pro)",
+    "m": "前へ"
+   },
+   {
+    "p": "tray",
+    "m": "引く"
+   }
+  ],
+  "story": "古フランス語portraire（ラテン語protrahere「前へ引き出す」、中世ラテン語で「描く」）から。姿を前に描き出す→「描く・描写する」。",
+  "note": "portrait（肖像画）・attract（引きつける）も同じ語根trah/tract「引く」。"
+ },
+ "analog": {
+  "parts": [
+   {
+    "p": "ana",
+    "m": "〜に従って・似た"
+   },
+   {
+    "p": "log",
+    "m": "比・言葉"
+   }
+  ],
+  "story": "ギリシャ語análogos「比例した」（anáとlógos「比・理」）からフランス語を経て英語へ。似た関係で対応するもの→「類似物・対応物」。",
+  "note": "analogy（類推）・dialogue（対話）のlogも「言葉・比」。"
+ },
+ "similarity": {
+  "parts": [
+   {
+    "p": "similar",
+    "m": "似た"
+   },
+   {
+    "p": "-ity",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "フランス語similarité（similar「似ている」と-ity）から。共通の特徴を持つ度合い→「類似性・似ている点」。",
+  "note": "similar（似ている）・simulate（模倣する）も同じ語根simil「似た」。"
+ },
+ "elated": {
+  "parts": [
+   {
+    "p": "e(ex)",
+    "m": "外へ"
+   },
+   {
+    "p": "lat",
+    "m": "運ばれた"
+   },
+   {
+    "p": "-ed",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語ēlātus（efferre「外へ運び上げる・高める」の過去分詞）から。気持ちがぐっと持ち上げられた→「大喜びした・意気揚々とした」。",
+  "note": "relate（関連させる）・translate（翻訳する）のlatも「運ぶ」。"
+ },
+ "spatial": {
+  "parts": [
+   {
+    "p": "spati",
+    "m": "空間"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語spatium「広がり・空間」に-alが付いた形。広さや位置関係に関わる→「空間の・空間的な」。",
+  "note": "space（空間）・spacious（広々とした）も同じ語根spat「空間」。"
+ },
+ "connotation": {
+  "parts": [
+   {
+    "p": "con",
+    "m": "共に"
+   },
+   {
+    "p": "not",
+    "m": "印を付ける"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "中世ラテン語connotātiō（connotare「付け加えて記す」、con-とnotare「印を付ける」）から。文字通りの意味に添わる響き→「含み・言外の意味」。",
+  "note": "note（メモ・注目する）・denote（意味する）も同じ語根not「印」。"
+ },
+ "partisan": {
+  "parts": [
+   {
+    "p": "part",
+    "m": "部分・党"
+   },
+   {
+    "p": "-isan",
+    "m": "〜の人"
+   }
+  ],
+  "story": "イタリア語partigiano「党派の擁護者」（parte「部分・党」）からフランス語を経て英語へ。ある一方の立場に強く付く→「党派的な・偏った」。",
+  "note": "part（部分）・party（政党）も同じ語根part「分ける」。"
+ },
+ "gnaw": {
+  "parts": [],
+  "story": "古英語gnagan「かじる」に由来し、印欧祖語では「かじる・引っかく」の意とされる。歯でしつこく削り取る動作→「かじる・苦しめる」。"
+ },
+ "rebound": {
+  "parts": [
+   {
+    "p": "re-",
+    "m": "再び"
+   },
+   {
+    "p": "bound",
+    "m": "跳ね返る"
+   }
+  ],
+  "story": "古フランス語rebondir「跳ね返る」から。落ちたボールが再び跳ね返る様子→「回復する・反発する」。",
+  "note": "bound（跳ねる）も同じ語。"
+ },
+ "pristine": {
+  "parts": [],
+  "story": "ラテン語pristinus「昔の・元の」から、中期フランス語pristinを経由。手垢がついていない本来の状態→「手つかずの・清らかな」。"
+ },
+ "exclusion": {
+  "parts": [
+   {
+    "p": "ex-",
+    "m": "外へ"
+   },
+   {
+    "p": "clus(claud)",
+    "m": "閉じる"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語exclusio「外へ締め出すこと」（excludere「締め出す」）から。中に入れず外へ出す→「排除・除外」。",
+  "note": "exclude・include・concludeのclud/clusも「閉じる」。"
+ },
+ "enmity": {
+  "parts": [
+   {
+    "p": "enm(inimic)",
+    "m": "敵"
+   },
+   {
+    "p": "-ity",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語inimicus「敵」に由来し、古フランス語enemisté「敵意」を経由。敵として抱く感情→「敵意・反感」。",
+  "note": "enemy（敵）・inimical（敵対的な）も同じ語源。"
+ },
+ "accumulation": {
+  "parts": [
+   {
+    "p": "ac(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "cumul",
+    "m": "積み上げる"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語accumulatio「積み上げること」から。一つの場所にどんどん積み上がる→「蓄積・集積」。",
+  "note": "accumulate（蓄積する）・cumulative（累積の）も同じ語根。"
+ },
+ "retaliation": {
+  "parts": [
+   {
+    "p": "re-",
+    "m": "お返しに"
+   },
+   {
+    "p": "tali",
+    "m": "同じだけ"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語retaliare「同等の報いをする」（talis「同じような」）から。されたことと同じ仕打ちを返す→「報復・仕返し」。",
+  "note": "retaliate（報復する）も同じ語根。"
+ },
+ "beneficiary": {
+  "parts": [
+   {
+    "p": "bene",
+    "m": "良い"
+   },
+   {
+    "p": "fic(fac)",
+    "m": "行う"
+   },
+   {
+    "p": "-iary",
+    "m": "人を表す語尾"
+   }
+  ],
+  "story": "ラテン語beneficiarius「恩恵を受ける人」（beneficium「利益・善行」）から。良いことをされる側→「受益者・恩恵を受ける人」。",
+  "note": "benefit（利益）・benefactor（恩人）も同じbene（良い）。"
+ },
+ "propagation": {
+  "parts": [
+   {
+    "p": "pro-",
+    "m": "前へ"
+   },
+   {
+    "p": "pag",
+    "m": "差し木する・広める"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語propagatio「増やすこと・繁殖」から。植物の枝を差し木して広めるイメージ→「伝播・繁殖」。",
+  "note": "propagate（広める・繁殖させる）・propaganda（宣伝）も同じ語源。"
+ },
+ "illusory": {
+  "parts": [
+   {
+    "p": "il(in)",
+    "m": "〜の中に"
+   },
+   {
+    "p": "lus(lud)",
+    "m": "遊ぶ・からかう"
+   },
+   {
+    "p": "-ory",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語illusorius「あざ笑う・皮肉な」から中期フランス語を経由。からかってだますような見え方→「幻想的な・見せかけの」。",
+  "note": "illusion（錯覚）・allude（ほのめかす）のlud/lusも「遊ぶ」。"
+ },
+ "capitalize": {
+  "parts": [
+   {
+    "p": "capital",
+    "m": "頭・資本"
+   },
+   {
+    "p": "-ize",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語capitalis「頭の」に由来するcapital「資本」に動詞語尾-izeが付いた語。資本を活かして稼ぐように→「利用する・活かす」。",
+  "note": "capital（首都・資本）・captainのcapitも「頭」。"
+ },
+ "irrefutable": {
+  "parts": [
+   {
+    "p": "ir(in)",
+    "m": "否定"
+   },
+   {
+    "p": "refut",
+    "m": "論破する"
+   },
+   {
+    "p": "-able",
+    "m": "可能な"
+   }
+  ],
+  "story": "後期ラテン語irrefutabilis「反駁できない」から。否定のir-とrefutable「反論できる」が合わさり→「論破できない・反駁できない」。",
+  "note": "refute（反論する）・refutation（反駁）も同じ語根。"
+ },
+ "hurdle": {
+  "parts": [],
+  "story": "古英語hyrdel「小枝を編んだ仮の柵」から。進路をさえぎる柵→障害走のハードル→「障害・難関」。"
+ },
+ "biodegradable": {
+  "parts": [
+   {
+    "p": "bio-",
+    "m": "生命・生物"
+   },
+   {
+    "p": "degrad",
+    "m": "分解する"
+   },
+   {
+    "p": "-able",
+    "m": "可能な"
+   }
+  ],
+  "story": "bio-「生物の」とdegradable「分解できる」の合成語。微生物の働きで自然に分解される性質→「生分解性の」。",
+  "note": "biology（生物学）・degrade（劣化させる）がそれぞれの要素。"
+ },
+ "lateral": {
+  "parts": [
+   {
+    "p": "later(latus)",
+    "m": "側面"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語lateralis「側面の」（latus「側面・わき腹」）から。横側に関わる性質→「側面の・横方向の」。",
+  "note": "bilateral（二国間の）・multilateral（多国間の）も同じlater。"
+ },
+ "bipartisan": {
+  "parts": [
+   {
+    "p": "bi-",
+    "m": "2つの"
+   },
+   {
+    "p": "partisan",
+    "m": "党派の"
+   }
+  ],
+  "story": "ラテン語由来の接頭辞bi-「2つの」とpartisan「党派・支持者」から。二つの政党にまたがる立場→「超党派の・二党間の」。",
+  "note": "bicycle（自転車）・bilingual（二言語の）のbi-も「2」。"
+ },
+ "procedural": {
+  "parts": [
+   {
+    "p": "procedur(e)",
+    "m": "手続き"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "procedure「手続き」に形容詞語尾-alが付いた語。物事を進める定められた手順に関する→「手続き上の」。",
+  "note": "proceed（進む）・process（過程）のced/cessも「行く」。"
+ },
+ "intangible": {
+  "parts": [
+   {
+    "p": "in-",
+    "m": "否定"
+   },
+   {
+    "p": "tang",
+    "m": "触れる"
+   },
+   {
+    "p": "-ible",
+    "m": "可能な"
+   }
+  ],
+  "story": "中世ラテン語intangibilis「触れられない」（tangere「触れる」）から。物理的に手で触れられない→「無形の・触れることのできない」。",
+  "note": "tangible（有形の）・tangent（接線）も同じtang（触れる）。"
+ },
+ "nominate": {
+  "parts": [
+   {
+    "p": "nomin",
+    "m": "名"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語nominare「名づける」（nomen「名前」）の過去分詞から。候補として名前を挙げる→「指名する・推薦する」。",
+  "note": "nominee（候補者）・nominal（名目上の）も同じnomin（名）。"
+ },
+ "presumption": {
+  "parts": [
+   {
+    "p": "pre-",
+    "m": "前もって"
+   },
+   {
+    "p": "sumpt",
+    "m": "取る"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語praesumptio「先に取ること・推定」から。確証の前に結論を先に取る→「推定・推測」。",
+  "note": "assume（仮定する）・consume（消費する）のsum/sumptも「取る」。"
+ },
+ "regularity": {
+  "parts": [
+   {
+    "p": "regular",
+    "m": "規則正しい"
+   },
+   {
+    "p": "-ity",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "後期ラテン語regularitas「規則性」（regularis「定規に沿った」）から。一定の決まりに従って繰り返す性質→「規則性・周期性」。",
+  "note": "regular（定期的な）・regulate（規制する）も同じ語根。"
+ },
+ "habitual": {
+  "parts": [
+   {
+    "p": "habit",
+    "m": "習慣"
+   },
+   {
+    "p": "-ual",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "中世ラテン語habitualis「慣例的な」（habitus「性質・習慣」、habere「持つ」が元）から。身についていていつも行う→「習慣的な・いつもの」。",
+  "note": "habit（習慣）・inhabit（住む）も同じhab（持つ）が語源。"
+ },
+ "rationalize": {
+  "parts": [
+   {
+    "p": "rational",
+    "m": "合理的な"
+   },
+   {
+    "p": "-ize",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "フランス語rationaliser「合理化する」から。rational「理にかなった」を動詞化し、筋道をつけて説明する→「合理化する・正当化する」。",
+  "note": "rational（合理的な）・ratio（比率）も同じラテン語ratio（理性・計算）。"
+ },
+ "unwarranted": {
+  "parts": [
+   {
+    "p": "un-",
+    "m": "否定"
+   },
+   {
+    "p": "warranted",
+    "m": "正当な根拠のある"
+   }
+  ],
+  "story": "否定のun-とwarranted「保証された・正当な」から。正当な理由や裏づけがない→「不当な・根拠のない」。",
+  "note": "warrant（保証する・正当化する）が元の語。"
+ },
+ "deployment": {
+  "parts": [
+   {
+    "p": "de-",
+    "m": "解き放つ"
+   },
+   {
+    "p": "ploy",
+    "m": "畳み込む"
+   },
+   {
+    "p": "-ment",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "フランス語déploiement「展開・配備」（déployer「広げる・展開する」）から。折りたたんでいたものを現場へ広げる→「配備・配置」。",
+  "note": "deploy（配備する）・employ（用いる）は同じラテン語plicare（折る）系。"
+ },
+ "fabrication": {
+  "parts": [
+   {
+    "p": "fabric",
+    "m": "作る・組み立てる"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語fabricatio「製造・工作」（fabricare「作る」）から。材料を組み立てて作ること→話をでっち上げること→「製造・捏造」。",
+  "note": "fabricate（捏造する）・fabric（織物・構造）も同じ語根。"
+ },
+ "variability": {
+  "parts": [
+   {
+    "p": "vari",
+    "m": "変わる"
+   },
+   {
+    "p": "-ability",
+    "m": "〜できること"
+   }
+  ],
+  "story": "古フランス語variable「変化しやすい」に名詞語尾-ityが付いた語。状態が一定せず変化しやすい性質→「変動性・ばらつき」。",
+  "note": "vary（変わる）・various（さまざまな）も同じvari。"
+ },
+ "extant": {
+  "parts": [
+   {
+    "p": "ex-",
+    "m": "外へ"
+   },
+   {
+    "p": "tant(stant)",
+    "m": "立つ"
+   }
+  ],
+  "story": "ラテン語extare「外に立つ・存在する」の現在分詞extansから。今も目に見える形で立って残っている→「現存する・残っている」。",
+  "note": "stable（安定した）・exist（存在する）と同じ系統。"
+ },
+ "verification": {
+  "parts": [
+   {
+    "p": "veri(ver)",
+    "m": "真実"
+   },
+   {
+    "p": "fic(fac)",
+    "m": "する"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "中世ラテン語verificatio「真実にすること」（verus「真実の」とfacere「作る」）から。事実かどうかを確かめる→「検証・確認」。",
+  "note": "verify（検証する）・verdict（評決）のverも「真実」。"
+ },
+ "semantic": {
+  "parts": [
+   {
+    "p": "semant",
+    "m": "印・意味"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "古代ギリシャ語semantikos「意味のある・示す」から。記号や言葉が示す中身に関する→「意味の・意味論の」。",
+  "note": "semantics（意味論）も同じ語根。"
+ },
+ "acclaim": {
+  "parts": [
+   {
+    "p": "ac(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "claim",
+    "m": "叫ぶ"
+   }
+  ],
+  "story": "ラテン語acclamare「〜に向かって叫ぶ・拍手する」から。称賛の声を上げる→「称賛・喝采」。",
+  "note": "claim（主張する）・exclaim（叫ぶ）・proclaim（宣言する）のclaimも「叫ぶ」。"
+ },
+ "regression": {
+  "parts": [
+   {
+    "p": "re-",
+    "m": "後ろへ"
+   },
+   {
+    "p": "gress",
+    "m": "進む"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語regressio「後戻りすること」から。前の状態へ戻る動き→「回帰・後退」。",
+  "note": "regress（後退する）・progress（進歩）のgressも「進む」。"
+ },
+ "refine": {
+  "parts": [
+   {
+    "p": "re-",
+    "m": "再び"
+   },
+   {
+    "p": "fine",
+    "m": "細かい・純粋な"
+   }
+  ],
+  "story": "re-「再び・徹底的に」とfine「細かい・洗練された」から。繰り返し手をかけて不純物を取り除く→「洗練する・精製する」。",
+  "note": "refinery（製油所）・finery（華やかな衣装）も同じfine。"
+ },
+ "destitute": {
+  "parts": [
+   {
+    "p": "de-",
+    "m": "下に・離れて"
+   },
+   {
+    "p": "stit(st)",
+    "m": "置く・立つ"
+   },
+   {
+    "p": "-ute",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語destitutus「見捨てられた・欠いた」から。支えを奪われて何も残っていない→「極貧の・困窮した」。",
+  "note": "substitute（代わり）・constitute（構成する）のstitも同じ語根。"
+ },
+ "orbital": {
+  "parts": [
+   {
+    "p": "orbit",
+    "m": "軌道"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "中世ラテン語orbitalis「軌道の」（orbita「わだち・軌道」）から。天体などが回る道筋に関する→「軌道の・軌道上の」。",
+  "note": "orbit（軌道）・orb（球体）も同じ語根。"
+ },
+ "conservationist": {
+  "parts": [
+   {
+    "p": "conserv",
+    "m": "保つ"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   },
+   {
+    "p": "-ist",
+    "m": "人を表す語尾"
+   }
+  ],
+  "story": "conservation「保護・保存」に人を表す-istが付いた語。自然環境を守り残そうと活動する人→「自然保護論者」。",
+  "note": "conserve（保存する）・preserve（保護する）のservも「守る」。"
+ },
+ "moratorium": {
+  "parts": [
+   {
+    "p": "morat",
+    "m": "遅らせる"
+   },
+   {
+    "p": "-orium",
+    "m": "場所・こと"
+   }
+  ],
+  "story": "後期ラテン語moratorium「遅らせること」（morari「遅らせる」・mora「遅延」）から。支払いや実行を一時的に待ってもらう措置→「一時停止・モラトリアム」。"
+ },
+ "estimation": {
+  "parts": [
+   {
+    "p": "estim",
+    "m": "評価する"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語aestimatio「価値を量ること」から。古フランス語を経由し、おおよその値や価値を見積もること→「推定・見積もり」。",
+  "note": "estimate（見積もる）・esteem（尊重する）も同じ語根。"
+ },
+ "quota": {
+  "parts": [],
+  "story": "ラテン語quota pars「どのくらいの割り前か」（quotus「どれだけの」）から。各自に決められた分量→「割り当て量・割当枠」。",
+  "note": "quote（引用する）も同じラテン語quot（どれだけの）系。"
+ },
+ "haggle": {
+  "parts": [
+   {
+    "p": "hagg(hack)",
+    "m": "刻む"
+   },
+   {
+    "p": "-le",
+    "m": "反復の動詞語尾"
+   }
+  ],
+  "story": "中期英語haggen「刻む」の反復形から。少しずつ削り取るように値を押し問答する→「値を切る・言い争う」。",
+  "note": "hack（ぶつ切りにする）と同源。"
+ },
+ "modernization": {
+  "parts": [
+   {
+    "p": "modern",
+    "m": "現代の"
+   },
+   {
+    "p": "-iz(e)",
+    "m": "動詞語尾"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "modernize「近代化する」に名詞語尾-ationが付いた語。社会や仕組みを現代風に改めること→「近代化」。",
+  "note": "modern（現代の）が元の語。"
+ },
+ "nuance": {
+  "parts": [],
+  "story": "フランス語nuance「濃淡・微妙な違い」から。もとはラテン語nubes「雲」に由来し、雲のかげりや色の陰影→「ニュアンス・微妙な違い」。"
+ },
+ "commend": {
+  "parts": [
+   {
+    "p": "com-",
+    "m": "完全に"
+   },
+   {
+    "p": "mend(mand)",
+    "m": "委ねる"
+   }
+  ],
+  "story": "ラテン語commendare「委ねる・推薦する」（manus「手」とdare「渡す」）から。信頼して任せる→良いと評価する→「称賛する・推薦する」。",
+  "note": "command（命令する）・recommend（推薦する）も同じ語根。"
+ },
+ "impetuous": {
+  "parts": [
+   {
+    "p": "im(in)",
+    "m": "〜へ"
+   },
+   {
+    "p": "pet",
+    "m": "突進する"
+   },
+   {
+    "p": "-uous",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "後期ラテン語impetuosus「激しい」（impetus「突進・勢い」）から。勢いに任せて突き進む様子→「衝動的な・性急な」。",
+  "note": "impetus（推進力）・petition（請願）のpetも「向かう・求める」。"
+ },
+ "compilation": {
+  "parts": [
+   {
+    "p": "com-",
+    "m": "共に"
+   },
+   {
+    "p": "pil",
+    "m": "かき集める"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語compilatio「かき集めること・文書集」から。散らばった資料を一つにまとめること→「編集・集成」。",
+  "note": "compile（編集する）も同じ語根。"
+ },
+ "deliberation": {
+  "parts": [
+   {
+    "p": "de-",
+    "m": "徹底的に"
+   },
+   {
+    "p": "liber(libra)",
+    "m": "天秤・量る"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語deliberatio「よく量って考えること」から。天秤にかけるように慎重に議論・検討する→「審議・熟考」。",
+  "note": "deliberate（故意の・熟考する）も同じ語根。"
+ },
+ "restriction": {
+  "parts": [
+   {
+    "p": "re-",
+    "m": "後ろに"
+   },
+   {
+    "p": "strict",
+    "m": "引き締める"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "後期ラテン語restrictio「縛りつけること」（restringere「引き締める」）から。行動をきつく縛って抑える→「制限・制約」。",
+  "note": "restrict（制限する）・strict（厳しい）のstrictも「引き締める」。"
+ },
+ "herald": {
+  "parts": [],
+  "story": "古フランク語heriwald「軍の指揮者」から古フランス語・中期英語を経由。軍の先頭に立って知らせを告げる使者→「先触れとなる・告げる」。"
+ },
+ "initiation": {
+  "parts": [
+   {
+    "p": "init",
+    "m": "始める"
+   },
+   {
+    "p": "-iation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語initiatio「中に入れること・開始」（inire「入る」）から。新しい段階や行事に入ること→「開始・導入」。",
+  "note": "initial（最初の）・initiate（始める）も同じ語根。"
+ },
+ "generalization": {
+  "parts": [
+   {
+    "p": "general",
+    "m": "全般の"
+   },
+   {
+    "p": "-ization",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "general「一般的な」に-izationが付いた語。個別の事例から全体に当てはまる法則を導くこと→「一般化・総括」。",
+  "note": "general（全般の）・generalize（一般化する）も同じ語根。"
+ },
+ "figment": {
+  "parts": [
+   {
+    "p": "fig",
+    "m": "形づくる"
+   },
+   {
+    "p": "-ment",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "後期ラテン語figmentum「作られたもの・作り話」（fingere「形づくる・装う」）から。頭の中で作り上げただけのもの→「作り話・虚構」。",
+  "note": "fiction（虚構）・feign（装う）も同じ語源。"
+ },
+ "intrusion": {
+  "parts": [
+   {
+    "p": "in-",
+    "m": "中へ"
+   },
+   {
+    "p": "trus(trud)",
+    "m": "押す"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "中世ラテン語intrusio「押し入ること」（intrudere「押し込む」）から。招かれていないのに中へ押し入る→「侵入・押し入り」。",
+  "note": "intrude（侵入する）・protrude（突き出る）のtrud/trusも「押す」。"
+ },
+ "diminutive": {
+  "parts": [
+   {
+    "p": "di(de)",
+    "m": "完全に"
+   },
+   {
+    "p": "minut",
+    "m": "小さい"
+   },
+   {
+    "p": "-ive",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語diminutivus「小さくする」（元はdeminuere「減らす」）から。元の大きさよりずっと小さくなった様子→「非常に小さい・小柄な」。",
+  "note": "diminish（減らす）・minute（極小の）も同じ語根。"
+ },
+ "legible": {
+  "parts": [
+   {
+    "p": "leg",
+    "m": "読む"
+   },
+   {
+    "p": "-ible",
+    "m": "可能な"
+   }
+  ],
+  "story": "後期ラテン語legibilis「読める」（legere「読む・集める」）から。文字がはっきりしていて読み取れる→「判読できる・読みやすい」。",
+  "note": "illegible（判読不能な）・lecture（講義）のleg/lectも「読む」。"
+ },
+ "kindle": {
+  "parts": [],
+  "story": "古ノルド語kynda「火をつける」から中期英語を経由。薪などに火をおこす→感情や関心を燃え立たせる→「火をつける・かき立てる」。",
+  "note": "rekindle（再燃させる）も同じ語源。"
+ },
+ "hysteria": {
+  "parts": [
+   {
+    "p": "hyster",
+    "m": "子宮"
+   },
+   {
+    "p": "-ia",
+    "m": "状態・病気"
+   }
+  ],
+  "story": "古代ギリシャ語hystera「子宮」からhysterikos「子宮の病の」を経て近代ラテン語で名詞化。昔は心の激しい乱れを子宮のせいと考えた→「ヒステリー・集団パニック」。",
+  "note": "hysterical（ヒステリーの）も同じ語源。"
+ },
+ "gregarious": {
+  "parts": [
+   {
+    "p": "greg",
+    "m": "群れ"
+   },
+   {
+    "p": "-arious",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語gregarius「群れの」（grex「群れ」）から。一人より群れの中にいたがる性質→「社交的な・群れを好む」。",
+  "note": "congregate（集まる）・segregate（分離する）のgregも「群れ」。"
+ },
+ "gimmick": {
+  "parts": [],
+  "story": "由来ははっきりしない。magic「手品」のつづりを入れ替えた語という説や、gimme「ちょうだい」から来たという説がある。客の目を引くための細工→「仕掛け・目玉商法」。"
+ },
+ "groundwater": {
+  "parts": [
+   {
+    "p": "ground",
+    "m": "地面"
+   },
+   {
+    "p": "water",
+    "m": "水"
+   }
+  ],
+  "story": "ground「地面・地下」とwater「水」の複合語。地面の下の地層にたくわえられている水→「地下水」。"
+ },
+ "foreboding": {
+  "parts": [
+   {
+    "p": "fore-",
+    "m": "前もって"
+   },
+   {
+    "p": "bod",
+    "m": "告げる"
+   },
+   {
+    "p": "-ing",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "中期英語forbodyngから（fore-「前もって」とbode「前触れになる」に由来）。良くないことが起こるという前触れ→「不吉な予感」。",
+  "note": "foresee（予見する）・forecast（予測）のfore-も「前に」。"
+ },
+ "affiliation": {
+  "parts": [
+   {
+    "p": "af(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "fili",
+    "m": "子"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語affiliatio「養子にすること」（filius「息子」）から。家族のように組織へ加えること→「所属・提携」。",
+  "note": "affiliate（提携する）も同じ語根。"
+ },
+ "geopolitics": {
+  "parts": [
+   {
+    "p": "geo-",
+    "m": "地球・地理"
+   },
+   {
+    "p": "politics",
+    "m": "政治学"
+   }
+  ],
+  "story": "geo-「地球・地理」とpolitics「政治学」から。スウェーデン語geopolitikの翻訳借用で、地理条件から政治を読み解く学問→「地政学」。",
+  "note": "geography（地理）・geology（地質学）のgeo-も「地球」。"
+ },
+ "hydroelectric": {
+  "parts": [
+   {
+    "p": "hydro-",
+    "m": "水"
+   },
+   {
+    "p": "electric",
+    "m": "電気の"
+   }
+  ],
+  "story": "hydro-「水」とelectric「電気の」の合成語。水の落ちる力を使って電気を起こす→「水力発電の」。",
+  "note": "hydrogen（水素）・hydrate（水和させる）のhydro-も「水」。"
+ },
+ "epicenter": {
+  "parts": [
+   {
+    "p": "epi-",
+    "m": "上に"
+   },
+   {
+    "p": "center",
+    "m": "中心"
+   }
+  ],
+  "story": "ギリシャ語由来のepi-「上に」とcenter「中心」から。震源の真上にある地表の点→物事の真ん中→「震源地・中心地」。",
+  "note": "epidemic（流行病）・epilogue（結び）のepi-も「上に・後に」。"
+ },
+ "heredity": {
+  "parts": [
+   {
+    "p": "hered(her)",
+    "m": "相続人"
+   },
+   {
+    "p": "-ity",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語hereditas「相続人の立場」（heres「相続人」）から。親から子へ財産や性質を受け継ぐこと→「遺伝」。",
+  "note": "inherit（受け継ぐ）・heir（相続人）も同じ語源。"
+ },
+ "ascent": {
+  "parts": [
+   {
+    "p": "a(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "scent(scend)",
+    "m": "登る"
+   }
+  ],
+  "story": "動詞ascend「登る」の名詞形として、descend「下る」とdescent「下降」の対応にならって作られた語。上へ登っていく動き→「上昇・登ること」。",
+  "note": "ascend（登る）・descend（下る）・descent（下降）も同じ系統。"
+ },
+ "prospective": {
+  "parts": [
+   {
+    "p": "pro-",
+    "m": "前へ"
+   },
+   {
+    "p": "spect",
+    "m": "見る"
+   },
+   {
+    "p": "-ive",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "後期ラテン語prospectivus「前を見通す」から。これから先に起こりそう・なりそうな様子→「将来の・見込みのある」。",
+  "note": "prospect（見込み）・inspect（検査する）のspectも「見る」。"
+ },
+ "longitude": {
+  "parts": [
+   {
+    "p": "long",
+    "m": "長い"
+   },
+   {
+    "p": "-itude",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語longitudo「長さ」（longus「長い」）から。昔の地図で東西方向が長かったことにちなみ、東西の位置を表す角度→「経度」。",
+  "note": "long（長い）・prolong（延ばす）も同じlong。"
+ },
+ "climatic": {
+  "parts": [
+   {
+    "p": "climat(climate)",
+    "m": "気候"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "climate「気候」に形容詞語尾-icが付いた語。ある地域に長く見られる天気の傾向に関する→「気候の・気候上の」。",
+  "note": "climate（気候）が元の語。"
+ },
+ "hierarchical": {
+  "parts": [
+   {
+    "p": "hier",
+    "m": "神聖な"
+   },
+   {
+    "p": "arch",
+    "m": "支配する"
+   },
+   {
+    "p": "-ical",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "hierarchy「階層制」に形容詞語尾-icalが付いた語。聖職者の序列から転じて上下の段階に分かれた→「階層的な・階級制の」。",
+  "note": "monarchy（君主制）・anarchy（無政府状態）のarchも「支配」。"
+ },
+ "condemnation": {
+  "parts": [
+   {
+    "p": "con-",
+    "m": "完全に"
+   },
+   {
+    "p": "demn",
+    "m": "罰する"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語condemnatio「有罪とすること・非難」から。強く有罪や不当だと断定する→「非難・糾弾」。",
+  "note": "condemn（非難する）・damn（のろう）も同じ語源。"
+ },
+ "fervent": {
+  "parts": [
+   {
+    "p": "ferv",
+    "m": "燃える・沸く"
+   },
+   {
+    "p": "-ent",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語fervere「燃える・熱い」の現在分詞fervensから。心が熱く燃え上がっている様子→「熱烈な・燃えるような」。",
+  "note": "fervor（熱意）・ferment（発酵する）も同じ語源。"
+ },
+ "explanatory": {
+  "parts": [
+   {
+    "p": "ex-",
+    "m": "外へ"
+   },
+   {
+    "p": "plan",
+    "m": "平らにする"
+   },
+   {
+    "p": "-atory",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "後期ラテン語explanatorius「説明する」（explanare「平らにする・明らかにする」）から。でこぼこをならして分かりやすくする→「説明的な・解説の」。",
+  "note": "explain（説明する）・plain（平らな・明らかな）も同じ語源。"
+ },
+ "escalation": {
+  "parts": [
+   {
+    "p": "escalat(e)",
+    "m": "段階的に上がる"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "escalate「段階的に拡大する」に-ionが付いた語。階段を上がるように程度が高まっていく→「拡大・激化」。",
+  "note": "escalator（エスカレーター）も同じ語源。"
+ },
+ "totality": {
+  "parts": [
+   {
+    "p": "total",
+    "m": "全部の"
+   },
+   {
+    "p": "-ity",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "total「全体の」に名詞語尾-ityが付いた語。一部だけでなくすべてを合わせたありさま→「全体・総体」。",
+  "note": "total（合計・全体の）が元の語。"
+ },
+ "tribunal": {
+  "parts": [
+   {
+    "p": "tribun",
+    "m": "部族長・護民官"
+   },
+   {
+    "p": "-al",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語tribunal「護民官が座る壇・法廷」（tribus「部族」）から。部族の代表が裁きを行った場所→「法廷・裁判所」。",
+  "note": "tribe（部族）・tribune（護民官）も同じ語根。"
+ },
+ "immutable": {
+  "parts": [
+   {
+    "p": "im(in)",
+    "m": "否定"
+   },
+   {
+    "p": "mut",
+    "m": "変える"
+   },
+   {
+    "p": "-able",
+    "m": "可能な"
+   }
+  ],
+  "story": "ラテン語immutabilis「変えられない」（in-「ない」とmutare「変える」）から。決して変わることのない性質→「不変の・変更できない」。",
+  "note": "mutable（変わりやすい）・mutate（突然変異する）のmutも「変える」。"
+ },
+ "displacement": {
+  "parts": [
+   {
+    "p": "dis-",
+    "m": "離れて"
+   },
+   {
+    "p": "place",
+    "m": "場所"
+   },
+   {
+    "p": "-ment",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "フランス語déplacement「場所を移すこと」から。元の場所から押し出されて移動させられる→「移動・立ち退き」。",
+  "note": "displace（追い出す）・replace（置き換える）も同じplace。"
+ },
+ "malleable": {
+  "parts": [
+   {
+    "p": "malle",
+    "m": "つち"
+   },
+   {
+    "p": "-able",
+    "m": "可能な"
+   }
+  ],
+  "story": "後期ラテン語malleabilis「たたいて広げられる」（malleus「つち」）から。金属がつちで伸びやすい性質→考えや性質がしなやかな→「柔軟な・加工しやすい」。",
+  "note": "mallet（木づち）も同じ語源。"
+ },
+ "guise": {
+  "parts": [],
+  "story": "古フランク語wisa「やり方・様子」から古フランス語guiseを経由。表面に見せる様子や姿→「装い・見せかけ」。",
+  "note": "wise（方法・〜流）やdisguise（変装する）と同源。"
+ },
+ "emigration": {
+  "parts": [
+   {
+    "p": "e(ex)",
+    "m": "外へ"
+   },
+   {
+    "p": "migr",
+    "m": "移る"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "後期ラテン語emigratio「外へ移ること」（migrare「移動する」）から。自分の国を出て別の国へ移り住むこと→「移出・国外移住」。",
+  "note": "immigration（入国移住）・migrate（移動する）のmigrも「移る」。"
+ },
+ "levy": {
+  "parts": [],
+  "story": "古フランス語levee「引き上げること・徴収」（ラテン語levare「持ち上げる」）から。税や兵を集め上げること→「課す・徴収する」。",
+  "note": "elevate（持ち上げる）・lever（てこ）も同じラテン語levare系。"
+ },
+ "ephemeral": {
+  "parts": [
+   {
+    "p": "ep(epi)",
+    "m": "〜の間"
+   },
+   {
+    "p": "hemer",
+    "m": "日"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "古代ギリシャ語ephemeros「一日だけ続く」（epi「〜の上に」とhemera「日」）から。一日で消えてしまうような短さ→「はかない・短命の」。"
+ },
+ "divergent": {
+  "parts": [
+   {
+    "p": "di(dis)",
+    "m": "離れて"
+   },
+   {
+    "p": "verg",
+    "m": "向く"
+   },
+   {
+    "p": "-ent",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語dis-「離れて」とvergere「向く・曲がる」から。同じ点から別々の方向へ分かれていく→「異なる・分岐する」。",
+  "note": "diverge（分岐する）・converge（収束する）のvergも「向く」。"
+ },
+ "heretic": {
+  "parts": [
+   {
+    "p": "heret",
+    "m": "選ぶ"
+   },
+   {
+    "p": "-ic",
+    "m": "人を表す語尾"
+   }
+  ],
+  "story": "古代ギリシャ語hairetikos「自分で選べる」（haireo「選ぶ」）から。公の教えと違う道を選んだ人→「異端者」。",
+  "note": "heresy（異端）も同じ語源。"
+ },
+ "precedence": {
+  "parts": [
+   {
+    "p": "pre-",
+    "m": "前に"
+   },
+   {
+    "p": "ced",
+    "m": "行く"
+   },
+   {
+    "p": "-ence",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "中期フランス語précédence「先に立つこと」から。他より前に並ぶ順番や権利→「優先・優先順位」。",
+  "note": "precede（先行する）・proceed（進む）のcedも「行く」。"
+ },
+ "horde": {
+  "parts": [],
+  "story": "テュルク祖語ordu「軍営」に由来し、ロシア語・ポーランド語・ドイツ語・中期フランス語を経由。遊牧民の大集団→人の大群→「大群・群衆」。"
+ },
+ "nominee": {
+  "parts": [
+   {
+    "p": "nomin",
+    "m": "名"
+   },
+   {
+    "p": "-ee",
+    "m": "される人"
+   }
+  ],
+  "story": "nominate「指名する」に「〜される人」を表す-eeが付いた語。名前を挙げられて選ばれた人→「候補者・被指名者」。",
+  "note": "nominate（指名する）・nominal（名目上の）も同じnomin「名」。"
+ },
+ "undisputed": {
+  "parts": [
+   {
+    "p": "un-",
+    "m": "否定"
+   },
+   {
+    "p": "disputed",
+    "m": "争われた"
+   }
+  ],
+  "story": "否定のun-とdisputed「議論・争いのある」から。だれも異議を唱えず争われない→「争いの余地がない・明白な」。",
+  "note": "dispute（論争する）が元の語。"
+ },
+ "camaraderie": {
+  "parts": [],
+  "story": "フランス語camaraderie「仲間同士の親しみ」（camarade「仲間」）。もとはラテン語camera「部屋」で、同じ部屋を共にする間柄→「仲間意識・連帯感」。",
+  "note": "comrade（仲間）と同源。"
+ },
+ "inexhaustible": {
+  "parts": [
+   {
+    "p": "in-",
+    "m": "否定"
+   },
+   {
+    "p": "exhaust",
+    "m": "使い果たす"
+   },
+   {
+    "p": "-ible",
+    "m": "可能な"
+   }
+  ],
+  "story": "否定のin-とexhaustible「使い果たせる」から。いくら使っても底を尽きない→「無尽蔵の・尽きない」。",
+  "note": "exhaust（使い果たす）・exhaustion（疲労困憊）も同じ語根。"
+ },
+ "falter": {
+  "parts": [],
+  "story": "由来ははっきりしない。古ノルド語faltrask「ためらう・戸惑う」に由来するという説がある。足取りや言葉が乱れてつまずく→「よろめく・ひるむ」。"
+ },
+ "microbe": {
+  "parts": [
+   {
+    "p": "micro-",
+    "m": "小さい"
+   },
+   {
+    "p": "be(bio)",
+    "m": "生命"
+   }
+  ],
+  "story": "フランス語microbeから（古代ギリシャ語mikros「小さい」とbios「生命」に由来）。目に見えないほど小さな生き物→「微生物」。",
+  "note": "microscope（顕微鏡）・biology（生物学）がそれぞれの要素。"
+ },
+ "deterioration": {
+  "parts": [
+   {
+    "p": "deterior",
+    "m": "より悪い"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "フランス語détérioration「悪化させること」（ラテン語deterior「より悪い」）から。状態がどんどん悪く崩れていく→「悪化・劣化」。",
+  "note": "deteriorate（悪化する）も同じ語根。"
+ },
+ "causal": {
+  "parts": [
+   {
+    "p": "caus",
+    "m": "原因"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "後期ラテン語causalis「原因の」（causa「原因」）から。原因と結果の結びつきに関わる→「因果の・原因となる」。",
+  "note": "cause（原因）・because（なぜなら）も同じ語源。"
+ },
+ "deadlock": {
+  "parts": [
+   {
+    "p": "dead",
+    "m": "死んだ"
+   },
+   {
+    "p": "lock",
+    "m": "錠"
+   }
+  ],
+  "story": "dead「完全に動かない」とlock「錠をかける」から。かみ合ったまま動かなくなる状態→交渉の行き詰まり→「行き詰まり・膠着状態」。"
+ },
+ "humanism": {
+  "parts": [
+   {
+    "p": "human",
+    "m": "人間の"
+   },
+   {
+    "p": "-ism",
+    "m": "主義"
+   }
+  ],
+  "story": "ドイツ語Humanismus「1808年にニートハンマーが造語」を借用し、human「人間」と-ism「主義」に対応。人間性や教養を重んじる立場→「人文主義・ヒューマニズム」。",
+  "note": "human（人間の）・humanity（人間性）も同じ語根。"
+ },
+ "descriptive": {
+  "parts": [
+   {
+    "p": "de-",
+    "m": "下に・詳しく"
+   },
+   {
+    "p": "script",
+    "m": "書く"
+   },
+   {
+    "p": "-ive",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語descriptivus「詳しく記した」（describere「書き写す・描写する」）から。ありさまをそのまま言葉で書き表す→「記述的な・描写的な」。",
+  "note": "describe（描写する）・manuscript（原稿）のscriptも「書く」。"
+ },
+ "theorist": {
+  "parts": [
+   {
+    "p": "theor(theory)",
+    "m": "理論"
+   },
+   {
+    "p": "-ist",
+    "m": "人を表す語尾"
+   }
+  ],
+  "story": "theory「理論」に人を表す-istが付いた語。現象を筋道立てて説明する理論を考える人→「理論家」。",
+  "note": "theory（理論）・theoretical（理論上の）も同じ語根。"
+ },
+ "mediation": {
+  "parts": [
+   {
+    "p": "med",
+    "m": "真ん中"
+   },
+   {
+    "p": "-iation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "後期ラテン語mediatio「間に入ること」（medius「真ん中の」）から。対立する両者の間に入って話をまとめる→「調停・仲介」。",
+  "note": "mediate（調停する）・medium（中間・媒体）も同じmed。"
+ },
+ "omission": {
+  "parts": [
+   {
+    "p": "o(ob)",
+    "m": "強意"
+   },
+   {
+    "p": "miss",
+    "m": "送る"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "後期ラテン語omissio「見落とすこと」（omittere「手放す・省く」）から。入れるべきものを入れずに落とす→「省略・記載漏れ」。",
+  "note": "omit（省略する）・dismiss（解雇する）のmit/missも「送る」。"
+ },
+ "indisputable": {
+  "parts": [
+   {
+    "p": "in-",
+    "m": "否定"
+   },
+   {
+    "p": "disput",
+    "m": "議論する"
+   },
+   {
+    "p": "-able",
+    "m": "可能な"
+   }
+  ],
+  "story": "後期ラテン語indisputabilis「議論の余地がない」（in-「ない」とdisputare「議論する」）から。だれにも言い争えないほど確かな→「反論の余地がない・明白な」。",
+  "note": "dispute（論争する）・reputation（評判）のputは「考える」。"
+ },
+ "comprehensible": {
+  "parts": [
+   {
+    "p": "com-",
+    "m": "完全に"
+   },
+   {
+    "p": "prehens",
+    "m": "つかむ"
+   },
+   {
+    "p": "-ible",
+    "m": "可能な"
+   }
+  ],
+  "story": "ラテン語comprehensibilis「完全に理解できる」（comprehendere「つかむ」）から。頭でしっかりつかめる→「理解できる・明瞭な」。",
+  "note": "comprehend（理解する）・apprehend（逮捕する）のprehend/prehensも「つかむ」。"
+ },
+ "unorthodox": {
+  "parts": [
+   {
+    "p": "un-",
+    "m": "否定"
+   },
+   {
+    "p": "ortho",
+    "m": "正しい"
+   },
+   {
+    "p": "dox",
+    "m": "教え・考え"
+   }
+  ],
+  "story": "否定のun-とorthodox「正統な」（ギリシャ語orthos「正しい」とdoxa「見解」が元）から。従来の正統なやり方に従わない→「非正統的な・異例の」。",
+  "note": "orthodox（正統な）・paradox（逆説）のdoxも「考え・見解」。"
+ },
+ "gaunt": {
+  "parts": [],
+  "story": "由来ははっきりしない。古ノルド語gandr「細い棒」に関係するという説がある。棒のようにやせ細った姿→「やつれた・げっそりした」。"
+ },
+ "safeguard": {
+  "parts": [
+   {
+    "p": "safe",
+    "m": "安全な"
+   },
+   {
+    "p": "guard",
+    "m": "守る"
+   }
+  ],
+  "story": "古フランス語salve garde「安全の保護」から。安全を保ち危険から守る→「保護する・守る」。",
+  "note": "safe（安全な）・guard（見張り・守る）が元の語。"
+ },
+ "transitional": {
+  "parts": [
+   {
+    "p": "transit",
+    "m": "通過"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "transition「移行」に形容詞語尾-alが付いた語。ある状態から次の状態へ移る途中の→「過渡期の・移行の」。",
+  "note": "transit（通過）・exit（出口）のitは「行く」。"
+ },
+ "gradient": {
+  "parts": [
+   {
+    "p": "grad",
+    "m": "歩く・段階"
+   },
+   {
+    "p": "-ient",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語gradiens「歩む・一歩ずつ進む」（gradi「歩く」）から。一歩ずつ高さが変わっていく度合い→「勾配・傾斜」。",
+  "note": "grade（段階）・gradual（徐々の）も同じgrad。"
+ },
+ "hurl": {
+  "parts": [],
+  "story": "中期英語hurlen「激しく投げつける」に由来する擬音語的な語とされる。風切り音を立てて力任せに放る→「力いっぱい投げる」。"
+ },
+ "deposition": {
+  "parts": [
+   {
+    "p": "de-",
+    "m": "下に"
+   },
+   {
+    "p": "posit",
+    "m": "置く"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語depositio「下に置くこと・預けること」から。土砂が積もることや公式に証言を残すこと→「堆積・供述録取」。",
+  "note": "deposit（預金・堆積物）・position（位置）のpositも「置く」。"
+ },
+ "chronological": {
+  "parts": [
+   {
+    "p": "chrono-",
+    "m": "時間"
+   },
+   {
+    "p": "log",
+    "m": "言葉・学"
+   },
+   {
+    "p": "-ical",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "chronology「年代記」に-icalが付いた語。出来事が起きた時間の流れに沿った→「年代順の・時系列の」。",
+  "note": "chronic（慢性の）・synchronize（同期する）のchronも「時間」。"
+ },
+ "drab": {
+  "parts": [],
+  "story": "中期フランス語・古フランス語drap「布」に由来するという説が有力（元の語源には諸説あり）。染めていないくすんだ色の布→「単調な・くすんだ」。"
+ },
+ "statutory": {
+  "parts": [
+   {
+    "p": "statut(e)",
+    "m": "法令"
+   },
+   {
+    "p": "-ory",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "statute「制定法」に形容詞語尾-oryが付いた語。議会などで定められた法律に基づく→「法定の・法律上の」。",
+  "note": "statute（法令）・status（地位）も同じラテン語stare（立つ）系。"
+ },
+ "recurrent": {
+  "parts": [
+   {
+    "p": "re-",
+    "m": "再び"
+   },
+   {
+    "p": "curr",
+    "m": "走る"
+   },
+   {
+    "p": "-ent",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語recurrere「走り戻る・再び起きる」の現在分詞recurrensから。何度も同じように戻ってくる→「再発する・繰り返す」。",
+  "note": "recur（再発する）・current（現在の・流れ）のcurrも「走る」。"
+ },
+ "noteworthy": {
+  "parts": [
+   {
+    "p": "note",
+    "m": "注目"
+   },
+   {
+    "p": "-worthy",
+    "m": "値する"
+   }
+  ],
+  "story": "note「注意・記録」とworthy「値する」の複合語。わざわざ書き留めて注目する価値がある→「注目すべき・特筆すべき」。",
+  "note": "trustworthy（信頼できる）・newsworthy（報道価値がある）の-worthyも同じ。"
+ },
+ "disparage": {
+  "parts": [
+   {
+    "p": "dis-",
+    "m": "否定・離れて"
+   },
+   {
+    "p": "par",
+    "m": "等しい"
+   },
+   {
+    "p": "-age",
+    "m": "名詞・動詞語尾"
+   }
+  ],
+  "story": "古フランス語desparagier「格の合わない者と結婚させる・格を下げる」から。相手の価値や地位を低く扱う→「見くびる・けなす」。",
+  "note": "compare（比べる）・parity（同等）のparも「等しい」。"
+ },
+ "substitution": {
+  "parts": [
+   {
+    "p": "sub-",
+    "m": "下に・代わりに"
+   },
+   {
+    "p": "stit(st)",
+    "m": "置く"
+   },
+   {
+    "p": "-ution",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "後期ラテン語substitutio「代わりに置くこと」から。元のものの下に別のものを差し入れる→「置換・代替」。",
+  "note": "substitute（代替する）・constitute（構成する）のstitも「置く」。"
+ },
+ "grassland": {
+  "parts": [
+   {
+    "p": "grass",
+    "m": "草"
+   },
+   {
+    "p": "land",
+    "m": "土地"
+   }
+  ],
+  "story": "grass「草」とland「土地」の複合語。木が少なく草が一面に広がる土地→「草原・草地」。"
+ },
+ "palatable": {
+  "parts": [
+   {
+    "p": "palat(e)",
+    "m": "口蓋・味覚"
+   },
+   {
+    "p": "-able",
+    "m": "可能な"
+   }
+  ],
+  "story": "palate「口蓋・味覚」に-ableが付いた語。口に入れて味わえる→受け入れやすい→「口に合う・受け入れられる」。",
+  "note": "palate（口蓋・味覚）が元の語。"
+ },
+ "developmental": {
+  "parts": [
+   {
+    "p": "develop",
+    "m": "発達させる"
+   },
+   {
+    "p": "-ment",
+    "m": "名詞語尾"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "development「発達・開発」に形容詞語尾-alが付いた語。成長や発展の過程に関わる→「発達の・開発上の」。",
+  "note": "develop（発達させる）が元の語。envelop（包む）も同じ語源とされる。"
+ },
+ "generalize": {
+  "parts": [
+   {
+    "p": "general",
+    "m": "全般の"
+   },
+   {
+    "p": "-ize",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "general「一般的な」に動詞語尾-izeが付いた語。個々の例に当てはまる共通のルールを全体に広げる→「一般化する・普遍化する」。",
+  "note": "general（全般の）・generalization（一般化）も同じ語根。"
+ },
+ "innovate": {
+  "parts": [
+   {
+    "p": "in-",
+    "m": "中へ"
+   },
+   {
+    "p": "nov",
+    "m": "新しい"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "ラテン語innovare「新しくする」（in-「中へ」とnovus「新しい」）の過去分詞から。新しいやり方や考えを持ち込む→「革新する・新機軸を出す」。",
+  "note": "novel（斬新な・小説）・renovate（改装する）のnovも「新しい」。"
+ },
+ "instantaneous": {
+  "parts": [
+   {
+    "p": "in-",
+    "m": "上に"
+   },
+   {
+    "p": "stant(st)",
+    "m": "立つ"
+   },
+   {
+    "p": "-aneous",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "近代ラテン語instantaneusから（ラテン語instans「差し迫った・瞬間の」に由来）。間を置かずにすぐその場で起きる→「即座の・瞬時の」。",
+  "note": "instant（瞬間）・distance（距離）のst/stantも「立つ」。"
+ },
+ "infiltrate": {
+  "parts": [
+   {
+    "p": "in-",
+    "m": "中へ"
+   },
+   {
+    "p": "filtr",
+    "m": "こす・通す"
+   },
+   {
+    "p": "-ate",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "中世ラテン語infiltrare「中へしみ通らせる」から。フィルターを通って中へ入り込むように→「浸透する・潜入する」。",
+  "note": "filter（ろ過する）・filtrate（ろ過する）も同じ語根。"
+ },
+ "enchant": {
+  "parts": [
+   {
+    "p": "en-",
+    "m": "〜にする"
+   },
+   {
+    "p": "chant",
+    "m": "歌う"
+   }
+  ],
+  "story": "古フランス語enchanter「魔法の歌をかける」（ラテン語incantare「呪文を唱える」）から。歌で魔法にかけるように心をつかむ→「魅了する・うっとりさせる」。",
+  "note": "chant（唱える）・incantation（呪文）のchant/cantも「歌う」。"
+ },
+ "judiciary": {
+  "parts": [
+   {
+    "p": "judic",
+    "m": "裁く"
+   },
+   {
+    "p": "-iary",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語iudiciarius「裁判の」（iudicium「判決」・iudex「裁判官」）から。裁判や法を扱う機関全体→「司法権・司法府」。",
+  "note": "judge（裁判官）・judicial（司法の）も同じjudic。"
+ },
+ "homogeneity": {
+  "parts": [
+   {
+    "p": "homo-",
+    "m": "同じ"
+   },
+   {
+    "p": "gen",
+    "m": "種類・生まれ"
+   },
+   {
+    "p": "-eity",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "古代ギリシャ語homogenes「同じ種類の」から来たhomogene「同じ種類の」に名詞語尾-ityが付いた語。全体が同じ性質でそろっていること→「均質性・同質性」。",
+  "note": "homogeneous（均質な）・heterogeneous（異質な）も同じgen。"
+ },
+ "revitalize": {
+  "parts": [
+   {
+    "p": "re-",
+    "m": "再び"
+   },
+   {
+    "p": "vital",
+    "m": "生命の"
+   },
+   {
+    "p": "-ize",
+    "m": "動詞語尾"
+   }
+  ],
+  "story": "re-「再び」とvital「命の・活気ある」と-ize「動詞語尾」から。弱ったものに再び命や元気を吹き込む→「活性化する・再生する」。",
+  "note": "vital（不可欠な）・vitamin（ビタミン）のvitも「生命」。"
+ },
+ "untenable": {
+  "parts": [
+   {
+    "p": "un-",
+    "m": "否定"
+   },
+   {
+    "p": "ten",
+    "m": "保つ"
+   },
+   {
+    "p": "-able",
+    "m": "可能な"
+   }
+  ],
+  "story": "否定のun-とtenable「守り通せる」（ラテン語tenere「保つ」が元）から。主張や立場をもう支えきれない→「維持できない・擁護できない」。",
+  "note": "tenable（妥当な）・maintain（維持する）のten/tainも「保つ」。"
+ },
+ "allude": {
+  "parts": [
+   {
+    "p": "al(ad)",
+    "m": "〜へ"
+   },
+   {
+    "p": "lud",
+    "m": "遊ぶ・からかう"
+   }
+  ],
+  "story": "ラテン語alludere「戯れる・ほのめかす」（ad-「〜へ」とludere「遊ぶ」）から。直接言わず軽く触れるように話す→「ほのめかす・言及する」。",
+  "note": "allusion（暗示）・illusion（錯覚）のlud/lusも「遊ぶ」。"
+ }
+}
