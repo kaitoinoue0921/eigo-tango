@@ -497,6 +497,9 @@ def head(title, desc, path, extra=""):
 <main class="wrap">
 """
 
+# 単語帳をホーム画面のアプリとして開くため（manifest.webmanifest・sw.js・assets/icon-*.png は手書き。ビルドでは作らない）
+PWA = '<link rel="manifest" href="manifest.webmanifest">\n<link rel="apple-touch-icon" href="assets/icon-180.png">\n<meta name="apple-mobile-web-app-title" content="単語帳">\n<meta name="theme-color" content="#1f6f5c">\n'
+
 def foot(up):
     return f"""</main>
 <footer class="site-foot"><div class="wrap">
@@ -738,6 +741,7 @@ def build_site(words, form_of, n_big):
         decks.append([sp["key"], sp["title"], len(d), [[c, len(l)] for c, l in MED_CATS[1:] + MED_CATS[:1]] if sp["key"] == "igaku" else []])
     decks.sort(key=lambda d: d[0] != "igaku")
     h = head(f"単語帳 | {SITE}", "英単語の答えを隠して確認できる単語帳。医学英語は診療科ごと、英検・TOEFL・大学受験の単語にも対応。覚えていない語だけを、間隔をあけて復習できます。", "tango.html")
+    h = h.replace("</head>", PWA + "</head>", 1)
     h += '<h1>単語帳</h1>\n<div id="tango"><p>読み込んでいます。</p></div>\n<noscript><p>単語帳の表示には JavaScript が必要です。</p></noscript>\n'
     h += f'<script type="application/json" id="decks">{json.dumps(decks, ensure_ascii=False)}</script>\n' + foot("").replace("</body>", '<script src="assets/tango.js%s" defer></script>\n</body>' % VER)
     write("tango.html", h)
@@ -808,10 +812,10 @@ def build_site(words, form_of, n_big):
 <p>英単語や表現を入力するだけ。意味・発音・日本語訳つきの例文まで、1ページで確認できます。</p>
 <p class="small">「心不全」のような日本語や、「シャープ」のようなカタカナからも引けます。活用形（running など）は、もとの単語に案内します。</p>
 </section>
-<p class="small news"><b>NEW</b>　2026/12/25　読み上げの声を変えました（Chrome では Google の音声）。<a href="tango.html">単語帳</a>の語を増やしました。医学英語は788語、英検準1級は950語、英検2級は835語、TOEFLは988語、大学受験は939語です。<a href="guide/index.html">医学英語の解説</a>は8本です。</p>
+<p class="small news"><b>NEW</b>　2026/12/25　<a href="tango.html">単語帳</a>をスマホ向けに作り直しました。1語ずつのカードと4択で確認でき、ホーム画面に追加するとアプリのように使えます。検索の候補や語の一覧の ☆ で、お気に入りとして入れられます。読み上げの声を変えました（Chrome では Google の音声）。<a href="tango.html">単語帳</a>の語を増やしました。医学英語は788語、英検準1級は950語、英検2級は835語、TOEFLは988語、大学受験は939語です。<a href="guide/index.html">医学英語の解説</a>は8本です。</p>
 <h2>単語帳</h2>
-<p>単語ページの「単語帳に入れる」で集めた語と、医学英語・英検・TOEFL・大学受験の語を、答えを隠して確認できます。</p>
-<p><a class="btn" href="tango.html">単語帳を開く</a></p>
+<p>検索の候補や単語ページの ☆ を押すと、お気に入りとして単語帳に入ります。集めた語と、医学英語・英検・TOEFL・大学受験の語を、答えを隠して確認できます。</p>
+<p><a class="btn" id="mybtn" href="tango.html#my" hidden></a> <a class="btn" href="tango.html">単語帳を開く</a></p>
 <h2>医学英語の解説</h2>
 <ul class="gl">{"".join(f'<li><a href="guide/{s}.html">{esc(g["title"])}</a></li>' for s, g in list(load_guides().items())[:5])}<li><a href="guide/index.html">すべての解説（{len(load_guides())}本）</a></li></ul>
 <section id="recent" hidden><h2>最近調べた単語</h2><p class="chips"></p></section>

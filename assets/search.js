@@ -72,7 +72,7 @@
   function render(){
     if(!q.value.trim()){sug.hidden=true;return}
     sug.innerHTML=hits.length?hits.map(function(r,i){return '<li'+(i===cur?' class="on"':'')+'><a href="'+r.u+'"><b>'+esc(r.label)+'</b><span>'+esc(r.s)+'</span></a></li>'}).join(''):'<li class="none">見つかりませんでした</li>';
-    sug.hidden=false;
+    favs(sug.parentNode);sug.hidden=false;
   }
   function update(){var n=++turn,t=norm(q.value);if(!t){hits=[];render();return}load().then(function(){return search(t)}).then(function(h){if(n===turn){hits=h;cur=-1;render()}})}
 
@@ -117,11 +117,11 @@
     load().then(function(){return find(t)}).then(function(r){
       if(!r&&JA.test(t))return fromJa(t).then(function(j){
         document.title=t+' を英語で | サクッと英和';
-        root.innerHTML='<h1>'+esc(t)+'<small>を英語で</small></h1>'+(j.ex.length?list(j.ex):'<p>この言葉は見つかりませんでした。短い言葉に区切ると、見つかることがあります。</p>')+(j.more.length?'<h2>「'+esc(t)+'」で始まる言葉</h2>'+list(j.more):'');
+        root.innerHTML='<h1>'+esc(t)+'<small>を英語で</small></h1>'+(j.ex.length?list(j.ex):'<p>この言葉は見つかりませんでした。短い言葉に区切ると、見つかることがあります。</p>')+(j.more.length?'<h2>「'+esc(t)+'」で始まる言葉</h2>'+list(j.more):'');favs(root);
       });
       if(!r){
         document.title=t+' | サクッと英和';
-        return search(t).then(function(h){return h.length?h:search(t.slice(0,Math.max(3,t.length-2)))}).then(function(h){root.innerHTML='<h1>'+esc(t)+'</h1><p>この見出しはありません。</p>'+(h.length?'<h2>近い見出し</h2>'+list(h):'')});
+        return search(t).then(function(h){return h.length?h:search(t.slice(0,Math.max(3,t.length-2)))}).then(function(h){root.innerHTML='<h1>'+esc(t)+'</h1><p>この見出しはありません。</p>'+(h.length?'<h2>近い見出し</h2>'+list(h):'');favs(root)});
       }
       var k=r[0],e=r[1],h=e.h||k,ms=(e.e||[]).map(mean),ipa=ms.map(function(m){return m.ipa}).filter(Boolean)[0];
       document.title=h+'の意味 | サクッと英和';
@@ -129,7 +129,7 @@
         root.innerHTML='<h1>'+esc(h)+'</h1>'+(ipa?'<p class="meta"><span class="ipa">/'+esc(ipa)+'/</span></p>':'')+
           (ms.length?'<h2>意味</h2>'+ms.map(function(m){return '<ol class="senses">'+m.html+'</ol>'}).join(''):'')+
           (e.j?'<h2>'+(ms.length?'日本語での言い方':'意味')+'</h2>'+jList(e.j):'')+(e.w?'<h2>意味ごとの類語と英語の説明</h2>'+wList(e.w):'')+p;
-        window.scrollTo(0,0);star(root,h,e.s||'');voice(root,h);remember(h,bigUrl(k).replace(up,''));
+        window.scrollTo(0,0);star(root,h,e.s||'');favs(root);voice(root,h);remember(h,bigUrl(k).replace(up,''));
       });
     });
   }
@@ -141,7 +141,7 @@
       var e=r[0][k]||{},box=document.createElement('div');
       box.innerHTML=(e.j?'<h2>日本語での言い方</h2>'+jList(e.j):'')+(e.w?'<details class="more"><summary>意味ごとの類語と英語の説明</summary>'+wList(e.w)+'</details>':'')+r[1];
       var near=[].filter.call(art.querySelectorAll('h2'),function(h){return /辞書順/.test(h.textContent)})[0];
-      art.insertBefore(box,near||null);
+      art.insertBefore(box,near||null);favs(box);
     });
   }
 
@@ -184,15 +184,47 @@
 
   (function(){var g=document.querySelector('article.guide');if(g)voice(g)})();
 
-  /* ---------- 単語帳（tango.html）に入れる。この端末だけに保存 ---------- */
+  /* ---------- お気に入り（☆）＝自分の単語帳（tango.html#my）。この端末だけに保存 ---------- */
+  // 語 -> [語, 訳, 読み, 語の部品, 例文, 例文の訳, 分類]
   function book(){try{return JSON.parse(localStorage.getItem('eigo-tango'))||{}}catch(e){return {}}}
-  function star(root,w,g,y){
-    var h=root.querySelector('h1');if(!h)return;var b=document.createElement('button');b.type='button';b.className='star';
-    function draw(){var on=book()[w];b.textContent=on?'★ 単語帳に入っています':'☆ 単語帳に入れる';b.setAttribute('aria-pressed',!!on)}
-    b.onclick=function(){var k=book();if(k[w])delete k[w];else{var e=root.querySelector('.ex .en'),j=root.querySelector('.ex .ja');var pt=[].map.call(root.querySelectorAll('.etym.ja .part'),function(x){return x.querySelector('b').textContent+'（'+x.querySelector('small').textContent+'）'}).join('＋');k[w]=[w,g,y||'',pt,e?e.textContent.trim():'',j?j.textContent.trim():'','']}
-      try{localStorage.setItem('eigo-tango',JSON.stringify(k))}catch(e){}draw()};
-    draw();h.insertAdjacentElement('afterend',b);
+  function keep(k){try{localStorage.setItem('eigo-tango',JSON.stringify(k));return true}catch(e){return false}}
+  function own(k,w){if(Object.prototype.hasOwnProperty.call(k,w))return w;var n=norm(w);return Object.keys(k).filter(function(x){return norm(x)===n})[0]} // 大文字・小文字の違いは同じ語とみなす
+  function detail(root,w,g,y){
+    var t=function(s){var e=root.querySelector(s);if(!e)return '';e=e.cloneNode(true);[].forEach.call(e.querySelectorAll('button'),function(b){b.remove()});return e.textContent.trim()};
+    var pt=[].map.call(root.querySelectorAll('.etym.ja .part'),function(x){return x.querySelector('b').textContent+'（'+x.querySelector('small').textContent+'）'}).join('＋');
+    return [w,g,y||'',pt,t('.ex .en'),t('.ex .ja'),''];
   }
+  function toggle(w,rec){var k=book(),o=own(k,w);if(o!==undefined)delete k[o];else k[w]=rec;if(keep(k))paint();return own(book(),w)!==undefined}
+  function paint(){
+    var k=book(),have={},n=0;Object.keys(k).forEach(function(x){have[norm(x)]=1;n++});
+    [].forEach.call(document.querySelectorAll('.fav,.star'),function(b){
+      var on=!!have[norm(b.dataset.w)],l='「'+b.dataset.w+'」を'+(on?'お気に入りから外す':'お気に入りに入れる');b.setAttribute('aria-pressed',on);
+      if(b.className==='star')b.textContent=on?'★ お気に入り（単語帳に入っています）':'☆ お気に入り（単語帳に入れる）';else{b.textContent=on?'★':'☆';b.title=l;b.setAttribute('aria-label',l)}
+    });
+    var m=document.getElementById('mybtn');if(m){m.hidden=!n;m.textContent='★ お気に入り '+n+'語を確認する'}
+  }
+  function star(root,w,g,y){
+    var h=root.querySelector('h1');if(!h)return;var b=document.createElement('button');b.type='button';b.className='star';b.dataset.w=w;
+    b.onclick=function(){toggle(w,detail(root,w,g,y))};h.insertAdjacentElement('afterend',b);paint();
+  }
+  // 検索の候補や語の一覧の、各行の右端に☆を付ける
+  function favs(root){
+    [].forEach.call(root.querySelectorAll('.sug li,.wl li'),function(li){
+      var a=li.querySelector('a'),m=a&&a.getAttribute('href').match(/(?:^|\/)w\/([^\/#]+)\.html$|word\.html#(.+)$/);if(!m||li.querySelector('.fav'))return;
+      var w=decodeURIComponent(m[1]||m[2]),x=a.querySelector('b'),l=x&&x.firstChild?x.firstChild.textContent.trim():'',g=a.querySelector('span');if(JA.test(w))return;
+      var b=document.createElement('button');b.type='button';b.className='fav';b.dataset.w=norm(l)===norm(w)?l:w;b.dataset.g=g?g.textContent.trim():'';if(m[1])b.dataset.u=a.getAttribute('href');li.appendChild(b);
+    });paint();
+  }
+  document.addEventListener('click',function(e){
+    var b=e.target.closest&&e.target.closest('.fav');if(!b||!b.dataset.w)return;var w=b.dataset.w;
+    if(!toggle(w,b.dataset.rec?JSON.parse(b.dataset.rec):[w,b.dataset.g||'','','','','','']))return;
+    // 例文つきのページがある語は、訳・読み・例文も単語帳に写す
+    if(b.dataset.u)fetch(b.dataset.u).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
+      var art=new DOMParser().parseFromString(h,'text/html').querySelector('article.entry'),k=book(),o=own(k,w);if(!art||o===undefined)return;
+      k[o]=detail(art,o,art.dataset.g||k[o][1],art.dataset.y);keep(k)}).catch(function(){});
+  });
+  window.eigoFav={paint:paint};window.addEventListener('storage',function(e){if(e.key==='eigo-tango')paint()});window.addEventListener('pageshow',function(e){if(e.persisted)paint()});
+  favs(document);
 
   /* ---------- 最近調べた単語（この端末だけに保存） ---------- */
   function recent(){try{return JSON.parse(localStorage.getItem('eigo-recent'))||[]}catch(e){return []}}
