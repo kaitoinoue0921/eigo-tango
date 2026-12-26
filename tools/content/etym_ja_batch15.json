@@ -1,0 +1,3993 @@
+{
+ "cystitis": {
+  "parts": [
+   {
+    "p": "cyst",
+    "m": "袋・膀胱"
+   },
+   {
+    "p": "-itis",
+    "m": "炎症"
+   }
+  ],
+  "story": "ギリシャ語kystis「袋・膀胱」に炎症を表す-itisを付けた語。膀胱の粘膜に起きる炎症→「膀胱炎」。",
+  "note": "cyst（嚢胞）・cystoscopy（膀胱鏡検査）も同じcyst。"
+ },
+ "cystoscopy": {
+  "parts": [
+   {
+    "p": "cysto",
+    "m": "袋・膀胱"
+   },
+   {
+    "p": "-scopy",
+    "m": "見ること・観察"
+   }
+  ],
+  "story": "ギリシャ語kystis「袋・膀胱」とskopein「見る・調べる」から。膀胱の中を鏡で観察する→「膀胱鏡検査」。",
+  "note": "microscope・telescopeのscopeも「見る」。"
+ },
+ "cytokine": {
+  "parts": [
+   {
+    "p": "cyto",
+    "m": "細胞"
+   },
+   {
+    "p": "-kine",
+    "m": "動かすもの"
+   }
+  ],
+  "story": "ギリシャ語kytos「容器・細胞」とkinesis「動き」から。細胞に働きかけて動かす物質→「サイトカイン」。",
+  "note": "cytoplasm（細胞質）・kinetic（運動の）も同じ語根。"
+ },
+ "cytopenia": {
+  "parts": [
+   {
+    "p": "cyto",
+    "m": "細胞"
+   },
+   {
+    "p": "-penia",
+    "m": "不足・減少"
+   }
+  ],
+  "story": "ギリシャ語kytos「細胞」とpenia「貧乏・欠乏」から。血液中の細胞が不足した状態→「血球減少」。",
+  "note": "pancytopenia（汎血球減少）・neutropenia（好中球減少症）も同じpenia。"
+ },
+ "debridement": {
+  "parts": [
+   {
+    "p": "de-",
+    "m": "取り除く"
+   },
+   {
+    "p": "bride",
+    "m": "くつわ・手綱"
+   },
+   {
+    "p": "-ment",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "フランス語débridement「くつわを外すこと」から。締めつけを外すことから、傷の死んだ組織を取り除く処置へ→「デブリードマン」「壊死組織切除」。"
+ },
+ "defibrillation": {
+  "parts": [
+   {
+    "p": "de-",
+    "m": "取り除く"
+   },
+   {
+    "p": "fibrill",
+    "m": "細い線維"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語fibra「線維」由来のfibrillationにde-「打ち消す」を付けた語。細かな無秩序な震えを止める→「除細動」。",
+  "note": "fiber（線維）・fibrin（フィブリン）も同じfibra。"
+ },
+ "demyelination": {
+  "parts": [
+   {
+    "p": "de-",
+    "m": "取り除く"
+   },
+   {
+    "p": "myelin",
+    "m": "髄鞘"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ギリシャ語myelos「髄」から作られたmyelin（神経を包む髄鞘）にde-を付けた語。髄鞘が失われる→「脱髄」。",
+  "note": "myeloma（骨髄腫）も同じmyelos。"
+ },
+ "depolarization": {
+  "parts": [
+   {
+    "p": "de-",
+    "m": "打ち消す"
+   },
+   {
+    "p": "polar",
+    "m": "極"
+   },
+   {
+    "p": "-ization",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語polus「極」から作られたpolarization（分極）にde-を付けた語。膜電位が負の静止電位から正の側へ変化する→「脱分極」。",
+  "note": "polar（極の）・bipolar（双極性の）も同じpolus。"
+ },
+ "dermatitis": {
+  "parts": [
+   {
+    "p": "dermat",
+    "m": "皮膚"
+   },
+   {
+    "p": "-itis",
+    "m": "炎症"
+   }
+  ],
+  "story": "ギリシャ語derma「皮膚」に炎症を表す-itisを付けた語。皮膚に起きる炎症→「皮膚炎」。",
+  "note": "dermatology（皮膚科学）・epidermis（表皮）も同じderma。"
+ },
+ "diaphoresis": {
+  "parts": [
+   {
+    "p": "dia-",
+    "m": "通して"
+   },
+   {
+    "p": "-phoresis",
+    "m": "運ぶこと"
+   }
+  ],
+  "story": "ギリシャ語diaphoresis「蒸発・発汗」（diaphoreo「運び去る・発散する」より）から。汗として外へ発散する→「発汗」「多汗」。",
+  "note": "euphoria・metaphorのphorも同じ「運ぶ」。"
+ },
+ "diastolic": {
+  "parts": [
+   {
+    "p": "dia-",
+    "m": "離れて"
+   },
+   {
+    "p": "-stol",
+    "m": "置くこと・送ること"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語diastole「広げ分けること・拡張」から。心臓が血液を受け入れて広がる時期の→「拡張期の」。",
+  "note": "systolic（収縮期の）も同じ「送る」。"
+ },
+ "diplopia": {
+  "parts": [
+   {
+    "p": "dipl",
+    "m": "二重の"
+   },
+   {
+    "p": "-opia",
+    "m": "視覚"
+   }
+  ],
+  "story": "ギリシャ語diploos「二重の」とops「目・視覚」から。一つのものが二重に見える→「複視」。",
+  "note": "diploma（二つ折りの証書）も同じdiploos。"
+ },
+ "dislocation": {
+  "parts": [
+   {
+    "p": "dis-",
+    "m": "離れて"
+   },
+   {
+    "p": "loc",
+    "m": "場所"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語dislocare「場所から外す」から。関節の骨が本来の位置から外れる→「脱臼」。",
+  "note": "locate（位置づける）・local（地元の）も同じlocus。"
+ },
+ "dissection": {
+  "parts": [
+   {
+    "p": "dis-",
+    "m": "分けて"
+   },
+   {
+    "p": "sect",
+    "m": "切ること"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語dissecare「切り分ける」から。組織や血管の層を切り離して調べる・裂ける→「解離」「解剖」。",
+  "note": "section（部分）・insect（昆虫）も同じsecare。"
+ },
+ "disseminated": {
+  "parts": [
+   {
+    "p": "dis-",
+    "m": "あちこちに"
+   },
+   {
+    "p": "semin",
+    "m": "種"
+   },
+   {
+    "p": "-ated",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語disseminare「種を広くまく」から。病気や病原体が全身に種のように広がる→「播種性の」。",
+  "note": "seminar（ゼミ）も同じsemen（種）。"
+ },
+ "diuresis": {
+  "parts": [
+   {
+    "p": "di(dia)",
+    "m": "通して"
+   },
+   {
+    "p": "-uresis",
+    "m": "排尿"
+   }
+  ],
+  "story": "ギリシャ語diourein「尿を通す・排泄する」から。腎臓から尿の排出が促される→「利尿」。",
+  "note": "urine（尿）・hematuria（血尿）も同じouron。"
+ },
+ "diuretic": {
+  "parts": [
+   {
+    "p": "di(dia)",
+    "m": "通して"
+   },
+   {
+    "p": "-uret",
+    "m": "排尿"
+   },
+   {
+    "p": "-ic",
+    "m": "名詞・形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語diouretikos「尿を通す・促す」から。尿の排出を促す薬→「利尿薬」。",
+  "note": "urine（尿）・diuresis（利尿）も同じouron。"
+ },
+ "diverticulitis": {
+  "parts": [
+   {
+    "p": "diverticul",
+    "m": "わき道・憩室"
+   },
+   {
+    "p": "-itis",
+    "m": "炎症"
+   }
+  ],
+  "story": "ラテン語diverticulum「わき道・寄り道」に-itisを付けた語。消化管の壁が袋状に飛び出した部分に炎症が起きる→「憩室炎」。",
+  "note": "divert（そらす）も同じdivertere。"
+ },
+ "duodenum": {
+  "parts": [
+   {
+    "p": "duo",
+    "m": "2"
+   },
+   {
+    "p": "den",
+    "m": "10ずつ"
+   },
+   {
+    "p": "-um",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "中世ラテン語duodenum digitorum「指12本分の長さ」から。胃に続く部分がその長さほどあると考えられた→「十二指腸」。",
+  "note": "dual（二重の）・decade（10年）と同源。"
+ },
+ "dysarthria": {
+  "parts": [
+   {
+    "p": "dys-",
+    "m": "障害・困難"
+   },
+   {
+    "p": "arthr",
+    "m": "関節・構音"
+   },
+   {
+    "p": "-ia",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語dys-「悪い・困難な」とarthron「関節・（言葉の）つなぎ目」から。発音に必要な動きがうまくいかない→「構音障害」。",
+  "note": "arthritis（関節炎）も同じarthron。"
+ },
+ "dyslipidemia": {
+  "parts": [
+   {
+    "p": "dys-",
+    "m": "異常"
+   },
+   {
+    "p": "lipid",
+    "m": "脂質"
+   },
+   {
+    "p": "-emia",
+    "m": "血液状態"
+   }
+  ],
+  "story": "ギリシャ語dys-「異常」、lipos「脂肪」、haima「血液」の組み合わせ。血中の脂質バランスが崩れる→「脂質異常症」。",
+  "note": "lipid（脂質）・lipase（リパーゼ）も同じlipos。"
+ },
+ "dysmenorrhea": {
+  "parts": [
+   {
+    "p": "dys-",
+    "m": "困難・苦痛"
+   },
+   {
+    "p": "meno",
+    "m": "月"
+   },
+   {
+    "p": "-rrhea",
+    "m": "流れ"
+   }
+  ],
+  "story": "ギリシャ語dys-「苦痛な」、men「月（月経）」、rhoia「流れ」から。月経に伴う強い痛みや不快な流れ→「月経困難症」。",
+  "note": "menopause（閉経）・diarrhea（下痢）も同じ語根。"
+ },
+ "dyspepsia": {
+  "parts": [
+   {
+    "p": "dys-",
+    "m": "悪い・困難"
+   },
+   {
+    "p": "-peps",
+    "m": "消化"
+   },
+   {
+    "p": "-ia",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語dyspepsia「消化が悪いこと」（peptein「煮る・消化する」より）から。胃もたれなど消化の不調→「消化不良」。",
+  "note": "pepsin・peptic（消化性の）も同じpeptein。"
+ },
+ "dysphagia": {
+  "parts": [
+   {
+    "p": "dys-",
+    "m": "困難"
+   },
+   {
+    "p": "-phag",
+    "m": "食べること"
+   },
+   {
+    "p": "-ia",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語dys-「困難」とphagein「食べる・飲み込む」から。食べ物や水分を飲み込みにくい→「嚥下障害」。",
+  "note": "esophagus（食道）も同じphagein。"
+ },
+ "dysphonia": {
+  "parts": [
+   {
+    "p": "dys-",
+    "m": "障害・困難"
+   },
+   {
+    "p": "-phon",
+    "m": "声"
+   },
+   {
+    "p": "-ia",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語dys-「悪い・困難」とphone「声・音」から。声がかすれたり出にくくなったりする→「発声障害」「嗄声」。",
+  "note": "telephone・phonicsのphonも「声・音」。"
+ },
+ "dyspnea": {
+  "parts": [
+   {
+    "p": "dys-",
+    "m": "困難"
+   },
+   {
+    "p": "-pnea",
+    "m": "呼吸"
+   }
+  ],
+  "story": "ギリシャ語dyspnoia「息が苦しいこと」（pnein「呼吸する」より）から。呼吸がしづらい状態→「呼吸困難」。",
+  "note": "apnea（無呼吸）・orthopnea（起座呼吸）も同じpnein。"
+ },
+ "dysuria": {
+  "parts": [
+   {
+    "p": "dys-",
+    "m": "困難・苦痛"
+   },
+   {
+    "p": "-uria",
+    "m": "排尿"
+   }
+  ],
+  "story": "ギリシャ語dysouria「排尿が苦しいこと」（ouron「尿」より）から。排尿時の痛みや出にくさ→「排尿痛」「排尿困難」。",
+  "note": "urine（尿）・hematuria（血尿）も同じouron。"
+ },
+ "ecchymosis": {
+  "parts": [
+   {
+    "p": "ec(ek)-",
+    "m": "外へ"
+   },
+   {
+    "p": "chym",
+    "m": "液・体液"
+   },
+   {
+    "p": "-osis",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語ekchymosis「皮下への体液の漏れ」（昔は血液も体液の一つと考えられた）から。皮下に血液が広がる→「斑状出血」「皮下出血」。"
+ },
+ "echocardiography": {
+  "parts": [
+   {
+    "p": "echo",
+    "m": "反響"
+   },
+   {
+    "p": "cardio",
+    "m": "心臓"
+   },
+   {
+    "p": "-graphy",
+    "m": "記録法"
+   }
+  ],
+  "story": "ギリシャ語echo「こだま」、kardia「心臓」、graphein「記録する」から。超音波の反射で心臓を映す→「心エコー検査」。",
+  "note": "echo（反響）・cardiac（心臓の）も同じ語根。"
+ },
+ "echogenic": {
+  "parts": [
+   {
+    "p": "echo",
+    "m": "反響"
+   },
+   {
+    "p": "-gen",
+    "m": "生む"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語echo「反響」とgen-「生じる」から。超音波をよく反射して画像に映る性質の→「エコー源性の」「高エコーの」。",
+  "note": "generate（生み出す）・echo（反響）も同じ語根。"
+ },
+ "eclampsia": {
+  "parts": [
+   {
+    "p": "ec(ek)-",
+    "m": "外へ"
+   },
+   {
+    "p": "lamps",
+    "m": "光ること"
+   },
+   {
+    "p": "-ia",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語eklampsis「突然の閃光・輝き」から。光がひらめくように突然起こるけいれんをたとえた→「子癇」。",
+  "note": "lamp（ランプ）も同じlamp-「光る」。"
+ },
+ "ectopic": {
+  "parts": [
+   {
+    "p": "ec(ek)-",
+    "m": "外へ"
+   },
+   {
+    "p": "top",
+    "m": "場所"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語ektopos「場所を外れた」（ek「外」とtopos「場所」）から。本来の場所ではない所に起きる→「異所性の」。",
+  "note": "topic（話題）・utopia（理想郷）も同じtopos。"
+ },
+ "effusion": {
+  "parts": [
+   {
+    "p": "ef(ex)-",
+    "m": "外へ"
+   },
+   {
+    "p": "fus",
+    "m": "注ぐこと"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語effusio「外へ注ぎ出すこと」から。体腔や関節に液体が漏れ出してたまる→「滲出液」「貯留液」。",
+  "note": "confuse（混乱させる）・transfuse（輸血する）のfusも「注ぐ」。"
+ },
+ "electrocardiogram": {
+  "parts": [
+   {
+    "p": "electro",
+    "m": "電気"
+   },
+   {
+    "p": "cardio",
+    "m": "心臓"
+   },
+   {
+    "p": "-gram",
+    "m": "記録"
+   }
+  ],
+  "story": "ギリシャ語elektron「琥珀（静電気）」、kardia「心臓」、gramma「書かれたもの」から。心臓の電気活動を記録した図→「心電図」。",
+  "note": "electric（電気の）・diagram（図）も同じ語根。"
+ },
+ "electrolyte": {
+  "parts": [
+   {
+    "p": "electro",
+    "m": "電気"
+   },
+   {
+    "p": "-lyte",
+    "m": "解けるもの"
+   }
+  ],
+  "story": "ギリシャ語elektron「琥珀（電気）」とlytos「解ける」から。水に溶けて電気を通す物質（1834年ファラデー造語）→「電解質」。",
+  "note": "analysis（分析）・dialysis（透析）も同じ「解く」の語根。"
+ },
+ "embolism": {
+  "parts": [
+   {
+    "p": "em(en)-",
+    "m": "中へ"
+   },
+   {
+    "p": "bol",
+    "m": "投げること"
+   },
+   {
+    "p": "-ism",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語embolismos「差し込むこと」から。血管に詰まり物が飛び込んでふさぐ→「塞栓症」。",
+  "note": "symbol（象徴）も同じballo「投げる」。"
+ },
+ "emphysema": {
+  "parts": [
+   {
+    "p": "em(en)-",
+    "m": "中に"
+   },
+   {
+    "p": "phys",
+    "m": "吹くこと"
+   },
+   {
+    "p": "-ema",
+    "m": "結果"
+   }
+  ],
+  "story": "ギリシャ語emphysan「中に空気を吹き込む」から。肺胞壁の破壊などで肺内に異常な空気の広がりが生じる→「肺気腫」「気腫」。"
+ },
+ "empiric": {
+  "parts": [
+   {
+    "p": "em(en)-",
+    "m": "中に"
+   },
+   {
+    "p": "pir",
+    "m": "試すこと"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語empeirikos「経験に基づく」（peira「試み・経験」）から。検査結果が確定する前に経験に基づいて行う→「経験的な」。",
+  "note": "experiment（実験）も同じper-「試す」。"
+ },
+ "empyema": {
+  "parts": [
+   {
+    "p": "em(en)-",
+    "m": "中に"
+   },
+   {
+    "p": "py",
+    "m": "膿"
+   },
+   {
+    "p": "-ema",
+    "m": "結果"
+   }
+  ],
+  "story": "ギリシャ語empyema「中にたまった膿・膿瘍」（pyon「膿」より）から。既存の体腔である胸腔に膿がたまる→「膿胸」。"
+ },
+ "encephalitis": {
+  "parts": [
+   {
+    "p": "en-",
+    "m": "中"
+   },
+   {
+    "p": "cephal",
+    "m": "頭・脳"
+   },
+   {
+    "p": "-itis",
+    "m": "炎症"
+   }
+  ],
+  "story": "ギリシャ語enkephalos「頭の中にあるもの・脳」に炎症の-itisを付けた語。脳実質に起きる炎症→「脳炎」。",
+  "note": "cephalic（頭の）も同じkephale。"
+ },
+ "encephalopathy": {
+  "parts": [
+   {
+    "p": "en-",
+    "m": "中"
+   },
+   {
+    "p": "cephal",
+    "m": "頭・脳"
+   },
+   {
+    "p": "-pathy",
+    "m": "病気"
+   }
+  ],
+  "story": "ギリシャ語enkephalos「脳」とpathos「苦しみ・病気」から。脳に広く起きる障害や病気→「脳症」。",
+  "note": "sympathy・pathologyのpathも「感じる・病」。"
+ },
+ "endocarditis": {
+  "parts": [
+   {
+    "p": "endo-",
+    "m": "内側"
+   },
+   {
+    "p": "card",
+    "m": "心臓"
+   },
+   {
+    "p": "-itis",
+    "m": "炎症"
+   }
+  ],
+  "story": "ギリシャ語endon「内」、kardia「心臓」に炎症の-itisを付けた語。心臓の内側を覆う心内膜の炎症→「心内膜炎」。",
+  "note": "cardiac（心臓の）・pericarditis（心膜炎）も同じ語根。"
+ },
+ "endocrine": {
+  "parts": [
+   {
+    "p": "endo-",
+    "m": "内側"
+   },
+   {
+    "p": "-crine",
+    "m": "分ける・分泌する"
+   }
+  ],
+  "story": "ギリシャ語endon「内」とkrinein「分ける・選り分ける」から。ホルモンを血管内へ直接分泌する→「内分泌の」。",
+  "note": "exocrine（外分泌の）・crisis（危機）も同じkrinein。"
+ },
+ "endometriosis": {
+  "parts": [
+   {
+    "p": "endo-",
+    "m": "内側"
+   },
+   {
+    "p": "metri",
+    "m": "子宮"
+   },
+   {
+    "p": "-osis",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語endon「内」とmetra「子宮」に-osisを付けた語。子宮内膜に似た組織が子宮外で増える病気→「子宮内膜症」。",
+  "note": "endometrium（子宮内膜）も同じmetra。"
+ },
+ "endometrium": {
+  "parts": [
+   {
+    "p": "endo-",
+    "m": "内側"
+   },
+   {
+    "p": "metr",
+    "m": "子宮"
+   },
+   {
+    "p": "-ium",
+    "m": "膜・組織"
+   }
+  ],
+  "story": "ギリシャ語endon「内」とmetra「子宮」から作られた医学用語。子宮の内側を覆う粘膜→「子宮内膜」。",
+  "note": "mother（母）も、さかのぼると同じ語根から。"
+ },
+ "endoscopy": {
+  "parts": [
+   {
+    "p": "endo-",
+    "m": "内側"
+   },
+   {
+    "p": "-scopy",
+    "m": "見ること・観察"
+   }
+  ],
+  "story": "ギリシャ語endon「内」とskopein「見る・調べる」から。管状の鏡で体の中を観察する→「内視鏡検査」。",
+  "note": "microscope・telescopeのscopeも「見る」。"
+ },
+ "endothelium": {
+  "parts": [
+   {
+    "p": "endo-",
+    "m": "内側"
+   },
+   {
+    "p": "-thelium",
+    "m": "膜組織"
+   }
+  ],
+  "story": "ギリシャ語endon「内」とthele「乳首」から。epithelium（上皮）にならって作られた語。血管やリンパ管の内側を覆う細胞の層→「血管内皮」「内皮」。",
+  "note": "epithelium（上皮）も同じ-thelium。"
+ },
+ "endotoxin": {
+  "parts": [
+   {
+    "p": "endo-",
+    "m": "内側"
+   },
+   {
+    "p": "tox",
+    "m": "毒"
+   },
+   {
+    "p": "-in",
+    "m": "物質"
+   }
+  ],
+  "story": "ギリシャ語endon「内」とtoxikon「矢の毒」から。グラム陰性菌の外膜に含まれ、菌が壊れると出る毒素→「エンドトキシン」「内毒素」。",
+  "note": "toxic（有毒な）・intoxication（中毒）も同じtoxikon。"
+ },
+ "enteritis": {
+  "parts": [
+   {
+    "p": "enter",
+    "m": "腸"
+   },
+   {
+    "p": "-itis",
+    "m": "炎症"
+   }
+  ],
+  "story": "ギリシャ語enteron「腸」に炎症の-itisを付けた語。腸の粘膜に起きる炎症→「腸炎」。",
+  "note": "gastroenteritis（胃腸炎）・dysentery（赤痢）も同じenteron。"
+ },
+ "enuresis": {
+  "parts": [
+   {
+    "p": "en-",
+    "m": "中に"
+   },
+   {
+    "p": "-uresis",
+    "m": "排尿"
+   }
+  ],
+  "story": "ギリシャ語enourein「中に漏らす・排尿する」（ouron「尿」より）から。無意識に尿を漏らしてしまう→「遺尿症」「夜尿症」。",
+  "note": "urine（尿）・diuresis（利尿）も同じouron。"
+ },
+ "epiphora": {
+  "parts": [
+   {
+    "p": "epi-",
+    "m": "上に"
+   },
+   {
+    "p": "-phor",
+    "m": "運ぶこと"
+   },
+   {
+    "p": "-a",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ギリシャ語epiphora「押し寄せる流れ」（epi「上に」とpherein「運ぶ」）から。涙が目の外へあふれ出す→「流涙」。",
+  "note": "metaphor・euphoriaのphorも「運ぶ」。"
+ },
+ "epistaxis": {
+  "parts": [
+   {
+    "p": "epi-",
+    "m": "上に"
+   },
+   {
+    "p": "-stax",
+    "m": "滴り"
+   },
+   {
+    "p": "-is",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ギリシャ語epistaxis「鼻血」（epi「上に」とstazein「ぽたぽた滴る」）から。鼻から血が滴り落ちる→「鼻出血」。"
+ },
+ "erythema": {
+  "parts": [
+   {
+    "p": "erythe",
+    "m": "赤い"
+   },
+   {
+    "p": "-ma",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ギリシャ語erythema「皮膚の赤み・ほてり」から。血管が広がって皮膚が赤くなる→「紅斑」。",
+  "note": "erythrocyte（赤血球）も同じerythros（赤い）。"
+ },
+ "erythrocyte": {
+  "parts": [
+   {
+    "p": "erythro",
+    "m": "赤い"
+   },
+   {
+    "p": "-cyte",
+    "m": "細胞"
+   }
+  ],
+  "story": "ギリシャ語erythros「赤い」とkytos「細胞」から。酸素を運ぶ赤い血球→「赤血球」。",
+  "note": "erythema（紅斑）・leukocyte（白血球）も同じ語根。"
+ },
+ "esophagitis": {
+  "parts": [
+   {
+    "p": "esophag",
+    "m": "食道"
+   },
+   {
+    "p": "-itis",
+    "m": "炎症"
+   }
+  ],
+  "story": "ギリシャ語oisophagos「食道」に炎症の-itisを付けた語。食道の粘膜の炎症→「食道炎」。",
+  "note": "dysphagia（嚥下障害）も同じphagein（食べる）。"
+ },
+ "etiology": {
+  "parts": [
+   {
+    "p": "etio",
+    "m": "原因"
+   },
+   {
+    "p": "-logy",
+    "m": "学問"
+   }
+  ],
+  "story": "ギリシャ語aitiologia「原因を説き明かすこと」（aitia「原因」）から。病気の成り立ちや原因を調べること→「病因」「原因」。",
+  "note": "biology・psychologyのlogも「言葉・学」。"
+ },
+ "euthyroid": {
+  "parts": [
+   {
+    "p": "eu-",
+    "m": "良い・正常な"
+   },
+   {
+    "p": "thyroid",
+    "m": "甲状腺の"
+   }
+  ],
+  "story": "ギリシャ語eu-「良い・正常な」とthyroid「甲状腺の」から。甲状腺ホルモンの働きが正常な状態→「甲状腺機能正常の」。",
+  "note": "euphoria（多幸感）も同じeu-。"
+ },
+ "excision": {
+  "parts": [
+   {
+    "p": "ex-",
+    "m": "外へ"
+   },
+   {
+    "p": "cis",
+    "m": "切ること"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語excisio「切り取ること」（ex「外へ」とcaedere「切る」）から。病変や組織を切り離して取り除く→「切除」「摘出」。",
+  "note": "decision（決定）・incision（切開）も同じcaedere。"
+ },
+ "exophthalmos": {
+  "parts": [
+   {
+    "p": "ex-",
+    "m": "外へ"
+   },
+   {
+    "p": "ophthalm",
+    "m": "目"
+   },
+   {
+    "p": "-os",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ギリシャ語ex-「外へ」とophthalmos「目」から。眼球が眼窩から前へ押し出された状態→「眼球突出」。",
+  "note": "ophthalmology（眼科）も同じophthalmos。"
+ },
+ "expectoration": {
+  "parts": [
+   {
+    "p": "ex-",
+    "m": "外へ"
+   },
+   {
+    "p": "pector",
+    "m": "胸"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語expectorare「胸から追い出す」（pectus「胸」）から。気道や胸の分泌物をせきと共に出す→「喀痰」「喀出」。",
+  "note": "pectoral（胸の）も同じpectus。"
+ },
+ "extrasystole": {
+  "parts": [
+   {
+    "p": "extra-",
+    "m": "外に"
+   },
+   {
+    "p": "systole",
+    "m": "収縮"
+   }
+  ],
+  "story": "ラテン語extra「外に・余分に」とギリシャ語systole「引き縮めること」から。通常の拍動以外に入る余分な収縮→「期外収縮」。",
+  "note": "systolic（収縮期の）・extraordinary（並外れた）も同じ語根。"
+ },
+ "extubation": {
+  "parts": [
+   {
+    "p": "ex-",
+    "m": "外へ"
+   },
+   {
+    "p": "tub",
+    "m": "管"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語ex「外へ」とtubus「管」から。気管などに入れていた管を抜き取る→「抜管」。",
+  "note": "intubation（挿管）・tube（管）も同じtubus。"
+ },
+ "fasciculation": {
+  "parts": [
+   {
+    "p": "fascicul",
+    "m": "小さな束"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語fasciculus「小さな束」（fascis「束」の縮小形）から。筋線維の束がぴくぴく小さく収縮する→「線維束性収縮」。",
+  "note": "fascism（ファシズム）も同じfascis「束」から。"
+ },
+ "ferritin": {
+  "parts": [
+   {
+    "p": "ferrit(ferratus)",
+    "m": "鉄を含む"
+   },
+   {
+    "p": "-in",
+    "m": "タンパク質語尾"
+   }
+  ],
+  "story": "ラテン語ferrum「鉄」・ferratus「鉄を持つ」にタンパク質を表す-inを付けた語。体内に鉄を蓄えるタンパク質→「フェリチン」。",
+  "note": "ferrous（鉄の）も同じferrum。"
+ },
+ "fibrillation": {
+  "parts": [
+   {
+    "p": "fibrill",
+    "m": "細い線維"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語fibra「線維」の縮小形fibrillaから。心筋の細かい線維がばらばらに細かく震える→「細動」。",
+  "note": "fiber（線維）・defibrillation（除細動）も同じfibra。"
+ },
+ "fibrin": {
+  "parts": [
+   {
+    "p": "fibr",
+    "m": "線維"
+   },
+   {
+    "p": "-in",
+    "m": "タンパク質語尾"
+   }
+  ],
+  "story": "ラテン語fibra「線維」にタンパク質を表す-inを付けた語。出血を止めるときに線維状の網を作る物質→「フィブリン」。",
+  "note": "fiber（線維）・fibrosis（線維症）も同じfibra。"
+ },
+ "fibroid": {
+  "parts": [
+   {
+    "p": "fibr",
+    "m": "線維"
+   },
+   {
+    "p": "-oid",
+    "m": "〜のような"
+   }
+  ],
+  "story": "ラテン語fibra「線維」とギリシャ語-eidos「形・似たもの」から。線維質のしこりのように見える良性腫瘍→「子宮筋腫」。",
+  "note": "fiber（線維）・android（人型）も同じ語根。"
+ },
+ "fibrosis": {
+  "parts": [
+   {
+    "p": "fibr",
+    "m": "線維"
+   },
+   {
+    "p": "-osis",
+    "m": "状態"
+   }
+  ],
+  "story": "ラテン語fibra「線維」に状態を表す-osisを付けた語。組織が傷んだ後に硬い線維に置き換わっていく→「線維症」「線維化」。",
+  "note": "fiber（線維）・fibrin（フィブリン）も同じfibra。"
+ },
+ "fistula": {
+  "parts": [],
+  "story": "ラテン語fistula「管・水路・潰瘍」から。臓器同士や皮膚との間にできた異常な管状の通り道→「瘻孔」。",
+  "note": "fester（化膿する）はフランス語経由の同じ語源。"
+ },
+ "fluoroscopy": {
+  "parts": [
+   {
+    "p": "fluoro",
+    "m": "蛍光"
+   },
+   {
+    "p": "-scopy",
+    "m": "見ること・観察"
+   }
+  ],
+  "story": "fluorescence「蛍光」（蛍石の名から。もとはラテン語fluere「流れる」）とギリシャ語skopein「見る」から。X線を蛍光板に当てて体の中を映す→「透視」「X線透視」。",
+  "note": "fluorescent（蛍光の）・microscope（顕微鏡）も同じ語根。"
+ },
+ "flushing": {
+  "parts": [],
+  "story": "由来ははっきりしない。英語flush「急にどっと流れる・赤く染まる」から。顔などに血液が急に流れ込んで赤くなる→「潮紅」「赤面」。"
+ },
+ "fremitus": {
+  "parts": [],
+  "story": "ラテン語fremitus「うなり声・低い震え」（fremo「うなる」より）から。声を出したとき胸壁に触診で伝わる震え→「声音振盪」。"
+ },
+ "fungal": {
+  "parts": [
+   {
+    "p": "fung",
+    "m": "キノコ・真菌"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語fungus「キノコ」から。カビや酵母などの真菌に関係する→「真菌の」。",
+  "note": "fungus（菌類）・fungemia（真菌血症）も同じfungus。"
+ },
+ "fungemia": {
+  "parts": [
+   {
+    "p": "fung",
+    "m": "真菌"
+   },
+   {
+    "p": "-emia",
+    "m": "血液状態"
+   }
+  ],
+  "story": "ラテン語fungus「キノコ・真菌」とギリシャ語haima「血液」から。血液の中に真菌が入り込んだ状態→「真菌血症」。",
+  "note": "fungus（菌類）・anemia（貧血）も同じ語根。"
+ },
+ "gallstone": {
+  "parts": [
+   {
+    "p": "gall",
+    "m": "胆汁"
+   },
+   {
+    "p": "stone",
+    "m": "石"
+   }
+  ],
+  "story": "古英語gealla「胆汁」とstan「石」から。胆嚢や胆管の中に胆汁の成分が固まってできる石→「胆石」。"
+ },
+ "gastrectomy": {
+  "parts": [
+   {
+    "p": "gastr",
+    "m": "胃"
+   },
+   {
+    "p": "-ectomy",
+    "m": "切り取ること"
+   }
+  ],
+  "story": "ギリシャ語gaster「胃」とektome「切り出すこと」から。胃の一部または全部を切り取る手術→「胃切除術」。",
+  "note": "gastric（胃の）・appendectomy（虫垂切除）も同じ語根。"
+ },
+ "gastritis": {
+  "parts": [
+   {
+    "p": "gastr",
+    "m": "胃"
+   },
+   {
+    "p": "-itis",
+    "m": "炎症"
+   }
+  ],
+  "story": "ギリシャ語gaster「胃」に炎症の-itisを付けた語。胃の粘膜に起きる炎症→「胃炎」。",
+  "note": "gastric（胃の）・gastroenteritis（胃腸炎）も同じgaster。"
+ },
+ "gastroenteritis": {
+  "parts": [
+   {
+    "p": "gastro",
+    "m": "胃"
+   },
+   {
+    "p": "enter",
+    "m": "腸"
+   },
+   {
+    "p": "-itis",
+    "m": "炎症"
+   }
+  ],
+  "story": "ギリシャ語gaster「胃」、enteron「腸」、-itis「炎症」の組み合わせ。胃と腸の両方に起きる炎症→「胃腸炎」。",
+  "note": "gastritis（胃炎）・enteritis（腸炎）も同じ語根。"
+ },
+ "gestation": {
+  "parts": [
+   {
+    "p": "gest",
+    "m": "運ぶ"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語gestatio「運ぶこと・身ごもること」（gerere「運ぶ」より）から。母体の中で胎児を育てる期間→「妊娠」「在胎期間」。",
+  "note": "digest（消化する）・suggest（提案する）も同じgerere。"
+ },
+ "gestational": {
+  "parts": [
+   {
+    "p": "gest",
+    "m": "運ぶ"
+   },
+   {
+    "p": "-ation",
+    "m": "名詞語尾"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語gestatio「運ぶこと・妊娠」に形容詞語尾-alを付けた語。妊娠している時期に関する→「妊娠の」「妊娠性の」。",
+  "note": "gestation（妊娠）・digest（消化する）も同じgerere。"
+ },
+ "glaucoma": {
+  "parts": [
+   {
+    "p": "glauc",
+    "m": "青緑色の"
+   },
+   {
+    "p": "-oma",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語glaukoma（glaukos「青緑色の」が元）から。昔は瞳が青緑に濁って見える目の病気を指し、白内障とも区別されなかった。今は視神経が傷む病気の名→「緑内障」。"
+ },
+ "glomerulus": {
+  "parts": [
+   {
+    "p": "glomer",
+    "m": "糸玉"
+   },
+   {
+    "p": "-ul",
+    "m": "小さい"
+   },
+   {
+    "p": "-us",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語glomus「糸の玉」の縮小形から。毛細血管が毛糸玉のように丸くからまった構造→「糸球体」。"
+ },
+ "glucagon": {
+  "parts": [
+   {
+    "p": "gluc",
+    "m": "糖"
+   },
+   {
+    "p": "agon",
+    "m": "動かすもの"
+   }
+  ],
+  "story": "ギリシャ語glykys「甘い（糖）」とagon「導く・動かす」から。血糖値を上げる働きをする膵臓のホルモン→「グルカゴン」。",
+  "note": "glucose（ブドウ糖）も同じglykys。"
+ },
+ "glycemic": {
+  "parts": [
+   {
+    "p": "glyc",
+    "m": "甘い・糖"
+   },
+   {
+    "p": "-em",
+    "m": "血液"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語glykys「甘い」とhaima「血液」から。血液中のブドウ糖濃度に関する→「血糖の」。",
+  "note": "glucose（ブドウ糖）・hyperglycemia（高血糖）も同じglykys。"
+ },
+ "glycosuria": {
+  "parts": [
+   {
+    "p": "glycos",
+    "m": "甘い・糖"
+   },
+   {
+    "p": "-uria",
+    "m": "排尿"
+   }
+  ],
+  "story": "ギリシャ語glykys「甘い」とouron「尿」から。尿の中にブドウ糖が漏れ出る状態→「糖尿」。",
+  "note": "glucose（ブドウ糖）・hematuria（血尿）も同じ語根。"
+ },
+ "goiter": {
+  "parts": [],
+  "story": "フランス語goitre（古フランス語goitron「のど」、ラテン語guttur「のど」由来）から。のどの前側にある甲状腺が大きく腫れる→「甲状腺腫」。"
+ },
+ "granuloma": {
+  "parts": [
+   {
+    "p": "granul",
+    "m": "小さな粒"
+   },
+   {
+    "p": "-oma",
+    "m": "塊・腫瘤"
+   }
+  ],
+  "story": "ラテン語granulum「小さな粒」（granum「穀粒」の縮小形）に-omaを付けた語。炎症細胞が集まってできた小さな結節→「肉芽腫」。",
+  "note": "grain（穀物）・granule（顆粒）も同じgranum。"
+ },
+ "halitosis": {
+  "parts": [
+   {
+    "p": "halit",
+    "m": "息"
+   },
+   {
+    "p": "-osis",
+    "m": "状態"
+   }
+  ],
+  "story": "ラテン語halitus「息」に、状態を表すギリシャ語系の-osisを付けた語。1874年に医師ハウが広めた。息が不快ににおう状態→「口臭」。",
+  "note": "inhale（吸い込む）・exhale（吐き出す）も同じhalare。"
+ },
+ "hematemesis": {
+  "parts": [
+   {
+    "p": "hemat",
+    "m": "血液"
+   },
+   {
+    "p": "-emesis",
+    "m": "嘔吐"
+   }
+  ],
+  "story": "ギリシャ語haima「血液」とemesis「吐くこと」から。消化管から出血した血液を吐き出す→「吐血」。",
+  "note": "anemia（貧血）・emetic（催吐薬）も同じ語根。"
+ },
+ "hematoma": {
+  "parts": [
+   {
+    "p": "hemat",
+    "m": "血液"
+   },
+   {
+    "p": "-oma",
+    "m": "塊・腫瘤"
+   }
+  ],
+  "story": "ギリシャ語haima「血液」に-oma（ここでは腫瘍ではなく塊）を付けた語。血管の外に漏れた血液が固まってたまる→「血腫」。",
+  "note": "hemoglobin（ヘモグロビン）・hemorrhage（出血）も同じhaima。"
+ },
+ "hematopoietic": {
+  "parts": [
+   {
+    "p": "hemato",
+    "m": "血液"
+   },
+   {
+    "p": "-poiet",
+    "m": "作ること"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語haima「血液」とpoiein「作る」から。骨髄などで新しい血球を生み出す→「造血の」。",
+  "note": "poem（詩＝作られたもの）・poet（詩人）も同じpoiein。"
+ },
+ "hematuria": {
+  "parts": [
+   {
+    "p": "hemat",
+    "m": "血液"
+   },
+   {
+    "p": "-uria",
+    "m": "排尿"
+   }
+  ],
+  "story": "ギリシャ語haima「血液」とouron「尿」から。尿の中に血液が混ざる状態→「血尿」。",
+  "note": "urine（尿）・anemia（貧血）も同じ語根。"
+ },
+ "hemiplegia": {
+  "parts": [
+   {
+    "p": "hemi-",
+    "m": "半分"
+   },
+   {
+    "p": "-plegia",
+    "m": "打撃・麻痺"
+   }
+  ],
+  "story": "ギリシャ語hemi-「半分」とplessein「打つ・襲う」から。体の左右どちらか半分が動かなくなる→「片麻痺」。",
+  "note": "hemisphere（半球）も同じhemi-。"
+ },
+ "hemodialysis": {
+  "parts": [
+   {
+    "p": "hemo",
+    "m": "血液"
+   },
+   {
+    "p": "dia-",
+    "m": "通して"
+   },
+   {
+    "p": "-lysis",
+    "m": "解く・分ける"
+   }
+  ],
+  "story": "ギリシャ語haima「血液」、dia「通して」、lysis「分ける」から。血液を膜に通して老廃物を取り除く→「血液透析」。",
+  "note": "analysis（分析）・dialysis（透析）も同じlysis。"
+ },
+ "hemoglobin": {
+  "parts": [
+   {
+    "p": "hemo",
+    "m": "血液"
+   },
+   {
+    "p": "glob",
+    "m": "球"
+   },
+   {
+    "p": "-in",
+    "m": "タンパク質語尾"
+   }
+  ],
+  "story": "hematoglobulinの略。ギリシャ語haima「血液」とラテン語globus「球」に-inを付けた語から。赤血球中で酸素を運ぶ球状のタンパク質→「ヘモグロビン」。",
+  "note": "globe（地球・球体）・global（世界的な）も同じglobus。"
+ },
+ "hemolysis": {
+  "parts": [
+   {
+    "p": "hemo",
+    "m": "血液"
+   },
+   {
+    "p": "-lysis",
+    "m": "解く・壊す"
+   }
+  ],
+  "story": "ギリシャ語haima「血液」とlysis「解く・破壊する」から。赤血球の膜が壊れて中身が流れ出る→「溶血」。",
+  "note": "analysis（分析）・electrolyte（電解質）も同じlysis。"
+ },
+ "hemolytic": {
+  "parts": [
+   {
+    "p": "hemo",
+    "m": "血液"
+   },
+   {
+    "p": "-lyt",
+    "m": "壊す"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語haima「血液」とlytikos「壊す・解かす」から。赤血球が壊される性質の→「溶血性の」。",
+  "note": "hemolysis（溶血）・analytic（分析の）も同じlysis。"
+ },
+ "hemophilia": {
+  "parts": [
+   {
+    "p": "hemo",
+    "m": "血液"
+   },
+   {
+    "p": "-philia",
+    "m": "好むこと"
+   }
+  ],
+  "story": "ギリシャ語haima「血液」とphilia「愛・傾向」から。出血しやすい体質を「血を好む」と名付けた遺伝性の疾患→「血友病」。",
+  "note": "philosophy（哲学）・hydrophilia（親水性）も同じ「好む」の語根。"
+ },
+ "hemoptysis": {
+  "parts": [
+   {
+    "p": "hemo",
+    "m": "血液"
+   },
+   {
+    "p": "-ptysis",
+    "m": "吐き出すこと"
+   }
+  ],
+  "story": "ギリシャ語haima「血液」とptysis「唾を吐くこと」から。肺や気道からの血液をせきと共に吐く→「喀血」。",
+  "note": "hematemesis（吐血）・anemia（貧血）も同じhaima。"
+ },
+ "hemostasis": {
+  "parts": [
+   {
+    "p": "hemo",
+    "m": "血液"
+   },
+   {
+    "p": "-stasis",
+    "m": "止めること"
+   }
+  ],
+  "story": "ギリシャ語haima「血液」とstasis「立ち止まること」から。傷口などからの出血を止める働き→「止血」。",
+  "note": "static（静的な）・status（状態）も同じ語根sta-。"
+ },
+ "hemostatic": {
+  "parts": [
+   {
+    "p": "hemo",
+    "m": "血液"
+   },
+   {
+    "p": "-stat",
+    "m": "止める"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語haima「血液」とstatikos「止める」から。出血を止める働きがある→「止血の」。",
+  "note": "static（静的な）・hemostasis（止血）も同じ語根sta-。"
+ },
+ "hemothorax": {
+  "parts": [
+   {
+    "p": "hemo",
+    "m": "血液"
+   },
+   {
+    "p": "-thorax",
+    "m": "胸"
+   }
+  ],
+  "story": "ギリシャ語haima「血液」とthorax「胸・胸当て」から。胸腔の中に血液がたまった状態→「血胸」。",
+  "note": "pneumothorax（気胸）も同じthorax。"
+ },
+ "hepatic": {
+  "parts": [
+   {
+    "p": "hepat",
+    "m": "肝臓"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語hepar「肝臓」に形容詞語尾-icを付けた語。肝臓に関係する→「肝臓の」「肝の」。",
+  "note": "hepatitis（肝炎）・hepatomegaly（肝腫大）も同じhepar。"
+ },
+ "hepatomegaly": {
+  "parts": [
+   {
+    "p": "hepato",
+    "m": "肝臓"
+   },
+   {
+    "p": "-megaly",
+    "m": "大きくなること"
+   }
+  ],
+  "story": "ギリシャ語hepar「肝臓」とmegas「大きい」から。肝臓が通常より大きく腫れている状態→「肝腫大」。",
+  "note": "mega（大きい）・acromegaly（先端巨大症）も同じmegas。"
+ },
+ "hirsutism": {
+  "parts": [
+   {
+    "p": "hirsut",
+    "m": "毛深い"
+   },
+   {
+    "p": "-ism",
+    "m": "状態"
+   }
+  ],
+  "story": "ラテン語hirsutus「毛深い・剛毛の」に状態を表す-ismを付けた語。女性で本来うぶ毛の部位に男性型に太い毛が過剰に生える→「多毛症」。"
+ },
+ "histology": {
+  "parts": [
+   {
+    "p": "histo",
+    "m": "組織"
+   },
+   {
+    "p": "-logy",
+    "m": "学問"
+   }
+  ],
+  "story": "ギリシャ語histos「織物・組織」とlogia「学問」から。体の組織を顕微鏡で調べる分野→「組織学」。",
+  "note": "biology・psychologyのlogも「学」。"
+ },
+ "hoarseness": {
+  "parts": [
+   {
+    "p": "hoarse",
+    "m": "しわがれた"
+   },
+   {
+    "p": "-ness",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "古英語has「声がかすれた・しわがれた」に名詞語尾-nessを付けた語。声がかすれてざらつく状態→「嗄声」「声のかすれ」。",
+  "note": "happiness・darknessの-nessも名詞語尾。"
+ },
+ "hydrocephalus": {
+  "parts": [
+   {
+    "p": "hydro",
+    "m": "水"
+   },
+   {
+    "p": "-cephalus",
+    "m": "頭"
+   }
+  ],
+  "story": "ギリシャ語hydor「水」とkephale「頭」から。頭蓋内に髄液がたまって頭や脳室が大きくなる→「水頭症」。",
+  "note": "hydrate（水和物）・hydrogen（水素）も同じhydor。"
+ },
+ "hydronephrosis": {
+  "parts": [
+   {
+    "p": "hydro",
+    "m": "水"
+   },
+   {
+    "p": "nephr",
+    "m": "腎臓"
+   },
+   {
+    "p": "-osis",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語hydor「水」、nephros「腎臓」、-osis「状態」から。尿が滞って腎臓の内部が水で膨らむ→「水腎症」。",
+  "note": "nephritis（腎炎）・hydrogen（水素）も同じ語根。"
+ },
+ "hypercalcemia": {
+  "parts": [
+   {
+    "p": "hyper-",
+    "m": "過剰"
+   },
+   {
+    "p": "calc",
+    "m": "カルシウム"
+   },
+   {
+    "p": "-emia",
+    "m": "血液状態"
+   }
+  ],
+  "story": "ギリシャ語hyper「超えて」、ラテン語calx「石灰（カルシウム）」、haima「血液」から。血中のカルシウム濃度が高すぎる→「高カルシウム血症」。",
+  "note": "calcium（カルシウム）・calculate（計算する）も同じcalx。"
+ },
+ "hypercalcemic": {
+  "parts": [
+   {
+    "p": "hyper-",
+    "m": "過剰"
+   },
+   {
+    "p": "calc",
+    "m": "カルシウム"
+   },
+   {
+    "p": "-em",
+    "m": "血液"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語hyper「過剰」、ラテン語calx「石灰」、haima「血液」から。血中のカルシウムが高すぎる状態の→「高カルシウム血症の」。",
+  "note": "hypercalcemia（高カルシウム血症）の形容詞形。"
+ },
+ "hypercapnia": {
+  "parts": [
+   {
+    "p": "hyper-",
+    "m": "過剰"
+   },
+   {
+    "p": "capn",
+    "m": "煙・二酸化炭素"
+   },
+   {
+    "p": "-ia",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語hyper「過剰」とkapnos「煙（医学では二酸化炭素）」から。血中の二酸化炭素濃度が高い→「高二酸化炭素血症」。",
+  "note": "hypocapnia（低二酸化炭素血症）も同じkapnos。"
+ },
+ "hyperemia": {
+  "parts": [
+   {
+    "p": "hyper-",
+    "m": "過剰"
+   },
+   {
+    "p": "-emia",
+    "m": "血液状態"
+   }
+  ],
+  "story": "ギリシャ語hyper「過剰」とhaima「血液」から。ある部位に血液が通常より多く流れ込む→「充血」。",
+  "note": "anemia（貧血）・hyperglycemia（高血糖）も同じhaima。"
+ },
+ "hyperglycemia": {
+  "parts": [
+   {
+    "p": "hyper-",
+    "m": "過剰"
+   },
+   {
+    "p": "glyc",
+    "m": "糖"
+   },
+   {
+    "p": "-emia",
+    "m": "血液状態"
+   }
+  ],
+  "story": "ギリシャ語hyper「過剰」、glykys「甘い（糖）」、haima「血液」から。血中のブドウ糖濃度が高い→「高血糖」。",
+  "note": "glucose（ブドウ糖）・hypoglycemia（低血糖）も同じ語根。"
+ },
+ "hyperhidrosis": {
+  "parts": [
+   {
+    "p": "hyper-",
+    "m": "過剰"
+   },
+   {
+    "p": "hidr",
+    "m": "汗"
+   },
+   {
+    "p": "-osis",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語hyper「過剰」とhidros「汗」から。体温調節に必要な量を超えて汗をかく→「多汗症」。"
+ },
+ "hyperkalemia": {
+  "parts": [
+   {
+    "p": "hyper-",
+    "m": "過剰"
+   },
+   {
+    "p": "kal",
+    "m": "カリウム"
+   },
+   {
+    "p": "-emia",
+    "m": "血液状態"
+   }
+  ],
+  "story": "ギリシャ語hyper「過剰」、新ラテン語kalium「カリウム」、haima「血液」から。血中のカリウム濃度が高すぎる→「高カリウム血症」。",
+  "note": "hypokalemia（低カリウム血症）も同じkalium。"
+ },
+ "hypernatremia": {
+  "parts": [
+   {
+    "p": "hyper-",
+    "m": "過剰"
+   },
+   {
+    "p": "natr",
+    "m": "ナトリウム"
+   },
+   {
+    "p": "-emia",
+    "m": "血液状態"
+   }
+  ],
+  "story": "ギリシャ語hyper「過剰」、新ラテン語natrium「ナトリウム」、haima「血液」から。血中のナトリウム濃度が高すぎる→「高ナトリウム血症」。",
+  "note": "hyponatremia（低ナトリウム血症）も同じnatrium。"
+ },
+ "hyperopia": {
+  "parts": [
+   {
+    "p": "hyper-",
+    "m": "過剰"
+   },
+   {
+    "p": "-opia",
+    "m": "視覚"
+   }
+  ],
+  "story": "ギリシャ語hyper「超えて」とops「目・視覚」から。焦点が網膜より後ろに結ばれて近くが見えにくい→「遠視」。",
+  "note": "myopia（近視）・optical（光学の）も同じops。"
+ },
+ "hyperparathyroidism": {
+  "parts": [
+   {
+    "p": "hyper-",
+    "m": "過剰"
+   },
+   {
+    "p": "para-",
+    "m": "そば"
+   },
+   {
+    "p": "thyroid",
+    "m": "甲状腺"
+   },
+   {
+    "p": "-ism",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語hyper「過剰」、para「そば（副）」、thyroid「甲状腺」から。副甲状腺ホルモンが過剰に分泌される→「副甲状腺機能亢進症」。",
+  "note": "parallel（平行な）も同じpara-。"
+ },
+ "hyperreflexia": {
+  "parts": [
+   {
+    "p": "hyper-",
+    "m": "過剰"
+   },
+   {
+    "p": "re-",
+    "m": "戻る"
+   },
+   {
+    "p": "flex",
+    "m": "曲げる"
+   },
+   {
+    "p": "-ia",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語hyper「過剰」とラテン語reflexus「折り返すこと（反射）」から。刺激に対する腱反射が過剰に強い→「腱反射亢進」。",
+  "note": "flexible（柔軟な）・reflect（反射する）も同じflectere。"
+ },
+ "hyperthyroidism": {
+  "parts": [
+   {
+    "p": "hyper-",
+    "m": "過剰"
+   },
+   {
+    "p": "thyroid",
+    "m": "甲状腺"
+   },
+   {
+    "p": "-ism",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語hyper「過剰」とthyreoeides「盾の形をした（甲状腺）」から。甲状腺ホルモンが過剰に出る状態→「甲状腺機能亢進症」。",
+  "note": "hypothyroidism（甲状腺機能低下症）も同じ語根。"
+ },
+ "hypertrophy": {
+  "parts": [
+   {
+    "p": "hyper-",
+    "m": "過剰"
+   },
+   {
+    "p": "-trophy",
+    "m": "栄養・成長"
+   }
+  ],
+  "story": "ギリシャ語hyper「過剰」とtrophe「栄養」から。細胞一つひとつが大きく育って臓器や組織が増大する→「肥大」。",
+  "note": "atrophy（萎縮）も同じtrophe。"
+ },
+ "hypesthesia": {
+  "parts": [
+   {
+    "p": "hyp(hypo)",
+    "m": "少ない"
+   },
+   {
+    "p": "esthes",
+    "m": "感覚"
+   },
+   {
+    "p": "-ia",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語hypo「下・少ない」とaisthesis「感覚」から。痛みや触覚などの感じ方が鈍くなる→「感覚鈍麻」。",
+  "note": "anesthesia（麻酔）・aesthetic（美的な）も同じaisthesis。"
+ },
+ "hypocalcemia": {
+  "parts": [
+   {
+    "p": "hypo-",
+    "m": "少ない"
+   },
+   {
+    "p": "calc",
+    "m": "カルシウム"
+   },
+   {
+    "p": "-emia",
+    "m": "血液状態"
+   }
+  ],
+  "story": "ギリシャ語hypo「低い」、ラテン語calx「石灰（カルシウム）」、haima「血液」から。血中のカルシウム濃度が低すぎる→「低カルシウム血症」。",
+  "note": "calcium（カルシウム）・hypercalcemia（高カルシウム血症）も同じ語根。"
+ },
+ "hypoglycemia": {
+  "parts": [
+   {
+    "p": "hypo-",
+    "m": "少ない"
+   },
+   {
+    "p": "glyc",
+    "m": "糖"
+   },
+   {
+    "p": "-emia",
+    "m": "血液状態"
+   }
+  ],
+  "story": "ギリシャ語hypo「低い」、glykys「甘い（糖）」、haima「血液」から。血中のブドウ糖濃度が低すぎる→「低血糖」。",
+  "note": "glucose（ブドウ糖）・hyperglycemia（高血糖）も同じ語根。"
+ },
+ "hypoglycemic": {
+  "parts": [
+   {
+    "p": "hypo-",
+    "m": "少ない"
+   },
+   {
+    "p": "glyc",
+    "m": "糖"
+   },
+   {
+    "p": "-em",
+    "m": "血液"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語hypo「低い」、glykys「甘い」、haima「血液」から。血糖値が低い状態や血糖を下げる薬の→「低血糖の」。",
+  "note": "hypoglycemia（低血糖）の形容詞形。"
+ },
+ "hypokalemia": {
+  "parts": [
+   {
+    "p": "hypo-",
+    "m": "少ない"
+   },
+   {
+    "p": "kal",
+    "m": "カリウム"
+   },
+   {
+    "p": "-emia",
+    "m": "血液状態"
+   }
+  ],
+  "story": "ギリシャ語hypo「低い」、新ラテン語kalium「カリウム」、haima「血液」から。血中のカリウム濃度が低すぎる→「低カリウム血症」。",
+  "note": "hyperkalemia（高カリウム血症）も同じkalium。"
+ },
+ "hyponatremia": {
+  "parts": [
+   {
+    "p": "hypo-",
+    "m": "少ない"
+   },
+   {
+    "p": "natr",
+    "m": "ナトリウム"
+   },
+   {
+    "p": "-emia",
+    "m": "血液状態"
+   }
+  ],
+  "story": "ギリシャ語hypo「低い」、新ラテン語natrium「ナトリウム」、haima「血液」から。血中のナトリウム濃度が低すぎる→「低ナトリウム血症」。",
+  "note": "hypernatremia（高ナトリウム血症）も同じnatrium。"
+ },
+ "hypotension": {
+  "parts": [
+   {
+    "p": "hypo-",
+    "m": "低い"
+   },
+   {
+    "p": "tens",
+    "m": "張ること"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ギリシャ語hypo「低い」とラテン語tensio「引っ張り・圧力」から。血管内の圧力（血圧）が低すぎる状態→「低血圧」。",
+  "note": "tension（緊張）・hypertension（高血圧）も同じtendere。"
+ },
+ "hypothyroidism": {
+  "parts": [
+   {
+    "p": "hypo-",
+    "m": "低い"
+   },
+   {
+    "p": "thyroid",
+    "m": "甲状腺"
+   },
+   {
+    "p": "-ism",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語hypo「低い」とthyreoeides「盾の形をした（甲状腺）」から。甲状腺ホルモンの分泌が足りない→「甲状腺機能低下症」。",
+  "note": "hyperthyroidism（甲状腺機能亢進症）も同じ語根。"
+ },
+ "hypoxemia": {
+  "parts": [
+   {
+    "p": "hyp(hypó)",
+    "m": "低い"
+   },
+   {
+    "p": "ox(oxygen)",
+    "m": "酸素"
+   },
+   {
+    "p": "-emia(haîma)",
+    "m": "血液"
+   }
+  ],
+  "story": "ギリシャ語hypó「下の」に酸素を表すox-（oxygenより）とhaîma「血」を組み合わせた語。血液中の酸素が低い状態→「低酸素血症」。",
+  "note": "hypoxia（低酸素症）やanemia（貧血）も同じ要素を持つ。"
+ },
+ "hypoxia": {
+  "parts": [
+   {
+    "p": "hyp(hypó)",
+    "m": "低い"
+   },
+   {
+    "p": "ox(oxygen)",
+    "m": "酸素"
+   },
+   {
+    "p": "-ia",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語hypó「下の」に酸素を表すox-（oxygenより）と名詞語尾-iaを組み合わせた語。組織へ届く酸素が不足した状態→「低酸素症」。",
+  "note": "hypoxemia（低酸素血症）やoxygen（酸素）と関連する。"
+ },
+ "hysterectomy": {
+  "parts": [
+   {
+    "p": "hyster(hystéra)",
+    "m": "子宮"
+   },
+   {
+    "p": "-ectomy",
+    "m": "切除"
+   }
+  ],
+  "story": "ギリシャ語hystéra「子宮」とektomḗ「切り取り」から。子宮を手術で取り除くこと→「子宮摘出術」。",
+  "note": "appendectomy（虫垂切除術）の-ectomyも同じ「切除」。"
+ },
+ "ileostomy": {
+  "parts": [
+   {
+    "p": "ileo(ileum)",
+    "m": "回腸"
+   },
+   {
+    "p": "-stomy(stóma)",
+    "m": "口・開口部"
+   }
+  ],
+  "story": "ラテン語ileum「回腸」とギリシャ語stóma「口」から。小腸の回腸を腹壁に開けて人工肛門を作る→「回腸人工肛門造設術」。",
+  "note": "colostomy（結腸人工肛門造設術）の-stomyも同じ「口」。"
+ },
+ "ileus": {
+  "parts": [],
+  "story": "ギリシャ語eileós「ねじれた腸・腸閉塞」（eileîn「ねじる・絞る」）からラテン語を経て医学用語へ。腸の動きが止まり内容物が進まない状態→「イレウス、麻痺性腸閉塞」。"
+ },
+ "immunoassay": {
+  "parts": [
+   {
+    "p": "immuno(immunis)",
+    "m": "免れた"
+   },
+   {
+    "p": "assay",
+    "m": "試す・分析する"
+   }
+  ],
+  "story": "ラテン語immunis「免れた」と古フランス語assai「試験」の合成。抗原抗体反応で物質量を測る→「免疫測定法」。",
+  "note": "immunity（免疫）も同じimmunis。"
+ },
+ "immunodeficiency": {
+  "parts": [
+   {
+    "p": "immuno(immunis)",
+    "m": "免れた"
+   },
+   {
+    "p": "de",
+    "m": "離れて"
+   },
+   {
+    "p": "fic(facere)",
+    "m": "作る"
+   },
+   {
+    "p": "-iency",
+    "m": "状態"
+   }
+  ],
+  "story": "ラテン語immunis「免れた」とdeficere「欠ける」から。免疫の働きが不足し感染しやすくなる→「免疫不全」。",
+  "note": "deficient（不足した）やefficiency（効率）も同じfacere。"
+ },
+ "immunoglobulin": {
+  "parts": [
+   {
+    "p": "immuno(immunis)",
+    "m": "免れた"
+   },
+   {
+    "p": "globul(globulus)",
+    "m": "小球"
+   },
+   {
+    "p": "-in",
+    "m": "物質語尾"
+   }
+  ],
+  "story": "ラテン語immunis「免れた」とglobulus「小さな球」から。血中で抗体として働く球状タンパク質→「免疫グロブリン」。",
+  "note": "globe（球）やhemoglobin（ヘモグロビン）のglobも同じ「球」。"
+ },
+ "impetigo": {
+  "parts": [],
+  "story": "ラテン語impetigo「皮膚の発疹」から。動詞impetere「襲う」が元。急に広がり水ぶくれや痂皮を作る皮膚感染→「伝染性膿痂疹、とびひ」。",
+  "note": "impetus（勢い）やcompete（競う）も同じpetere。"
+ },
+ "incision": {
+  "parts": [
+   {
+    "p": "in",
+    "m": "中に"
+   },
+   {
+    "p": "cis(caedere)",
+    "m": "切る"
+   },
+   {
+    "p": "-ion",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ラテン語incidere「切り込む」から。メスなどで皮膚や組織に切り込みを入れること→「切開」。",
+  "note": "excision（切除）やscissors（はさみ）も同じcaedere。"
+ },
+ "incontinence": {
+  "parts": [
+   {
+    "p": "in",
+    "m": "否定"
+   },
+   {
+    "p": "con",
+    "m": "共に"
+   },
+   {
+    "p": "tin(tenere)",
+    "m": "保つ"
+   },
+   {
+    "p": "-ence",
+    "m": "状態"
+   }
+  ],
+  "story": "ラテン語incontinentia「抑えられないこと」から。排泄を自分の意思で保てない状態→「失禁」。",
+  "note": "continent（大陸）やcontain（含む）も同じtenere。"
+ },
+ "incubation": {
+  "parts": [
+   {
+    "p": "in",
+    "m": "上に"
+   },
+   {
+    "p": "cub(cubare)",
+    "m": "横たわる"
+   },
+   {
+    "p": "-ation",
+    "m": "行為"
+   }
+  ],
+  "story": "ラテン語incubare「上に横たわって温める」から。卵を温めることから病気が発症を待つ期間へ→「潜伏、潜伏期間」。",
+  "note": "incubate（培養する・ふ化させる）も同じ語根。"
+ },
+ "infarction": {
+  "parts": [
+   {
+    "p": "in",
+    "m": "中に"
+   },
+   {
+    "p": "farct(farcire)",
+    "m": "詰め込む"
+   },
+   {
+    "p": "-ion",
+    "m": "状態"
+   }
+  ],
+  "story": "ラテン語infarcire「ぎっしり詰め込む」から。血管が詰まり血流が絶えて組織が壊死すること→「梗塞」。",
+  "note": "infarct（梗塞巣）も同じ語根。"
+ },
+ "infuse": {
+  "parts": [
+   {
+    "p": "in",
+    "m": "中に"
+   },
+   {
+    "p": "fuse(fundere)",
+    "m": "注ぐ"
+   }
+  ],
+  "story": "ラテン語infundere「中に注ぎ込む」から。薬液や水分を静脈などへ少しずつ入れる→「点滴する、注入する」。",
+  "note": "transfuse（輸血する）やconfuse（混乱させる）も同じfundere。"
+ },
+ "interstitial": {
+  "parts": [
+   {
+    "p": "inter",
+    "m": "間に"
+   },
+   {
+    "p": "stit(sistere)",
+    "m": "立つ"
+   },
+   {
+    "p": "-ial",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語interstitium「間に立つ空間」から。臓器の細胞や組織のすき間に関する→「間質の」。",
+  "note": "interstice（すき間）やresist（抵抗する）と関連する。"
+ },
+ "intubation": {
+  "parts": [
+   {
+    "p": "in",
+    "m": "中に"
+   },
+   {
+    "p": "tub(tubus)",
+    "m": "管"
+   },
+   {
+    "p": "-ation",
+    "m": "行為"
+   }
+  ],
+  "story": "ラテン語in「中に」とtubus「管」から。気道確保のため気管に管を入れる処置→「挿管」。",
+  "note": "extubation（抜管）やtube（管）も同じtubus。"
+ },
+ "intussusception": {
+  "parts": [
+   {
+    "p": "intus",
+    "m": "内側に"
+   },
+   {
+    "p": "sus(sub)",
+    "m": "下から"
+   },
+   {
+    "p": "cept(capere)",
+    "m": "取る"
+   },
+   {
+    "p": "-ion",
+    "m": "行為"
+   }
+  ],
+  "story": "ラテン語intus「内に」とsuscipere「受け入れる」から。腸の一部が隣の腸管の内側へもぐり込む→「腸重積」。",
+  "note": "accept（受け入れる）やintercept（遮る）も同じcapere。"
+ },
+ "ischemia": {
+  "parts": [
+   {
+    "p": "isch(ískhō)",
+    "m": "抑える"
+   },
+   {
+    "p": "em(haîma)",
+    "m": "血"
+   },
+   {
+    "p": "-ia",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語ískhō「せき止める」とhaîma「血」から。動脈の狭窄などで臓器への血流が足りない状態→「虚血」。",
+  "note": "ischemic（虚血性の）も同じ語根。"
+ },
+ "ischemic": {
+  "parts": [
+   {
+    "p": "isch(ískhō)",
+    "m": "抑える"
+   },
+   {
+    "p": "em(haîma)",
+    "m": "血"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語ískhō「せき止める」とhaîma「血」から。血流が不足し酸素が届かない様子→「虚血性の」。",
+  "note": "ischemia（虚血）の形容詞形。"
+ },
+ "jejunal": {
+  "parts": [
+   {
+    "p": "jejun(jējūnus)",
+    "m": "空腹の・空の"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語jējūnus「空の」から。解剖時に中身が空であることが多い小腸部位をjejunumと呼んだ→「空腸の」。",
+  "note": "jejunum（空腸）の形容詞形。"
+ },
+ "keloid": {
+  "parts": [
+   {
+    "p": "kel(khēlē)",
+    "m": "カニのはさみ"
+   },
+   {
+    "p": "-oid",
+    "m": "〜に似た"
+   }
+  ],
+  "story": "ギリシャ語khēlē「はさみ・爪」とoeidḗs「似た」から。傷あとが爪のように周囲へ張り出して盛り上がる→「ケロイド」。",
+  "note": "humanoid（人型の）などの-oidも同じ「〜に似た」。"
+ },
+ "ketoacidosis": {
+  "parts": [
+   {
+    "p": "keto(ketone)",
+    "m": "ケトン"
+   },
+   {
+    "p": "acid(acidus)",
+    "m": "酸"
+   },
+   {
+    "p": "-osis",
+    "m": "状態"
+   }
+  ],
+  "story": "ketone「ケトン」とラテン語acidus「酸っぱい」とギリシャ語-osis「状態」の合成。ケトン体が増えて血液が酸性化→「ケトアシドーシス」。",
+  "note": "acid（酸）やketosis（ケトーシス）と共通の要素。"
+ },
+ "ketosis": {
+  "parts": [
+   {
+    "p": "ket(ketone)",
+    "m": "ケトン"
+   },
+   {
+    "p": "-osis",
+    "m": "状態"
+   }
+  ],
+  "story": "ketone（アセトンから作られた化学名）とギリシャ語-osis「状態」から。脂肪分解でケトン体が体内に増える→「ケトーシス」。",
+  "note": "ketoacidosis（ケトアシドーシス）も同じ要素。"
+ },
+ "kyphosis": {
+  "parts": [
+   {
+    "p": "kyph(kyphós)",
+    "m": "曲がった"
+   },
+   {
+    "p": "-osis",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語kyphós「前かがみの・曲がった」とōsis「状態」から。背骨が後ろに出っ張るように曲がる→「後弯、円背」。",
+  "note": "scoliosis（側弯症）の-osisも同じ「状態」。"
+ },
+ "laceration": {
+  "parts": [
+   {
+    "p": "lacer(lacerare)",
+    "m": "引き裂く"
+   },
+   {
+    "p": "-ation",
+    "m": "状態"
+   }
+  ],
+  "story": "ラテン語lacerare「ずたずたに引き裂く」から。鈍力などで皮膚や組織が裂けてできる傷→「裂創」。",
+  "note": "lacerate（引き裂く）の名詞形。"
+ },
+ "lactation": {
+  "parts": [
+   {
+    "p": "lact(lac)",
+    "m": "乳"
+   },
+   {
+    "p": "-ation",
+    "m": "行為"
+   }
+  ],
+  "story": "ラテン語lac「乳」に由来するlactare「乳を与える」から。母乳を分泌し子どもに飲ませること→「授乳、泌乳」。",
+  "note": "lactose（乳糖）やprolactin（プロラクチン）も同じlac。"
+ },
+ "laparoscopy": {
+  "parts": [
+   {
+    "p": "laparo(lapára)",
+    "m": "脇腹"
+   },
+   {
+    "p": "-scopy(skopeîn)",
+    "m": "見る"
+   }
+  ],
+  "story": "ギリシャ語lapára「脇腹・腹部」とskopeîn「観察する」から。腹壁に小さな穴を開けカメラで中を見る→「腹腔鏡検査、腹腔鏡手術」。",
+  "note": "laparotomy（開腹術）やendoscopy（内視鏡検査）と共通。"
+ },
+ "laparotomy": {
+  "parts": [
+   {
+    "p": "laparo(lapára)",
+    "m": "脇腹"
+   },
+   {
+    "p": "-tomy(tomḗ)",
+    "m": "切る"
+   }
+  ],
+  "story": "ギリシャ語lapára「脇腹・腹部」とtomḗ「切開」から。腹壁を切って腹腔内を開く手術→「開腹術」。",
+  "note": "anatomy（解剖学）の-tomyも同じ「切る」。"
+ },
+ "laryngitis": {
+  "parts": [
+   {
+    "p": "laryng(lárynx)",
+    "m": "喉頭"
+   },
+   {
+    "p": "-itis",
+    "m": "炎症"
+   }
+  ],
+  "story": "ギリシャ語lárynx「喉頭・のど」と-itis「炎症」から。声帯のある喉頭に炎症が起きて声がかすれる→「喉頭炎」。",
+  "note": "pharyngitis（咽頭炎）の-itisも同じ「炎症」。"
+ },
+ "lavage": {
+  "parts": [
+   {
+    "p": "lav(lavare)",
+    "m": "洗う"
+   },
+   {
+    "p": "-age",
+    "m": "行為"
+   }
+  ],
+  "story": "フランス語lavage「洗浄」（ラテン語lavare「洗う」から）が英語へ。胃や気管支などを液体で洗い流す処置→「洗浄」。",
+  "note": "lavatory（洗面所）も同じlavare。"
+ },
+ "lethargy": {
+  "parts": [],
+  "story": "ギリシャ語lēthargía「忘れっぽさ・眠気」から。lḗthē「忘却」とargós「働かない」に由来し、意識がぼんやりして動けない状態→「嗜眠、無気力」。",
+  "note": "lethal（致命的な）は同源ではなく別の語源なので注意。"
+ },
+ "leukocyte": {
+  "parts": [
+   {
+    "p": "leuko(leukós)",
+    "m": "白い"
+   },
+   {
+    "p": "-cyte(kýtos)",
+    "m": "細胞"
+   }
+  ],
+  "story": "ギリシャ語leukós「白い」とkýtos「器・細胞」から。血中で免疫を担う白い血球→「白血球」。",
+  "note": "erythrocyte（赤血球）やlymphocyte（リンパ球）と同じ-cyte。"
+ },
+ "leukocytosis": {
+  "parts": [
+   {
+    "p": "leuko(leukós)",
+    "m": "白い"
+   },
+   {
+    "p": "cyt(kýtos)",
+    "m": "細胞"
+   },
+   {
+    "p": "-osis",
+    "m": "増加・状態"
+   }
+  ],
+  "story": "ギリシャ語leukós「白い」とkýtos「細胞」と-osis「状態」から。感染などで血中の白血球数が増える→「白血球増多」。",
+  "note": "leukocyte（白血球）と同じ語根。"
+ },
+ "ligation": {
+  "parts": [
+   {
+    "p": "lig(ligare)",
+    "m": "縛る"
+   },
+   {
+    "p": "-ation",
+    "m": "行為"
+   }
+  ],
+  "story": "ラテン語ligare「結ぶ・縛る」から。出血を止めるため血管や管を糸で結んで閉じる手技→「結紮」。",
+  "note": "ligament（靱帯）やoblige（義務づける）も同じligare。"
+ },
+ "lipase": {
+  "parts": [
+   {
+    "p": "lip(lípos)",
+    "m": "脂肪"
+   },
+   {
+    "p": "-ase",
+    "m": "酵素"
+   }
+  ],
+  "story": "ギリシャ語lípos「脂肪」と酵素を表す-aseから。膵液などに含まれ脂肪を分解する酵素→「リパーゼ」。",
+  "note": "lipid（脂質）と同じlípos。"
+ },
+ "lipid": {
+  "parts": [
+   {
+    "p": "lip(lípos)",
+    "m": "脂肪"
+   },
+   {
+    "p": "-id",
+    "m": "物質語尾"
+   }
+  ],
+  "story": "ギリシャ語lípos「脂肪」に由来する化学用語。水に溶けにくく細胞膜の材料などになる物質→「脂質」。",
+  "note": "lipase（リパーゼ）と同じlípos。"
+ },
+ "lobectomy": {
+  "parts": [
+   {
+    "p": "lob(lobós)",
+    "m": "葉・耳たぶ"
+   },
+   {
+    "p": "-ectomy",
+    "m": "切除"
+   }
+  ],
+  "story": "ギリシャ語lobós「耳たぶ・臓器の葉」とektomḗ「切り取り」から。肺や肝臓の一つの葉を切除する→「肺葉切除術」。",
+  "note": "lobe（葉）やappendectomy（虫垂切除術）と共通。"
+ },
+ "lupus": {
+  "parts": [],
+  "story": "ラテン語lupus「オオカミ」から。昔、皮膚をむしばむ潰瘍をオオカミのかんだ傷にたとえた→「ループス、全身性エリテマトーデス」。"
+ },
+ "lymphadenopathy": {
+  "parts": [
+   {
+    "p": "lymph(lympha)",
+    "m": "水・リンパ"
+   },
+   {
+    "p": "adeno(adḗn)",
+    "m": "腺"
+   },
+   {
+    "p": "-pathy(páthos)",
+    "m": "病気"
+   }
+  ],
+  "story": "ラテン語lympha「澄んだ水」とギリシャ語adḗn「腺」とpáthos「疾患」から。リンパ節が大きく腫れること→「リンパ節腫脹」。",
+  "note": "lymphocyte（リンパ球）やneuropathy（神経障害）と共通。"
+ },
+ "lymphocyte": {
+  "parts": [
+   {
+    "p": "lympho(lympha)",
+    "m": "水・リンパ"
+   },
+   {
+    "p": "-cyte(kýtos)",
+    "m": "細胞"
+   }
+  ],
+  "story": "ラテン語lympha「澄んだ水」とギリシャ語kýtos「細胞」から。リンパ液に多い免疫担当の白血球→「リンパ球」。",
+  "note": "leukocyte（白血球）と同じ-cyte。"
+ },
+ "lymphoma": {
+  "parts": [
+   {
+    "p": "lymph(lympha)",
+    "m": "水・リンパ"
+   },
+   {
+    "p": "-oma",
+    "m": "腫瘍"
+   }
+  ],
+  "story": "ラテン語lympha「澄んだ水」とギリシャ語-oma「腫瘍」から。リンパ球ががん化してリンパ節などで増える→「リンパ腫」。",
+  "note": "melanoma（黒色腫）やmyeloma（骨髄腫）の-omaも同じ「腫瘍」。"
+ },
+ "macrosomia": {
+  "parts": [
+   {
+    "p": "macro(makrós)",
+    "m": "大きい"
+   },
+   {
+    "p": "som(sôma)",
+    "m": "体"
+   },
+   {
+    "p": "-ia",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語makrós「大きい」とsôma「体」から。胎児や新生児が標準より極端に大きく育つこと→「巨大児」。",
+  "note": "macro（大きい）とchromosome（染色体）のsômaと共通。"
+ },
+ "macula": {
+  "parts": [],
+  "story": "ラテン語macula「しみ・斑点」から。網膜の中心にあり物を見るのに重要な黄色みを帯びた斑点→「黄斑」。",
+  "note": "immaculate（汚れのない）も同じmacula。"
+ },
+ "malaise": {
+  "parts": [
+   {
+    "p": "mal",
+    "m": "悪い"
+   },
+   {
+    "p": "aise",
+    "m": "快適さ"
+   }
+  ],
+  "story": "古フランス語mal「悪い」とaise「心地よさ」から。はっきりした痛みはないが気分や体がすぐれない状態→「全身のだるさ、倦怠感」。",
+  "note": "disease（病気）のeaseもaiseと同源。"
+ },
+ "mammography": {
+  "parts": [
+   {
+    "p": "mammo(mamma)",
+    "m": "乳房"
+   },
+   {
+    "p": "-graphy(gráphō)",
+    "m": "描く・記録する"
+   }
+  ],
+  "story": "ラテン語mamma「乳房」とギリシャ語gráphō「描く」から。乳房をX線で撮影して調べる検査→「乳房X線検査、マンモグラフィ」。",
+  "note": "mammal（哺乳類）と同じmamma。"
+ },
+ "meconium": {
+  "parts": [],
+  "story": "ギリシャ語mēkōnion「ケシの汁」から。色が似ているため新生児の最初の便に付けられた（昔は胎児を眠らせると思われた）→「胎便」。"
+ },
+ "megaloblastic": {
+  "parts": [
+   {
+    "p": "megalo(mégas)",
+    "m": "大きい"
+   },
+   {
+    "p": "blast(blastós)",
+    "m": "芽"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語mégas「大きい」とblastós「芽・幼若細胞」から。ビタミンB12不足などで大きな赤芽球ができる→「巨赤芽球性の」。",
+  "note": "megaphone（拡声器）のmegaもmégasと同源。"
+ },
+ "melena": {
+  "parts": [],
+  "story": "ギリシャ語mélaina「黒い」から。上部消化管の出血が胃酸などで酸化されて黒くなった便→「黒色便、下血」。",
+  "note": "melanin（メラニン）やmelancholy（憂鬱）も同じ「黒」。"
+ },
+ "menarche": {
+  "parts": [
+   {
+    "p": "men(mḗn)",
+    "m": "月"
+   },
+   {
+    "p": "-arche(arkhḗ)",
+    "m": "始まり"
+   }
+  ],
+  "story": "ギリシャ語mḗn「月」とarkhḗ「始まり」から。女性に初めて月経が訪れること→「初経」。",
+  "note": "menopause（閉経）やmonarch（君主）のarchと関連する。"
+ },
+ "meniscus": {
+  "parts": [],
+  "story": "ギリシャ語mēnískos「三日月」（mḗnē「月」の縮小形）から。膝関節内にある三日月型の軟骨→「半月板」。",
+  "note": "menarche（初経）やmonth（月）と同じ「月」の系統。"
+ },
+ "mesentery": {
+  "parts": [
+   {
+    "p": "mes(mésos)",
+    "m": "中央"
+   },
+   {
+    "p": "enter(énteron)",
+    "m": "腸"
+   },
+   {
+    "p": "-y",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ギリシャ語mésos「真ん中」とénteron「腸」から。腸を腹壁につなぎ血管を支える膜→「腸間膜」。",
+  "note": "enteritis（腸炎）のenterも同じ「腸」。"
+ },
+ "microscopy": {
+  "parts": [
+   {
+    "p": "micro(mikrós)",
+    "m": "小さい"
+   },
+   {
+    "p": "-scopy(skopeîn)",
+    "m": "見る"
+   }
+  ],
+  "story": "ギリシャ語mikrós「小さい」とskopeîn「観察する」から。肉眼で見えない細胞や細菌を拡大して調べる→「顕微鏡検査」。",
+  "note": "microscope（顕微鏡）やendoscopy（内視鏡検査）と共通。"
+ },
+ "micturition": {
+  "parts": [
+   {
+    "p": "mictur(micturire)",
+    "m": "排尿したくなる"
+   },
+   {
+    "p": "-ition",
+    "m": "行為"
+   }
+  ],
+  "story": "ラテン語micturire「排尿を催す」から。元は尿意の意味だが、現代医学では尿を体外へ出す働き全般を指す→「排尿」。"
+ },
+ "morbidity": {
+  "parts": [
+   {
+    "p": "morbid(morbus)",
+    "m": "病気の"
+   },
+   {
+    "p": "-ity",
+    "m": "状態"
+   }
+  ],
+  "story": "ラテン語morbus「病気」に由来するmorbidus「病的な」から。病気にかかる割合や合併症の起こりやすさ→「罹病、合併症の発生」。",
+  "note": "morbid（病的な）と同じ語根。"
+ },
+ "myalgia": {
+  "parts": [
+   {
+    "p": "my(mŷs)",
+    "m": "筋肉"
+   },
+   {
+    "p": "-algia(álgos)",
+    "m": "痛み"
+   }
+  ],
+  "story": "ギリシャ語mŷs「筋肉（元はネズミ）」とálgos「痛み」から。運動や感染症などで筋肉に痛みが出ること→「筋肉痛」。",
+  "note": "neuralgia（神経痛）の-algiaも同じ「痛み」。"
+ },
+ "myasthenia": {
+  "parts": [
+   {
+    "p": "my(mŷs)",
+    "m": "筋肉"
+   },
+   {
+    "p": "a",
+    "m": "否定"
+   },
+   {
+    "p": "sthen(sthénos)",
+    "m": "力"
+   },
+   {
+    "p": "-ia",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語mŷs「筋肉」とa-「ない」とsthénos「力」から。筋肉の力が弱まり疲れやすくなる状態→「筋無力症」。",
+  "note": "myocardium（心筋）のmyoも同じ「筋肉」。"
+ },
+ "myelodysplastic": {
+  "parts": [
+   {
+    "p": "myelo(myelós)",
+    "m": "骨髄"
+   },
+   {
+    "p": "dys",
+    "m": "異常"
+   },
+   {
+    "p": "plast(plássō)",
+    "m": "作る"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語myelós「骨髄」とdys-「異常な」とplássō「形作る」から。骨髄で正常な血球がうまく作れない→「骨髄異形成の」。",
+  "note": "plastic（プラスチック）も同じplássō「形作る」。"
+ },
+ "myelofibrosis": {
+  "parts": [
+   {
+    "p": "myelo(myelós)",
+    "m": "骨髄"
+   },
+   {
+    "p": "fibr(fibra)",
+    "m": "線維"
+   },
+   {
+    "p": "-osis",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語myelós「骨髄」とラテン語fibra「線維」と-osis「状態」から。骨髄が線維に置き換わり造血が低下→「骨髄線維症」。",
+  "note": "fiber（線維）やfibrosis（線維症）と共通。"
+ },
+ "myeloma": {
+  "parts": [
+   {
+    "p": "myel(myelós)",
+    "m": "骨髄"
+   },
+   {
+    "p": "-oma",
+    "m": "腫瘍"
+   }
+  ],
+  "story": "ギリシャ語myelós「骨髄」と-oma「腫瘍」から。骨髄の形質細胞が腫瘍化して増える病気→「骨髄腫」。",
+  "note": "lymphoma（リンパ腫）の-omaも同じ「腫瘍」。"
+ },
+ "myocardium": {
+  "parts": [
+   {
+    "p": "myo(mŷs)",
+    "m": "筋肉"
+   },
+   {
+    "p": "cardi(kardía)",
+    "m": "心臓"
+   },
+   {
+    "p": "-um",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ギリシャ語mŷs「筋肉」とkardía「心臓」から。心臓の壁を作り拍動で血を送り出す筋肉層→「心筋」。",
+  "note": "cardiac（心臓の）やmyalgia（筋肉痛）と共通。"
+ },
+ "myoclonus": {
+  "parts": [
+   {
+    "p": "myo(mŷs)",
+    "m": "筋肉"
+   },
+   {
+    "p": "clonus(klónos)",
+    "m": "激しい乱れ"
+   }
+  ],
+  "story": "ギリシャ語mŷs「筋肉」とklónos「激しい不規則な動き」から。筋肉が意図せず一瞬ビクッと収縮する現象→「ミオクローヌス」。",
+  "note": "myocardium（心筋）のmyoも同じ「筋肉」。"
+ },
+ "naloxone": {
+  "parts": [],
+  "story": "オピオイド拮抗薬の一般名。原物質N-allylnoroxymorphoneの要素（N-allylのnal、oxymorphoneのox、ケトン基の-one）から命名→「ナロキソン」。"
+ },
+ "neonatal": {
+  "parts": [
+   {
+    "p": "neo(néos)",
+    "m": "新しい"
+   },
+   {
+    "p": "nat(nasci)",
+    "m": "生まれる"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語néos「新しい」とラテン語natus「生まれた」から。生まれて間もない赤ちゃんに関する→「新生児の」。",
+  "note": "neonate（新生児）やnatal（出生の）と同じ語根。"
+ },
+ "neonate": {
+  "parts": [
+   {
+    "p": "neo(néos)",
+    "m": "新しい"
+   },
+   {
+    "p": "nate(natus)",
+    "m": "生まれた"
+   }
+  ],
+  "story": "ギリシャ語néos「新しい」とラテン語natus「生まれた」から。一般に生後28日未満の赤ちゃんを指す→「新生児」。",
+  "note": "neonatal（新生児の）やnative（生まれつきの）と同じ語根。"
+ },
+ "neoplastic": {
+  "parts": [
+   {
+    "p": "neo(néos)",
+    "m": "新しい"
+   },
+   {
+    "p": "plast(plássō)",
+    "m": "作る"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語néos「新しい」とplássō「形作る」から。細胞が新しく異常に増える腫瘍に関する→「腫瘍性の」。",
+  "note": "neoplasm（新生物・腫瘍）やplastic（可塑性の）と共通。"
+ },
+ "nephrectomy": {
+  "parts": [
+   {
+    "p": "nephr(nephrós)",
+    "m": "腎臓"
+   },
+   {
+    "p": "-ectomy",
+    "m": "切除"
+   }
+  ],
+  "story": "ギリシャ語nephrós「腎臓」とektomḗ「切り取り」から。がんなどで腎臓を手術で摘出すること→「腎摘除術」。",
+  "note": "nephritis（腎炎）やhysterectomy（子宮摘出術）と共通。"
+ },
+ "nephritis": {
+  "parts": [
+   {
+    "p": "nephr(nephrós)",
+    "m": "腎臓"
+   },
+   {
+    "p": "-itis",
+    "m": "炎症"
+   }
+  ],
+  "story": "ギリシャ語nephrós「腎臓」と-itis「炎症」から。感染や免疫異常で腎臓に炎症が生じる病気→「腎炎」。",
+  "note": "nephron（ネフロン）やgastritis（胃炎）と共通。"
+ },
+ "nephrolithiasis": {
+  "parts": [
+   {
+    "p": "nephro(nephrós)",
+    "m": "腎臓"
+   },
+   {
+    "p": "lith(líthos)",
+    "m": "石"
+   },
+   {
+    "p": "-iasis",
+    "m": "病態"
+   }
+  ],
+  "story": "ギリシャ語nephrós「腎臓」とlíthos「石」と-iasis「状態」から。腎臓の中に結晶が固まった石ができる→「腎結石症」。",
+  "note": "monolith（一枚岩）のlithも同じ「石」。"
+ },
+ "nephron": {
+  "parts": [
+   {
+    "p": "nephr(nephrós)",
+    "m": "腎臓"
+   },
+   {
+    "p": "-on",
+    "m": "単位"
+   }
+  ],
+  "story": "ギリシャ語nephrós「腎臓」から作られた語。血液をろ過して尿を作る腎臓の機能上の最小単位→「ネフロン、腎単位」。",
+  "note": "nephritis（腎炎）と同じnephrós。"
+ },
+ "nephropathy": {
+  "parts": [
+   {
+    "p": "nephro(nephrós)",
+    "m": "腎臓"
+   },
+   {
+    "p": "-pathy(páthos)",
+    "m": "病気"
+   }
+  ],
+  "story": "ギリシャ語nephrós「腎臓」とpáthos「疾患」から。糖尿病や高血圧などで起こる腎臓の障害全般→「腎症」。",
+  "note": "neuropathy（神経障害）の-pathyも同じ「病気」。"
+ },
+ "nephrotic": {
+  "parts": [
+   {
+    "p": "nephr(nephrós)",
+    "m": "腎臓"
+   },
+   {
+    "p": "-otic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語nephrós「腎臓」に由来するnephrosis「腎臓病」の形容詞。大量の蛋白尿とむくみを伴う→「ネフローゼの」。",
+  "note": "nephritis（腎炎）と同じnephrós。"
+ },
+ "neuralgia": {
+  "parts": [
+   {
+    "p": "neur(neûron)",
+    "m": "神経"
+   },
+   {
+    "p": "-algia(álgos)",
+    "m": "痛み"
+   }
+  ],
+  "story": "ギリシャ語neûron「神経・腱」とálgos「痛み」から。神経に沿って走る鋭い痛み→「神経痛」。",
+  "note": "myalgia（筋肉痛）やneuron（神経細胞）と共通。"
+ },
+ "neuropathy": {
+  "parts": [
+   {
+    "p": "neuro(neûron)",
+    "m": "神経"
+   },
+   {
+    "p": "-pathy(páthos)",
+    "m": "病気"
+   }
+  ],
+  "story": "ギリシャ語neûron「神経」とpáthos「疾患」から。末梢神経などの障害でしびれや筋力低下が起こる→「神経障害、ニューロパチー」。",
+  "note": "nephropathy（腎症）と同じ-pathy。"
+ },
+ "neutropenia": {
+  "parts": [
+   {
+    "p": "neutro(neuter)",
+    "m": "中性の"
+   },
+   {
+    "p": "-penia(penía)",
+    "m": "欠乏"
+   }
+  ],
+  "story": "ラテン語neuter「どちらでもない（中性の）」とギリシャ語penía「乏しさ」から。好中球が減り感染リスクが上がる→「好中球減少症」。",
+  "note": "neutral（中立の）やpancytopenia（汎血球減少）と共通。"
+ },
+ "nocturia": {
+  "parts": [
+   {
+    "p": "noct(nox)",
+    "m": "夜"
+   },
+   {
+    "p": "-uria(oûron)",
+    "m": "尿"
+   }
+  ],
+  "story": "ラテン語nox「夜」とギリシャ語oûron「尿」から。睡眠中に何度もトイレへ起きて排尿すること→「夜間頻尿」。",
+  "note": "nocturnal（夜行性の）やpolyuria（多尿）と共通。"
+ },
+ "normocytic": {
+  "parts": [
+   {
+    "p": "normo(norma)",
+    "m": "基準・正常"
+   },
+   {
+    "p": "cyt(kýtos)",
+    "m": "細胞"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語norma「基準」とギリシャ語kýtos「細胞」から。赤血球の大きさが正常範囲にある→「正球性の」。",
+  "note": "normal（正常な）やleukocyte（白血球）と共通。"
+ },
+ "numbness": {
+  "parts": [
+   {
+    "p": "numb(niman)",
+    "m": "奪われた・つかまれた"
+   },
+   {
+    "p": "-ness",
+    "m": "状態"
+   }
+  ],
+  "story": "古英語niman「つかむ・奪う」の過去分詞に由来。寒さや衝撃で感覚を「奪われた」状態（bは後付け）→「しびれ、感覚の鈍さ」。"
+ },
+ "nystagmus": {
+  "parts": [],
+  "story": "ギリシャ語nystagmós「居眠りのこっくり」（nystázō「うとうとする」）から。眼球が周期的に勝手に揺れ動く→「眼振」。"
+ },
+ "obstetric": {
+  "parts": [
+   {
+    "p": "ob",
+    "m": "前に"
+   },
+   {
+    "p": "stetr(stare)",
+    "m": "立つ"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語obstetrix「助産師（お産する人の前に立つ人）」から。出産や妊娠管理の分野に関わる→「産科の」。",
+  "note": "stand（立つ）やstatus（状態）もstareと同系。"
+ },
+ "occlusive": {
+  "parts": [
+   {
+    "p": "oc(ob)",
+    "m": "向かって"
+   },
+   {
+    "p": "clus(claudere)",
+    "m": "閉じる"
+   },
+   {
+    "p": "-ive",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語occludere「ぴたりと閉じる」から。血管や通り道をふさいで流れを遮る性質→「閉塞性の」。",
+  "note": "close（閉じる）やexclude（除く）も同じclaudere。"
+ },
+ "oliguria": {
+  "parts": [
+   {
+    "p": "olig(olígos)",
+    "m": "少ない"
+   },
+   {
+    "p": "-uria(oûron)",
+    "m": "尿"
+   }
+  ],
+  "story": "ギリシャ語olígos「少ない」とoûron「尿」から。1日の尿量が極端に少なくなる状態→「乏尿」。",
+  "note": "oligarchy（寡頭制）やpolyuria（多尿）と共通。"
+ },
+ "oncogene": {
+  "parts": [
+   {
+    "p": "onco(ónkos)",
+    "m": "塊・腫瘍"
+   },
+   {
+    "p": "gene",
+    "m": "遺伝子"
+   }
+  ],
+  "story": "ギリシャ語ónkos「塊・腫瘍」と英語gene「遺伝子」（ギリシャ語由来の語根）の合成。変異や過剰な働きで細胞をがん化させる→「がん遺伝子」。",
+  "note": "oncology（腫瘍学）やgene（遺伝子）と共通。"
+ },
+ "ophthalmoscope": {
+  "parts": [
+   {
+    "p": "ophthalmo(ophthalmós)",
+    "m": "目"
+   },
+   {
+    "p": "-scope(skopeîn)",
+    "m": "見る道具"
+   }
+  ],
+  "story": "ギリシャ語ophthalmós「目」とskopeîn「見る」から。眼底や網膜を直接観察する医療機器→「検眼鏡」。",
+  "note": "telescope（望遠鏡）やmicroscope（顕微鏡）と同じ-scope。"
+ },
+ "opioid": {
+  "parts": [
+   {
+    "p": "opi(ópion)",
+    "m": "ケシの汁"
+   },
+   {
+    "p": "-oid",
+    "m": "〜に似た"
+   }
+  ],
+  "story": "ギリシャ語ópion「ケシの実の汁（アヘン）」と-oid「似た」から。モルヒネのように鎮痛作用を持つ物質群→「オピオイド」。",
+  "note": "opium（アヘン）と同じópion。"
+ },
+ "opportunistic": {
+  "parts": [
+   {
+    "p": "op(ob)",
+    "m": "向かって"
+   },
+   {
+    "p": "portun(portus)",
+    "m": "港"
+   },
+   {
+    "p": "-istic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語opportunus「港へ向かう順風の・好都合な」から。免疫が落ちた隙を突いて起こる感染→「日和見の」。",
+  "note": "opportunity（機会）やport（港）も同じ語根。"
+ },
+ "orthopnea": {
+  "parts": [
+   {
+    "p": "ortho(orthós)",
+    "m": "真っ直ぐな"
+   },
+   {
+    "p": "-pnea(pnoḗ)",
+    "m": "呼吸"
+   }
+  ],
+  "story": "ギリシャ語orthós「真っ直ぐな」とpnoḗ「呼吸」から。横になると苦しく体を起こすと楽に呼吸できる→「起座呼吸」。",
+  "note": "dyspnea（呼吸困難）やorthogonal（直交の）と共通。"
+ },
+ "osteoarthritis": {
+  "parts": [
+   {
+    "p": "osteo(ostéon)",
+    "m": "骨"
+   },
+   {
+    "p": "arthr(árthron)",
+    "m": "関節"
+   },
+   {
+    "p": "-itis",
+    "m": "炎症"
+   }
+  ],
+  "story": "ギリシャ語ostéon「骨」とárthron「関節」と-itis「炎症」から。軟骨がすり減り骨や関節が痛む→「変形性関節症」。",
+  "note": "osteoporosis（骨粗鬆症）やarthritis（関節炎）と共通。"
+ },
+ "osteomyelitis": {
+  "parts": [
+   {
+    "p": "osteo(ostéon)",
+    "m": "骨"
+   },
+   {
+    "p": "myel(myelós)",
+    "m": "骨髄"
+   },
+   {
+    "p": "-itis",
+    "m": "炎症"
+   }
+  ],
+  "story": "ギリシャ語ostéon「骨」とmyelós「骨髄」と-itis「炎症」から。細菌感染などで骨や骨髄に炎症が起こる→「骨髄炎」。",
+  "note": "myeloma（骨髄腫）のmyelも同じ「骨髄」。"
+ },
+ "osteoporosis": {
+  "parts": [
+   {
+    "p": "osteo(ostéon)",
+    "m": "骨"
+   },
+   {
+    "p": "por(póros)",
+    "m": "穴"
+   },
+   {
+    "p": "-osis",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語ostéon「骨」とpóros「通り道・穴」と-osis「状態」から。骨密度が減り中はすき間だらけになる→「骨粗鬆症」。",
+  "note": "pore（毛穴）やporous（多孔質の）も同じpóros。"
+ },
+ "otitis": {
+  "parts": [
+   {
+    "p": "ot(oûs)",
+    "m": "耳"
+   },
+   {
+    "p": "-itis",
+    "m": "炎症"
+   }
+  ],
+  "story": "ギリシャ語oûs（語幹ōt-）「耳」と-itis「炎症」から。耳に起きる炎症の総称（中耳ならotitis media）→「中耳炎、耳炎」。",
+  "note": "gastritis（胃炎）などの-itisも同じ「炎症」。"
+ },
+ "ovary": {
+  "parts": [
+   {
+    "p": "ov(ōvum)",
+    "m": "卵"
+   },
+   {
+    "p": "-ary",
+    "m": "場所"
+   }
+  ],
+  "story": "ラテン語ōvum「卵」に場所を表す-ariumが付いた形から。女性の体内で卵子を作る一対の臓器→「卵巣」。",
+  "note": "oval（卵形の）やovulation（排卵）も同じōvum。"
+ },
+ "ovulation": {
+  "parts": [
+   {
+    "p": "ovul(ōvulum)",
+    "m": "小さな卵"
+   },
+   {
+    "p": "-ation",
+    "m": "行為"
+   }
+  ],
+  "story": "ラテン語ōvulum「小卵」（ōvum「卵」の縮小形）から。成熟した卵子が卵巣から放出されること→「排卵」。",
+  "note": "ovary（卵巣）やoval（卵形の）も同じōvum。"
+ },
+ "pallor": {
+  "parts": [
+   {
+    "p": "pall(pallere)",
+    "m": "青白い"
+   },
+   {
+    "p": "-or",
+    "m": "状態"
+   }
+  ],
+  "story": "ラテン語pallor「青白さ」（動詞pallere「青ざめる」）から。貧血やショックで顔色や皮膚の赤みが消えた→「蒼白」。",
+  "note": "pale（青白い）やappall（ぎょっとさせる）も同じ系統。"
+ },
+ "palpation": {
+  "parts": [
+   {
+    "p": "palp(palpare)",
+    "m": "そっと触れる"
+   },
+   {
+    "p": "-ation",
+    "m": "行為"
+   }
+  ],
+  "story": "ラテン語palpare「なでる・軽く触れて調べる」から。医師が手で体を押さえてしこりや圧痛を確かめる→「触診」。",
+  "note": "palpable（触れられる・明らかな）も同じpalpare。"
+ },
+ "palpitation": {
+  "parts": [
+   {
+    "p": "palpit(palpitare)",
+    "m": "どきどき打つ"
+   },
+   {
+    "p": "-ation",
+    "m": "行為"
+   }
+  ],
+  "story": "ラテン語palpitare「ふるえる・激しく鼓動する」から。自分の心臓の拍動が速く強く感じられる症状→「動悸」。",
+  "note": "palpation（触診）のpalpareから派生した語。"
+ },
+ "pancreatic": {
+  "parts": [
+   {
+    "p": "pan(pân)",
+    "m": "すべて"
+   },
+   {
+    "p": "creat(kréas)",
+    "m": "肉"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語pân「すべて」とkréas「肉」から。全体が肉質に見える臓器pancreas（膵臓）に関する→「膵臓の、膵の」。",
+  "note": "pancreas（膵臓）やpancreatitis（膵炎）の形容詞形。"
+ },
+ "pancreatitis": {
+  "parts": [
+   {
+    "p": "pan(pân)",
+    "m": "すべて"
+   },
+   {
+    "p": "creat(kréas)",
+    "m": "肉"
+   },
+   {
+    "p": "-itis",
+    "m": "炎症"
+   }
+  ],
+  "story": "ギリシャ語pánkreas「膵臓」と-itis「炎症」から。消化酵素の自己活性化などで膵臓が炎症を起こす→「膵炎」。",
+  "note": "pancreatic（膵臓の）やappendicitis（虫垂炎）と共通。"
+ },
+ "pancytopenia": {
+  "parts": [
+   {
+    "p": "pan(pân)",
+    "m": "すべて"
+   },
+   {
+    "p": "cyto(kýtos)",
+    "m": "細胞"
+   },
+   {
+    "p": "-penia(penía)",
+    "m": "欠乏"
+   }
+  ],
+  "story": "ギリシャ語pân「すべて」とkýtos「細胞」とpenía「欠乏」から。赤血球・白血球・血小板のすべてが減る→「汎血球減少」。",
+  "note": "pandemic（世界的大流行）のpanも「すべて」。"
+ },
+ "papule": {
+  "parts": [],
+  "story": "ラテン語papula「にきび・小さな吹き出物」から。皮膚にできる小さく盛り上がった発疹→「丘疹」。"
+ },
+ "paracentesis": {
+  "parts": [
+   {
+    "p": "para(pará)",
+    "m": "そばに"
+   },
+   {
+    "p": "-centesis(kéntēsis)",
+    "m": "刺す"
+   }
+  ],
+  "story": "ギリシャ語pará「脇に・横に」とkéntēsis「突き刺すこと」から。腹水などを抜くため腹壁に針を刺す→「腹腔穿刺」。",
+  "note": "parallel（平行な）のparaやpericardiocentesis（心嚢穿刺）と共通。"
+ },
+ "paraplegia": {
+  "parts": [
+   {
+    "p": "para(pará)",
+    "m": "そば・外れた"
+   },
+   {
+    "p": "-plegia(plēgḗ)",
+    "m": "打撃・麻痺"
+   }
+  ],
+  "story": "ギリシャ語paraplēgíē（pará「そば・横」とplēgḗ「打撃」）から。元は片側の麻痺を指したが、現代医学では脊髄損傷などによる両下肢の麻痺→「対麻痺」。",
+  "note": "hemiplegia（片麻痺）の-plegiaも同じ「麻痺」。"
+ },
+ "parathyroid": {
+  "parts": [
+   {
+    "p": "para(pará)",
+    "m": "そば"
+   },
+   {
+    "p": "thyr(thyreós)",
+    "m": "盾"
+   },
+   {
+    "p": "-oid",
+    "m": "〜に似た"
+   }
+  ],
+  "story": "ギリシャ語pará「そばに」とthyroid「甲状腺」から。甲状腺のすぐ後ろにあるホルモン分泌腺に関する→「副甲状腺の」。",
+  "note": "thyroid（甲状腺）やparallel（平行な）と共通。"
+ },
+ "paresthesia": {
+  "parts": [
+   {
+    "p": "par(pará)",
+    "m": "外れた"
+   },
+   {
+    "p": "esthes(aísthēsis)",
+    "m": "感覚"
+   },
+   {
+    "p": "-ia",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語pará「外れた」とaísthēsis「感覚」から。刺激がないのにピリピリ感じるなど感覚がずれる→「異常感覚、錯感覚」。",
+  "note": "anesthesia（麻酔）やaesthetic（美的な）も同じaísthēsis。"
+ },
+ "pediatric": {
+  "parts": [
+   {
+    "p": "ped(paîs)",
+    "m": "子ども"
+   },
+   {
+    "p": "iatr(iatrós)",
+    "m": "医師"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語paîs「子ども」とiatrós「治す人・医師」から。乳児から思春期までの医療に関わる→「小児の、小児科の」。",
+  "note": "pedagogy（教育学）のpedはpaîs（なおpedalのpedはラテン語の足で別語源）。"
+ },
+ "peptic": {
+  "parts": [
+   {
+    "p": "pept(péptō)",
+    "m": "消化する・熟す"
+   },
+   {
+    "p": "-ic",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ギリシャ語peptikós「消化によい」（péptō「煮る・消化する」）から。胃酸や消化液に関わる→「消化性の」。",
+  "note": "dyspepsia（消化不良）やpepsin（ペプシン）と同じ語根。"
+ },
+ "perforation": {
+  "parts": [
+   {
+    "p": "per",
+    "m": "通して"
+   },
+   {
+    "p": "for(forare)",
+    "m": "穴を開ける"
+   },
+   {
+    "p": "-ation",
+    "m": "行為"
+   }
+  ],
+  "story": "ラテン語perforare「突き抜けて穴を開ける」から。潰瘍や炎症で消化管の壁に穴が開くこと→「穿孔」。",
+  "note": "perforate（穴を開ける）の名詞形。"
+ },
+ "pericardiocentesis": {
+  "parts": [
+   {
+    "p": "peri",
+    "m": "周り"
+   },
+   {
+    "p": "cardio(kardía)",
+    "m": "心臓"
+   },
+   {
+    "p": "-centesis(kéntēsis)",
+    "m": "刺す"
+   }
+  ],
+  "story": "ギリシャ語perí「周囲」とkardía「心臓」とkéntēsis「刺すこと」から。心嚢にたまった液を針で抜く→「心嚢穿刺」。",
+  "note": "paracentesis（腹腔穿刺）の-centesisも同じ「穿刺」。"
+ },
+ "pericarditis": {
+  "parts": [
+   {
+    "p": "peri",
+    "m": "周り"
+   },
+   {
+    "p": "card(kardía)",
+    "m": "心臓"
+   },
+   {
+    "p": "-itis",
+    "m": "炎症"
+   }
+  ],
+  "story": "ギリシャ語perí「周囲」とkardía「心臓」と-itis「炎症」から。心臓を包む膜に炎症が生じる→「心膜炎」。",
+  "note": "pericardium（心膜）やmyocardium（心筋）と共通。"
+ },
+ "pericardium": {
+  "parts": [
+   {
+    "p": "peri",
+    "m": "周り"
+   },
+   {
+    "p": "cardi(kardía)",
+    "m": "心臓"
+   },
+   {
+    "p": "-um",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ギリシャ語perí「周囲」とkardía「心臓」から。心臓の外側を袋のように包み保護する膜→「心膜」。",
+  "note": "perimeter（周囲）のperiやcardiac（心臓の）と共通。"
+ },
+ "peristalsis": {
+  "parts": [
+   {
+    "p": "peri",
+    "m": "周り"
+   },
+   {
+    "p": "stals(stéllō)",
+    "m": "縮める"
+   },
+   {
+    "p": "-is",
+    "m": "名詞語尾"
+   }
+  ],
+  "story": "ギリシャ語peristéllō「周囲を締め付ける」から。消化管の壁が波打つように縮んで食べ物を送る→「蠕動、蠕動運動」。",
+  "note": "perimeter（周囲）のperiと同じ「周り」。"
+ },
+ "peritonitis": {
+  "parts": [
+   {
+    "p": "peri",
+    "m": "周り"
+   },
+   {
+    "p": "ton(teínō)",
+    "m": "張る"
+   },
+   {
+    "p": "-itis",
+    "m": "炎症"
+   }
+  ],
+  "story": "ギリシャ語peritónaion「腹膜（周りに張り巡らされた膜）」と-itis「炎症」から。腹腔内の膜が炎症を起こす→「腹膜炎」。",
+  "note": "peritoneum（腹膜）やtension（緊張）もteínōと同源。"
+ },
+ "pharyngitis": {
+  "parts": [
+   {
+    "p": "pharyng(phárynx)",
+    "m": "咽頭"
+   },
+   {
+    "p": "-itis",
+    "m": "炎症"
+   }
+  ],
+  "story": "ギリシャ語phárynx「のど・咽頭」と-itis「炎症」から。ウイルス感染などで咽頭が赤く腫れて痛む→「咽頭炎」。",
+  "note": "laryngitis（喉頭炎）の-itisも同じ「炎症」。"
+ },
+ "pheochromocytoma": {
+  "parts": [
+   {
+    "p": "pheo(phaiós)",
+    "m": "薄暗い"
+   },
+   {
+    "p": "chromo(khrôma)",
+    "m": "色"
+   },
+   {
+    "p": "cyt(kýtos)",
+    "m": "細胞"
+   },
+   {
+    "p": "-oma",
+    "m": "腫瘍"
+   }
+  ],
+  "story": "ギリシャ語phaiós「暗褐色」とkhrôma「色」とkýtos「細胞」と-oma「腫瘍」から。クロム塩で褐色に染まる副腎髄質の腫瘍→「褐色細胞腫」。",
+  "note": "chromosome（染色体）のchromやleukocyteのcyteと共通。"
+ },
+ "phlebitis": {
+  "parts": [
+   {
+    "p": "phleb(phléps)",
+    "m": "静脈"
+   },
+   {
+    "p": "-itis",
+    "m": "炎症"
+   }
+  ],
+  "story": "ギリシャ語phléps「静脈」と-itis「炎症」から。静脈の壁に炎症が起き痛みや発赤が出る→「静脈炎」。",
+  "note": "gastritis（胃炎）などの-itisも同じ「炎症」。"
+ },
+ "photophobia": {
+  "parts": [
+   {
+    "p": "photo(phôs)",
+    "m": "光"
+   },
+   {
+    "p": "-phobia(phóbos)",
+    "m": "恐れ"
+   }
+  ],
+  "story": "ギリシャ語phôs「光」とphóbos「恐怖・嫌悪」から。目がまぶしくて強い光を異常に嫌がる症状→「羞明」。",
+  "note": "photograph（写真）のphotoやclaustrophobiaのphobiaと共通。"
+ },
+ "placental": {
+  "parts": [
+   {
+    "p": "placent(placenta)",
+    "m": "平らなケーキ"
+   },
+   {
+    "p": "-al",
+    "m": "形容詞語尾"
+   }
+  ],
+  "story": "ラテン語placenta「平らなパン・ケーキ」から。子宮内で丸く平たい形をして胎児を養う臓器→「胎盤の」。",
+  "note": "placenta（胎盤）の形容詞形。"
+ },
+ "platelet": {
+  "parts": [
+   {
+    "p": "plate",
+    "m": "平たい板"
+   },
+   {
+    "p": "-let",
+    "m": "小さいもの"
+   }
+  ],
+  "story": "古フランス語plate「平らな板」と縮小辞-letから。血を固めて止血に関わるごく小さな細胞断片→「血小板」。",
+  "note": "booklet（小冊子）やdroplet（小滴）の-letも同じ「小」。"
+ },
+ "pleura": {
+  "parts": [],
+  "story": "ギリシャ語pleurá「肋骨・脇腹」から（それ以前の由来ははっきりしない）。肺と胸壁の内側を覆う薄い膜→「胸膜」。",
+  "note": "pleurisy（胸膜炎）も同じpleurá。"
+ },
+ "pleurisy": {
+  "parts": [
+   {
+    "p": "pleur(pleurá)",
+    "m": "脇腹・胸膜"
+   },
+   {
+    "p": "-isy(-itis)",
+    "m": "炎症"
+   }
+  ],
+  "story": "ギリシャ語pleurîtis「脇腹の痛み・胸膜炎」がフランス語経由で変化。胸膜に炎症が起き呼吸で痛む→「胸膜炎」。",
+  "note": "pleura（胸膜）も同じ語根。"
+ },
+ "pneumonitis": {
+  "parts": [
+   {
+    "p": "pneumon(pneúmōn)",
+    "m": "肺"
+   },
+   {
+    "p": "-itis",
+    "m": "炎症"
+   }
+  ],
+  "story": "ギリシャ語pneúmōn「肺」と-itis「炎症」から。感染以外の薬剤やアレルギーも含む肺の炎症→「肺臓炎」。",
+  "note": "pneumonia（肺炎）も同じpneúmōn。"
+ },
+ "pneumothorax": {
+  "parts": [
+   {
+    "p": "pneumo(pneûma)",
+    "m": "空気"
+   },
+   {
+    "p": "thorax(thṓrax)",
+    "m": "胸"
+   }
+  ],
+  "story": "ギリシャ語pneûma「息・空気」とthṓrax「胸」から。胸腔に空気が漏れて肺がしぼむ状態→「気胸」。",
+  "note": "hemothorax（血胸）も同じthṓrax。"
+ },
+ "polycythemia": {
+  "parts": [
+   {
+    "p": "poly(polýs)",
+    "m": "多い"
+   },
+   {
+    "p": "cyt(kýtos)",
+    "m": "細胞"
+   },
+   {
+    "p": "hem(haîma)",
+    "m": "血"
+   },
+   {
+    "p": "-ia",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語polýs「多い」とkýtos「細胞」とhaîma「血」から。赤血球が異常に増えて血液が濃くなる→「多血症」。",
+  "note": "polygon（多角形）のpolyやanemia（貧血）のemiaと共通。"
+ },
+ "polydipsia": {
+  "parts": [
+   {
+    "p": "poly(polýs)",
+    "m": "多い"
+   },
+   {
+    "p": "dips(dípsa)",
+    "m": "喉の渇き"
+   },
+   {
+    "p": "-ia",
+    "m": "状態"
+   }
+  ],
+  "story": "ギリシャ語polýs「多い」とdípsa「渇き」から。糖尿病などで異常に喉が渇き水分を多く飲む→「多飲、口渇」。",
+  "note": "polyuria（多尿）のpolyも同じ「多い」。"
+ },
+ "polyp": {
+  "parts": [
+   {
+    "p": "poly(polýs)",
+    "m": "多い"
+   },
+   {
+    "p": "p(poús)",
+    "m": "足"
+   }
+  ],
+  "story": "ギリシャ語polýpous「多足の（タコ）」から。足のような茎を持つ突起に見立てて粘膜のできものを指す→「ポリープ」。",
+  "note": "octopus（タコ）のpusやtripod（三脚）のpodと同じ「足」。"
+ },
+ "polyuria": {
+  "parts": [
+   {
+    "p": "poly(polýs)",
+    "m": "多い"
+   },
+   {
+    "p": "-uria(oûron)",
+    "m": "尿"
+   }
+  ],
+  "story": "ギリシャ語polýs「多い」とoûron「尿」から。1日の尿量が異常に多くなる状態→「多尿」。",
+  "note": "oliguria（乏尿）やnocturia（夜間頻尿）と共通。"
+ },
+ "postpartum": {
+  "parts": [
+   {
+    "p": "post",
+    "m": "後"
+   },
+   {
+    "p": "partum(partus)",
+    "m": "出産"
+   }
+  ],
+  "story": "ラテン語post「後」とpartus「出産」から。赤ちゃんを産んだ直後の時期や状態を指す→「産後の」。",
+  "note": "postpone（延期する）のpostやparent（親）と関連する。"
+ },
+ "preeclampsia": {
+  "parts": [
+   {
+    "p": "pre(prae)",
+    "m": "前"
+   },
+   {
+    "p": "eclampsia(éklampsis)",
+    "m": "急に光ること"
+   }
+  ],
+  "story": "ラテン語prae-「前」とギリシャ語éklampsis「閃光・急発」から。妊娠20週以降に高血圧と蛋白尿などを呈する子癇の前段階→「妊娠高血圧腎症」。",
+  "note": "eclampsia（子癇）やpreview（下見）のpreと共通。"
+ },
+ "prolactin": {
+  "parts": [
+   {
+    "p": "pro",
+    "m": "前に・促す"
+   },
+   {
+    "p": "lact(lac)",
+    "m": "乳"
+   },
+   {
+    "p": "-in",
+    "m": "物質語尾"
+   }
+  ],
+  "story": "ラテン語pro-「前へ・促進」とlac「乳」と-inから。脳下垂体から出て母乳の産生を促すホルモン→「プロラクチン」。",
+  "note": "lactation（授乳）やlactose（乳糖）と同じlac。"
+ },
+ "prophylaxis": {
+  "parts": [
+   {
+    "p": "pro",
+    "m": "前に"
+   },
+   {
+    "p": "phylax(phýlaxis)",
+    "m": "見張り・守り"
+   },
+   {
+    "p": "-is",
+    "m": "行為"
+   }
+  ],
+  "story": "ギリシャ語pró「前に」とphýlaxis「守ること」から。病気になる前にあらかじめ手を打って防ぐこと→「予防、予防投与」。",
+  "note": "prophylactic（予防的な）も同じ語根。"
+ },
+ "prostatitis": {
+  "parts": [
+   {
+    "p": "pro",
+    "m": "前に"
+   },
+   {
+    "p": "stat(státes)",
+    "m": "立つ"
+   },
+   {
+    "p": "-itis",
+    "m": "炎症"
+   }
+  ],
+  "story": "ギリシャ語prostátēs「前に立つもの（膀胱の下前にある前立腺）」と-itis「炎症」から。前立腺が腫れて痛む→「前立腺炎」。",
+  "note": "prostate（前立腺）やstatus（状態）のstaと同じ「立つ」。"
+ }
+}
