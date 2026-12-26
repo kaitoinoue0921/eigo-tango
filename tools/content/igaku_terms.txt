@@ -27,7 +27,7 @@ tremor|名|振戦,ふるえ|トレマ|trem=ふるえる|A resting tremor was pre
 numbness|名|しびれ,感覚の鈍さ|ナムネス||Numbness extended to the fingertips.|しびれは指先まで及んでいた。
 dehydration|名|脱水|ディーハイドレイション|de=取り去る+hydr=水+ation=こと|Signs of dehydration were present on admission.|入院時に脱水の徴候がみられた。
 shock|名|ショック,循環不全|ショック||Septic shock requires immediate treatment.|敗血症性ショックには直ちに治療が必要である。
-anorexia|名|食欲不振,拒食|アノレクシア|an=無+orexia=食欲|The patient reported persistent anorexia and unintentional weight loss.|患者は持続する食欲不振と意図しない体重減少を訴えた。
+anorexia|名|食欲不振,食欲欠如|アノレクシア|an=無+orexia=食欲|The patient reported persistent anorexia and unintentional weight loss.|患者は持続する食欲不振と意図しない体重減少を訴えた。
 arthralgia|名|関節痛|アースラルジャ|arthr=関節+algia=痛み|Diffuse arthralgia developed several days after the viral infection.|ウイルス感染の数日後に広範な関節痛が出現した。
 asthenia|名|無力症,全身脱力|アスシーニア|a=無+sthen=力+ia=状態|Severe asthenia prevented him from walking to the bathroom.|高度の無力症のため、彼はトイレまで歩くことができなかった。
 cachexia|名|悪液質|カケクシア|cach=悪い+ex=状態+ia=状態|Advanced cancer often leads to severe cachexia and muscle wasting.|進行がんはしばしば高度の悪液質と筋萎縮を招く。
@@ -116,7 +116,7 @@ atelectasis|名|無気肺|アテレクタスィス|atel=不完全な+ectasis=広
 fibrosis|名|線維症,線維化|ファイブロウスィス|fibr=線維+osis=状態|Pulmonary fibrosis progressed despite treatment.|治療にもかかわらず肺の線維化が進行した。
 hypoxia|名|低酸素症|ハイポクスィア|hyp=低い+ox=酸素+ia=状態|Prolonged hypoxia damages the brain.|長引く低酸素症は脳を障害する。
 wheeze|名|喘鳴|ウィーズ||A wheeze was heard on expiration.|呼気時に喘鳴が聴取された。
-crackle|名|湿性ラ音,ぷつぷついう音|クラックル||Fine crackles were heard at both lung bases.|両側の肺底部で細かい湿性ラ音が聴取された。
+crackle|名|断続性ラ音,湿性ラ音|クラックル||Fine crackles were heard at both lung bases.|両側の肺底部で細かい断続性ラ音が聴取された。
 tuberculosis|名|結核|チュバーキュロウスィス|tubercul=小さな結節+osis=状態|The patient was isolated because of suspected tuberculosis.|患者は結核の疑いで隔離された。
 pleura|名|胸膜|プルーラ||The tumor had invaded the pleura.|腫瘍は胸膜に浸潤していた。
 alveolus|名|肺胞|アルヴィーオラス|alveol=小さなくぼみ|Gas exchange takes place in the alveoli.|ガス交換は肺胞で行われる。
@@ -649,7 +649,7 @@ delusion|名|妄想|ディルージョン||A fixed paranoid delusion resisted al
 dosage|名|用量,投与量|ドウシッジ||Kidney function must guide the final antibiotic dosage selection.|腎機能に基づいて最終的な抗菌薬の用量を選択する必要がある。
 efficacy|名|有効性|エフィカシー||Large randomized trials proved the clinical efficacy of the vaccine.|大規模無作為化試験がそのワクチンの臨床的有効性を証明した。
 empiric|形|経験的な|エンピリック||Empiric broad-spectrum antibiotics are started before culture results return.|培養結果が判明する前に経験的な広域抗菌薬が開始される。
-clearance|名|クリアランス,排泄|クリアランス||Reduced renal clearance requires lowering the maintenance drug dose.|腎クリアランスの低下は維持投与量の減量を必要とする。
+clearance|名|クリアランス,除去率|クリアランス||Reduced renal clearance requires lowering the maintenance drug dose.|腎クリアランスの低下は維持投与量の減量を必要とする。
 infuse|動|点滴する,注入する|インフューズ||Nurses slowly infuse the potassium solution through a dedicated line.|看護師は専用ルートからカリウム溶液をゆっくりと点滴する。
 lithium|名|リチウム|リシアム||Serum lithium concentrations require careful monitoring to prevent toxicity.|毒性を防ぐため血清リチウム濃度は慎重な監視を要する。
 mania|名|躁病,躁状態|メイニア||Acute mania presents with decreased sleep need and pressured speech.|急性躁状態は睡眠欲求の減少と多弁を呈する。
