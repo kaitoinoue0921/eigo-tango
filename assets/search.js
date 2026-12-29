@@ -184,7 +184,7 @@
 
   (function(){var g=document.querySelector('article.guide');if(g)voice(g)})();
 
-  /* ---------- お気に入り（☆）＝自分の単語帳（tango.html#my）。この端末だけに保存 ---------- */
+  /* ---------- お気に入り（☆）＝自分の単語帳（tango.html#my）。この端末に保存（合言葉を設定した端末だけ、/assets/marks.js がほかの端末とそろえる） ---------- */
   // 語 -> [語, 訳, 読み, 語の部品, 例文, 例文の訳, 分類]
   function book(){try{return JSON.parse(localStorage.getItem('eigo-tango'))||{}}catch(e){return {}}}
   function keep(k){try{localStorage.setItem('eigo-tango',JSON.stringify(k));return true}catch(e){return false}}
@@ -223,8 +223,20 @@
       var art=new DOMParser().parseFromString(h,'text/html').querySelector('article.entry'),k=book(),o=own(k,w);if(!art||o===undefined)return;
       k[o]=detail(art,o,art.dataset.g||k[o][1],art.dataset.y);keep(k)}).catch(function(){});
   });
-  window.eigoFav={paint:paint};window.addEventListener('storage',function(e){if(e.key==='eigo-tango')paint()});window.addEventListener('pageshow',function(e){if(e.persisted)paint()});
+  window.eigoFav={paint:paint};window.addEventListener('storage',function(e){if(e.key==='eigo-tango')paint();else if(e.key===null){paint();fill()}});window.addEventListener('pageshow',function(e){if(e.persisted)paint()});
   favs(document);
+  // ほかの端末から届いたお気に入りは訳と読みだけなので、部品と例文を単語ページから写す（通信がないときは次に開いたときに写す）
+  var filling=false;
+  function fill(){
+    var l;try{l=JSON.parse(localStorage.getItem('eigo-tango-fill'))}catch(e){}if(filling||!Array.isArray(l)||!l.length)return;filling=true;var w=l[0];
+    fetch(up+'w/'+encodeURIComponent(w)+'.html').then(function(r){return r.ok?r.text():''}).then(function(h){
+      var art=h&&new DOMParser().parseFromString(h,'text/html').querySelector('article.entry'),k=book(),c=k[w];
+      if(art&&c&&!c[3]&&!c[4]){k[w]=detail(art,w,c[1],c[2]);keep(k)}
+      var n=JSON.parse(localStorage.getItem('eigo-tango-fill'))||[];n=n.filter(function(x){return x!==w});n.length?localStorage.setItem('eigo-tango-fill',JSON.stringify(n)):localStorage.removeItem('eigo-tango-fill');filling=false;fill();
+    }).catch(function(){filling=false});
+  }
+  fill();
+  try{if(localStorage.getItem('marks-sync:v1')){var ms=document.createElement('script');ms.src='/assets/marks.js';document.head.appendChild(ms)}}catch(e){}
 
   /* ---------- 最近調べた単語（この端末だけに保存） ---------- */
   function recent(){try{return JSON.parse(localStorage.getItem('eigo-recent'))||[]}catch(e){return []}}
