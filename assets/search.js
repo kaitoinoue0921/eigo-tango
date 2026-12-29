@@ -145,13 +145,13 @@
     });
   }
 
-  /* ---------- 昼モード・夜モード（選ぶまでは端末の設定に従う） ---------- */
-  (function(){var h=document.querySelector('.site-head .wrap'),r=document.documentElement,mq=window.matchMedia('(prefers-color-scheme:dark)');if(!h)return;
+  /* ---------- 昼モード・夜モード（選ぶまでは昼モード） ---------- */
+  (function(){var h=document.querySelector('.site-head .wrap'),r=document.documentElement;if(!h)return;
     var b=document.createElement('button');b.type='button';b.className='theme';
-    function dark(){return r.dataset.theme?r.dataset.theme==='dark':mq.matches}
+    function dark(){return r.dataset.theme==='dark'}
     function draw(){b.textContent=dark()?'昼モード':'夜モード';b.setAttribute('aria-label',b.textContent+'に切り替える')}
     b.onclick=function(){r.dataset.theme=dark()?'light':'dark';try{localStorage.setItem('eigo-theme',r.dataset.theme)}catch(e){}draw()};
-    if(mq.addEventListener)mq.addEventListener('change',draw);draw();h.appendChild(b)})();
+    draw();h.appendChild(b)})();
 
   /* ---------- 音声（端末の読み上げ機能） ---------- */
   // Mac には Albert・Zarvox などの冗談用の声が英語として入っている。声の一覧が届く前に読ませると、それが選ばれてしまうので、
