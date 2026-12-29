@@ -1,5 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap');
 :root{--bg:#f7f7f4;--surface:#fff;--ink:#1f2622;--soft:#5b665f;--rule:#dcdfd6;--accent:#1f6f5c;--accent-soft:#dff0ea;--mark:#fff1a8;--exam:#8a5a12;--exam-soft:#fbeecb}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#161a18;--surface:#1e2421;--ink:#e8ede9;--soft:#a3ada6;--rule:#333b36;--accent:#6fcfb3;--accent-soft:#1f3a32;--mark:#5a4d12;--exam:#e8b658;--exam-soft:#3a2a10}}
+@media not all{:root:not([data-theme=light]){color-scheme:dark;--bg:#161a18;--surface:#1e2421;--ink:#e8ede9;--soft:#a3ada6;--rule:#333b36;--accent:#6fcfb3;--accent-soft:#1f3a32;--mark:#5a4d12;--exam:#e8b658;--exam-soft:#3a2a10}}
 :root[data-theme=dark]{color-scheme:dark;--bg:#161a18;--surface:#1e2421;--ink:#e8ede9;--soft:#a3ada6;--rule:#333b36;--accent:#6fcfb3;--accent-soft:#1f3a32;--mark:#5a4d12;--exam:#e8b658;--exam-soft:#3a2a10}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.8;font-size:16px}
@@ -114,3 +115,35 @@ h1{overflow-wrap:anywhere}
 .foot.four{flex-direction:column;gap:8px}.foot.four button{flex:none;min-height:48px;padding:6px 14px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);line-height:1.4}.foot.four button:disabled{opacity:.55}.foot.four .right{opacity:1!important;border:2px solid var(--accent);background:var(--accent-soft);font-weight:700}.foot.four .wrong{opacity:1!important;border:2px solid var(--exam);background:var(--exam-soft)}.foot.four #dunno{color:var(--soft);border-style:dashed}.foot.four #go{border:0;background:var(--accent);color:var(--surface)}
 @media(max-width:640px){#tango .dk{grid-template-columns:1fr 1fr}}
 @media(max-height:620px){.foot.four{display:grid;grid-template-columns:1fr 1fr}.foot.four #dunno,.foot.four #go{grid-column:1/-1}}
+
+/* ===== 見た目の決まり「見開き」：トップ「小さな実験室」と同じ書体・線・余白。白と墨だけ、明朝の題、1pxの線、角丸・影・塗りなし。
+   既定は明るい表示。暗い表示はボタンで選ぶ。図の色は変えない ===== */
+:root{color-scheme:light;--k-ink:#121212;--k-sub:#626262;--k-line:rgba(18,18,18,.14);--k-line2:rgba(18,18,18,.32);--k-paper:#fff;--k-tint:#f6f6f5;--k-ng:#b3261e;--k-ok:#1d6b3c;
+  --k-serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;--k-sans:"Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;--k-mono:"JetBrains Mono",ui-monospace,monospace}
+:root[data-theme=dark]{color-scheme:dark;--k-ink:#f1f1ef;--k-sub:#a6a6a3;--k-line:rgba(255,255,255,.2);--k-line2:rgba(255,255,255,.4);--k-paper:#131313;--k-tint:#1c1c1c;--k-ng:#ff9d92;--k-ok:#8fd3a8}
+:root,:root[data-theme=dark],:root[data-theme=light]{--bg:var(--k-paper);--surface:var(--k-paper);--ink:var(--k-ink);--soft:var(--k-sub);--rule:var(--k-line);--accent:var(--k-ink);--accent-soft:var(--k-tint);--mark:var(--k-line2);--exam:var(--k-sub);--exam-soft:transparent}
+body{background:var(--k-paper);color:var(--k-ink);font-family:var(--k-sans)}
+body :not(svg *,.katex *,input:is([type=radio],[type=checkbox])){border-radius:0!important;box-shadow:none}
+h1,h2,h3,h4{font-family:var(--k-serif);font-weight:600;letter-spacing:.02em;word-break:auto-phrase;text-wrap:pretty}
+@media(min-width:1000px){body::after{content:"";position:fixed;inset:14px;z-index:40;pointer-events:none;--c:var(--k-line2);background:linear-gradient(var(--c),var(--c)) 0 100%/18px 1px,linear-gradient(var(--c),var(--c)) 0 100%/1px 18px,linear-gradient(var(--c),var(--c)) 100% 100%/18px 1px,linear-gradient(var(--c),var(--c)) 100% 100%/1px 18px;background-repeat:no-repeat}}
+@media print{body::after{display:none}}
+.look-th{font:inherit;min-height:44px;padding:4px 14px;background:none;color:inherit;border:1px solid var(--k-line2);cursor:pointer}
+.brand{font-family:var(--k-serif);font-weight:600;letter-spacing:.06em}
+.wrap{max-width:900px}@media(min-width:1000px){.site-head .wrap{max-width:1312px}}
+.sform input{min-height:44px;border-color:var(--k-line2)}.theme{min-height:44px;background:none}
+.sug{border-color:var(--k-ink)}
+h1{font-size:clamp(28px,3.2vw,44px)}h1 small{font-family:var(--k-sans)}
+h2{border-left:0;border-top:1px solid var(--k-line2);padding:14px 0 0}
+.ipa,.rank{font-family:var(--k-mono)}.tag{background:none;border:1px solid var(--k-line2);color:var(--k-ink)}.tag.exam{border-color:var(--k-line2);color:var(--k-sub)}
+.core{border-width:3px 0 0;border-color:var(--k-ink);padding:12px 0 0;font-family:var(--k-serif);font-weight:600;font-size:1.3rem}.core span{font-family:var(--k-sans)}.core.exam{border-top:1px solid var(--k-line2);font-size:1.05rem}
+.senses b{background:none}.senses li{border-bottom-style:solid}.pos{background:none;color:var(--k-ink);border:1px solid var(--k-ink)}
+.ex li{border-width:1px 0 0;padding:12px 0}.ex .en{font-family:var(--k-serif);font-weight:500}.senses .ex li{border-left:1px solid var(--k-line2);padding-left:14px}
+mark{background:linear-gradient(transparent 62%,var(--k-line2) 62%);padding:0}
+.chips a{min-height:36px;display:inline-flex;align-items:center}.chips a[aria-current],.chips a.all{background:none;color:var(--k-ink);border-color:var(--k-ink);outline:1px solid var(--k-ink)}
+.etym{border-width:1px 0 0;padding:12px 0}.etym.ja{background:none;border-color:var(--k-line2)}.flow-step:last-child{background:none;color:var(--k-ink);border-color:var(--k-ink);outline:1px solid var(--k-ink)}
+.guide th{background:none;color:var(--k-sub);font-weight:500}.note{background:none;border-left:1px solid var(--k-line2)}.quiz details p{background:none;border-left:1px solid var(--k-line2)}
+.btn,.ok button[aria-pressed=true],.foot .yes,.foot.four #go{background:none;color:var(--k-ink);border:1px solid var(--k-ink)}.btn{min-height:44px}
+.ok button,.star{min-height:44px;border-color:var(--k-line2)}.ok button[aria-pressed=true],.star[aria-pressed=true],.modes button[aria-pressed=true]{outline:1px solid var(--k-ink);background:none}
+.foot .no{border:1px solid var(--k-line2);color:var(--k-ink)}.foot.four .right{background:none;border-color:var(--k-ok)}.foot.four .wrong{background:none;border-color:var(--k-ng)}
+.card{border:1px solid var(--k-line2)}.card .q{font-family:var(--k-serif);font-weight:600}.card .pt,.cards .pt{background:none;border-left:1px solid var(--k-line2)}.prog{height:3px}
+.say,.fav{border-radius:50%!important}
