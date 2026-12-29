@@ -23,7 +23,9 @@
 
   /* ---------- 記録 ---------- */
   function level(w,ok,base){return ok?Math.min((base==null?(st[w]||[0])[0]:base)+1,GAP.length-1):0}
-  function mark(w,ok,base){var lv=level(w,ok,base);st[w]=[lv,today()+GAP[lv],ok?0:1];save('eigo-tango-state',st)}
+  // ほかのタブや、合言葉でそろえたほかの端末から届いた記録を読み直す
+  function fresh(){try{var v=JSON.parse(localStorage.getItem('eigo-tango-state'));if(v&&typeof v==='object')st=v}catch(e){}}
+  function mark(w,ok,base){fresh();var lv=level(w,ok,base);st[w]=[lv,today()+GAP[lv],ok?0:1];save('eigo-tango-state',st)}
   function after(w,ok){var d=GAP[level(w,ok)];return ok?(d===1?'明日':d+'日後'):'このあと'}
 
   /* ---------- 部品 ---------- */
@@ -42,7 +44,7 @@
       '<div class="dk"><a href="#my"><b>★ お気に入り</b><span>'+(my?my+'語':'検索の候補や単語ページの ☆ を押すと、ここに入ります')+'</span></a><a href="#weak"><b>まだ覚えていない語</b><span>'+(wk?'「まだ」にした語を見直す':'「まだ」にした語がここに集まります')+'</span></a></div>'+
       decks.map(function(d){return '<h2>'+esc(d[1])+'</h2><div class="dk"><a href="#'+d[0]+'"><b>すべて</b><span>'+d[2]+'語</span></a>'+d[3].map(function(c,i){return '<a href="#'+d[0]+'/'+i+'"><b>'+esc(c[0])+'</b><span>'+c[1]+'語</span></a>'}).join('')+'</div>'}).join('')+
       (app?'':'<h2>スマホでアプリとして使う</h2><p>'+(ios?'Safari の共有ボタンから「ホーム画面に追加」を選びます。':'スマホのブラウザでこのページを開き、iPhone は共有ボタン、Android はメニューから「ホーム画面に追加」を選びます。')+'全画面で開き、通信がなくても使えます。iPhone の記録はブラウザとは別になるので、追加した後はいつもアイコンから開いてください。</p>')+
-      '<h2>記録をほかの端末へ移す</h2><p class="small">お気に入りと覚えた記録は、この端末の中だけにあります。書き出した文字をもう一方の端末で読み込むと、両方の記録が合わさります。</p><p class="ok"><button type="button" id="out">書き出す</button><button type="button" id="in">読み込む</button></p><div id="io"></div>';
+      '<h2>記録をほかの端末へ移す</h2><p class="small">お気に入りと覚えた記録は、この端末の中にあります。<a href="/juken/sync/">合言葉でつないだとき</a>だけ、記録を預けてほかの端末とそろえます。書き出した文字をもう一方の端末で読み込んで、両方の記録を合わせることもできます。</p><p class="ok"><button type="button" id="out">書き出す</button><button type="button" id="in">読み込む</button></p><div id="io"></div>';
     $('#out').onclick=function(){
       var t=JSON.stringify({eigo:1,book:load('eigo-tango'),state:st});$('#io').innerHTML='<textarea readonly rows="4" aria-label="書き出した記録"></textarea><p class="small" id="msg">この文字をすべてコピーして、もう一方の端末へ送ってください。</p>';
       var a=$('#io textarea');a.value=t;a.select();if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){$('#msg').textContent='コピーしました。もう一方の端末で「読み込む」に貼り付けてください。'}).catch(function(){});
@@ -102,7 +104,7 @@
       next();
     }
     function undo(){
-      var h=hist.pop();if(!h)return;if(h.s)st[h.c[0]]=h.s;else delete st[h.c[0]];save('eigo-tango-state',st);
+      var h=hist.pop();if(!h)return;fresh();if(h.s)st[h.c[0]]=h.s;else delete st[h.c[0]];save('eigo-tango-state',st);
       if(!h.m)delete miss[h.c[0]];done=h.d;queue=[h.c].concat(queue.filter(function(x){return x!==h.c}));next();
     }
     function next(){
@@ -185,5 +187,7 @@
   document.addEventListener('keydown',function(e){if(!onkey||e.isComposing||e.metaKey||e.ctrlKey||e.altKey||/^(INPUT|TEXTAREA|A|BUTTON)$/.test(e.target.tagName))return;if(onkey(e.key))e.preventDefault()});
   function go(){var h='';try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}if(h)open(h);else home()}
   window.addEventListener('hashchange',go);go();
+  // 学習の途中の画面は動かさず、単語帳の入口だけを描き直す
+  window.addEventListener('storage',function(e){if(e.key!==null&&e.key!=='eigo-tango-state'&&e.key!=='eigo-tango')return;fresh();if(!location.hash.slice(1)&&!root.querySelector('textarea'))home()});
   if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});
 })();
