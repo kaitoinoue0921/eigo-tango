@@ -123,7 +123,7 @@ h1{overflow-wrap:anywhere}
 :root[data-theme=dark]{color-scheme:dark;--k-ink:#f1f1ef;--k-sub:#a6a6a3;--k-line:rgba(255,255,255,.2);--k-line2:rgba(255,255,255,.4);--k-paper:#131313;--k-tint:#1c1c1c;--k-ng:#ff9d92;--k-ok:#8fd3a8}
 :root,:root[data-theme=dark],:root[data-theme=light]{--bg:var(--k-paper);--surface:var(--k-paper);--ink:var(--k-ink);--soft:var(--k-sub);--rule:var(--k-line);--accent:var(--k-ink);--accent-soft:var(--k-tint);--mark:var(--k-line2);--exam:var(--k-sub);--exam-soft:transparent}
 body{background:var(--k-paper);color:var(--k-ink);font-family:var(--k-sans)}
-body :not(svg *,.katex *,input:is([type=radio],[type=checkbox])){border-radius:0;box-shadow:none}
+body :not(svg *,.katex *,input:is([type=radio],[type=checkbox])){border-radius:0!important;box-shadow:none}
 h1,h2,h3,h4{font-family:var(--k-serif);font-weight:600;letter-spacing:.02em;word-break:auto-phrase;text-wrap:pretty}
 @media(min-width:1000px){body::after{content:"";position:fixed;inset:14px;z-index:40;pointer-events:none;--c:var(--k-line2);background:linear-gradient(var(--c),var(--c)) 0 100%/18px 1px,linear-gradient(var(--c),var(--c)) 0 100%/1px 18px,linear-gradient(var(--c),var(--c)) 100% 100%/18px 1px,linear-gradient(var(--c),var(--c)) 100% 100%/1px 18px;background-repeat:no-repeat}}
 @media print{body::after{display:none}}
@@ -146,4 +146,4 @@ mark{background:linear-gradient(transparent 62%,var(--k-line2) 62%);padding:0}
 .ok button,.star{min-height:44px;border-color:var(--k-line2)}.ok button[aria-pressed=true],.star[aria-pressed=true],.modes button[aria-pressed=true]{outline:1px solid var(--k-ink);background:none}
 .foot .no{border:1px solid var(--k-line2);color:var(--k-ink)}.foot.four .right{background:none;border-color:var(--k-ok)}.foot.four .wrong{background:none;border-color:var(--k-ng)}
 .card{border:1px solid var(--k-line2)}.card .q{font-family:var(--k-serif);font-weight:600}.card .pt,.cards .pt{background:none;border-left:1px solid var(--k-line2)}.prog{height:3px}
-.say,.fav{border-radius:50%}
+.say,.fav{border-radius:50%!important}
