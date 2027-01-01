@@ -337,11 +337,20 @@ def indexable(x):
 # ---------- 解説記事（tools/content/guide/*.txt） ----------
 GUIDE_ORDER = ["case-report-phrases", "lesion-mass-nodule", "imaging-findings", "present-complain-history",
                "ectomy-otomy-ostomy", "itis-osis-oma", "organ-roots", "irregular-plurals"]
+# 語根のまとめ（tools/content/guide/root-*.txt）。一覧は guide/roots.html
+ROOT_ORDER = ["root-spect", "root-duc", "root-cap", "root-mit", "root-fer", "root-vert", "root-pos", "root-ced", "root-fac", "root-sta"]
+GUIDE_KINDS = [
+    ("index", "医学英語の解説", "症例報告の表現、画像所見、語尾と語根、似た言葉の使い分けなど、医学英語をパターンで覚えるための解説です。",
+     '<a href="../list/igaku.html">医学英語の単語一覧を見る</a>', "英語の学習のための解説です。診断や治療の判断には使わないでください。例文は当サイトで書いたものです。"),
+    ("roots", "語根で覚える英単語", "spect（見る）、duct（導く）など、同じ語根を持つ英単語を、分け方と意味のつながりでまとめて覚えるためのページです。",
+     '<a href="index.html">医学英語の解説を見る</a>', "語源には複数の説がある語もあります。例文は当サイトで書いたものです。"),
+]
+def guides_of(kind): return {s: g for s, g in load_guides().items() if (s in ROOT_ORDER) == (kind == "roots")}
 _GUIDE = {}
 def load_guides():
     """## 見出し / | 表 | / - 箇条書き / > 英文 | 和訳 / ! 注意 / ? 問題 | 答え / [[単語]]・[[表記|見出し語]] は単語ページへのリンク"""
     if not _GUIDE:
-        for slug in GUIDE_ORDER:
+        for slug in GUIDE_ORDER + ROOT_ORDER:
             g = {"body": [], "words": []}
             for line in open(os.path.join(CONTENT, "guide", slug + ".txt"), encoding="utf-8").read().split("\n"):
                 m = re.match(r"(title|desc|date|lead): (.*)", line)
@@ -384,25 +393,25 @@ def guide_html(g, words):
     return "\n".join(out)
 
 def build_guides(words):
-    G = load_guides()
     shutil.rmtree(os.path.join(OUT, "guide"), ignore_errors=True)
-    for slug, g in G.items():
-        path = f"guide/{slug}.html"
-        ld = {"@context": "https://schema.org", "@type": "Article", "headline": g["title"], "description": g["desc"], "datePublished": g["date"],
-              "inLanguage": "ja", "url": f"{BASE_URL}/{path}", "image": f"{BASE_URL}/assets/ogp.png", "publisher": {"@type": "Organization", "name": SITE}}
-        h = head(f'{g["title"]} | {SITE}', g["desc"], path, seo_head(g["title"], g["desc"], f"{BASE_URL}/{path}", False, ld))
-        h += f'<article class="guide"><p class="crumb"><a href="../index.html">トップ</a> › <a href="index.html">医学英語の解説</a></p>\n<h1>{esc(g["title"])}</h1>\n'
-        h += f'<p class="small">{g["date"].replace("-", "/")} 公開</p>\n<p class="lead">{esc(g["lead"])}</p>\n' + guide_html(g, words)
-        h += '\n<h2>ほかの解説</h2>\n<ul class="gl">' + "".join(f'<li><a href="{s}.html">{esc(o["title"])}</a></li>' for s, o in G.items() if s != slug) + "</ul>\n"
-        h += '<p class="small">英語の学習のための解説です。診断や治療の判断には使わないでください。例文は当サイトで書いたものです。</p></article>\n' + foot("../")
-        write(path, h)
-    t, d = "医学英語の解説", "症例報告の表現、画像所見、語尾と語根、似た言葉の使い分けなど、医学英語をパターンで覚えるための解説です。"
-    h = head(f"{t} | {SITE}", d, "guide/index.html", seo_head(t, d, f"{BASE_URL}/guide/index.html", False))
-    h += f'<article class="guide"><p class="crumb"><a href="../index.html">トップ</a> › {t}</p><h1>{t}</h1><p class="lead">{d}</p>\n<ul class="gl">'
-    h += "".join(f'<li><a href="{s}.html">{esc(g["title"])}</a><p>{esc(g["desc"])}</p></li>' for s, g in G.items())
-    h += '</ul>\n<p><a href="../list/igaku.html">医学英語の単語一覧を見る</a></p></article>\n' + foot("../")
-    write("guide/index.html", h)
-    INDEXED.update(["guide/index.html"] + [f"guide/{s}.html" for s in G])
+    for top, t, d, more, note in GUIDE_KINDS:
+        G = guides_of(top)
+        for slug, g in G.items():
+            path = f"guide/{slug}.html"
+            ld = {"@context": "https://schema.org", "@type": "Article", "headline": g["title"], "description": g["desc"], "datePublished": g["date"],
+                  "inLanguage": "ja", "url": f"{BASE_URL}/{path}", "image": f"{BASE_URL}/assets/ogp.png", "publisher": {"@type": "Organization", "name": SITE}}
+            h = head(f'{g["title"]} | {SITE}', g["desc"], path, seo_head(g["title"], g["desc"], f"{BASE_URL}/{path}", False, ld))
+            h += f'<article class="guide"><p class="crumb"><a href="../index.html">トップ</a> › <a href="{top}.html">{t}</a></p>\n<h1>{esc(g["title"])}</h1>\n'
+            h += f'<p class="small">{g["date"].replace("-", "/")} 公開</p>\n<p class="lead">{esc(g["lead"])}</p>\n' + guide_html(g, words)
+            h += '\n<h2>ほかの解説</h2>\n<ul class="gl">' + "".join(f'<li><a href="{s}.html">{esc(o["title"])}</a></li>' for s, o in G.items() if s != slug) + "</ul>\n"
+            h += f'<p class="small">{note}</p></article>\n' + foot("../")
+            write(path, h)
+        h = head(f"{t} | {SITE}", d, f"guide/{top}.html", seo_head(t, d, f"{BASE_URL}/guide/{top}.html", False))
+        h += f'<article class="guide"><p class="crumb"><a href="../index.html">トップ</a> › {t}</p><h1>{t}</h1><p class="lead">{d}</p>\n<ul class="gl">'
+        h += "".join(f'<li><a href="{s}.html">{esc(g["title"])}</a><p>{esc(g["desc"])}</p></li>' for s, g in G.items())
+        h += f'</ul>\n<p>{more}</p></article>\n' + foot("../")
+        write(f"guide/{top}.html", h)
+        INDEXED.update([f"guide/{top}.html"] + [f"guide/{s}.html" for s in G])
 
 # ---------- 医学英語（tools/content/igaku_terms.txt: 語|品詞|訳|読み|部品|英文|和訳） ----------
 MED, YOMI = {}, {}
@@ -805,7 +814,7 @@ def build_site(words, form_of, n_big):
             note = next((n for k, _, n in words[w]["exam"] if k == spec["key"]), "")
             h += f'<li><a href="../w/{w}.html"><b>{w}</b><span>{esc(note or words[w]["summary"])}</span></a></li>\n'
         h += "</ul>\n"
-        if spec["key"] == "igaku": h += '<h2>医学英語の解説</h2>\n<ul class="gl">' + "".join(f'<li><a href="../guide/{s}.html">{esc(g["title"])}</a></li>' for s, g in load_guides().items()) + "</ul>\n"
+        if spec["key"] == "igaku": h += '<h2>医学英語の解説</h2>\n<ul class="gl">' + "".join(f'<li><a href="../guide/{s}.html">{esc(g["title"])}</a></li>' for s, g in guides_of("index").items()) + "</ul>\n"
         h += foot("../")
         write(f'list/{spec["key"]}.html', h)
 
@@ -822,7 +831,9 @@ def build_site(words, form_of, n_big):
 <p>検索の候補や単語ページの ☆ を押すと、お気に入りとして単語帳に入ります。集めた語と、医学英語・英検・TOEFL・大学受験の語を、答えを隠して確認できます。</p>
 <p><a class="btn" id="mybtn" href="tango.html#my" hidden></a> <a class="btn" href="tango.html">単語帳を開く</a></p>
 <h2>医学英語の解説</h2>
-<ul class="gl">{"".join(f'<li><a href="guide/{s}.html">{esc(g["title"])}</a></li>' for s, g in list(load_guides().items())[:5])}<li><a href="guide/index.html">すべての解説（{len(load_guides())}本）</a></li></ul>
+<ul class="gl">{"".join(f'<li><a href="guide/{s}.html">{esc(g["title"])}</a></li>' for s, g in list(guides_of("index").items())[:5])}<li><a href="guide/index.html">すべての解説（{len(guides_of("index"))}本）</a></li></ul>
+<h2>語根で覚える英単語</h2>
+<ul class="gl">{"".join(f'<li><a href="guide/{s}.html">{esc(g["title"])}</a></li>' for s, g in list(guides_of("roots").items())[:5])}<li><a href="guide/roots.html">すべての語根（{len(guides_of("roots"))}本）</a></li></ul>
 <section id="recent" hidden><h2>最近調べた単語</h2><p class="chips"></p></section>
 {"".join(f'<h2>{esc(spec["title"])}</h2><p class="chips"><a class="all" href="list/{spec["key"]}.html">一覧（{len(ew)}語）</a> ' + (" ".join(f'<a href="list/igaku.html#c{i}">{c}</a>' for i, (c, _) in enumerate(MED_CATS[1:] + MED_CATS[:1])) if spec["key"] == "igaku" else " ".join(f'<a href="w/{w}.html">{w}</a>' for w in ew[:16])) + "</p>" for spec, ew in sorted(exam_pages, key=lambda t: t[0]["key"] != "igaku"))}
 <h2>カタカナ語から探す</h2>
@@ -882,7 +893,7 @@ def build_site(words, form_of, n_big):
     pv += foot("")
     write("privacy.html", pv)
 
-    urls = [""] + ["about.html", "privacy.html", "tango.html", "guide/index.html"] + [f"guide/{s}.html" for s in load_guides()] + [f"list/{L}.html" for L in letters] + ["list/katakana.html"] + \
+    urls = [""] + ["about.html", "privacy.html", "tango.html", "guide/index.html", "guide/roots.html"] + [f"guide/{s}.html" for s in load_guides()] + [f"list/{L}.html" for L in letters] + ["list/katakana.html"] + \
            [f'list/{spec["key"]}.html' for spec, _ in exam_pages] + \
            [f"list/rank-{n}.html" for n in range(1, len(bands) + 1)] + [f"w/{w}.html" for w in order]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

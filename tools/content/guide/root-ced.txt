@@ -1,0 +1,47 @@
+title: 語根 ced の意味と英単語｜「行く・譲る」でつながる24語
+desc: 語根 ced・cess・ceed はラテン語 cedere「行く・譲る」に由来します。proceed や access、necessary、recession など24語を例文で整理します。
+date: 2027-01-01
+lead: 語根 ced・cess・ceed は「行く・退く・譲る」を意味し、ラテン語の動詞 cedere（過去分詞 cessus）に由来します。前へ行くか、後ろへ退くか、相手に道を譲るかで、経済から医療まで多くの語がつながります。
+## ced の意味
+ラテン語 cedere の現在語幹から cede・ced（precede、recede、concede）が生まれ、proceed・exceed・succeed の3語だけは、慣用で ceed と長くつづります。過去分詞形は cess で、process、access、recession、successor などの名詞や派生語を作ります。また反復形の cessare（やめる）から incessant のような語も生まれています。
+## 基本の単語
+| 単語 | 分け方 | 意味のつながり |
+| [[access]] | ac(ad)（〜へ）＋ cess（進む） | そこへ近づいて行くこと → 接近、利用権 |
+| [[accessible]] | ac(ad)（〜へ）＋ cess（行く）＋ ible | 近づいて行くことができる → 近づきやすい、利用しやすい |
+| [[process]] | pro（前へ）＋ cess（進む） | 進んでいく道筋 → 過程、手順 |
+| [[proceed]] | pro（前へ）＋ ceed（進む） | 前へ進んで行く → 進む、続ける |
+| [[procedure]] | pro（前へ）＋ ced（進む）＋ ure | 物事の進め方 → 手順、手続き |
+| [[exceed]] | ex（外へ）＋ ceed（行く） | 限度の外へ出て行く → 超える、上回る |
+| [[excessive]] | ex（外へ）＋ cess（行く）＋ ive | 限度を超えている → 度を越した、過度な |
+| [[necessary]] | ne（ない）＋ cess（退く・よける）＋ ary | 避けて通れない → 必要な、必然的な |
+| [[necessarily]] | ne（ない）＋ cess（退く）＋ ari ＋ ly | 避けられないことに → 必ず、必然的に |
+| [[precede]] | pre（前に）＋ cede（行く） | 時間や順序で先を行く → 先行する、先立つ |
+| [[preceding]] | pre（前に）＋ ced（行く）＋ ing | すぐ前を行く → 前の、先行する |
+| [[recession]] | re（後ろへ）＋ cess（行く）＋ ion | 後ろへ退くこと → 景気後退、後退 |
+| [[concede]] | con（完全に）＋ cede（譲る・退く） | 相手に道を譲る → 渋々認める、譲歩する |
+## まとめて覚える単語
+| 単語 | 分け方 | 意味のつながり |
+| [[precedent]] | pre（前に）＋ ced（行く）＋ ent | 前に起こって道を示した例 → 前例、判例 |
+| [[precedence]] | pre（前に）＋ ced（行く）＋ ence | 他より先に並ぶこと → 優先、優先順位 |
+| [[predecessor]] | pre（前に）＋ de（離れて）＋ cess（行く）＋ or | 先に退いて譲った人 → 前任者、前身 |
+| [[successor]] | suc(sub)（後に）＋ cess（行く）＋ or | 後に続いて地位を継ぐ人 → 後継者、後継 |
+| [[succession]] | suc(sub)（後に）＋ cess（行く）＋ ion | 次々に続いて入れ替わること → 連続、継承、遷移 |
+| [[concession]] | con（共に）＋ cess（譲る）＋ ion | 歩み寄って譲ること・与えた権利 → 譲歩、利権、売店 |
+| [[recede]] | re（後ろへ）＋ cede（退く） | 後ろへ引いて行く → 後退する、遠のく |
+| [[inaccessible]] | in（否定）＋ ac（〜へ）＋ cess（行く）＋ ible | 近づいて行けない → 到達しにくい、近づけない |
+| [[accessibility]] | ac（〜へ）＋ cess（行く）＋ ibility | 近づき・利用しやすさ → 利用しやすさ、アクセシビリティ |
+| [[incessant]] | in（否定）＋ cess（やめる）＋ ant | 止まらず続く → 絶え間ない |
+| [[abscess]] | abs（離れて）＋ cess（行く） | 悪い体液が集まって腫れたもの → 膿瘍 |
+## 間違えやすいところ
+! necessary は「必要」と丸暗記しがちだが、本来は ne（〜ない）＋ cedere（退く・避ける）＝「避けて通れない」がもとの意味。
+! 英語で -ceed とつづる動詞は proceed・exceed・succeed の3つだけ。precede や recede、concede は -cede で終わる。
+! abscess（膿瘍）は医学用語だが、昔は悪い体液が体から離れて（abs）一か所にたまると考えられたことからこの名が付いた。
+## 例文
+> Public safety always takes precedence over minor scheduling delays. | 公共の安全はつねに些細な日程の遅れより優先される。
+> The coastal trail became inaccessible after last night's storm. | 昨夜の嵐のあと、海岸の遊歩道は立ち入れなくなった。
+> His successor promised to maintain the same open research policy. | 彼の後継者は同じ開かれた研究方針を維持すると約束した。
+> The city suffered through incessant rain for nearly two weeks. | その街は2週間近く絶え間ない雨に見舞われた。
+## 確認問題
+? -ceed で終わる動詞のうち、「限度を超えて行く」を意味する語は？ | exceed
+? 「避けて通れない」に由来する ced 系の形容詞は？ | necessary
+? 「先に退任した人」に由来し、「前任者」を意味する名詞は？ | predecessor

@@ -1,0 +1,38 @@
+title: 語根 duc の意味と英単語｜「導く」でつながる16語
+desc: 語根 duc・duct はラテン語 ducere「導く」に由来します。produce や reduce、deduce、induction など頻出16語を接頭辞と例文で整理します。
+date: 2027-01-01
+lead: 語根 duc・duct は「導く・引く」を意味し、ラテン語の動詞 ducere（過去分詞 ductus）に由来します。人や物を「どこへ導き出すか」を表す接頭辞を組み合わせることで、生産・削減から推論まで幅広く理解できます。
+## duc の意味
+ラテン語 ducere の現在語幹から duce・duc が生まれ、過去分詞 ductus から duct が生まれました。動詞は -duce（introduce、reduce、deduce）で終わることが多く、名詞や形容詞になると -duct（product、deduction、productive）の形に変わるのが大きな特徴です。物理的に引っ張る意味から、考えを導き出す（推論する）という抽象的な意味へ広がっています。
+## 基本の単語
+| 単語 | 分け方 | 意味のつながり |
+| [[introduce]] | intro（中へ）＋ duce（導く） | 輪の中や場へ導き入れる → 紹介する、導入する |
+| [[produce]] | pro（前へ）＋ duce（導く） | 外や表へ導き出す → 生産する、生み出す |
+| [[reduce]] | re（後ろ・もとへ）＋ duce（導く） | 元の小さな状態へ引き戻す → 減らす、下げる |
+| [[product]] | pro（前へ）＋ duct（導かれたもの） | 前に生み出されたもの → 製品、産物 |
+| [[production]] | pro（前へ）＋ duct（導く）＋ ion | 生み出して形にすること → 生産、制作 |
+| [[conduct]] | con（共に）＋ duct（導く） | 一緒に率いて進める → 指揮する、行う、行為 |
+| [[introduction]] | intro（中へ）＋ duct（導く）＋ ion | 本題や場へ導き入れること → 紹介、序論 |
+| [[reduction]] | re（後ろへ）＋ duct（導く）＋ ion | 後ろへ引き戻して小さくすること → 減少、削減 |
+| [[productive]] | pro（前へ）＋ duct（導く）＋ ive | 多くを生み出す性質がある → 生産的な、実りの多い |
+| [[reproduce]] | re（再び）＋ pro（前へ）＋ duce（導く） | もう一度生み出す → 再現する、複製する、繁殖する |
+## まとめて覚える単語
+| 単語 | 分け方 | 意味のつながり |
+| [[induce]] | in（中へ）＋ duce（導く） | ある状態や行動へ導き入れる → 誘発する、促す |
+| [[deduce]] | de（下に・から）＋ duce（導く） | 前提から結論を引き出す → 演繹する、推定する |
+| [[deduction]] | de（離して・下へ）＋ duct（導く）＋ ion | 前提から引く・額を差し引く → 演繹、推論、控除 |
+| [[induction]] | in（中へ）＋ duct（導く）＋ ion | 事例を積み上げて法則へ導く → 帰納、誘導 |
+| [[conducive]] | con（共に）＋ duc（導く）＋ ive | 良い結果の方へ共に導く → 助けになる、資する |
+| [[productivity]] | pro（前へ）＋ duct（導く）＋ iv ＋ ity | 生み出せる力の度合い → 生産性 |
+## 間違えやすいところ
+! educate（教育する）は e（外へ）＋ duc（導く）からだが、reduce や produce の ducere とは別の同系語 educare 経由で作られた。
+! deduction（演繹）と induction（帰納）は、前提から個別へ引く（de-）か、個別を法則へ導き入れる（in-）かの向きで区別すると間違えにくい。
+## 例文
+> Quiet rooms are generally more conducive to deep reading. | 静かな部屋はたいてい熟読に向いている。
+> From the footprints, the detective deduced that someone had left early. | 足跡から、探偵は誰かが早く立ち去ったと推理した。
+> Improved software raised overall productivity by twelve percent. | 改良されたソフトウェアにより全体の生産性が12パーセント向上した。
+> The city introduced a new plan to reduce plastic waste. | 市はプラスチックごみを減らすための新しい計画を導入した。
+## 確認問題
+? 「前に（pro）導き出されたもの」から「製品」を意味する語は？ | product
+? 「望ましい結果へ導く・助けになる」を意味する形容詞は？ | conducive
+? 前提から結論を引き出す「演繹」を意味する名詞は？ | deduction

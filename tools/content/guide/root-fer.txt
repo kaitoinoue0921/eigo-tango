@@ -1,0 +1,45 @@
+title: 語根 fer の意味と英単語｜「運ぶ・産む」でつながる22語
+desc: 英語の語根 fer はラテン語 ferre「運ぶ・産む・耐える」に由来します。prefer や offer、different、infer、proliferate など受験・TOEFLで頻出の22語を整理します。
+date: 2027-01-01
+lead: 語根 fer は「運ぶ・産む・耐える」を意味し、ラテン語の動詞 ferre に由来します。英語の bear（運ぶ・産む・耐える）とも同じ印欧祖語の祖先をもつ、とても守備範囲の広い語根です。
+## fer の意味
+fer は単語の中で形がほとんど変わらないのが覚えやすい特徴です。ラテン語 ferre は物理的に「運ぶ」だけでなく、重荷を「耐える」（suffer）、実や子を「産む」（fertile、proliferate）、意見を持ち寄る（conference）など多様な意味で使われてきました。接頭辞の向きを意識すると、推論から相違まで一気に整理できます。
+## 基本の単語
+| 単語 | 分け方 | 意味のつながり |
+| [[differ]] | dif(dis)（別々に）＋ fer（運ぶ） | ばらばらの方向へ運ぶ → 異なる |
+| [[different]] | dif(dis)（別々に）＋ fer（運ぶ）＋ ent | 離れ離れになっている → 異なった |
+| [[difference]] | dif(dis)（別々に）＋ fer（運ぶ）＋ ence | 同じでないこと → 違い、差 |
+| [[offer]] | of(ob)（〜の方へ）＋ fer（運ぶ） | 相手の方へ差し出す → 申し出る、提供する |
+| [[prefer]] | pre（前に）＋ fer（運ぶ） | ほかより前に置く → 好む、優先して選ぶ |
+| [[preference]] | pre（前に）＋ fer（運ぶ）＋ ence | ほかより前に置くこと → 好み、優先 |
+| [[refer]] | re（元へ）＋ fer（運ぶ） | 関係のある所へ話を運ぶ → 言及する、参照する |
+| [[reference]] | re（元へ）＋ fer（運ぶ）＋ ence | 参照する先・言及すること → 参照、言及、参考文献 |
+| [[transfer]] | trans（越えて）＋ fer（運ぶ） | 向こう側へ運ぶ → 移す、乗り換える、転送する |
+| [[suffer]] | suf(sub)（下で）＋ fer（運ぶ） | 下で重荷を運んで耐える → 苦しむ、被る |
+| [[conference]] | con（共に）＋ fer（運ぶ）＋ ence | 意見を持ち寄ること → 会議 |
+| [[infer]] | in（中へ）＋ fer（運ぶ） | 手がかりを頭の中へ運び込む → 推論する、推測する |
+| [[fertile]] | fer（産む・実を結ぶ）＋ tile | よく実や子を生み出す → 肥沃な、繁殖力のある |
+## まとめて覚える単語
+| 単語 | 分け方 | 意味のつながり |
+| [[confer]] | con（共に）＋ fer（運ぶ） | 意見を持ち寄る・相手に渡す → 協議する、授与する |
+| [[inference]] | in（中へ）＋ fer（運ぶ）＋ ence | 手がかりから導き出すこと → 推論 |
+| [[indifference]] | in（否定）＋ dif（別々に）＋ fer（運ぶ）＋ ence | 違いも関心も持たないこと → 無関心、冷淡 |
+| [[circumference]] | circum（周囲）＋ fer（運ぶ）＋ ence | ぐるりと周囲を回って囲む線 → 円周、周囲 |
+| [[differential]] | dif（別々に）＋ fer（運ぶ）＋ ent ＋ ial | 二つの間に生じる違い → 差、格差、差異のある |
+| [[differentiate]] | dif（別々に）＋ fer（運ぶ）＋ ent ＋ iate | 違いを見分ける・役割を分ける → 区別する、分化する |
+| [[aquifer]] | aqui（水）＋ fer（運ぶ・含む） | 水をたくわえて通す地層 → 帯水層 |
+| [[proliferate]] | proli（子孫）＋ fer（産む）＋ ate | 次々と子を生むように増える → 急増する、拡散する |
+| [[proliferation]] | proli（子孫）＋ fer（産む）＋ ation | どんどん増え広がること → 急増、増殖、拡散 |
+## 間違えやすいところ
+! infer（推論する）と imply（ほのめかす）は向きが逆。聞き手が手がかりから導き出すのが infer、話し手がにおわせるのが imply。
+! offer は「差し出す」の意味だが、もとは神へささげ物を運ぶ用法もあった。
+! aquifer の aqu- は水（aquatic、aquarium）、proliferate の proli- は子孫を意味し、どちらも fer が「運ぶ・含む・産む」を担っている。
+## 例文
+> Researchers found a large underground aquifer beneath the dry valley. | 研究者たちは乾燥した谷の下に大きな地下帯水層を見つけた。
+> Online courses have proliferated rapidly over the past five years. | オンライン講座はこの5年間で急速に増えた。
+> It is important to differentiate between short-term noise and real trends. | 短期的なぶれと本当の傾向を区別することが重要だ。
+> The panel drew a cautious inference from the limited survey data. | 委員会は限られた調査データから慎重な推論を導いた。
+## 確認問題
+? 「下で（sub）重荷を運ぶ」に由来し、「苦しむ・被る」を意味する動詞は？ | suffer
+? ラテン語「水（aqua）＋運ぶ（ferre）」から作られた「帯水層」を表す語は？ | aquifer
+? 「子孫を産む」に由来し、「急増する・拡散する」を意味する動詞は？ | proliferate

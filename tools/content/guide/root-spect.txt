@@ -1,0 +1,42 @@
+title: 語根 spect の意味と英単語｜「見る」でつながる19語
+desc: 英語の語根 spect・spec・spic はラテン語「見る」に由来します。expect や respect、perspective など受験・TOEFL頻出の19語を、接頭辞との組み合わせと例文・確認問題で整理します。
+date: 2027-01-01
+lead: 語根 spect・spec・spic は「見る」を意味し、ラテン語の動詞 specere（見る）とその反復形 spectare（じっと見る）に由来します。接頭辞で「どの向きに、どのように見るか」が変わるだけで、日常語から学術語まで一気に整理できます。
+## spect の意味
+もとのラテン語は specere「見る」で、名詞形 species「見た目・種類」や反復形 spectare「じっと見る」から複数の形が生まれました。単語の途中に来るときに母音が弱まって spic に変わるもの（conspicuous、suspicious）と、過去分詞の語幹 spect をそのまま使うもの（inspect、respect）があります。また specify や specialize は、見た目から「種類・型」へと意味が広がった species を土台にしています。
+## 基本の単語
+| 単語 | 分け方 | 意味のつながり |
+| [[expect]] | ex（外を）＋ spect（見る） | 外を見て待ち受ける → 予期する |
+| [[respect]] | re（振り返って）＋ spect（見る） | 何度も見直して気にかける → 尊敬する、尊重する |
+| [[suspect]] | sus（下から）＋ spect（見る） | 下からこっそり見上げる → 疑う、容疑者 |
+| [[inspect]] | in（中を）＋ spect（見る） | 中までのぞいてよく見る → 検査する、視察する |
+| [[aspect]] | a(ad)（〜の方へ）＋ spect（見る） | 見たときに映る姿・切り口 → 側面、外観、様相 |
+| [[prospect]] | pro（前を）＋ spect（見る） | 先の方を見渡すこと → 見通し、見込み |
+| [[perspective]] | per（通して）＋ spect（見る）＋ ive | 見通した奥行きの描き方 → 遠近法、観点 |
+| [[specify]] | spec（種類）＋ ify（〜にする） | どの種類かをはっきり決める → 明記する、指定する |
+| [[specialize]] | spec（種類）＋ ial ＋ ize | ある種類だけにしぼる → 専門にする、特化する |
+| [[spectator]] | spect（見る）＋ ator（人） | じっと見ている人 → 観客、見物人 |
+| [[inspection]] | in（中を）＋ spect（見る）＋ ion | 中をよく見ること → 検査、点検 |
+| [[suspicious]] | sus（下から）＋ spic（見る）＋ ous | 怪しむ目で見る → 疑わしい、疑い深い |
+## まとめて覚える単語
+| 単語 | 分け方 | 意味のつながり |
+| [[prospective]] | pro（前へ）＋ spect（見る）＋ ive | 先に見込まれる → 将来の、見込みのある |
+| [[respective]] | re（一つずつに）＋ spect（目を向ける）＋ ive | 個別に目を向けた → それぞれの |
+| [[spectacular]] | spect（見る）＋ acular（見せ物の） | わざわざ見に行くほどの → 壮観な、めざましい |
+| [[inspector]] | in（中を）＋ spect（見る）＋ or（人） | 中まで調べる人 → 検査官、視察官 |
+| [[conspicuous]] | con（完全に）＋ spic（見る）＋ uous | はっきりよく見える → 目立つ、人目を引く |
+| [[retrospect]] | retro（後ろへ）＋ spect（見る） | 過去を振り返って見ること → 回顧 |
+| [[conspicuously]] | con（完全に）＋ spic（見る）＋ uous ＋ ly | 誰の目にも留まるほど → 目立って、著しく |
+## 間違えやすいところ
+! respective（それぞれの）は respectable（立派な）や respectful（礼儀正しい）と意味が違うので混同に注意。
+! expect のもとのラテン語 exspectare は ex- のあとに s があったが、英語では x に吸収されて s が消えた。
+! specify や specialize は「見る」より「種類（species）」のイメージで覚えると意味がつかみやすい。
+## 例文
+> The committee inspected the bridge from a different perspective. | 委員会は別の観点からその橋を点検した。
+> In retrospect, his warning was remarkably accurate. | 振り返ってみると、彼の警告は驚くほど正確だった。
+> A conspicuous red sign stood near the station entrance. | 駅の入り口の近くに目立つ赤い看板が立っていた。
+> Please specify which documents are required for the application. | 申請に必要な書類がどれか明記してください。
+## 確認問題
+? 「中を（in）見る」から「検査する」という意味になる動詞は？ | inspect
+? 「それぞれの」を意味する spect 系の形容詞は？ | respective
+? 「誰の目にもはっきり見える」から「目立つ」を意味する形容詞は？ | conspicuous

@@ -1,0 +1,50 @@
+title: 語根 cap の意味と英単語｜「取る・つかむ」でつながる27語
+desc: 語根 cap・cept・ceive・cip は「取る・つかむ」の意味です。accept や receive、concept、anticipate など27語を接頭辞と例文で整理します。
+date: 2027-01-01
+lead: 語根 cap・cept・ceive・cip は「取る・つかむ」を意味し、ラテン語の動詞 capere（過去分詞 captus）に由来します。同じ語根がフランス語経由で ceive になるため、一見ちがう単語同士がつながって見えてきます。
+## cap の意味
+ラテン語 capere の幹から cap が生まれ、接頭辞が付いて母音が弱まると cip（participate、anticipate、municipal）になります。過去分詞形は受け入れる・捉える意味の cept（accept、concept、perception）です。さらにフランス語を経由して英語に入った動詞では、母音と子音が変化して ceive（receive、conceive、deceive、perceive）というつづりになりました。
+## 基本の単語
+| 単語 | 分け方 | 意味のつながり |
+| [[accept]] | ac(ad)（〜へ）＋ cept（取る） | 自分の方へ取り込む → 受け取る、引き受ける |
+| [[except]] | ex（外へ）＋ cept（取る） | 仲間から外へ取り出す → 除く、〜を除いて |
+| [[receive]] | re（元へ）＋ ceive（取る） | 手元に取り戻す → 受け取る |
+| [[capable]] | cap（入れる・取る）＋ able（できる） | 受け止めてこなせる力がある → 有能な、〜できる |
+| [[capacity]] | cap（入れる）＋ acity（性質） | 中に取り込める量・力 → 容量、能力 |
+| [[concept]] | con（すっかり）＋ cept（取る） | 頭の中に取り込んだ考え → 概念 |
+| [[participate]] | parti（部分）＋ cip（取る）＋ ate | 全体の一部を受け持つ → 参加する |
+| [[participant]] | parti（部分）＋ cip（取る）＋ ant（人） | 一部を受け持つ人 → 参加者 |
+| [[exception]] | ex（外へ）＋ cept（取る）＋ ion | 外に取り出して別扱いにすること → 例外、除外 |
+| [[reception]] | re（元へ）＋ cept（取る）＋ ion | 受け入れること → 受信、受付、歓迎会 |
+| [[deceive]] | de（離して）＋ ceive（つかむ） | わなで絡め取る → だます、欺く |
+| [[perceive]] | per（すっかり）＋ ceive（取る） | 感覚や心でしっかり捉える → 気づく、知覚する |
+| [[perception]] | per（すっかり）＋ cept（取る）＋ ion | 感覚で捉える働き → 知覚、認識 |
+| [[conceive]] | con（すっかり）＋ ceive（取る） | 心や胎内に取り込む → 思いつく、妊娠する |
+| [[anticipate]] | anti(ante)（前に）＋ cip（取る）＋ ate | 起こる前に先取りする → 予想する、先回りする |
+## まとめて覚える単語
+| 単語 | 分け方 | 意味のつながり |
+| [[exceptional]] | ex（外へ）＋ cept（取る）＋ ional | ふつうから取り出された → 例外的な、並外れた |
+| [[acceptable]] | ac(ad)（〜へ）＋ cept（取る）＋ able | 受け入れるに値する → 許容できる、満足な |
+| [[participation]] | part（部分）＋ i ＋ cip（取る）＋ ation | 一部を自分の分として担うこと → 参加、参画 |
+| [[capability]] | cap（つかむ）＋ ability（能力） | 物事をこなせる力 → 能力、性能 |
+| [[conceptual]] | con（共に）＋ cept（捉える）＋ ual | 枠組みや考えに関わる → 概念的な |
+| [[conceptualize]] | con（共に）＋ cept（捉える）＋ ual ＋ ize | ばらばらの考えを概念にする → 概念化する |
+| [[perceptual]] | per（完全に）＋ cept（捉える）＋ ual | 感覚で捉える働きに関する → 知覚の |
+| [[municipal]] | muni（公の務め）＋ cip（取る）＋ al | 公の務めを負う住民の → 市の、自治体の |
+| [[susceptible]] | sus(sub)（下から）＋ cept（受け取る）＋ ible | 外からの影響を受け入れやすい → 影響を受けやすい |
+| [[intercept]] | inter（間に）＋ cept（取る） | 途中で割り込んで取る → 傍受する、遮断する |
+| [[receptive]] | re（元へ）＋ cept（取る）＋ ive | 新しい考えを受け止めやすい → 受容的な |
+| [[receptor]] | re（元へ）＋ cept（取る）＋ or（もの） | 信号などを受け取るもの → 受容体 |
+## 間違えやすいところ
+! anticipate の anti- は「反対」ではなくラテン語 ante（前に）が変化したもの。先回りして取る意味になる。
+! municipal は「市の」という意味だが、munus（公の務め）を capere（負う・取る）市民に由来する。
+! receive・deceive・perceive・conceive は、c の後ろなので ie ではなく ei とつづる。
+## 例文
+> Young children are especially susceptible to seasonal colds. | 幼い子どもは季節性の風邪にかかりやすい。
+> The municipal library extended its weekend opening hours. | 市立図書館は週末の開館時間を延長した。
+> Engineers tried to intercept the faulty signal before it reached the hub. | 技術者たちはその異常な信号が拠点に届く前に遮断しようとした。
+> She remained receptive to critical feedback throughout the project. | 彼女は計画の間ずっと批判的な意見にも耳を傾けた。
+## 確認問題
+? anticipate の接頭辞 anti- のもとの意味は？ | 前に（ante）
+? 「影響を受けやすい」を意味する cap 系の形容詞は？ | susceptible
+? ラテン語「公の務めを取る」に由来する「自治体の・市の」は？ | municipal

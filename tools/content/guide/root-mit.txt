@@ -1,0 +1,43 @@
+title: 語根 mit の意味と英単語｜「送る」でつながる20語
+desc: 語根 mit・miss はラテン語 mittere「送る」に由来します。admit や permit、submit、omission など受験頻出20語を例文と問題で整理します。
+date: 2027-01-01
+lead: 語根 mit・miss は「送る・放す」を意味し、ラテン語の動詞 mittere（過去分詞 missus）に由来します。相手のもとへ送るか、手から放すかのイメージで、許可から省略・寛解まで一つの線でつながります。
+## mit の意味
+動詞は現在語幹の mit（admit、permit、submit、emit）で終わることが多く、名詞形は過去分詞の miss を使って -mission（admission、permission、transmission）と変化します。promise はラテン語 promittere からフランス語経由で入ったため mise のつづりになっています。
+## 基本の単語
+| 単語 | 分け方 | 意味のつながり |
+| [[promise]] | pro（前へ）＋ mise（送る） | 先のことを前もって送り出す → 約束、約束する |
+| [[admit]] | ad（〜へ）＋ mit（送る） | 中へ送り入れる → 入場させる、認める |
+| [[permit]] | per（通して）＋ mit（送る） | 通して送り出す → 許可する |
+| [[permission]] | per（通して）＋ miss（送る）＋ ion | 通してやること → 許可 |
+| [[submit]] | sub（下へ）＋ mit（送る） | 相手の下へ差し出す → 提出する、服従する |
+| [[commit]] | com（共に）＋ mit（送る） | まとめてゆだねる → 委託する、関与する、犯す |
+| [[mission]] | miss（送る）＋ ion | 送り出された目的や人々 → 任務、使節団 |
+| [[dismiss]] | dis（離して）＋ miss（送る） | 離れた所へ追い出す → 解雇する、解散させる、退ける |
+| [[admission]] | ad（〜へ）＋ miss（送る）＋ ion | 中へ入れること・認めること → 入場、入学、承認 |
+| [[commission]] | com（共に）＋ miss（送る）＋ ion | 仕事をゆだねること → 委任、委員会、手数料 |
+| [[transmit]] | trans（越えて）＋ mit（送る） | 向こう側へ送り渡す → 送信する、伝える、感染させる |
+| [[emit]] | e(ex)（外へ）＋ mit（送る） | 外へ送り放つ → 放出する、発する |
+## まとめて覚える単語
+| 単語 | 分け方 | 意味のつながり |
+| [[commitment]] | com（共に）＋ mit（送る）＋ ment | 自分の力や時間を託す約束 → 献身、取り組み、公約 |
+| [[transmission]] | trans（越えて）＋ miss（送る）＋ ion | 向こうへ送り渡すこと → 伝達、送信、感染 |
+| [[permissible]] | per（通して）＋ miss（送る）＋ ible | 通しても問題ない → 許容される、許される |
+| [[omit]] | o(ob)（強意・脇へ）＋ mit（放す） | 手放して取り入れない → 省く、省略する |
+| [[omission]] | o(ob)（強意・脇へ）＋ miss（放す）＋ ion | 入れるべきものを落とすこと → 省略、記載漏れ |
+| [[emission]] | e(ex)（外へ）＋ miss（送る）＋ ion | 外へ送り出すこと → 排出、放出 |
+| [[dismissal]] | dis（離して）＋ miss（送る）＋ al | 組織や手続きから外へ出すこと → 解雇、却下 |
+| [[remission]] | re（後ろへ）＋ miss（送る）＋ ion | ゆるめること・弱まること → 寛解、免除 |
+## 間違えやすいところ
+! commit は「ゆだねる」から「専念する」という意味にもなるが、悪事と結びつくと「（罪を）犯す」という意味に変わる。
+! omit の接頭辞 o- はラテン語 ob- が変化したもので、Etymonline では強意の働きかもしれないと慎重に説明されている。
+! remission は日常では「免除」だが、医学の文脈では症状が落ち着いて消える「寛解」という意味でよく使われる。
+## 例文
+> The factory installed filters to cut carbon emissions by half. | その工場は二酸化炭素の排出量を半減させるためフィルターを設置した。
+> An accidental omission in the report delayed the final approval. | 報告書にうっかり記載漏れがあったため最終承認が遅れた。
+> His condition has remained in remission for over three years. | 彼の病状は3年以上にわたり寛解状態を保っている。
+> Students must submit the revised essay before Friday noon. | 学生は修正した小論文を金曜の正午までに提出しなければならない。
+## 確認問題
+? 「外へ（e）送り出す」から「放出・排出」を意味する名詞は？ | emission
+? 医学の文脈で症状が軽減・消失した状態を表す mit 系の名詞は？ | remission
+? 「手放して入れない」から「省略する」を意味する動詞は？ | omit
