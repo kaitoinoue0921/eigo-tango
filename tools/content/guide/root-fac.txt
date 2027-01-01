@@ -1,0 +1,50 @@
+title: 語根 fac の意味と英単語｜「作る・する」でつながる27語
+desc: 語根 fac・fect・fic・fy はラテン語 facere「作る・する」に由来します。effect や affect、efficient、counterfeit など27語を整理します。
+date: 2027-01-01
+lead: 語根 fac・fect・fic・fy は「作る・する・行う」を意味し、ラテン語の動詞 facere（過去分詞 factus）に由来します。つづりは大きく変わりますが、どれも「何かを形にして生み出す」イメージでつながっています。
+## fac の意味
+ラテン語 facere は、そのままなら fac（manufacture、factual）や過去分詞 fact（artifact、faction）になりますが、前に接頭辞が付いて母音が弱まると fic（efficient、sufficient、significant）や過去分詞 fect（effect、affect、perfect、infection）へと変化します。さらにフランス語を経由した語では feit（counterfeit、forfeit）や動詞語尾 -fy（satisfy、unify）の形になって英語に定着しました。
+## 基本の単語
+| 単語 | 分け方 | 意味のつながり |
+| [[effect]] | ef(ex)（外へ）＋ fect（作る） | 外へ作り出されたもの → 結果、効果 |
+| [[effective]] | ef(ex)（外へ）＋ fect（作る）＋ ive | 結果をきちんと作り出す → 効果的な、有効な |
+| [[affect]] | af(ad)（〜に）＋ fect（する） | 〜に働きかける → 影響を与える |
+| [[perfect]] | per（完全に）＋ fect（作る） | 最後まで作り上げた → 完全な、完璧な |
+| [[efficient]] | ef(ex)（外へ）＋ fic（作る）＋ ient | 成果をきちんと生み出す → 効率的な、能率的な |
+| [[efficiency]] | ef(ex)（外へ）＋ fic（作る）＋ iency | むだなく成果を出すこと → 効率、能率 |
+| [[sufficient]] | suf(sub)（下から）＋ fic（する）＋ ient | 必要なだけ支えて間に合う → 十分な |
+| [[significant]] | sign（しるし）＋ fic（作る）＋ ant | 意味のあるしるしを作る → 重要な、意味のある |
+| [[artificial]] | arti（技）＋ fic（作る）＋ ial | 人の技で作った → 人工の、人造の |
+| [[office]] | of(ops)（力）＋ fice（する） | 仕事をすること・務めの場所 → 事務所、公職 |
+| [[satisfy]] | satis（十分に）＋ fy（する） | 求めを十分に満たす → 満足させる、満たす |
+| [[difficult]] | dif(dis)（否定）＋ fic（たやすい）＋ ult | たやすくない → 難しい |
+| [[manufacture]] | manu（手）＋ fact（作る）＋ ure | もとは手で作ること → 製造、製造する |
+| [[beneficial]] | bene（よく）＋ fic（行う）＋ ial | 良いことをしてくれる → 有益な、ためになる |
+| [[infection]] | in（中に）＋ fect（染める・作る）＋ ion | 病のもとが中に入り込むこと → 感染 |
+## まとめて覚える単語
+| 単語 | 分け方 | 意味のつながり |
+| [[affection]] | af(ad)（〜に）＋ fect（働きかける）＋ ion | 心が動かされた状態 → 愛情 |
+| [[artifact]] | arti（技）＋ fact（作られたもの） | 人の手で作られた遺物 → 人工遺物、工芸品 |
+| [[factual]] | fact（事実・行われたこと）＋ ual | 実際に行われたことに基づく → 事実に基づく |
+| [[counterfeit]] | counter（反対に）＋ feit（作る） | 本物に対抗してまねて作る → 偽造の、偽物 |
+| [[forfeit]] | for（外へ）＋ feit（行う） | 決まりの外で罪を犯した報い → 失う、没収される |
+| [[efficacy]] | ef(ex)（外へ）＋ fic（作る）＋ acy | 効果を生み出す力 → 有効性 |
+| [[deficiency]] | de（離れて）＋ fic（する）＋ iency | あるべきものが欠けること → 欠乏、欠陥 |
+| [[proficiency]] | pro（前へ）＋ fic（行う）＋ iency | 技量が十分に進んだ状態 → 熟達、技能 |
+| [[faction]] | fact（行う）＋ ion | 目的のために組んで行動する集団 → 派閥、党派 |
+| [[olfactory]] | ol（匂う）＋ fact（する）＋ ory | 匂いをかぎ取る働き → 嗅覚の |
+| [[magnificent]] | magni（大きい）＋ fic（する）＋ ent | 大きなことを成し遂げたような → 壮大な、立派な |
+| [[specific]] | speci（種類）＋ fic（にする） | 種類をはっきり決める → 特定の、特有の |
+## 間違えやすいところ
+! effect（結果・効果）は名詞で使うことが多く、affect（影響を与える）は動詞。見た目が似ているので品詞と役割をセットで覚える。
+! office はラテン語 officium（務め）から。ops（力。opus「仕事」と同じ仲間）＋ facere（する）が縮まった形で、「務め」から「務める場所」へ意味が広がった。
+! counterfeit（偽造の）と forfeit（没収される）の -feit は、フランス語 faire（ラテン語 facere）の名残。
+## 例文
+> Clinical trials confirmed the high efficacy of the new vaccine. | 臨床試験により、その新しいワクチンの高い有効性が確認された。
+> A serious deficiency of vitamin D can weaken bone strength. | 重度のビタミンD欠乏は骨の強さを弱めることがある。
+> Customs officers seized thousands of counterfeit bills at the port. | 税関職員は港で数千枚の偽造紙幣を押収した。
+> She demonstrated remarkable proficiency in both Japanese and French. | 彼女は日本語とフランス語の両方で優れた熟達ぶりを示した。
+## 確認問題
+? 「本物に対抗して作る」に由来し、「偽造の」を意味する fac 系の語は？ | counterfeit
+? 「効果を生み出す力」を意味し、医療や薬の評価でよく使う名詞は？ | efficacy
+? 「匂う（olere）＋する（facere）」からできた「嗅覚の」を意味する形容詞は？ | olfactory

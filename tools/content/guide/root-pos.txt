@@ -1,0 +1,49 @@
+title: 語根 pos の意味と英単語｜「置く」でつながる26語
+desc: 語根 pos・pon はラテン語 ponere と仏語 poser が混ざってできました。position や propose、postpone など26語を例文と問題で整理します。
+date: 2027-01-01
+lead: 語根 pos・pon は「置く」を意味しますが、実は二つの別の語源が歴史の中で合流したものです。ラテン語 ponere（置く）と、フランス語 poser（もとラテン語 pausare＝止まる・休む）の交わりを押さえると理解がぐっと深まります。
+## pos の意味
+もともとのラテン語で「置く」を意味したのは ponere（過去分詞 positus）で、position や component、postpone、opponent などはこの系統です。ところが中世のフランス語で、後期ラテン語 pausare（止まる・休む・静まる）から生まれた poser が「置く」の意味まで引き受け、ponere の派生語を置き換えました。そのため英語では、propose や compose、expose、suppose のように -pose で終わる語はフランス語 poser を経由し、position や composition のように -posit- を含む語はラテン語 ponere の形を保つという二重構造になっています。
+## 基本の単語
+| 単語 | 分け方 | 意味のつながり |
+| [[position]] | posit（置かれた）＋ ion | 置かれた場所や構え → 位置、立場、姿勢 |
+| [[purpose]] | pur（前に）＋ pose（置く※仏語経由） | 目の前に掲げたもの → 目的 |
+| [[suppose]] | sup(sub)（下に）＋ pose（置く※仏語経由） | 話の土台として下に置く → 仮定する、たぶん〜と思う |
+| [[propose]] | pro（前へ）＋ pose（置く※仏語経由） | 案を人の前に差し出す → 提案する、申し込む |
+| [[proposal]] | pro（前へ）＋ pos（置く）＋ al | 案を前に差し出すこと → 提案、申し込み |
+| [[oppose]] | op(ob)（向かい合って）＋ pose（置く※仏語経由） | 向かい側に立ちはだかる → 反対する |
+| [[opposite]] | op(ob)（反対に）＋ posit（置かれた） | 向こう側に置かれた → 反対側の、正反対の |
+| [[opposition]] | op(ob)（反対に）＋ posit（置く）＋ ion | 向かい合って立つこと → 反対、対立、野党 |
+| [[expose]] | ex（外に）＋ pose（置く※仏語経由） | 外に置いてさらす → さらす、暴露する |
+| [[impose]] | im（上に）＋ pose（置く※仏語経由） | 上にのせる・押しつける → 課す、押しつける |
+| [[deposit]] | de（下に）＋ posit（置く） | 下に置いて預ける → 預ける、預金、堆積物 |
+| [[postpone]] | post（後に）＋ pone（置く） | 予定を後ろへ回す → 延期する |
+| [[component]] | com（共に）＋ pon（置く）＋ ent | 共に置かれて全体を作るもの → 構成要素、部品 |
+| [[opponent]] | op(ob)（反対に）＋ pon（置く）＋ ent | 反対側に立つ人 → 相手、敵対者 |
+## まとめて覚える単語
+| 単語 | 分け方 | 意味のつながり |
+| [[composition]] | com（共に）＋ posit（置く）＋ ion | 組み合わせてまとめること → 構成、成分、作文、作曲 |
+| [[dispose]] | dis（離して）＋ pose（置く※仏語経由） | あちこちに配置する・始末する → 配置する、〜する気にさせる |
+| [[disposal]] | dis（離して）＋ pos（置く）＋ al | 配置・始末すること → 処分、処置 |
+| [[exposure]] | ex（外に）＋ pos（置く）＋ ure | 外にさらされていること → 暴露、露出、さらされること |
+| [[disposition]] | dis（分けて）＋ posit（置く）＋ ion | 並び方や心の傾きの定まり → 気質、傾向、配置 |
+| [[deposition]] | de（下に）＋ posit（置く）＋ ion | 下に置くこと・証言を残すこと → 堆積、供述録取 |
+| [[decompose]] | de（逆に）＋ com（共に）＋ pose（置く※仏語経由） | 組み立てたものを離す → 分解する |
+| [[predispose]] | pre（前もって）＋ dis（離して）＋ pose（置く※仏語経由） | 前もってある方向へ傾ける → （〜の）傾向を与える |
+| [[proponent]] | pro（前に）＋ pon（置く）＋ ent | 案を人前に立てる人 → 支持者、提唱者 |
+| [[proposition]] | pro（前へ）＋ posit（置く）＋ ion | 議論のために提示した考え → 命題、提案 |
+| [[exponential]] | ex（外へ）＋ pon（置く）＋ ent ＋ ial | 指数のように急激に増える → 指数関数的な |
+| [[exponentially]] | ex（外へ）＋ pon（置く）＋ ent ＋ ial ＋ ly | 指数関数のように急激に → 指数関数的に、急激に |
+## 間違えやすいところ
+! expose や compose などの -pose 動詞は、本来「休む・止まる」のラテン語 pausare 由来の仏語 poser が、ponere の意味と混ざって生まれた。
+! exposure は名詞形だが -posit- ではなく英語で expose に -ure を付けて作られた語。
+! exponent（指数）や exponential はラテン語 exponere「外に置き出す」の現在分詞に由来し、-pose ではなく -pon- を保つ。
+## 例文
+> The committee decided to postpone the vote until next month. | 委員会は採決を来月まで延期することに決めた。
+> Proponents of the plan argued that it would lower long-term costs. | その計画の支持者たちは長期的な費用を下げると主張した。
+> Fallen leaves slowly decompose and enrich the forest soil. | 落ち葉はゆっくり分解され、森の土を豊かにする。
+> Demand for solar batteries has grown exponentially in recent years. | 太陽電池の需要は近年、指数関数的に伸びている。
+## 確認問題
+? -pose で終わる動詞に混ざり込んだフランス語 poser のもとのラテン語は？ | pausare（止まる・休む）
+? 「案を人前に立てる人」から「支持者・提唱者」を意味する名詞は？ | proponent
+? 「予定を後ろ（post）へ置く」から「延期する」を意味する動詞は？ | postpone

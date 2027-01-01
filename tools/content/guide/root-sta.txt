@@ -1,0 +1,51 @@
+title: 語根 sta の意味と英単語｜「立つ・立てる」でつながる27語
+desc: 英語の語根 sta・sist・stit はラテン語 stare・sistere に由来し、static や ecstatic などは同じ祖先のギリシャ語から来ました。起源を分けて27語を整理します。
+date: 2027-01-01
+lead: 語根 sta・sist・stit は「立つ・立てる・とどまる」を意味し、主にラテン語の stare（立つ）や sistere（立ち止まる）に由来します。一方で static・ecstatic・hemostatic は同じ印欧祖語 *sta- をもつギリシャ語から来た語で、ラテン語由来ではありません。
+## sta の意味
+ラテン語系では stare（立つ）から sta・st・stant（stable、constant、distance、cost）が、sistere（立ち止まる・立たせる）から sist（exist、assist、resist、insist）が、statuere（据える・立てる）から stitute（institute、substitute、constitute）が生まれました。これに対して static、ecstatic、hemostatic は古代ギリシャ語 histemi（立たせる）から作られた statikos・ekstatikos に由来します。ラテン語 stare とギリシャ語 histemi は同じ印欧祖語から分かれた親戚ですが、英語に入った道筋が違うため分けて覚えておくと正確です。下の表では、ラテン語から来た語に（羅）、ギリシャ語から来た語に（希）と付けました。
+## 基本の単語
+| 単語 | 分け方 | 意味のつながり |
+| [[cost]] | co(com)（共に）＋ st（立つ） | 値段がその額で成り立つ → 費用がかかる、代価（羅） |
+| [[exist]] | ex（外へ）＋ sist（立つ） | 外へ立ち現れて姿がある → 存在する（羅） |
+| [[existence]] | ex（外へ）＋ sist（立つ）＋ ence | 外に現れてそこにあること → 存在（羅） |
+| [[distance]] | di(dis)（離れて）＋ stance（立つ） | 離れて立っている隔たり → 距離（羅） |
+| [[distant]] | di(dis)（離れて）＋ st（立つ）＋ ant | 離れて立っている → 遠い、離れた（羅） |
+| [[constant]] | con（しっかり）＋ stant（立つ） | ぐらつかず立っている → 不変の、絶え間ない（羅） |
+| [[arrest]] | ar(ad)（〜へ）＋ re（後ろに）＋ st（立つ） | 後ろにとどめて止める → 逮捕する（羅） |
+| [[assist]] | as(ad)（そばに）＋ sist（立つ） | そばに立って支える → 手伝う（羅） |
+| [[resist]] | re（逆らって）＋ sist（立つ） | 向かって立ち止まり踏ん張る → 抵抗する、こらえる（羅） |
+| [[insist]] | in（上に）＋ sist（立つ） | 自分の立場に踏みとどまる → 言い張る、主張する（羅） |
+| [[consist]] | con（共に）＋ sist（立つ） | いくつかが共に立って成り立つ → 〜から成る（羅） |
+| [[stable]] | sta（立つ）＋ ble（できる） | しっかり立っていられる → 安定した（羅） |
+| [[instant]] | in（そばに）＋ stant（立つ） | すぐそばに迫って立つ今 → 瞬間、即時の（羅） |
+| [[substance]] | sub（下に）＋ stance（立つ） | 表面の下で支えている本体 → 物質、実質、趣旨（羅） |
+| [[obstacle]] | ob（向かって）＋ sta（立つ）＋ cle | 行く手に立ちはだかるもの → 障害（羅） |
+## まとめて覚える単語
+| 単語 | 分け方 | 意味のつながり |
+| [[institute]] | in（中に）＋ stitute（立てる） | 中に据え設ける → 設立する、研究所、機関（羅） |
+| [[substitute]] | sub（下に）＋ stitute（立てる） | 控えとして代わりに立てる → 代わり、代用する（羅） |
+| [[constitute]] | con（共に）＋ stitute（立てる） | 組み合わせて立てる → 構成する、制定する（羅） |
+| [[persistent]] | per（最後まで）＋ sist（立つ）＋ ent | 最後まで立ち続ける → 粘り強い、しつこい（羅） |
+| [[consistent]] | con（共に）＋ sist（立つ）＋ ent | そろってしっかり立つ → 一貫した、矛盾のない（羅） |
+| [[contrast]] | contra（反対に）＋ st（立つ） | 反対側に立って際立つ → 対照、対比する（羅） |
+| [[circumstance]] | circum（周りに）＋ stance（立つ） | 周りに立って取り巻くもの → 状況、事情（羅） |
+| [[subsistence]] | sub（下に）＋ sist（立つ）＋ ence | なんとか持ちこたえること → 生存、最低限の生活（羅） |
+| [[statistical]] | stat（国家・状態）＋ istic ＋ al | 独語 Statistik（国家の状態の学問）から → 統計の（羅） |
+| [[static]] | stat（静止させる）＋ ic | ギリシャ語 statikos から → 静的な、変化しない（希） |
+| [[ecstatic]] | ec（外へ）＋ stat（立つ）＋ ic | ギリシャ語 ekstatikos（自分の外に立つ）から → 有頂天の（希） |
+| [[hemostatic]] | hemo（血）＋ stat（止める）＋ ic | ギリシャ語 haima＋statikos から → 止血の（希） |
+## 間違えやすいところ
+! static・ecstatic・hemostatic はラテン語 stare 由来ではなく、同じ印欧祖語 *sta- をもつ古代ギリシャ語（histemi・statikos）から来た語。
+! cost はラテン語 constare（共に立つ→ある値段で成り立つ）が変化した語なので、見た目が短くても sta の仲間。
+! stable の名詞「馬小屋」は、同じ stare から出た別の語 stabulum（立つ場所）に由来する。
+! statistical はドイツ語 Statistik（もともと国家の状態を調べる学問）を経由しており、ラテン語 status（状態）につながる。
+## 例文
+> The new rules aim to create a more consistent review process. | 新しい規則はより一貫した審査過程を作ることを目指している。
+> Crowds grew ecstatic when the team scored in the final minute. | 終了間際にチームが得点すると、観客は熱狂した。
+> Doctors applied a hemostatic dressing to stop the bleeding quickly. | 医師たちは出血を素早く止めるため止血包帯を使った。
+> Economic forecasts rely heavily on statistical models from past decades. | 経済予測は過去数十年の統計モデルに大きく依存している。
+## 確認問題
+? static や ecstatic はラテン語ではなく何語に由来する？ | 古代ギリシャ語（statikos・ekstatikos）
+? 「共に立つ（値段が成り立つ）」に由来し、「費用がかかる」を意味する短い動詞は？ | cost
+? 「自分の外に立つ（忘我の）」に由来する「有頂天の」を意味する形容詞は？ | ecstatic

@@ -1,6 +1,11 @@
 # NEXT_SESSION（eigo-tango / サクッと英和）
 
-最終更新: 2026-12-26
+最終更新: 2027-01-01
+
+## 2027-01-01 語根のまとめページ10本
+- `tools/content/guide/root-*.txt`（書式は解説記事と同じ）、並びは `build.py` の `ROOT_ORDER`、一覧は `guide/roots.html`。執筆と点検は Gemini、依頼一式は Drive の `00_AI_Handoff/GEMINI_EIGO_GOKON_20270101/`。
+- ビルド用データ（cmudict.txt・tagged.jsonl・wn_tagged.jsonl）は一時フォルダの掃除で消えた。今回は全体を組み直さず、`tools/apply_roots.py` で語根ページを作り、単語ページ235枚・トップ・sitemap に増えた分だけ差し込んだ。`build.py` も同じ形に直してあるが、全体のビルドは未実行。
+- 語根を足す手順: root-〇.txt を置く → `ROOT_ORDER` に足す → `python3 tools/apply_roots.py`。トップの「すべての語根（○本）」の数は手で直す。次の候補は tain・dict・ven・vid・port・ject。
 
 ## 2026-12-24 全面改善
 - 語義の元データを `big/e/`（品詞つきEJDict）に変えた。古い `tools/data/ejdict.txt` は誤字と欠け（I に「私は」が無い等）が多く、もう使わない。語義は品詞ごとに分けて表示する。

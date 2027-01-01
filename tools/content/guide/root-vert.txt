@@ -1,0 +1,50 @@
+title: 語根 vert の意味と英単語｜「向ける・回す」でつながる27語
+desc: 語根 vert・vers はラテン語 vertere「向ける・回す」に由来します。convert や diverse、controversy、adverse など27語を例文で整理します。
+date: 2027-01-01
+lead: 語根 vert・vers は「向ける・回す」を意味し、ラテン語の動詞 vertere（過去分詞 versus）に由来します。方向を変える・向きをひっくり返すという単純な動きから、会話・多様性・逆境まで幅広く広がっています。
+## vert の意味
+ラテン語 vertere の現在語幹から vert（convert、divert、invert、avert）が生まれ、過去分詞 versus から vers・verse（reverse、diverse、universe、verse）が生まれました。また、日本語でも「バーサス」として定着した versus は「〜に向かって向けられた→対する」という意味です。
+## 基本の単語
+| 単語 | 分け方 | 意味のつながり |
+| [[convert]] | con（すっかり）＋ vert（向ける） | 向きをすっかり変える → 転換する、変換する |
+| [[conversion]] | con（すっかり）＋ vers（回す）＋ ion | 向きや性質を変えること → 転換、変換、改宗 |
+| [[conversation]] | con（共に）＋ vers（過ごす・向き合う）＋ ation | 人と共に付き合って言葉を交わす → 会話 |
+| [[reverse]] | re（後ろへ）＋ verse（向ける） | 向きを後ろ側へ返す → 逆の、逆転させる |
+| [[diverse]] | di(dis)（離れて）＋ verse（向いた） | それぞれ別の方向へ向いた → 多様な、異なる |
+| [[diversity]] | di(dis)（離れて）＋ vers（向ける）＋ ity | それぞれ違う方を向いていること → 多様性、相違 |
+| [[universe]] | uni（一つ）＋ verse（向いた） | 一つにまとめられた全体 → 宇宙、全世界 |
+| [[universal]] | uni（一つ）＋ vers（回す）＋ al | 全体に行き渡る → 普遍的な、全世界の |
+| [[anniversary]] | anni（年）＋ vers（回る）＋ ary | 毎年ぐるっと回ってくる日 → 記念日 |
+| [[controversy]] | contro（反対に）＋ vers（向く）＋ y | 互いに反対の方を向き合う → 論争 |
+| [[controversial]] | contro（反対に）＋ vers（向ける）＋ ial | 意見が対立して向き合う → 論争を呼ぶ |
+| [[divert]] | di(dis)（わきへ）＋ vert（向ける） | 進む向きをわきへそらす → そらす、転用する |
+| [[adverse]] | ad（〜へ向かって）＋ verse（向いた） | 進行方向に逆らって向いた → 不利な、悪影響のある |
+| [[avert]] | a(ab)（離れて）＋ vert（向ける） | 危険や視線を外へ向ける → 回避する、目をそらす |
+| [[verse]] | vers（折り返す・回る）＋ e | 行末で折り返す韻文の行 → 韻文、詩の一節 |
+## まとめて覚える単語
+| 単語 | 分け方 | 意味のつながり |
+| [[invert]] | in（反対に）＋ vert（回す） | 上下や順序をひっくり返す → 逆さにする、反転させる |
+| [[vertigo]] | vert（回る）＋ igo | ぐるぐる回る感覚 → 回転性めまい |
+| [[adversity]] | ad（〜へ）＋ vers（向く）＋ ity | 立ちはだかる反対や不運 → 逆境、苦難 |
+| [[adversely]] | ad（〜へ）＋ vers（向ける）＋ ely | 不利・敵対的な向きに → 不利に、悪影響を及ぼして |
+| [[versatile]] | vers（回る・変わる）＋ atile | どの向きにも自在に変えられる → 多才な、多用途の |
+| [[irreversible]] | ir（否定）＋ re（再び）＋ vers（回す）＋ ible | 元の向きへ戻せない → 不可逆の、元に戻せない |
+| [[aversion]] | a(ab)（離れて）＋ vers（向ける）＋ ion | 顔を背けたくなる気持ち → 嫌悪 |
+| [[subvert]] | sub（下から）＋ vert（覆す） | 下からひっくり返す → 転覆させる、覆す |
+| [[inadvertent]] | in（否定）＋ ad（〜へ）＋ vert（向ける）＋ ent | 注意が向いていない → うっかりした、不注意の |
+| [[inadvertently]] | in（否定）＋ ad（〜へ）＋ vert（向ける）＋ ent ＋ ly | 注意が向かないまま → うっかり、不注意で |
+| [[conversely]] | con（完全に）＋ vers（回す）＋ ely | 向きを反対に入れ替えて → 逆に、反対に |
+| [[diversify]] | di(dis)（離れて）＋ vers（向く）＋ ify | いくつもの方向に広げる → 多様化する |
+## 間違えやすいところ
+! conversation は「向きを変える」から直接できたのではなく、ラテン語 conversari（人と共に過ごす・付き合う）に由来する。
+! inadvertent は「注意を向ける（advertere）」に否定の in- が付いた inadvertence から作られた語。advert（言及する・注意を向ける）や advertise（広告する）と同じ仲間。
+! verse（詩の一節）は、畑の畝のように行末で向きを折り返して進むことから「行・韻文」を意味するようになった。
+## 例文
+> Heavy rain adversely affected outdoor sports across the region. | 大雨は地域全体の屋外スポーツに悪影響を及ぼした。
+> She inadvertently deleted the draft before saving a backup copy. | 彼女はバックアップを保存する前にうっかり下書きを消してしまった。
+> Local farmers are trying to diversify their crops to reduce risk. | 地元の農家はリスクを減らすため作物を多様化しようとしている。
+> Quick action by the crew averted a much larger accident. | 乗組員の素早い対応が、はるかに大きな事故を防いだ。
+## 確認問題
+? 「注意が向いていない」から「うっかりした」を意味する形容詞は？ | inadvertent
+? 「どの向きにも自在に変えられる」から「多才な・多用途の」を意味する語は？ | versatile
+? 「下からひっくり返す」から「転覆させる・覆す」を意味する動詞は？ | subvert
