@@ -465,6 +465,9 @@ def note_line(exam):
         if t.strip(" 。") and t not in tails: tails.append(t.strip(" 。"))
     return "、".join(heads) + ("。" + "。".join(tails) if tails else "")
 
+# 広告は画面の下の小さい帯だけ（全画面・ページ内は AdSense の管理画面でオフ）。検索に出すページだけに入れ、単語帳・about・privacy には入れない
+AD = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1744436882685241" crossorigin="anonymous" data-overlays="collapsed-bottom"></script>'
+
 def head(title, desc, path, extra=""):
     canon = f"{BASE_URL}/{path}".rstrip("/") if path else BASE_URL + "/"
     up = "../" * path.count("/")
@@ -474,6 +477,8 @@ def head(title, desc, path, extra=""):
     # 2026-12-24: 独自の内容があるページ(INDEXED)だけ検索対象に戻した。減らすときは indexable() の条件を厳しくする
     if path.startswith(("w/", "list/")) and path not in INDEXED:
         extra = '<meta name="robots" content="noindex">\n' + extra
+    if path == "" or path.startswith("guide/") or path in INDEXED:
+        extra += "\n" + AD
     return f"""<!doctype html>
 <html lang="ja">
 <head>
