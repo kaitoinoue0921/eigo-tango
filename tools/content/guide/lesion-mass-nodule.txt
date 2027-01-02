@@ -1,11 +1,17 @@
-title: lesion・mass・nodule・tumorの違いと使い分け
-desc: 病変・腫瘤・結節・腫瘍を表す英語 lesion、mass、nodule、tumor の違いを、意味の広さと大きさで整理しました。例文と確認問題つき。
+title: mass lesionの意味は「腫瘤性病変」｜lesion・mass・nodule・tumorの違い
+desc: mass lesion は「腫瘤性病変」、かたまりをつくる病変のことです。良性か悪性かは含みません。lesion・mass・nodule・tumor の違いと、space-occupying lesion との関係を例文つきで説明します。
 date: 2026-12-24
-lead: どれも「何かできている」ときに使いますが、言い切っている内容の量が違います。迷ったら、いちばん広い lesion を使えば間違いになりにくいです。
+lead: mass lesion は「腫瘤性病変」、つまりかたまりをつくっている病変のことです。lesion、mass、nodule、tumor はどれも「何かできている」ときに使いますが、言い切っている内容の量が違います。迷ったら、いちばん広い lesion を使えば間違いになりにくいです。
+## mass lesion の意味と使い方
+lesion（病変）だけでは形が分からないので、前に mass（かたまり）を付けて「かたまりになっている病変」と伝える言い方です。腫瘍だけでなく、嚢胞などのかたまりにも使えます。良性か悪性かは言っていません。
+> CT showed a mass lesion in the left frontal lobe. | CTで左前頭葉に腫瘤性病変が認められた。
+> No mass lesion was identified in the liver. | 肝臓に腫瘤性病変は認められなかった。
+脳の画像では、space-occupying lesion（占拠性病変）もほぼ同じ意味で使われます。よく似た mass effect は病変の名前ではなく、かたまりがまわりの組織を押している影響（圧排）を指します。
 ## 結論：言い切り方が違う
 | 英語 | 日本語 | 言っていること | 言っていないこと |
 | [[lesion]] | 病変 | 正常と違う部分がある | 形、大きさ、原因 |
 | mass | 腫瘤 | かたまりがある | 良性か悪性か |
+| mass lesion | 腫瘤性病変 | かたまりになった病変がある | 良性か悪性か |
 | [[nodule|nodular]] | 結節 | 小さく丸いかたまりがある | 良性か悪性か |
 | [[tumor]] | 腫瘍 | 細胞が増えてできたもの | 良性か悪性か |
 | cancer | 癌 | 悪性である | ― |
