@@ -1,0 +1,47 @@
+title: 語根 ven の意味と英単語｜「来る」でつながる24語
+desc: 語根 ven・vent はラテン語 venire「来る」に由来します。event、prevent、invent、convention など24語を、分け方と例文・確認問題で整理します。
+date: 2027-01-02
+lead: 語根 ven・vent は「来る」を意味し、ラテン語の動詞 venire に由来します。prevent（防ぐ）や invent（発明する）も、「どこへ、どう来るか」から考えると意味がつながります。
+## ven の意味
+現在の形から ven（intervene、convenient）、過去分詞の形から vent（event、prevent、invent）が生まれました。avenue、revenue、venue の -ue は、フランス語の venir「来る」の過去分詞 venu(e)「来た」がもとです。「来る」から、出来事、集まり、手に入るもの、へと意味が広がっています。
+## 基本の単語
+| 単語 | 分け方 | 意味のつながり |
+| [[event]] | e（外へ）＋ vent（来る） | 外に出て来たこと → 出来事、行事 |
+| [[eventually]] | e（外へ）＋ vent（来る）＋ ual ＋ ly | 結果として出て来る形で → 最終的に、結局 |
+| [[prevent]] | pre（前に）＋ vent（来る） | 先に来て手を打つ → 防ぐ、妨げる |
+| [[prevention]] | pre（前に）＋ vent（来る）＋ ion | 先回りして手を打つこと → 予防、防止 |
+| [[invent]] | in（〜に）＋ vent（来る） | 行き当たって見つける → 考え出す → 発明する |
+| [[invention]] | in（〜に）＋ vent（来る）＋ ion | 考え出したもの → 発明 |
+| [[convention]] | con（共に）＋ vent（来る）＋ ion | 集まり → 会議、大会。集まって決めたこと → 慣習 |
+| [[conventional]] | con（共に）＋ vent（来る）＋ ion ＋ al | 慣習どおりの → 従来の、型にはまった |
+| [[convenient]] | con（共に）＋ ven（来る）＋ ient | ぴったり合う → 都合のよい、便利な |
+| [[convenience]] | con（共に）＋ ven（来る）＋ ience | 都合に合うこと → 便利さ |
+| [[adventure]] | ad（〜へ）＋ vent（来る）＋ ure | これから身に起ころうとすること → 冒険 |
+| [[venture]] | adventure の ad が落ちた形 | 何が来るか分からない企て → 冒険的な事業、思い切ってする |
+| [[avenue]] | a(ad)（〜へ）＋ venue（来た） | 建物へ近づく道 → 並木道、大通り |
+| [[revenue]] | re（戻って）＋ venue（来た） | 手元に戻って来るお金 → 収入、歳入 |
+## まとめて覚える単語
+| 単語 | 分け方 | 意味のつながり |
+| [[intervene]] | inter（間に）＋ ven（来る） | 間に入って来る → 介入する、仲裁する |
+| [[intervention]] | inter（間に）＋ vent（来る）＋ ion | 間に入ること → 介入、干渉 |
+| [[convene]] | con（共に）＋ ven（来る） | 一か所に来させる → 招集する、集まる |
+| [[unconventional]] | un（〜ない）＋ convention（慣習）＋ al | 慣習に従わない → 型破りな |
+| [[advent]] | ad（〜へ）＋ vent（来る） | こちらへやって来ること → 到来、出現 |
+| [[circumvent]] | circum（周りを）＋ vent（来る） | 正面を避けて回り込む → うまく避ける、回避する |
+| [[inventory]] | in（〜に）＋ vent（来る）＋ ory | 見つけたものを書き出した表 → 目録、在庫 |
+| [[venue]] | フランス語 venue（来ること） | 人がやって来る所 → 会場、開催地 |
+| [[souvenir]] | sou(sub)（下から）＋ venir（来る） | 心に浮かんで来るもの → 思い出の品、記念品 |
+| [[covenant]] | co(con)（共に）＋ ven（来る）＋ ant | 互いに歩み寄って合意したこと → 契約、誓約 |
+## 間違えやすいところ
+! vent（通気口）や ventilation（換気）の vent は、ラテン語 ventus「風」から来た別の語根。
+! revenge（復讐）は venge の部分が vindicare「罰を求める」の仲間で、「来る」とは関係がない。revenue とつづりが似ているので注意。
+! eventually は「最終的に」。「ひょっとしたら」を表すドイツ語やフランス語の似た語とは意味が違う。
+## 例文
+> Regular exercise can help prevent back pain. | 定期的な運動は腰痛を防ぐのに役立つことがある。
+> The teacher had to intervene in the argument. | 先生はその口論に割って入らなければならなかった。
+> The city's tax revenue fell for the second year. | その市の税収は2年続けて減った。
+> The advent of the smartphone changed how we travel. | スマートフォンの登場は私たちの旅の仕方を変えた。
+## 確認問題
+? 「間に（inter）来る」から「介入する」を意味する動詞は？ | intervene
+? 「戻って来る」から「収入・歳入」を意味する名詞は？ | revenue
+? ventilation（換気）の vent は「来る」の仲間？ | ちがう。ラテン語 ventus「風」から

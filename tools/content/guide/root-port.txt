@@ -1,0 +1,46 @@
+title: 語根 port の意味と英単語｜「運ぶ」でつながる21語
+desc: 語根 port はラテン語 portare「運ぶ」に由来します。import、export、report、support など21語を、「港」の port との違いや例文・確認問題とあわせて整理します。
+date: 2027-01-02
+lead: 語根 port は「運ぶ」を意味し、ラテン語の動詞 portare に由来します。接頭辞が「どちらへ運ぶか」を表すので、分け方がそのまま意味になりやすい語根です。
+## port の意味
+portare「運ぶ」は形がほとんど変わらず、どの語でも port のまま現れます。まぎらわしいのは「港」の port（ラテン語 portus）です。airport、passport、opportunity はこちらの系統です。portare と portus は、さかのぼると「通す・渡す」を表す同じ祖先から分かれたとされますが、英語の単語を覚えるときは「運ぶ」と「港」に分けるほうが分かりやすくなります。
+## 基本の単語
+| 単語 | 分け方 | 意味のつながり |
+| [[import]] | im(in)（中へ）＋ port（運ぶ） | 国の中へ運び入れる → 輸入する |
+| [[export]] | ex（外へ）＋ port（運ぶ） | 国の外へ運び出す → 輸出する |
+| [[transport]] | trans（向こうへ）＋ port（運ぶ） | 別の場所へ運ぶ → 輸送する |
+| [[transportation]] | trans（向こうへ）＋ port（運ぶ）＋ ation | 運ぶこと → 輸送、交通手段 |
+| [[report]] | re（もとへ）＋ port（運ぶ） | 見聞きしたことを持ち帰る → 報告する |
+| [[reporter]] | re（もとへ）＋ port（運ぶ）＋ er（人） | 情報を持ち帰る人 → 記者、報告者 |
+| [[support]] | sup(sub)（下から）＋ port（運ぶ） | 下から持ち上げる → 支える、支持する |
+| [[supporter]] | sup(sub)（下から）＋ port（運ぶ）＋ er（人） | 支える人 → 支持者 |
+| [[important]] | im(in)（中へ）＋ port（運ぶ）＋ ant | 重大な結果を運び込む → 重要な |
+| [[importance]] | im(in)（中へ）＋ port（運ぶ）＋ ance | 重大さ → 重要性 |
+| [[portable]] | port（運ぶ）＋ able（できる） | 運ぶことができる → 持ち運びできる |
+## まとめて覚える単語
+| 単語 | 分け方 | 意味のつながり |
+| [[deport]] | de（離して）＋ port（運ぶ） | 国から運び去る → 国外へ追放する |
+| [[deportation]] | de（離して）＋ port（運ぶ）＋ ation | 国から運び去ること → 国外追放 |
+| [[reportedly]] | report（報告する）＋ ed ＋ ly | 報告されているところでは → 伝えられるところでは |
+| [[supportive]] | support（支える）＋ ive | 支えようとする → 協力的な、支えになる |
+| [[porter]] | port（運ぶ）＋ er（人） | 荷物を運ぶ人 → ポーター |
+| [[portfolio]] | port（運ぶ）＋ folio（紙） | 紙を入れて運ぶもの → 書類入れ → 作品集、資産の組み合わせ |
+| [[sport]] | disport の dis が落ちた形。dis（離して）＋ port（運ぶ） | 心を仕事から離れた所へ運ぶ → 気晴らし → スポーツ |
+## 「港」の port
+| 単語 | 分け方 | 意味のつながり |
+| [[airport]] | air（空）＋ port（港） | 空の港 → 空港 |
+| [[passport]] | pass（通る）＋ port（港） | 港を通るための書類 → 旅券（門を通る、とする説もある） |
+| [[opportunity]] | op(ob)（〜に向かって）＋ port（港）＋ une ＋ ity | 港へ向かって吹く風 → ちょうどよい時 → 機会 |
+## 間違えやすいところ
+! portion（部分）と proportion（割合）は、ラテン語 portio「分け前」から来た語で、part と同じ仲間。「運ぶ」ではない。
+! portray（描く）は por(pro)（前へ）＋ tray（引く）と切る。attract（引きつける）の tract と同じ語根。
+! import、export、transport は、名詞は前、動詞は後ろを強く読む。report と support は名詞も動詞も後ろを強く読む。
+## 例文
+> Japan imports most of its oil. | 日本は石油の大部分を輸入している。
+> The actor is reportedly planning to retire. | その俳優は引退を考えていると伝えられている。
+> This portable heater is light enough for a child to carry. | この持ち運びできるヒーターは、子どもが運べるほど軽い。
+> Her coworkers were supportive during the move. | 引っ越しの間、同僚たちは彼女に協力的だった。
+## 確認問題
+? 「国の外へ（ex）運ぶ」から「輸出する」を意味する動詞は？ | export
+? 「下から運ぶ」から「支える」を意味する動詞は？ | support
+? report、airport、portable のうち、port が「港」なのは？ | airport

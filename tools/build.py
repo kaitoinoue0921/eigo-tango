@@ -338,7 +338,7 @@ def indexable(x):
 GUIDE_ORDER = ["case-report-phrases", "lesion-mass-nodule", "imaging-findings", "present-complain-history",
                "ectomy-otomy-ostomy", "itis-osis-oma", "organ-roots", "irregular-plurals"]
 # 語根のまとめ（tools/content/guide/root-*.txt）。一覧は guide/roots.html
-ROOT_ORDER = ["root-spect", "root-duc", "root-cap", "root-mit", "root-fer", "root-vert", "root-pos", "root-ced", "root-fac", "root-sta"]
+ROOT_ORDER = ["root-spect", "root-duc", "root-cap", "root-mit", "root-fer", "root-vert", "root-pos", "root-ced", "root-fac", "root-sta", "root-tain", "root-dict", "root-ven", "root-vid", "root-port", "root-ject"]
 GUIDE_KINDS = [
     ("index", "医学英語の解説", "症例報告の表現、画像所見、語尾と語根、似た言葉の使い分けなど、医学英語をパターンで覚えるための解説です。",
      '<a href="../list/igaku.html">医学英語の単語一覧を見る</a>', "英語の学習のための解説です。診断や治療の判断には使わないでください。例文は当サイトで書いたものです。"),
@@ -826,7 +826,7 @@ def build_site(words, form_of, n_big):
 <p>英単語や表現を入力するだけ。意味・発音・日本語訳つきの例文まで、1ページで確認できます。</p>
 <p class="small">「心不全」のような日本語や、「シャープ」のようなカタカナからも引けます。活用形（running など）は、もとの単語に案内します。</p>
 </section>
-<p class="small news"><b>NEW</b>　2026/12/25　<a href="tango.html">単語帳</a>をスマホ向けに作り直しました。1語ずつのカードと4択で確認でき、ホーム画面に追加するとアプリのように使えます。検索の候補や語の一覧の ☆ で、お気に入りとして入れられます。読み上げの声を変えました（Chrome では Google の音声）。<a href="tango.html">単語帳</a>の語を増やしました。医学英語は788語、英検準1級は950語、英検2級は835語、TOEFLは988語、大学受験は939語です。<a href="guide/index.html">医学英語の解説</a>は8本です。</p>
+<p class="small news"><b>NEW</b>　2027/01/02　<a href="guide/roots.html">語根のまとめ</a>に6本（tain・dict・ven・vid・port・ject）を足して16本にしました。<a href="guide/case-report-phrases.html">症例報告の英語</a>に、case と patient の使い分けを足しました。<br>2026/12/25　<a href="tango.html">単語帳</a>をスマホ向けに作り直しました。1語ずつのカードと4択で確認でき、ホーム画面に追加するとアプリのように使えます。検索の候補や語の一覧の ☆ で、お気に入りとして入れられます。読み上げの声を変えました（Chrome では Google の音声）。<a href="tango.html">単語帳</a>の語を増やしました。医学英語は788語、英検準1級は950語、英検2級は835語、TOEFLは988語、大学受験は939語です。<a href="guide/index.html">医学英語の解説</a>は8本です。</p>
 <h2>単語帳</h2>
 <p>検索の候補や単語ページの ☆ を押すと、お気に入りとして単語帳に入ります。集めた語と、医学英語・英検・TOEFL・大学受験の語を、答えを隠して確認できます。</p>
 <p><a class="btn" id="mybtn" href="tango.html#my" hidden></a> <a class="btn" href="tango.html">単語帳を開く</a></p>

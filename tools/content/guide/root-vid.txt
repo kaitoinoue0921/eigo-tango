@@ -1,0 +1,51 @@
+title: 語根 vid・vis の意味と英単語｜「見る」でつながる28語
+desc: 語根 vid・vis はラテン語 videre「見る」に由来します。provide、evidence、vision、revise、view など28語を、分け方と例文・確認問題で整理します。
+date: 2027-01-02
+lead: 語根 vid・vis は「見る」を意味し、ラテン語の動詞 videre（見る）に由来します。provide（供給する）や advice（助言）のように「見る」が隠れている語も、もとをたどるとつながります。
+## vid・vis の意味
+現在の形から vid（provide、evident）、過去分詞 visus から vis（vision、visit、revise）が生まれました。さらに、フランス語を通るうちに形が変わったものが view（review、interview）と vey（survey）です。つまり vid、vis、view、vey の4つは同じ語根です。同じ「見る」でも spect は「目を向けて見る」specere の系統で、別の動詞から来ています。
+## 基本の単語
+| 単語 | 分け方 | 意味のつながり |
+| [[video]] | ラテン語 video（私は見る） | 見るもの → 映像 |
+| [[vision]] | vis（見る）＋ ion | 見ること、心に見るもの → 視力、見通し |
+| [[visible]] | vis（見る）＋ ible（できる） | 見ることができる → 目に見える |
+| [[invisible]] | in（〜ない）＋ vis（見る）＋ ible | 見ることができない → 目に見えない |
+| [[visual]] | vis（見る）＋ ual | 見ることの → 視覚の |
+| [[visit]] | vis（見る）＋ it（くり返し） | 何度も見に行く → 訪問する |
+| [[television]] | tele（遠く）＋ vis（見る）＋ ion | 遠くのものを見ること → テレビ |
+| [[provide]] | pro（前もって）＋ vid（見る） | 先を見て用意する → 供給する、備える |
+| [[evident]] | e（外へ）＋ vid（見る）＋ ent | 外にはっきり見えている → 明らかな |
+| [[evidence]] | e（外へ）＋ vid（見る）＋ ence | はっきり見せるもの → 証拠 |
+| [[advice]] | ad（〜へ）＋ vice(vis)（見えたこと） | 「私にはこう見える」という意見 → 助言 |
+| [[advise]] | ad（〜へ）＋ vis（見る） | 自分の見方を伝える → 助言する、忠告する |
+| [[revise]] | re（もう一度）＋ vis（見る） | 見直す → 改訂する、修正する |
+| [[view]] | フランス語を通って変わった形 | 見ること、見えるもの → 眺め、見方 |
+| [[review]] | re（もう一度）＋ view（見る） | 見直す → 復習する、批評 |
+| [[interview]] | inter（互いに）＋ view（見る） | 互いに顔を見て会う → 面接、会見 |
+| [[survey]] | sur（上から）＋ vey（見る） | 上から全体を見渡す → 調査する、概観する |
+| [[envy]] | en(in)（〜に対して）＋ vy（見る） | 悪意をもって見る → ねたみ、うらやむ |
+## まとめて覚える単語
+| 単語 | 分け方 | 意味のつながり |
+| [[supervise]] | super（上から）＋ vis（見る） | 上から見ている → 監督する |
+| [[supervisor]] | super（上から）＋ vis（見る）＋ or（人） | 上から見ている人 → 監督者 |
+| [[provision]] | pro（前もって）＋ vis（見る）＋ ion | 先を見て用意すること → 供給、用意、（法律の）規定 |
+| [[provisional]] | provision（用意）＋ al | 正式に決まるまでの用意としての → 仮の、暫定的な |
+| [[improvise]] | im（〜ない）＋ pro（前もって）＋ vis（見る） | 先を見て用意していない → 即興で作る |
+| [[envision]] | en（中に）＋ vision（見えるもの） | 心の中に見る → 思い描く |
+| [[visualize]] | vis（見る）＋ ual ＋ ize（〜にする） | 見える形にする → 視覚化する、思い浮かべる |
+| [[visa]] | ラテン語 charta visa（見られた書類） | 確認済みの印 → 査証、ビザ |
+| [[vista]] | イタリア語 vista（見えたもの） | 目の前に開ける眺め → 眺望、展望 |
+| [[prudent]] | prudens（providens が縮まった形） | 先を見ている → 慎重な、賢明な |
+## 間違えやすいところ
+! device（装置）、devise（考案する）、divide（分ける）、individual（個人）は、ラテン語 dividere「分ける」の仲間で「見る」ではない。
+! surveillance（監視）は survey と似ているが、veil の部分は vigilare「目を覚まして見張る」から来た別の語根。
+! advice は名詞で発音の終わりが「ス」、advise は動詞で終わりが「ズ」。advice は数えない名詞なので an advice とは言わない。
+## 例文
+> There is no evidence that the letter is genuine. | その手紙が本物だという証拠はない。
+> The author revised the last chapter three times. | 著者は最終章を3回書き直した。
+> The pianist improvised for ten minutes. | そのピアニストは10分間、即興で演奏した。
+> We surveyed two hundred residents about the plan. | 私たちはその計画について200人の住民に調査を行った。
+## 確認問題
+? 「もう一度（re）見る」から「改訂する」を意味する動詞は？ | revise
+? 「前もって見ていない」から「即興で作る」を意味する動詞は？ | improvise
+? vision、survey、device のうち、「見る」の仲間ではないのは？ | device（「分ける」の dividere から）
