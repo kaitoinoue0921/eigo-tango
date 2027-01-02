@@ -1,0 +1,45 @@
+title: 語根 dict の意味と英単語｜「言う」でつながる22語
+desc: 語根 dict・dic はラテン語 dicere「言う」に由来します。predict、contradict、indicate、verdict など22語を、分け方と例文・確認問題で整理します。
+date: 2027-01-02
+lead: 語根 dict・dic は「言う」を意味し、ラテン語の動詞 dicere（言う）と、その仲間の dicare（宣言する・示す）に由来します。「何に向けて、どう言うか」で語の意味が決まります。
+## dict の意味
+dicere の過去分詞 dictus から dict が生まれました（predict、contradict、verdict）。一方、indicate や dedicate のように -dic-ate となる語は、同じ語源の dicare「宣言する・示す」の系統です。裁判や公の場での「言い渡す」という使い方が多かったため、verdict（評決）、jurisdiction（司法権）、indict（起訴する）のように法律の言葉にもよく現れます。
+## 基本の単語
+| 単語 | 分け方 | 意味のつながり |
+| [[dictionary]] | dict（言う）＋ ion ＋ ary（集めたもの） | 言葉を集めたもの → 辞書 |
+| [[predict]] | pre（前もって）＋ dict（言う） | 起こる前に言う → 予言する、予測する |
+| [[prediction]] | pre（前もって）＋ dict（言う）＋ ion | 前もって言うこと → 予測、予報 |
+| [[predictable]] | pre（前もって）＋ dict（言う）＋ able | 前もって言える → 予測できる |
+| [[unpredictable]] | un（〜ない）＋ pre ＋ dict（言う）＋ able | 前もって言えない → 予測できない |
+| [[contradict]] | contra（反対に）＋ dict（言う） | 反対のことを言う → 否定する、矛盾する |
+| [[contradiction]] | contra（反対に）＋ dict（言う）＋ ion | 言うことが食い違うこと → 矛盾 |
+| [[indicate]] | in（〜に向けて）＋ dic（示す）＋ ate | そちらを指し示す → 示す |
+| [[dedicate]] | de（離して）＋ dic（宣言する）＋ ate | これは神のものだと宣言する → ささげる |
+| [[condition]] | con（共に）＋ dit(dic)（言う）＋ ion | 互いに言って取り決める → 条件 → 状態 |
+| [[addict]] | ad（〜へ）＋ dict（言い渡す） | 判決で人に引き渡す → 身をゆだねさせる → 中毒にさせる、中毒者 |
+| [[addiction]] | ad（〜へ）＋ dict（言い渡す）＋ ion | 身をゆだねきった状態 → 中毒、依存 |
+## まとめて覚える単語
+| 単語 | 分け方 | 意味のつながり |
+| [[dictate]] | dict（言う）＋ ate | くり返し言って書かせる、言いつける → 書き取らせる、命令する |
+| [[dictator]] | dict（言う）＋ ator（人） | 命令を言い渡す人 → 独裁者 |
+| [[contradictory]] | contra（反対に）＋ dict（言う）＋ ory | 互いに反対を言っている → 矛盾した |
+| [[indication]] | in（〜に向けて）＋ dic（示す）＋ ation | 指し示すもの → しるし、兆候、（医学で）適応 |
+| [[verdict]] | ver（真実の）＋ dict（言われたこと） | 真実として述べた判断 → 評決 |
+| [[jurisdiction]] | juris（法の）＋ dict（言う）＋ ion | 法を言い渡す力 → 司法権、管轄権 |
+| [[indict]] | in（〜に対して）＋ dict（言う） | 罪があると正式に言い渡す → 起訴する |
+| [[predicament]] | pre（人の前で）＋ dic（言う）＋ ament | 「こうだ」と述べられた状態 → 困った状態 → 苦境 |
+| [[abdicate]] | ab（離れて）＋ dic（宣言する）＋ ate | 地位を離れると宣言する → 退位する、放棄する |
+| [[diction]] | dict（言う）＋ ion | 言い方 → 言葉遣い、発声 |
+## 間違えやすいところ
+! addition、edition、tradition の dit は「言う」ではなく、ラテン語 dare「与える」の仲間。condition だけは dicere の仲間で、もとのつづりは condicio。
+! eradicate（根絶する）は e ＋ radic（根）＋ ate と切る。dic は入っていない。
+! indict の c は読まない。発音は「インダイト」に近い。
+## 例文
+> No one could predict how long the strike would last. | ストライキがどのくらい続くか、だれも予測できなかった。
+> His actions contradict his words. | 彼の行動は言葉と矛盾している。
+> The jury reached a verdict after three days. | 陪審は3日後に評決に達した。
+> She dedicated her life to teaching. | 彼女は教えることに一生をささげた。
+## 確認問題
+? 「反対に（contra）言う」から「矛盾する」を意味する動詞は？ | contradict
+? 「真実の（ver）言葉」から「評決」を意味する名詞は？ | verdict
+? eradicate の dic は「言う」の仲間？ | ちがう。radic（根）＋ ate と切る

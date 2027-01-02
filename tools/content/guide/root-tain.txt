@@ -1,0 +1,47 @@
+title: 語根 tain の意味と英単語｜「保つ」でつながる24語
+desc: 語根 tain・ten・tin はラテン語 tenere「保つ・持つ」に由来します。contain、maintain、obtain、sustain など24語を、分け方と例文・確認問題で整理します。
+date: 2027-01-02
+lead: 語根 tain・ten・tin は「保つ・持つ」を意味し、ラテン語の動詞 tenere に由来します。「どこで、どのように保つか」を接頭辞が決める、と見ると意味がつながります。
+## tain の意味
+もとは1つの動詞 tenere ですが、英語では3つの形で現れます。フランス語を通って入った動詞は -tain（contain、maintain）、名詞や形容詞では ten（maintenance、tenant）、母音が弱まった形が tin（continue、continent）です。動詞から名詞を作るときに tain が ten に変わる組（maintain と maintenance、retain と retention）は、つづりの間違いが多いところです。
+## 基本の単語
+| 単語 | 分け方 | 意味のつながり |
+| [[contain]] | con（共に）＋ tain（保つ） | 中にまとめて保つ → 含む |
+| [[container]] | con（共に）＋ tain（保つ）＋ er（もの） | 中に入れて保つもの → 容器 |
+| [[maintain]] | main（手で）＋ tain（保つ） | 手で持ち続ける → 維持する、主張する |
+| [[maintenance]] | main（手で）＋ ten（保つ）＋ ance | 持ち続けること → 維持、保守 |
+| [[obtain]] | ob（しっかり）＋ tain（保つ） | 手にしっかり持つ → 得る |
+| [[entertain]] | enter（間に）＋ tain（保つ） | 人を間に引き留めてもてなす → 楽しませる |
+| [[entertainment]] | enter（間に）＋ tain（保つ）＋ ment | もてなすこと → 娯楽 |
+| [[retain]] | re（後ろに）＋ tain（保つ） | 手放さず引き留めておく → 持ち続ける、保持する |
+| [[sustain]] | sus(sub)（下から）＋ tain（保つ） | 下から支えて保つ → 支える、持続させる |
+| [[sustainable]] | sus(sub)（下から）＋ tain（保つ）＋ able | 支え続けられる → 持続可能な |
+| [[continue]] | con（共に）＋ tin（保つ） | 切れ目なくつなげて保つ → 続ける、続く |
+| [[content]] | con（共に）＋ tent（保たれた） | 中に保たれたもの → 中身。中に収まって足りている → 満足して |
+| [[continent]] | con（共に）＋ tin（保つ）＋ ent | ひと続きに保たれた土地 → 大陸 |
+## まとめて覚える単語
+| 単語 | 分け方 | 意味のつながり |
+| [[abstain]] | abs(ab)（離れて）＋ tain（保つ） | 自分を離しておく → 控える、棄権する |
+| [[detain]] | de（離して）＋ tain（保つ） | 行かせずに留めておく → 引き留める、拘留する |
+| [[pertain]] | per（すっかり）＋ tain（保つ） | そこまで届いて結びつく → 関係する |
+| [[pertinent]] | per（すっかり）＋ tin（保つ）＋ ent | 話題に結びついている → 関連のある、適切な |
+| [[retention]] | re（後ろに）＋ tent（保つ）＋ ion | 失わずに保つこと → 保持、記憶に残ること |
+| [[continuity]] | con（共に）＋ tinu（保つ）＋ ity | 切れ目がないこと → 連続性 |
+| [[sustenance]] | sus(sub)（下から）＋ ten（保つ）＋ ance | 体を支えて保つもの → 食物、栄養 |
+| [[tenant]] | ten（保つ）＋ ant（人） | 土地や部屋を持っている人 → 借家人、借地人 |
+| [[tenure]] | ten（保つ）＋ ure | 地位を持っている期間 → 任期、在職期間 |
+| [[tenacious]] | ten（保つ）＋ acious（〜しがちな） | つかんで離さない → 粘り強い |
+| [[lieutenant]] | lieu（場所）＋ tenant（保つ人） | 上の人の代わりにその場を預かる人 → 中尉、副官 |
+## 間違えやすいところ
+! attain（達成する）の tain は「保つ」ではなく、ラテン語 tangere「触れる」から来た別の語根。手が届く、と覚える。
+! attention、intention、extent の tent は tendere「伸ばす」で、tenere とは別の動詞。content と retention の tent は tenere の形。
+! maintain の名詞は maintenance。maintainance と書かないように注意。
+## 例文
+> The report contains several maps of the region. | その報告書には、その地域の地図がいくつか含まれている。
+> Two members abstained from the vote. | 2人の委員が投票を棄権した。
+> It is hard to sustain this pace for a whole year. | このペースを1年間ずっと保つのは難しい。
+> Please send us any documents pertinent to the case. | その件に関連のある書類があれば送ってください。
+## 確認問題
+? 「下から支えて保つ」から「持続させる」を意味する動詞は？ | sustain
+? maintain の名詞形を正しいつづりで書くと？ | maintenance
+? contain、obtain、attain のうち、tain が「保つ」ではないのは？ | attain（「触れる」の tangere から）

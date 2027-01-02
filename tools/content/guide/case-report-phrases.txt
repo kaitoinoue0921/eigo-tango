@@ -1,7 +1,15 @@
-title: 症例報告の英語表現｜場面ごとの定番パターン
-desc: 症例報告（case report）でよく使う英語表現を、現病歴、診察、検査、治療、経過、考察の順にパターンでまとめました。時制の決まりと確認問題つき。
+title: 症例報告の英語｜書き方の型と場面ごとの定番表現・例文
+desc: 「症例報告」は英語で case report、「症例」は case です。受診、既往歴、検査、治療、経過、考察の順に、そのまま使える型と例文をまとめました。case と patient の使い分け、時制の決まりつき。
 date: 2026-12-24
-lead: 症例報告の英語は、場面ごとに型が決まっています。型に単語を入れ替えて使えば、自然な文になります。
+lead: 症例報告は英語で case report、症例は case といいます。症例報告の英語は、場面ごとに型が決まっています。型に単語を入れ替えて使えば、自然な文になります。
+## 「症例」「症例報告」は英語で何というか
+| 日本語 | 英語 | 使い方 |
+| 症例報告 | case report | 題名で: ... : A Case Report |
+| 症例 | case | a rare case of ... |
+| 症例集積 | case series | 似た症例をいくつかまとめた報告 |
+| 本症例 | this case / the present case | 考察で自分の症例を指すとき |
+> We report a case of bacterial meningitis in a healthy young adult. | 健康な若年成人に発症した細菌性髄膜炎の1例を報告する。
+! case は「病気の例」、[[patient]] は「人」です。入院した、治療を受けた、の主語は case ではなく patient にします。The patient was admitted. が正しく、The case was admitted. とは書きません。
 ## 時制の決まり
 | 内容 | 時制 | 例 |
 | 患者に起きたこと | 過去形 | She underwent surgery. |
@@ -33,6 +41,7 @@ lead: 症例報告の英語は、場面ごとに型が決まっています。�
 > To our knowledge, this is the first reported case of this complication. | われわれの知る限り、この合併症の報告は本例が初めてである。
 > This case highlights the importance of early diagnosis. | 本症例は早期診断の重要性を示している。
 ## 確認問題
+? 「症例報告」と「症例」は英語で？ | case report と case
 ? 「患者は手術を受けた」を patient を主語にして書くと？ | The patient underwent surgery.
 ? CTの所見だけで癌が疑われるとき、confirmed と suggested のどちら？ | suggested。確定には病理などが必要です。
 ? 誤りを直す：A 45-years-old man presented with chest pain. | A 45-year-old man。名詞の前に置くときは year に s を付けません。

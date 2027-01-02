@@ -1,0 +1,43 @@
+title: 語根 ject の意味と英単語｜「投げる」でつながる20語
+desc: 語根 ject はラテン語 iacere「投げる」に由来します。project、reject、inject、object、subject など20語を、分け方と例文・確認問題で整理します。
+date: 2027-01-02
+lead: 語根 ject は「投げる」を意味し、ラテン語の動詞 iacere（jacere とも書く）に由来します。「どちらへ投げるか」を表す接頭辞と組み合わせると、拒絶、注射、計画までが1本の線でつながります。
+## ject の意味
+もとの動詞は iacere「投げる」で、接頭辞が付くと過去分詞が -iectus になり、英語の ject になりました。inject（中へ投げる）や eject（外へ投げる）は動作がそのまま残っている語です。subject や object では「投げて置かれたもの」という意味から、主題、対象という抽象的な語になっています。
+## 基本の単語
+| 単語 | 分け方 | 意味のつながり |
+| [[project]] | pro（前へ）＋ ject（投げる） | 前に投げ出した案 → 計画。前へ投げる → 映し出す、突き出る |
+| [[reject]] | re（後ろへ）＋ ject（投げる） | 受け取らずに投げ返す → 拒絶する、断る |
+| [[rejection]] | re（後ろへ）＋ ject（投げる）＋ ion | 投げ返すこと → 拒絶、却下 |
+| [[inject]] | in（中へ）＋ ject（投げる） | 中へ投げ入れる → 注射する、注入する |
+| [[injection]] | in（中へ）＋ ject（投げる）＋ ion | 中へ入れること → 注射、注入 |
+| [[object]] | ob（〜に向かって）＋ ject（投げる） | 目の前に投げ出されたもの → 物、対象、目的。反論を投げつける → 反対する |
+| [[objection]] | ob（〜に向かって）＋ ject（投げる）＋ ion | 反論を投げつけること → 反対、異議 |
+| [[objective]] | object（対象）＋ ive | 心の外にある対象の → 客観的な。ねらう対象 → 目標 |
+| [[subject]] | sub（下に）＋ ject（投げる） | 下に置かれたもの → 支配を受ける、論じる土台 → 主題、科目 |
+| [[subjective]] | subject（考える主体）＋ ive | 主体の側から見た → 主観的な |
+## まとめて覚える単語
+| 単語 | 分け方 | 意味のつながり |
+| [[projection]] | pro（前へ）＋ ject（投げる）＋ ion | 先へ投げること → 予測、見通し、投影 |
+| [[projector]] | pro（前へ）＋ ject（投げる）＋ or（もの） | 光を前へ投げるもの → 映写機 |
+| [[eject]] | e（外へ）＋ ject（投げる） | 外へ投げ出す → 追い出す、取り出す |
+| [[dejected]] | de（下へ）＋ ject（投げる）＋ ed | 心を下へ投げ落とされた → がっかりした |
+| [[conjecture]] | con（共に）＋ ject（投げる）＋ ure | 手がかりを投げ合わせて考える → 推測 |
+| [[trajectory]] | tra(trans)（向こうへ）＋ ject（投げる）＋ ory | 投げた物が通る道筋 → 弾道、軌道 |
+| [[adjective]] | ad（〜へ）＋ ject（投げる）＋ ive | 名詞に投げ添える語 → 形容詞 |
+| [[abject]] | ab（離して）＋ ject（投げる） | 投げ捨てられた → みじめな、卑しい |
+| [[objectionable]] | objection（異議）＋ able | 異議を言いたくなる → 不快な |
+| [[jet]] | フランス語を通って変わった形 | 勢いよく投げ出す → 噴出、ジェット機 |
+## 間違えやすいところ
+! object は、名詞なら前（OBject）、動詞なら後ろ（obJECT）を強く読む。project と subject も同じ。
+! object to（〜に反対する）の to は前置詞なので、後ろは名詞か -ing 形。object to paying のように使う。
+! adjacent（隣接した）は ject ではなく、iacere とよく似た別の動詞 iacēre「横たわる」から来た語。
+## 例文
+> The editor rejected his first manuscript. | 編集者は彼の最初の原稿を断った。
+> Many residents objected to building a new road. | 多くの住民が新しい道路の建設に反対した。
+> The pilot ejected safely before the crash. | 操縦士は墜落の前に無事に脱出した。
+> The movie's ending is open to conjecture. | その映画の結末は推測に任されている。
+## 確認問題
+? 「後ろへ（re）投げ返す」から「拒絶する」を意味する動詞は？ | reject
+? 「主観的な」と「客観的な」を表す形容詞の組は？ | subjective と objective
+? 「〜することに反対する」は object to do と object to doing のどちら？ | object to doing
